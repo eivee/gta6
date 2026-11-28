@@ -17,7 +17,7 @@ shows only that category. Picking a district, or clicking one on the map, shows 
 "Only <district>" chip in the panel counts how many of its collectibles and activities you have found ("Only Hamlet, 12
 of 71 found") and shows everything again when clicked. A `?district=` link opens zoomed to that district.
 
-The pins are drawn on a canvas, so the panel's **In view** section lists the locations on screen as buttons, nearest
+The map is drawn on the GPU with [MapLibre GL JS](https://maplibre.org), pins included, so the panel's **In view** section lists the locations on screen as buttons, nearest
 the centre first. With a keyboard or screen reader, open it, pick a location, and focus moves into its popup.
 
 There are list pages too: one per category (`/c/meteorites/`), one per district (`/d/hamlet/`) and an index of both
@@ -146,7 +146,9 @@ Everything here lives in `public/` and is served as is.
   land) at zooms 0 to 5, named `<z>/<z>,<y>,<x>.webp`. Each tile is a 1024 px image shown in a 256 px slot
   (`tileSize: 256`), so it stays sharp up to zoom 7 and on high-density screens. They are drawn from the data below by
   the pipeline in `scripts/tiles/` (see its README). At zoom 0 the map is 1024 units square
-  (Leaflet `CRS.Simple`, latitude = -y).
+  (Leaflet `CRS.Simple`, latitude = -y). `tiles-low/` holds two coarser levels (-1 and -2) for the most zoomed-out
+  views, made from zoom 0 by `node scripts/build-low-tiles.ts`. The app places the 1024-unit square inside a larger Web
+  Mercator world for MapLibre (`src/coords.ts`); `?view=` links keep Leaflet zoom levels.
 - `data/locations.json`: collectibles, activities and services. `kind` is the map category, `type` the label shown,
   `x`/`y` map units, `screenshot` a path in `screenshots/` or null.
 - `data/places.json`: named places with their real-life counterparts (`real_life`) and the area they sit in. A place
@@ -212,8 +214,9 @@ and `fetch` on `file://` pages.
 
 ```
 public/            served as is: data/, tiles/, icons/, screenshots/, sw.js
-src/               the map app (Solid 2 + Leaflet)
-  map.ts           the Leaflet map, drawn on one canvas, driven imperatively
+src/               the map app (Solid 2 + MapLibre GL JS)
+  map.ts           the MapLibre map, drawn on the GPU, driven imperatively
+  coords.ts        map units and Leaflet zoom to MapLibre coordinates and tile files
   state.ts         shared state: URL-backed filters, found progress, panel
   url.ts           reading and writing the query string
   data.ts          loading the data and picking each location's pin

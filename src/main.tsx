@@ -1,4 +1,4 @@
-import "leaflet/dist/leaflet.css";
+import "maplibre-gl/dist/maplibre-gl.css";
 import "./styles.css";
 import { render } from "@solidjs/web";
 import { App } from "./App";

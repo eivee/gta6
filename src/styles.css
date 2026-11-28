@@ -449,7 +449,7 @@ a {
 }
 
 /* Map chrome */
-.leaflet-container {
+.maplibregl-map {
   font: inherit;
 }
 .ctl {
@@ -471,38 +471,48 @@ a {
 body:not(.closed) .ctl-filters {
   visibility: hidden;
 }
-.leaflet-bar {
+.maplibregl-ctrl-group {
   border: 1px solid var(--line) !important;
   border-radius: 12px !important;
   overflow: hidden;
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35) !important;
 }
-.leaflet-bar a {
+.maplibregl-ctrl-group {
   background: var(--gulf-glass) !important;
-  color: var(--bone) !important;
+}
+.maplibregl-ctrl-group button {
   border-color: var(--line) !important;
   width: 36px !important;
   height: 36px !important;
-  line-height: 36px !important;
 }
-.leaflet-control-attribution {
+/* MapLibre's zoom glyphs are dark SVGs; turn them bone-white on the dark buttons. */
+.maplibregl-ctrl-group button .maplibregl-ctrl-icon {
+  filter: invert(1) brightness(1.1);
+}
+.maplibregl-ctrl-attrib {
   background: rgba(9, 19, 33, 0.7) !important;
   color: var(--haze) !important;
   border-radius: 8px 0 0 0;
 }
-.leaflet-control-attribution a {
+.maplibregl-ctrl-attrib a {
   color: var(--bone) !important;
 }
-.leaflet-tooltip {
+.tip {
+  pointer-events: none;
+}
+.tip .maplibregl-popup-content {
+  padding: 6px 10px;
   background: var(--gulf);
   color: var(--bone);
   border: 1px solid var(--line);
   border-radius: 8px;
   box-shadow: 0 6px 18px rgba(0, 0, 0, 0.4);
   font-weight: 500;
+  font-size: 12px;
+  white-space: nowrap;
 }
-.leaflet-tooltip-top::before {
-  border-top-color: var(--gulf);
+.tip .maplibregl-popup-tip {
+  border-top-color: var(--gulf) !important;
 }
 
 /* District names: cartographic wide tracking with a halo */
@@ -550,7 +560,7 @@ body:not(.closed) .ctl-filters {
 }
 
 /* Popup */
-.leaflet-popup-content-wrapper {
+.maplibregl-popup:not(.tip) .maplibregl-popup-content {
   padding: 0;
   overflow: hidden;
   border-radius: 14px;
@@ -559,13 +569,11 @@ body:not(.closed) .ctl-filters {
   border: 1px solid var(--line);
   box-shadow: 0 18px 48px rgba(0, 0, 0, 0.55);
 }
-.leaflet-popup-tip {
-  background: var(--gulf);
+.maplibregl-popup-anchor-bottom:not(.tip) .maplibregl-popup-tip {
+  border-top-color: var(--gulf);
 }
-.leaflet-popup-content {
-  margin: 0;
-}
-.leaflet-container a.leaflet-popup-close-button {
+.maplibregl-popup-close-button {
+  z-index: 1;
   top: 8px;
   right: 8px;
   width: 28px;
@@ -792,7 +800,7 @@ dialog .row input[type="checkbox"] {
 .pop-actions a.btn {
   text-decoration: none;
 }
-.leaflet-container .pop-actions a.btn.primary {
+.maplibregl-map .pop-actions a.btn.primary {
   color: var(--gulf);
 }
 

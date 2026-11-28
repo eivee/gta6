@@ -1,10 +1,30 @@
-// The map itself: Leaflet on one canvas, driven imperatively. The Solid UI talks to it through
-// the controller createMap() returns; nothing in here knows about Solid.
-import L from "leaflet";
+// The map itself: MapLibre GL, drawn on the GPU and driven imperatively. The Solid UI talks to it
+// through the controller createMap() returns; nothing in here knows about Solid.
+import {
+  GeoJSONSource,
+  LngLat,
+  LngLatBounds,
+  Map as GLMap,
+  Marker,
+  NavigationControl,
+  Popup,
+  setWorkerUrl,
+} from "maplibre-gl";
+import type {
+  ControlPosition,
+  ExpressionSpecification,
+  MapGeoJSONFeature,
+  PointLike,
+  RasterTileSource,
+  StyleSpecification,
+} from "maplibre-gl";
+import type * as GeoJSON from "geojson";
+import workerUrl from "maplibre-gl/dist/maplibre-gl-worker.mjs?url";
 import type { Data, Item } from "./data";
 import type { Filters, View } from "./url";
 import { copy } from "./copy";
 import { LICENSE_URL, REPO_URL } from "./repo";
+import { lngLatToUnits, tilePath, toLeafletZoom, toMapZoom, unitsToLngLat } from "./coords";
 import {
   districtAt,
   missingLocationUrl,
@@ -15,6 +35,9 @@ import {
   toGame,
   wrongLocationUrl,
 } from "./report";
+
+// Vite doesn't follow MapLibre's own worker lookup, so hand it the bundled file.
+setWorkerUrl(workerUrl);
 
 export type MapOptions = {
   el: HTMLElement;
@@ -37,65 +60,41 @@ const esc = (s: string | null | undefined) =>
   (s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 const BASE = location.origin + location.pathname;
 const REDUCED_MOTION = matchMedia("(prefers-reduced-motion: reduce)").matches;
+const IOS =
+  /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 
-// Tiles exist for map units 160..832 (x) and 160..800 (y); latitude is -y.
-const BOUNDS = L.latLngBounds([-800, 160], [-160, 832]);
-const CLUSTER_BELOW = 2.5,
-  CELL = 64; // clusters below this zoom, CELL-px grid
+// Tiles exist for map units 160..832 (x) and 160..800 (y). Zooms below are Leaflet's (coords.ts converts).
+const TILES = { minX: 160, minY: 160, maxX: 832, maxY: 800 };
+const PAN_PAD = 0.3; // how far past the tiles the view may go, as a share of their size
+const CLUSTER_BELOW = 3; // clusters below this zoom (whole levels only: MapLibre clusters per level)
+const CLUSTER_RADIUS = 40; // px
+const PIN_GROWS_AT = 3; // pins step from radius 10 to 12 here
 const DISTRICT_FILL_UNTIL = 3; // districts are clickable areas below this zoom
 const FOUND_FILL = "#56627A";
 
-// Leaflet's canvas internals we draw with; @types/leaflet doesn't declare them.
-type Drawn = {
-  _renderer: { _drawing: boolean; _ctx: CanvasRenderingContext2D };
-  _point: L.Point;
-  _radius: number;
-  _pxBounds: L.Bounds;
-  _empty(): boolean;
-};
 type Sprite = HTMLCanvasElement & { w: number; h: number; ax: number; ay: number };
-type Blip = L.CircleMarker & Drawn & { item: Item };
-type ClusterOptions = L.CircleMarkerOptions & { count: number; slices: [string, number][] };
-type Cluster = L.CircleMarker & Drawn & { options: ClusterOptions };
+type XY = [number, number];
+
+const lngLat = (x: number, y: number): XY => {
+  const p = unitsToLngLat(x, y);
+  return [p.lng, p.lat];
+};
+/** The box around some map-unit points, grown by `pad` of its size on each side. */
+const boundsOf = (pts: XY[], pad = 0) => {
+  const xs = pts.map((p) => p[0]),
+    ys = pts.map((p) => p[1]);
+  const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+  const px = (x1 - x0) * pad,
+    py = (y1 - y0) * pad;
+  return new LngLatBounds(lngLat(x0 - px, y1 + py), lngLat(x1 + px, y0 - py));
+};
 
 export async function createMap(o: MapOptions) {
   const { catBy, items, districts, shownKinds } = o.data;
   let filters = o.filters;
-
-  const map = L.map(o.el, {
-    crs: L.CRS.Simple,
-    minZoom: -1,
-    maxZoom: 7,
-    zoomSnap: 0.5,
-    preferCanvas: true,
-    maxBounds: BOUNDS.pad(0.3),
-    zoomControl: false,
-  });
-  L.control.zoom({ position: "bottomright" }).addTo(map);
-  map.attributionControl.setPrefix(false);
-  const attribution = `<a href="${REPO_URL}" target="_blank" rel="noopener">Open GTA 6 Map</a> (<a href="${LICENSE_URL}" target="_blank" rel="noopener">CC BY 4.0</a>)`;
-  const tileLayer = (style: string) =>
-    L.tileLayer(`tiles/${style}/{z}/{z},{y},{x}.webp`, {
-      tileSize: 256,
-      minZoom: -1, // the layer's own default is 0, which hid the tiles when a phone fits the map at -1
-      minNativeZoom: 0,
-      maxNativeZoom: 5,
-      noWrap: true,
-      bounds: BOUNDS,
-      attribution,
-    });
-  let base = tileLayer(filters.style).addTo(map);
-
-  const control = (el: HTMLElement, position: L.ControlPosition) => {
-    L.DomEvent.disableClickPropagation(el);
-    return new (L.Control.extend({ onAdd: () => el }))({ position }).addTo(map);
-  };
-  const filtersBtn = L.DomUtil.create("button", "ctl ctl-filters");
-  filtersBtn.type = "button";
-  filtersBtn.innerHTML =
-    '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filters';
-  filtersBtn.onclick = () => o.openPanel();
-  control(filtersBtn, "topleft");
+  const byId = new Map(items.map((it) => [it.id, it]));
+  const at = new Map(items.map((it) => [it.id, lngLat(it.x, it.y)]));
+  const kinds = [...new Set(items.map((it) => it.kind))];
 
   // --- Icons -------------------------------------------------------------------------------
   // icons/<kind>.svg (Lucide, ISC) for the category badges; icons/pins/<type>.webp for pins.
@@ -258,55 +257,300 @@ export async function createMap(o: MapOptions) {
     return pin && PINS[pin] ? `icons/pins/${pin}.webp` : badgeUrl(kind);
   };
 
-  // --- Markers -----------------------------------------------------------------------------
-  const BlipClass = L.CircleMarker.extend({
-    _sprite(this: Blip) {
-      const { kind, id, pin } = this.item,
-        r = this._radius,
-        done = o.isFound(id);
-      return pin && PINS[pin] && r >= 6 ? pinSprite(pin, r, done) : badge(kind, r, done);
-    },
-    _updateBounds(this: Blip & { _sprite(): Sprite }) {
-      const s = this._sprite(),
-        p = this._point;
-      this._pxBounds = L.bounds([p.x - s.ax, p.y - s.ay], [p.x - s.ax + s.w, p.y - s.ay + s.h]);
-    },
-    _updatePath(this: Blip & { _sprite(): Sprite }) {
-      if (!this._renderer._drawing || this._empty()) return;
-      const s = this._sprite(),
-        ctx = this._renderer._ctx;
-      ctx.globalAlpha = 1; // Leaflet leaves the last path's opacity set (district outlines are 0.5)
-      ctx.drawImage(s, this._point.x - s.ax, this._point.y - s.ay, s.w, s.h);
-    },
-    _containsPoint(this: Blip, p: L.Point) {
-      return this._pxBounds.contains(p);
-    },
-  }) as unknown as new (at: L.LatLngExpression, opts: L.CircleMarkerOptions) => Blip;
+  const inDistrict = (it: Item, f: Filters) => !f.district || it.district === f.district;
+  const visible = (it: Item) =>
+    filters.kinds.has(it.kind) && inDistrict(it, filters) && !(filters.hideFound && o.isFound(it.id));
 
-  const markers = new Map<string, Blip>();
-  for (const it of items) {
-    const m = new BlipClass([-it.y, it.x], { radius: 10 });
-    m.item = it;
-    m.bindTooltip(esc(it.name), { direction: "top", offset: [0, -28] });
-    m.bindPopup(() => popup(it), {
-      maxWidth: 320,
-      minWidth: 280,
-      offset: [0, -22],
-      autoPanPaddingTopLeft: innerWidth < 800 ? [16, 16] : [360, 20], // desktop leaves room for the panel
+  /** A cluster bubble: dark disc, ring of its top categories, count in the middle. */
+  function clusterSprite(count: number, slices: [string, number][]): Sprite {
+    const r = Math.round(15 + Math.min(11, Math.log2(count) * 2.2)),
+      m = r + 12; // room for the shadow
+    return makeSprite(`cl:${count}:${slices.join(";")}`, m * 2, m * 2, m, m, (ctx) => {
+      ctx.save();
+      ctx.shadowColor = "rgba(0,0,0,.5)";
+      ctx.shadowBlur = 10;
+      ctx.shadowOffsetY = 2;
+      ctx.beginPath();
+      ctx.arc(m, m, r, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(15,29,48,.92)";
+      ctx.fill();
+      ctx.restore();
+      let a = -Math.PI / 2;
+      ctx.lineWidth = 4;
+      for (const [colour, n] of slices) {
+        const b = a + (n / count) * Math.PI * 2;
+        ctx.beginPath();
+        ctx.arc(m, m, r - 3, a, b);
+        ctx.strokeStyle = colour;
+        ctx.stroke();
+        a = b;
+      }
+      ctx.fillStyle = "#F5EFE6";
+      ctx.textAlign = "center";
+      ctx.textBaseline = "middle";
+      ctx.font = `700 ${r < 20 ? 12 : 14}px Archivo, system-ui, sans-serif`;
+      ctx.fillText(count >= 1000 ? `${(count / 1000).toFixed(1)}k` : String(count), m, m + 1);
     });
-    markers.set(it.id, m);
   }
+  /** Categories in a cluster, most first, from the per-kind counts MapLibre sums for it. */
+  const clusterKinds = (p: Record<string, unknown>) =>
+    kinds
+      .map((k): [string, number] => [k, Number(p[`k:${k}`] ?? 0)])
+      .filter(([, n]) => n > 0)
+      .sort((a, b) => b[1] - a[1]);
 
-  // One ring on the selected pin, so it is easy to find again after panning.
-  const pulse = L.marker([0, 0], {
-    icon: L.divIcon({ className: "pulse", iconSize: undefined }),
-    interactive: false,
-    keyboard: false,
+  // --- Map -----------------------------------------------------------------------------------
+  // Image names the layers ask for; styleimagemissing below draws each one the first time it's needed.
+  //   pin|<slug>|<r>|<done>, badge|<kind>|<r>|<done>, cl|<count>|<count per kind, in `kinds` order>
+  const sized = (r: string): ExpressionSpecification => [
+    "concat",
+    ["get", "img"],
+    `|${r}|`,
+    ["case", ["==", ["get", "done"], 1], "true", "false"],
+  ];
+  // Badges leave shadow room under their tail, so their spot is that many px above the image bottom.
+  const tailGap = (gap: number): ExpressionSpecification => [
+    "case",
+    ["==", ["get", "isPin"], 1],
+    ["literal", [0, 0]],
+    ["literal", [0, gap]],
+  ];
+  const clusterImage: ExpressionSpecification = [
+    "concat",
+    "cl|",
+    ["to-string", ["get", "point_count"]],
+    "|",
+    ...kinds.map((k, i): ExpressionSpecification => ["concat", i ? "," : "", ["to-string", ["get", `k:${k}`]]]),
+  ];
+
+  const pinData = (): GeoJSON.FeatureCollection<GeoJSON.Point> => ({
+    type: "FeatureCollection",
+    features: items.filter(visible).map((it) => {
+      const isPin = !!(it.pin && PINS[it.pin]);
+      return {
+        type: "Feature",
+        geometry: { type: "Point", coordinates: at.get(it.id)! },
+        properties: {
+          id: it.id,
+          kind: it.kind,
+          img: isPin ? `pin|${it.pin}` : `badge|${it.kind}`,
+          isPin: isPin ? 1 : 0,
+          done: o.isFound(it.id) ? 1 : 0,
+        },
+      };
+    }),
   });
-  map.on("popupopen", (e) => {
-    pulse.setLatLng(e.popup.getLatLng()!).addTo(map);
+  const districtData: GeoJSON.FeatureCollection<GeoJSON.MultiPolygon> = {
+    type: "FeatureCollection",
+    features: districts.map((d) => ({
+      type: "Feature",
+      geometry: { type: "MultiPolygon", coordinates: d.rings.map((ring) => [ring.map(([x, y]) => lngLat(x, y))]) },
+      properties: { name: d.name },
+    })),
+  };
+
+  const tileUrl = (style: string) => `${new URL("gtatile", BASE).href}/${style}/{z}/{x}/{y}`;
+  const attribution = `<a href="${REPO_URL}" target="_blank" rel="noopener">Open GTA 6 Map</a> (<a href="${LICENSE_URL}" target="_blank" rel="noopener">CC BY 4.0</a>)`;
+  const hovered = (on: number, off: number): ExpressionSpecification => [
+    "case",
+    ["boolean", ["feature-state", "hover"], false],
+    on,
+    off,
+  ];
+  const style: StyleSpecification = {
+    version: 8,
+    sources: {
+      base: {
+        type: "raster",
+        tiles: [tileUrl(filters.style)],
+        tileSize: 512,
+        minzoom: 3, // folder level -2 (coords.ts)
+        maxzoom: 10, // folder level 5; MapLibre stretches it past that
+        bounds: [...lngLat(TILES.minX, TILES.maxY), ...lngLat(TILES.maxX, TILES.minY)],
+        attribution,
+      },
+      districts: { type: "geojson", data: districtData, promoteId: "name" },
+      pins: {
+        type: "geojson",
+        data: pinData(),
+        cluster: true,
+        clusterMaxZoom: toMapZoom(CLUSTER_BELOW) - 1,
+        clusterRadius: CLUSTER_RADIUS,
+        clusterProperties: Object.fromEntries(
+          kinds.map((k) => [`k:${k}`, ["+", ["case", ["==", ["get", "kind"], k], 1, 0]]]),
+        ),
+      },
+    },
+    layers: [
+      { id: "base", type: "raster", source: "base" },
+      {
+        id: "district-fill",
+        type: "fill",
+        source: "districts",
+        maxzoom: toMapZoom(DISTRICT_FILL_UNTIL),
+        paint: { "fill-color": "#F5EFE6", "fill-opacity": hovered(0.09, 0.03) },
+      },
+      {
+        id: "district-line",
+        type: "line",
+        source: "districts",
+        paint: {
+          "line-color": "#F5EFE6",
+          "line-width": 1.5,
+          "line-dasharray": [5 / 1.5, 6 / 1.5],
+          "line-opacity": hovered(0.95, 0.5),
+        },
+      },
+      {
+        id: "clusters",
+        type: "symbol",
+        source: "pins",
+        filter: ["has", "point_count"],
+        layout: { "icon-image": clusterImage, "icon-allow-overlap": true, "icon-ignore-placement": true },
+      },
+      {
+        id: "pins",
+        type: "symbol",
+        source: "pins",
+        filter: ["!", ["has", "point_count"]],
+        layout: {
+          "icon-image": ["step", ["zoom"], sized("10"), toMapZoom(PIN_GROWS_AT), sized("12")],
+          "icon-anchor": "bottom",
+          "icon-offset": ["step", ["zoom"], tailGap(7), toMapZoom(PIN_GROWS_AT), tailGap(8)],
+          "icon-allow-overlap": true,
+          "icon-ignore-placement": true,
+        },
+      },
+    ],
+  };
+
+  // The view never strays more than PAN_PAD past the tiles; a view wider than that stays centred,
+  // as Leaflet's maxBounds did. MapLibre's own maxBounds would raise the minimum zoom instead.
+  const clampCenter = (c: LngLat, zoom: number) => {
+    const scale = 2 ** toLeafletZoom(zoom), // px per map unit
+      { x, y } = lngLatToUnits(c);
+    const axis = (v: number, lo: number, hi: number, viewPx: number) => {
+      const pad = (hi - lo) * PAN_PAD,
+        half = viewPx / scale / 2;
+      return hi - lo + 2 * pad <= 2 * half ? (lo + hi) / 2 : Math.min(Math.max(v, lo - pad + half), hi + pad - half);
+    };
+    const [lng, lat] = lngLat(
+      axis(x, TILES.minX, TILES.maxX, o.el.clientWidth),
+      axis(y, TILES.minY, TILES.maxY, o.el.clientHeight),
+    );
+    return new LngLat(lng, lat);
+  };
+
+  // First view: a ?view= link, a ?district= link's district, or the area the locations cover, not the
+  // whole tile square (mostly sea), so the island fills a phone screen instead of a third of it.
+  const districtBounds = new Map(districts.map((d) => [d.name, boundsOf(d.rings.flat())]));
+  const firstBounds =
+    (filters.district && districtBounds.get(filters.district)) ||
+    boundsOf(
+      items.map((it) => [it.x, it.y]),
+      0.04,
+    );
+  const map = new GLMap({
+    container: o.el,
+    style,
+    ...(o.view
+      ? { center: lngLat(o.view.x, o.view.y), zoom: toMapZoom(o.view.zoom) }
+      : { bounds: firstBounds, fitBoundsOptions: { padding: { left: o.panelWidth(), top: 0, right: 0, bottom: 0 } } }),
+    minZoom: toMapZoom(-1),
+    maxZoom: toMapZoom(7),
+    renderWorldCopies: false,
+    dragRotate: false,
+    pitchWithRotate: false,
+    touchPitch: false,
+    maxPitch: 0,
+    attributionControl: { compact: false },
+    transformRequest: (url) => {
+      const m = /\/gtatile\/(\w+)\/(\d+)\/(\d+)\/(\d+)$/.exec(url);
+      return m ? { url: new URL(tilePath(m[1], +m[2], +m[3], +m[4]), BASE).href } : undefined;
+    },
+    transformCameraUpdate: ({ center, zoom }) => ({ center: clampCenter(center, zoom) }),
   });
-  map.on("popupclose", () => pulse.remove());
+  map.touchZoomRotate.disableRotation();
+  map.keyboard.disableRotation();
+  map.on("styleimagemissing", ({ id }) => {
+    const [type, a, b, c] = id.split("|");
+    let s: Sprite;
+    if (type === "cl") {
+      const count = Number(a),
+        top = clusterKinds(Object.fromEntries(b.split(",").map((n, i) => [`k:${kinds[i]}`, n])));
+      // Top four categories by share, the rest as one muted slice: more reads as confetti.
+      s = clusterSprite(count, [
+        ...top.slice(0, 4).map(([k, n]): [string, number] => [catBy[k].colour, n]),
+        ...(top.length > 4 ? [["#56627A", top.slice(4).reduce((t, [, n]) => t + n, 0)] as [string, number]] : []),
+      ]);
+    } else if (type === "pin") s = pinSprite(a, Number(b), c === "true");
+    else if (type === "badge") s = badge(a, Number(b), c === "true");
+    else return;
+    map.addImage(id, s.getContext("2d")!.getImageData(0, 0, s.width, s.height), {
+      pixelRatio: devicePixelRatio || 1,
+    });
+  });
+  await new Promise((resolve) => map.once("load", resolve));
+
+  const control = (el: HTMLElement, position: ControlPosition) => {
+    const box = document.createElement("div");
+    box.className = "maplibregl-ctrl";
+    box.append(el);
+    map.addControl({ onAdd: () => box, onRemove: () => box.remove() }, position);
+  };
+  const filtersBtn = document.createElement("button");
+  filtersBtn.className = "ctl ctl-filters";
+  filtersBtn.type = "button";
+  filtersBtn.innerHTML =
+    '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filters';
+  filtersBtn.onclick = () => o.openPanel();
+  control(filtersBtn, "top-left");
+  map.addControl(new NavigationControl({ showCompass: false }), "bottom-right");
+
+  // --- Popups --------------------------------------------------------------------------------
+  // One popup at a time, and a ring on the selected pin so it is easy to find again after panning.
+  const pulseEl = document.createElement("div");
+  pulseEl.className = "pulse";
+  const pulse = new Marker({ element: pulseEl, anchor: "top-left" });
+  let current: Popup | undefined;
+  const tip = new Popup({ closeButton: false, closeOnClick: false, className: "tip", anchor: "bottom", offset: 28 });
+
+  /** MapLibre popups don't pan into view; this keeps one clear of the panel and the screen edges. */
+  const panIntoView = (p: Popup) =>
+    requestAnimationFrame(() => {
+      const r = p.getElement()?.getBoundingClientRect(),
+        m = o.el.getBoundingClientRect();
+      if (!r) return;
+      const phone = innerWidth < 800,
+        left = m.left + (phone ? 16 : Math.max(16, o.panelWidth() + 12)),
+        top = m.top + (phone ? 16 : 20),
+        right = m.right - 16,
+        bottom = m.bottom - 16;
+      const dx = r.left < left ? r.left - left : r.right > right ? r.right - right : 0;
+      const dy = r.top < top ? r.top - top : r.bottom > bottom ? r.bottom - bottom : 0;
+      if (dx || dy) map.panBy([dx, dy] as PointLike, { duration: REDUCED_MOTION ? 0 : 250 });
+    });
+
+  function openPopup(where: XY, content: HTMLElement, opts: { minWidth: number; offset: number; ring: boolean }) {
+    current?.remove();
+    tip.remove();
+    content.style.minWidth = `${opts.minWidth}px`;
+    const p = new Popup({ maxWidth: "320px", anchor: "bottom", offset: opts.offset, focusAfterOpen: false })
+      .setLngLat(where)
+      .setDOMContent(content)
+      .addTo(map);
+    current = p;
+    if (opts.ring) pulse.setLngLat(where).addTo(map);
+    p.on("close", () => {
+      if (current === p) {
+        current = undefined;
+        pulse.remove();
+      }
+    });
+    panIntoView(p);
+    return p;
+  }
+  const openItem = (it: Item) => openPopup(at.get(it.id)!, popup(it), { minWidth: 280, offset: 22, ring: true });
 
   function popup(it: Item) {
     const c = catBy[it.kind];
@@ -357,199 +601,88 @@ export async function createMap(o: MapOptions) {
     return el;
   }
 
-  // --- Districts ---------------------------------------------------------------------------
-  // Approximate outlines (scripts/build-districts.ts) and names; click either to show only that district.
-  // Zoomed out a district is a tinted area you can click; zoomed in only its outline stays.
-  const districtStyle = (hover = false): L.PathOptions => ({
-    opacity: hover ? 0.95 : 0.5,
-    fill: map.getZoom() < DISTRICT_FILL_UNTIL,
-    fillOpacity: hover ? 0.09 : 0.03,
-  });
-  const polygons: L.Polygon[] = [];
-  const districtBounds = new Map<string, L.LatLngBounds>();
-  const districtLayer = L.layerGroup(),
-    labelLayer = L.layerGroup();
-  for (const d of districts) {
-    const poly = L.polygon(
-      d.rings.map((ring) => ring.map(([x, y]) => [-y, x] as L.LatLngTuple)),
-      {
-        color: "#F5EFE6",
-        weight: 1.5,
-        dashArray: "5 6",
-        fillColor: "#F5EFE6",
-        opacity: 0.5,
-        fill: true,
-        fillOpacity: 0.03,
-      },
-    );
-    poly.on("mouseover", () => poly.setStyle(districtStyle(true)));
-    poly.on("mouseout", () => poly.setStyle(districtStyle()));
-    poly.on("click", () => o.onDistrict(d.name));
-    polygons.push(poly);
-    districtBounds.set(d.name, poly.getBounds());
-    districtLayer.addLayer(poly);
-    const label = L.marker([-d.y, d.x], {
-      icon: L.divIcon({ className: "place-label", html: `<span>${esc(d.name)}</span>`, iconSize: undefined }),
-      title: `Show only ${d.name}`,
-      keyboard: true,
-    });
-    label.on("click", () => o.onDistrict(d.name));
-    labelLayer.addLayer(label);
-  }
-
-  // --- Clusters ----------------------------------------------------------------------------
-  // Below CLUSTER_BELOW, pins sharing a CELL-px square merge into one bubble with a count,
-  // ringed by their category mix. They split as you zoom in.
-  // ponytail: plain pixel grid rebuilt on every zoom (~1 ms for 4k points); supercluster if it ever lags.
-  const ClusterClass = L.CircleMarker.extend({
-    _updatePath(this: Cluster) {
-      const ren = this._renderer;
-      if (!ren._drawing || this._empty()) return;
-      const ctx = ren._ctx,
-        { x, y } = this._point,
-        r = this._radius,
-        { count, slices } = this.options;
-      ctx.globalAlpha = 1;
-      ctx.setLineDash([]); // Leaflet leaves the district outline's opacity and dashes set
-      ctx.save();
-      ctx.shadowColor = "rgba(0,0,0,.5)";
-      ctx.shadowBlur = 10;
-      ctx.shadowOffsetY = 2;
-      ctx.beginPath();
-      ctx.arc(x, y, r, 0, Math.PI * 2);
-      ctx.fillStyle = "rgba(15,29,48,.92)";
-      ctx.fill();
-      ctx.restore();
-      let a = -Math.PI / 2;
-      ctx.lineWidth = 4;
-      ctx.lineCap = "butt";
-      for (const [colour, n] of slices) {
-        const b = a + (n / count) * Math.PI * 2;
-        ctx.beginPath();
-        ctx.arc(x, y, r - 3, a, b);
-        ctx.strokeStyle = colour;
-        ctx.stroke();
-        a = b;
-      }
-      ctx.fillStyle = "#F5EFE6";
-      ctx.textAlign = "center";
-      ctx.textBaseline = "middle";
-      ctx.font = `700 ${r < 20 ? 12 : 14}px Archivo, system-ui, sans-serif`;
-      ctx.fillText(count >= 1000 ? `${(count / 1000).toFixed(1)}k` : String(count), x, y + 1);
-    },
-  }) as unknown as new (at: L.LatLngExpression, opts: ClusterOptions) => Cluster;
-  const clusterLayer = L.layerGroup();
-  const clusterZoom = (bounds: L.LatLngBounds) => {
-    const z = Math.min(Math.max(map.getBoundsZoom(bounds, false, L.point(80, 80)), Math.ceil(map.getZoom()) + 1), 4);
-    if (REDUCED_MOTION) map.setView(bounds.getCenter(), z);
-    else map.flyTo(bounds.getCenter(), z, { duration: 0.6 });
+  // --- Pointer -------------------------------------------------------------------------------
+  // What's under the pointer, topmost first. A few px of slack so the dashed district lines can be hit.
+  const hit = (p: { x: number; y: number }): MapGeoJSONFeature | undefined =>
+    map.queryRenderedFeatures(
+      [
+        [p.x - 3, p.y - 3],
+        [p.x + 3, p.y + 3],
+      ],
+      { layers: ["pins", "clusters", ...(filters.labels ? ["district-line", "district-fill"] : [])] },
+    )[0];
+  let hoverDistrict: string | undefined;
+  const setHoverDistrict = (name?: string) => {
+    if (name === hoverDistrict) return;
+    if (hoverDistrict) map.setFeatureState({ source: "districts", id: hoverDistrict }, { hover: false });
+    hoverDistrict = name;
+    if (name) map.setFeatureState({ source: "districts", id: name }, { hover: true });
   };
-  const inDistrict = (it: Item, f: Filters) => !f.district || it.district === f.district;
-  const visible = (it: Item) =>
-    filters.kinds.has(it.kind) && inDistrict(it, filters) && !(filters.hideFound && o.isFound(it.id));
+  const clusterTip = (p: Record<string, unknown>) =>
+    `${Number(p.point_count)} locations<br>${clusterKinds(p)
+      .slice(0, 3)
+      .map(([k, n]) => `${n} ${esc(catBy[k].name.toLowerCase())}`)
+      .join("<br>")}`;
 
-  function render() {
-    const z = map.getZoom(),
-      clustering = z < CLUSTER_BELOW,
-      singles = new Set<Blip>();
-    clusterLayer.clearLayers();
-    if (clustering) {
-      const cells = new Map<string, Blip[]>();
-      for (const m of markers.values()) {
-        if (!visible(m.item)) continue;
-        const c = map.project(m.getLatLng(), z).divideBy(CELL).floor(),
-          key = `${c.x},${c.y}`;
-        const cell = cells.get(key);
-        if (cell) cell.push(m);
-        else cells.set(key, [m]);
-      }
-      for (const ms of cells.values()) {
-        if (ms.length === 1) {
-          singles.add(ms[0]);
-          continue;
-        }
-        const byKind: Record<string, number> = {};
-        for (const m of ms) byKind[m.item.kind] = (byKind[m.item.kind] ?? 0) + 1;
-        const top = Object.entries(byKind).sort((p, q) => q[1] - p[1]);
-        const lat = ms.reduce((s, m) => s + m.getLatLng().lat, 0) / ms.length;
-        const lng = ms.reduce((s, m) => s + m.getLatLng().lng, 0) / ms.length;
-        const radius = Math.round(15 + Math.min(11, Math.log2(ms.length) * 2.2));
-        const cl = new ClusterClass([lat, lng], {
-          radius,
-          count: ms.length,
-          // Top four categories by share, the rest as one muted slice: more reads as confetti.
-          slices: [
-            ...top.slice(0, 4).map(([k, n]): [string, number] => [catBy[k].colour, n]),
-            ...(top.length > 4 ? [["#56627A", top.slice(4).reduce((s, [, n]) => s + n, 0)] as [string, number]] : []),
-          ],
-        });
-        cl.bindTooltip(
-          `${ms.length} locations<br>${top
-            .slice(0, 3)
-            .map(([k, n]) => `${n} ${esc(catBy[k].name.toLowerCase())}`)
-            .join("<br>")}`,
-          { direction: "top", offset: [0, -radius] },
-        );
-        cl.on("click", () => clusterZoom(L.latLngBounds(ms.map((m) => m.getLatLng()))));
-        clusterLayer.addLayer(cl);
-      }
-      clusterLayer.addTo(map);
-    } else clusterLayer.remove();
-    for (const m of markers.values()) {
-      const show = visible(m.item) && (!clustering || singles.has(m));
-      if (show && !map.hasLayer(m)) m.addTo(map);
-      else if (!show && map.hasLayer(m)) m.remove();
-    }
-    if (filters.labels) {
-      districtLayer.addTo(map);
-      polygons.forEach((p) => p.bringToBack()); // outlines under the pins
-      labelLayer.addTo(map);
-    } else {
-      districtLayer.remove();
-      labelLayer.remove();
-    }
-  }
-
-  // --- Other controls ----------------------------------------------------------------------
-  if (o.embed) {
-    const full = new URLSearchParams(location.search);
-    full.delete("embed");
-    const a = L.DomUtil.create("a", "ctl");
-    a.href = `${BASE}?${full}`;
-    a.target = "_blank";
-    a.rel = "noopener";
-    a.textContent = "Open full map";
-    control(a, "topright");
-  }
-  if (document.fullscreenEnabled) {
-    // mostly for embeds
-    const fs = L.DomUtil.create("button", "ctl ctl-icon");
-    fs.type = "button";
-    fs.title = "Full screen";
-    fs.setAttribute("aria-label", "Full screen");
-    fs.innerHTML =
-      '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></svg>';
-    fs.onclick = () =>
-      document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
-    control(fs, "bottomright");
-  }
   // Game coordinates under the cursor, with a hint that right-click reports a missing location.
-  const coords = L.DomUtil.create("div", "coords");
+  const coords = document.createElement("div");
+  coords.className = "coords";
   coords.setAttribute("aria-hidden", "true");
-  control(coords, "bottomleft");
+  control(coords, "bottom-left");
   const fmt = (n: number) => n.toLocaleString("en");
+
   map.on("mousemove", (e) => {
-    const { gx, gy } = toGame(e.latlng.lng, -e.latlng.lat);
+    const { x, y } = lngLatToUnits(e.lngLat);
+    const { gx, gy } = toGame(x, y);
     coords.textContent = `X ${fmt(gx)}   Y ${fmt(gy)}   Right-click to report a missing location`;
+    const f = hit(e.point),
+      layer = f?.layer.id;
+    map.getCanvas().style.cursor = f ? "pointer" : "";
+    setHoverDistrict(layer?.startsWith("district") ? String(f!.properties.name) : undefined);
+    if (layer === "pins") {
+      const it = byId.get(String(f!.properties.id))!;
+      tip.setOffset(28).setLngLat(at.get(it.id)!).setHTML(esc(it.name)).addTo(map);
+    } else if (layer === "clusters") {
+      tip
+        .setOffset(18)
+        .setLngLat((f!.geometry as GeoJSON.Point).coordinates as XY)
+        .setHTML(clusterTip(f!.properties))
+        .addTo(map);
+    } else tip.remove();
   });
   map.on("mouseout", () => {
     coords.textContent = "";
+    tip.remove();
+    setHoverDistrict();
   });
 
-  // Right-click, or long-press on touch screens, anywhere: offer to report what's missing there.
-  map.on("contextmenu", (e) => {
-    const x = e.latlng.lng,
-      y = -e.latlng.lat;
+  const zoomToCluster = async (f: MapGeoJSONFeature) => {
+    const src = map.getSource<GeoJSONSource>("pins")!;
+    const leaves = await src.getClusterLeaves(Number(f.properties.cluster_id), Number(f.properties.point_count), 0);
+    const b = new LngLatBounds();
+    for (const l of leaves) b.extend((l.geometry as GeoJSON.Point).coordinates as XY);
+    const fit = map.cameraForBounds(b, { padding: 80 });
+    const zoom = Math.min(
+      Math.max(fit?.zoom ?? 0, toMapZoom(Math.ceil(toLeafletZoom(map.getZoom())) + 1)),
+      toMapZoom(4),
+    );
+    if (REDUCED_MOTION) map.jumpTo({ center: b.getCenter(), zoom });
+    else map.flyTo({ center: b.getCenter(), zoom, duration: 600 });
+  };
+
+  map.on("click", (e) => {
+    if ((e.originalEvent.target as Element).closest(".maplibregl-marker")) return; // district names handle themselves
+    const f = hit(e.point);
+    if (!f) return;
+    if (f.layer.id === "pins") openItem(byId.get(String(f.properties.id))!);
+    else if (f.layer.id === "clusters") void zoomToCluster(f);
+    else o.onDistrict(String(f.properties.name));
+  });
+
+  // Right-click anywhere: offer to report what's missing there. Android turns a long press into a
+  // contextmenu itself; iOS Safari doesn't, so a long press is timed by hand there.
+  const reportMissing = (where: LngLat) => {
+    const { x, y } = lngLatToUnits(where);
     const district = districtAt(x, y, districts);
     const { gx, gy } = toGame(x, y);
     const el = document.createElement("div");
@@ -563,100 +696,172 @@ export async function createMap(o: MapOptions) {
           <a class="btn primary" href="${esc(missingLocationUrl(x, y, district))}" target="_blank" rel="noopener">Report a missing location</a>
         </div>
       </div>`;
-    L.popup({ maxWidth: 320, minWidth: 240 }).setLatLng(e.latlng).setContent(el).openOn(map);
+    openPopup([where.lng, where.lat], el, { minWidth: 240, offset: 0, ring: false });
+  };
+  map.on("contextmenu", (e) => {
+    e.preventDefault();
+    reportMissing(e.lngLat);
+  });
+  if (IOS) {
+    let timer: ReturnType<typeof setTimeout> | undefined, start: { x: number; y: number } | undefined;
+    const cancel = () => clearTimeout(timer);
+    map.on("touchstart", (e) => {
+      cancel();
+      if (e.originalEvent.touches.length !== 1) return;
+      start = e.point;
+      const where = e.lngLat;
+      timer = setTimeout(() => reportMissing(where), 500);
+    });
+    map.on("touchmove", (e) => {
+      if (!start || Math.hypot(e.point.x - start.x, e.point.y - start.y) > 10) cancel();
+    });
+    map.on("touchend", cancel);
+    map.on("touchcancel", cancel);
+  }
+
+  // --- Districts -----------------------------------------------------------------------------
+  // Approximate outlines (scripts/build-districts.ts) are GPU layers; names stay HTML so they keep
+  // a title, keyboard focus and their CSS. Click either to show only that district.
+  const labels = districts.map((d) => {
+    const el = document.createElement("div");
+    el.className = "place-label";
+    el.title = `Show only ${d.name}`;
+    el.tabIndex = 0;
+    el.setAttribute("role", "button");
+    el.innerHTML = `<span>${esc(d.name)}</span>`;
+    el.onclick = () => o.onDistrict(d.name);
+    el.onkeydown = (e) => {
+      if (e.key === "Enter" || e.key === " ") {
+        e.preventDefault();
+        o.onDistrict(d.name);
+      }
+    };
+    return new Marker({ element: el, anchor: "top-left" }).setLngLat(lngLat(d.x, d.y));
   });
 
-  // --- Zoom-dependent styling --------------------------------------------------------------
+  function render() {
+    void map.getSource<GeoJSONSource>("pins")!.setData(pinData());
+    const show = filters.labels ? "visible" : "none";
+    map.setLayoutProperty("district-fill", "visibility", show);
+    map.setLayoutProperty("district-line", "visibility", show);
+    for (const l of labels) {
+      if (filters.labels) l.addTo(map);
+      else l.remove();
+    }
+  }
+
+  // --- Other controls ------------------------------------------------------------------------
+  if (o.embed) {
+    const full = new URLSearchParams(location.search);
+    full.delete("embed");
+    const a = document.createElement("a");
+    a.className = "ctl";
+    a.href = `${BASE}?${full}`;
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = "Open full map";
+    control(a, "top-right");
+  }
+  if (document.fullscreenEnabled) {
+    // mostly for embeds
+    const fs = document.createElement("button");
+    fs.className = "ctl ctl-icon";
+    fs.type = "button";
+    fs.title = "Full screen";
+    fs.setAttribute("aria-label", "Full screen");
+    fs.innerHTML =
+      '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></svg>';
+    fs.onclick = () =>
+      document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen();
+    control(fs, "bottom-right");
+  }
+
+  // District names crowd each other when fully zoomed out: hidden there, smaller mid-way.
   const onZoom = () => {
-    const z = map.getZoom(),
-      r = z < 3 ? 10 : 12;
-    markers.forEach((m) => m.setRadius(r));
-    polygons.forEach((p) => p.setStyle(districtStyle()));
-    // District names crowd each other when fully zoomed out: hidden there, smaller mid-way.
+    const z = toLeafletZoom(map.getZoom());
     o.el.classList.toggle("zoom-far", z < 1);
     o.el.classList.toggle("zoom-mid", z >= 1 && z < CLUSTER_BELOW);
-    render();
   };
-  map.on("zoomend", onZoom);
+  map.on("zoom", onZoom);
   map.on("moveend", () => o.onMove());
-
-  // First view: a ?district= link opens on that district; otherwise the area the locations cover,
-  // not the whole tile square (mostly sea), so the island fills a phone screen instead of a third of it.
-  const firstBounds =
-    (filters.district && districtBounds.get(filters.district)) ||
-    L.latLngBounds(items.map((it) => [-it.y, it.x] as L.LatLngTuple)).pad(0.04);
-  if (o.view) map.setView([-o.view.y, o.view.x], o.view.zoom);
-  else map.fitBounds(firstBounds, { paddingTopLeft: [o.panelWidth(), 0] });
+  map.once("idle", () => (o.el.dataset.tiles = "")); // lets tests wait for the first tiles
   onZoom();
+  render();
 
+  const fitPadding = (extra = 0) => ({
+    left: o.panelWidth() + extra,
+    top: extra,
+    right: extra,
+    bottom: extra,
+  });
   const controller = {
     kindIcon,
     itemIcon,
     setFilters(f: Filters) {
-      if (f.style !== filters.style) {
-        map.removeLayer(base);
-        base = tileLayer(f.style).addTo(map);
-        base.bringToBack();
-      }
+      if (f.style !== filters.style) map.getSource<RasterTileSource>("base")!.setTiles([tileUrl(f.style)]);
       filters = f;
       render();
     },
     /** Call after the found set changes: repaints pins and re-applies "hide found". */
     foundChanged() {
-      for (const m of markers.values()) if (map.hasLayer(m)) m.redraw();
-      if (filters.hideFound) render();
+      render();
     },
     /** Zooms to a location and opens its popup, showing its category if it was hidden. */
     focus(id: string) {
-      const m = markers.get(id);
-      if (!m) return;
-      if (!filters.kinds.has(m.item.kind)) filters = { ...filters, kinds: new Set([...filters.kinds, m.item.kind]) };
-      if (!inDistrict(m.item, filters)) filters = { ...filters, district: undefined };
-      map.setView(m.getLatLng(), Math.max(map.getZoom(), 4), { animate: false });
-      onZoom(); // past the cluster zoom now, so the pin is on the map
-      m.openPopup();
+      const it = byId.get(id);
+      if (!it) return;
+      if (!filters.kinds.has(it.kind)) filters = { ...filters, kinds: new Set([...filters.kinds, it.kind]) };
+      if (!inDistrict(it, filters)) filters = { ...filters, district: undefined };
+      render();
+      map.jumpTo({ center: at.get(id)!, zoom: Math.max(map.getZoom(), toMapZoom(4)) });
       // Keyboard and screen-reader users land inside the popup, on its first action.
-      m.getPopup()?.getElement()?.querySelector<HTMLElement>(".pop-actions button, .pop-actions a")?.focus();
+      openItem(it).getElement()?.querySelector<HTMLElement>(".pop-actions button, .pop-actions a")?.focus();
     },
     /**
      * The locations on screen under the given filters, nearest the centre first: the list view's
      * text alternative to the canvas pins.
      */
     inView(f: Filters, limit: number) {
-      const bounds = map.getBounds(),
-        c = map.getCenter();
+      const b = map.getBounds(),
+        nw = lngLatToUnits(b.getNorthWest()),
+        se = lngLatToUnits(b.getSouthEast()),
+        c = lngLatToUnits(map.getCenter());
       const shown = items.filter(
         (it) =>
           f.kinds.has(it.kind) &&
           inDistrict(it, f) &&
           !(f.hideFound && o.isFound(it.id)) &&
-          bounds.contains([-it.y, it.x]),
+          it.x >= nw.x &&
+          it.x <= se.x &&
+          it.y >= nw.y &&
+          it.y <= se.y,
       );
-      const dist = (it: Item) => (it.x - c.lng) ** 2 + (-it.y - c.lat) ** 2;
+      const dist = (it: Item) => (it.x - c.x) ** 2 + (it.y - c.y) ** 2;
       shown.sort((p, q) => dist(p) - dist(q));
       return { total: shown.length, items: shown.slice(0, limit) };
     },
     /** Flies to a district. */
     showDistrict(name: string) {
       const b = districtBounds.get(name);
-      if (!b) return;
-      const options = { paddingTopLeft: L.point(o.panelWidth() + 40, 40), paddingBottomRight: L.point(40, 40) };
-      if (REDUCED_MOTION) map.fitBounds(b, options);
-      else map.flyToBounds(b, { ...options, duration: 0.8 });
+      if (b) map.fitBounds(b, { padding: fitPadding(40), duration: REDUCED_MOTION ? 0 : 800 });
     },
     /** Fits the view to every location of one category, after search narrows the map to it. */
     showKind(kind: string) {
       const its = items.filter((it) => it.kind === kind);
       if (its.length)
-        map.fitBounds(L.latLngBounds(its.map((it) => [-it.y, it.x] as L.LatLngTuple)).pad(0.1), {
-          paddingTopLeft: [o.panelWidth(), 0],
-        });
+        map.fitBounds(
+          boundsOf(
+            its.map((it) => [it.x, it.y]),
+            0.1,
+          ),
+          { padding: fitPadding(), duration: REDUCED_MOTION ? 0 : 500 },
+        );
     },
     view(): View {
-      const c = map.getCenter();
-      return { zoom: map.getZoom(), x: c.lng, y: -c.lat };
+      const c = lngLatToUnits(map.getCenter());
+      return { zoom: Math.round(toLeafletZoom(map.getZoom()) * 100) / 100, x: c.x, y: c.y };
     },
-    invalidate: () => map.invalidateSize(),
+    invalidate: () => map.resize(),
   };
   return controller;
 }

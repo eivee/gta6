@@ -18,7 +18,7 @@ function watchErrors(page: Page) {
 test("loads the map, its tiles and the category list without errors", async ({ page }) => {
   const errors = watchErrors(page);
   await page.goto("./");
-  await expect(page.locator(".leaflet-tile-loaded").first()).toBeVisible();
+  await page.locator("#map[data-tiles]").waitFor();
   await expect(page.locator("#scroll .kind").first()).toBeAttached();
   expect(await page.locator("#scroll .kind").count()).toBeGreaterThan(30);
   expect(errors).toEqual([]);
@@ -37,7 +37,7 @@ test("search focuses a location, and marking it found updates the count", async 
   await page.locator("#q").fill("marquise");
   await page.locator("#results [role=option]").first().click();
 
-  const popup = page.locator(".leaflet-popup-content");
+  const popup = page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content");
   await expect(popup.locator("h3")).toContainText("Marquise Bernard");
   await expect(page).toHaveURL(/view=/);
 
@@ -102,7 +102,7 @@ test("right-clicking the map offers a pre-filled missing-location report", async
   await page.goto("./?view=3/505/480");
   await mapReady(page);
   await page.locator("#map").click({ button: "right", position: { x: 700, y: 400 } });
-  const link = page.locator(".leaflet-popup-content a.btn");
+  const link = page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content a.btn");
   await expect(link).toHaveText("Report a missing location");
   const url = new URL((await link.getAttribute("href"))!);
   expect(url.searchParams.get("template")).toBe("missing-location.yml");
@@ -126,7 +126,9 @@ test("publishes the asset index and the wiki export", async ({ request }) => {
 
 test("a location link opens its popup even though it is requested before the map has loaded", async ({ page }) => {
   await page.goto("./?id=hidden-package-001");
-  await expect(page.locator(".leaflet-popup-content h3")).toContainText("Marquise Bernard");
+  await expect(page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content h3")).toContainText(
+    "Marquise Bernard",
+  );
 });
 
 test("keyboard users can reach on-screen locations through the In view list", async ({ page, isMobile }) => {
@@ -142,9 +144,11 @@ test("keyboard users can reach on-screen locations through the In view list", as
   const name = (await first.locator("span").innerText()).split("\n")[0];
   await first.focus();
   await page.keyboard.press("Enter");
-  await expect(page.locator(".leaflet-popup-content h3")).toHaveText(name);
+  await expect(page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content h3")).toHaveText(name);
   // Focus moved into the popup, onto its first action.
-  await expect(page.locator(".leaflet-popup-content .pop-actions :focus")).toHaveCount(1);
+  await expect(page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content .pop-actions :focus")).toHaveCount(
+    1,
+  );
 });
 
 test("each location has a static page for search engines, listed in the sitemap", async ({ page, request }) => {
@@ -156,7 +160,9 @@ test("each location has a static page for search engines, listed in the sitemap"
   await expect(page).toHaveTitle(/Marquise Bernard, Key Lento/);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/l\/hidden-package-001\/$/);
   await page.getByRole("link", { name: "Open on the map" }).click();
-  await expect(page.locator(".leaflet-popup-content h3")).toContainText("Marquise Bernard");
+  await expect(page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content h3")).toContainText(
+    "Marquise Bernard",
+  );
 });
 
 test("progress moves to another device through a progress link", async ({ browser, isMobile, baseURL }) => {
@@ -195,12 +201,12 @@ test("after one visit the map opens with no connection", async ({ page, context 
   // Reload once while online so the page, its built files and the tiles in view go through the worker.
   await page.reload();
   await mapReady(page);
-  await expect(page.locator(".leaflet-tile-loaded").first()).toBeVisible();
+  await page.locator("#map[data-tiles]").waitFor();
 
   await context.setOffline(true);
   await page.goto("./?view=3/505/480&district=Hamlet");
   await mapReady(page);
-  await expect(page.locator(".leaflet-tile-loaded").first()).toBeVisible();
+  await page.locator("#map[data-tiles]").waitFor();
   await context.setOffline(false);
 });
 
@@ -219,10 +225,10 @@ test("a place that is also a synced location shows once, with both sets of detai
   // L1488 (places.json) and clothing-001 (locations.json) are the same shop; the old ?id= still opens it.
   await page.goto("./?id=L1488");
   await mapReady(page);
-  const popup = page.locator(".leaflet-popup-content");
+  const popup = page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content");
   await expect(popup).toContainText("Real life:");
   await expect(popup.locator(".pop-report", { hasText: "real-world spot" })).toBeVisible();
-  await expect(page.locator(".leaflet-popup")).toHaveCount(1);
+  await expect(page.locator(".maplibregl-popup:not(.tip)")).toHaveCount(1);
 });
 
 test("pressing / jumps to the search box", async ({ page, isMobile }) => {
@@ -259,13 +265,30 @@ test("a category group collapses from its heading, and Show all / Hide all sit o
 test("Next nearby jumps to the closest unfound location of the same category", async ({ page }) => {
   await page.goto("./?id=meteorite-001");
   await mapReady(page);
-  const popup = page.locator(".leaflet-popup-content");
+  const popup = page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content");
   await expect(popup.locator(".pop-kind")).toContainText(/meteorite/i);
   await expect(page).toHaveURL(/view=/);
   const before = new URL(page.url()).searchParams.get("view");
   await popup.getByRole("button", { name: "Next nearby" }).click();
-  await expect(page.locator(".leaflet-popup")).toHaveCount(1); // the old one is gone, not just fading
+  await expect(page.locator(".maplibregl-popup:not(.tip)")).toHaveCount(1); // the old one is gone, not just fading
   await expect(popup.locator(".pop-kind")).toContainText(/meteorite/i);
   // Most meteorites share a name, so check the map moved to another one.
   await expect.poll(() => new URL(page.url()).searchParams.get("view")).not.toBe(before);
+});
+
+test("an old ?view= link opens centred on the same spot", async ({ page }) => {
+  // Map units to game coordinates: gx = x * 32 - 16384, gy = 16384 - y * 32 (README).
+  for (const [view, gx, gy] of [
+    ["3/505/480", -224, 1024],
+    ["5/300/700", -6784, -6016],
+  ] as const) {
+    await page.goto(`./?view=${view}`);
+    await mapReady(page);
+    const box = (await page.locator("#map").boundingBox())!;
+    await page.mouse.move(box.x + box.width / 2, box.y + box.height / 2);
+    const text = (await page.locator(".coords").textContent()) ?? "";
+    const [x, y] = [...text.matchAll(/-?[\d,]+/g)].slice(0, 2).map((m) => Number(m[0].replace(/,/g, "")));
+    expect(Math.abs(x - gx)).toBeLessThan(40);
+    expect(Math.abs(y - gy)).toBeLessThan(40);
+  }
 });

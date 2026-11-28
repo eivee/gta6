@@ -26,7 +26,7 @@
   },
   "dependencies": {
     "@solidjs/web": "2.0.3",
-    "leaflet": "1.9.4",
+    "maplibre-gl": "6.19.0",
     "solid-js": "2.0.3"
   },
   "devDependencies": {
@@ -36,7 +36,7 @@
     "@solidjs/babel-plugin": "2.0.2",
     "@solidjs/vite-plugin": "3.0.1",
     "@types/d3-delaunay": "6.0.4",
-    "@types/leaflet": "1.9.22",
+    "@types/geojson": "7946.0.16",
     "@types/node": "^26.6.6",
     "d3-delaunay": "6.0.6",
     "eslint": "10.15.0",
