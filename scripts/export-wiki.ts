@@ -1,29 +1,28 @@
 /**
  * Exports the map data as GloopMaps pages for gta.wiki, in the same shape as the wiki's own maps
  * (for example Map:GTA Vice City: Hidden Packages): one map per collectible or activity, a single
- * colour-coded category, "Location: [[District]]" popups, and one shared map image.
+ * colour-coded category and "Location: [[District]]" popups, drawn on the wiki's own Leonida tiles.
  *
  * Runs as the last step of `pnpm build` and writes into dist/wiki/, so every deploy publishes:
  *   wiki/index.json                       what to create on the wiki, and where to get it
  *   wiki/maps/<kind>.json                 the JSON for each Map:GTA VI: ... page
- *   wiki/Leonida-GTAVI-Map.jpg            the map image those pages point at
+ *   wiki/articles/<n>.wiki                the generated block of each article in ARTICLES
  */
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
-import { join } from "node:path";
-import sharp from "sharp";
 import { districtAt, toGame, type Outline } from "../src/geo.ts";
 
-/** The wiki file name of the map image; every map page points at it. */
-export const MAP_IMAGE = "Leonida-GTAVI-Map.jpg";
-
-// The image is the day base map at zoom 2: tiles 2..12 on both axes, each 64 map units square.
-const TILE_ZOOM = 2;
-const TILE_RANGE = [2, 12] as const;
-const UNITS_PER_TILE = 64;
-const PX_PER_TILE = 320; // 3520 px square, close to the wiki's 3660 px Vice City map
-const SCALE = PX_PER_TILE / UNITS_PER_TILE;
-const ORIGIN = TILE_RANGE[0] * UNITS_PER_TILE; // map units at the image's left / top edge
-const SIZE = (TILE_RANGE[1] - TILE_RANGE[0] + 1) * PX_PER_TILE;
+/**
+ * The tiled day map the wiki's GTA VI maps use, copied from its Map:LeonidaDay page; positions are game
+ * coordinates. Update the version when Map:LeonidaDay changes it.
+ */
+export const LEONIDA_TILES = {
+  mapTiles: "leonida-day",
+  mapTilesVersion: "1795106372277",
+  mapBounds: [
+    [-12000, -10000],
+    [5000, 12000],
+  ],
+};
 
 /** Wiki page names (plural) and marker category names (singular), following the existing maps. */
 export const WIKI_NAMES: Record<string, [plural: string, singular: string]> = {
@@ -73,16 +72,10 @@ type Location = {
   description?: string;
 };
 
-/** Map units to the image's pixels; GloopMaps puts the origin at the bottom-left. */
-export const toImage = (x: number, y: number): [number, number] => [
-  Math.round((x - ORIGIN) * SCALE * 100) / 100,
-  Math.round((SIZE - (y - ORIGIN) * SCALE) * 100) / 100,
-];
-
 /** Keeps contributor text from being read as wiki markup. */
 const plain = (s: string) => s.replace(/[[\]{}<>|]/g, "");
 
-/** One GloopMaps page: shared image and settings, one category per entry in `layers`. */
+/** One GloopMaps page on the Leonida tiles, one category per entry in `layers`. */
 function mapPage(
   layers: { kind: string; name: string; colour: string }[],
   locations: Location[],
@@ -92,16 +85,10 @@ function mapPage(
 ) {
   let id = 0;
   return {
-    mapImage: MAP_IMAGE,
+    ...LEONIDA_TILES,
     pageCategories: [],
     defaultSort: "",
     description: `Marker data from [${repoUrl} Open GTA 6 Map] (CC BY 4.0).`,
-    coordinateOrder: "xy",
-    mapBounds: [
-      [0, 0],
-      [SIZE, SIZE],
-    ],
-    origin: "bottom-left",
     useMarkerClustering: true,
     categories: layers.map((l, i) => ({
       id: String(i + 1),
@@ -120,7 +107,7 @@ function mapPage(
           return {
             categoryId: String(i + 1),
             id: String(++id),
-            position: toImage(it.x, it.y),
+            position: [toGame(it.x, it.y).gx, toGame(it.x, it.y).gy],
             popup: {
               title: plain(it.name),
               description: it.description ? `${where}<br/>${plain(it.description)}` : where,
@@ -275,23 +262,6 @@ export function replaceSection(page: string, section: string): string | undefine
   return page.slice(0, i) + section + page.slice(j + SECTION_END.length);
 }
 
-/** Stitches the day tiles into the single map image the wiki pages use. */
-async function stitchMapImage(tilesDir: string, out: string) {
-  const [lo, hi] = TILE_RANGE;
-  const parts = [];
-  for (let ty = lo; ty <= hi; ty++)
-    for (let tx = lo; tx <= hi; tx++) {
-      const tile = await sharp(join(tilesDir, `${TILE_ZOOM}`, `${TILE_ZOOM},${ty},${tx}.webp`))
-        .resize(PX_PER_TILE, PX_PER_TILE)
-        .toBuffer();
-      parts.push({ input: tile, left: (tx - lo) * PX_PER_TILE, top: (ty - lo) * PX_PER_TILE });
-    }
-  await sharp({ create: { width: SIZE, height: SIZE, channels: 3, background: "#46c8d2" } })
-    .composite(parts)
-    .jpeg({ quality: 88, mozjpeg: true })
-    .toFile(out);
-}
-
 if (import.meta.main) {
   const read = <T>(path: string) => JSON.parse(readFileSync(path, "utf8")) as T;
   const repoUrl = `https://github.com/${process.env.GITHUB_REPOSITORY ?? "fbritoferreira/gta6"}`;
@@ -311,16 +281,11 @@ if (import.meta.main) {
   }));
   for (const a of articles) writeFileSync(`dist/wiki/${a.path}`, a.text + "\n");
   for (const m of maps) writeFileSync(`dist/wiki/maps/${m.kind}.json`, JSON.stringify(m.json, null, "\t") + "\n");
-  await stitchMapImage("public/tiles/day", `dist/wiki/${MAP_IMAGE}`);
   const index = {
-    note:
-      "GloopMaps pages for gta.wiki. Upload the image as File:" + MAP_IMAGE + ", then create each page with its JSON.",
-    image: { wikiFile: `File:${MAP_IMAGE}`, path: MAP_IMAGE, size: [SIZE, SIZE] },
+    note: "GloopMaps pages and article blocks for gta.wiki; scripts/sync-wiki.ts publishes them.",
     maps: maps.map((m) => ({ title: m.title, path: `maps/${m.kind}.json`, markers: m.json.markers.length })),
     articles: articles.map((a) => ({ title: a.title, path: a.path })),
   };
   writeFileSync("dist/wiki/index.json", JSON.stringify(index, null, 2) + "\n");
-  console.log(
-    `wiki export: ${maps.length} maps, ${index.maps.reduce((n, m) => n + m.markers, 0)} markers, ${MAP_IMAGE}`,
-  );
+  console.log(`wiki export: ${maps.length} maps, ${index.maps.reduce((n, m) => n + m.markers, 0)} markers`);
 }
