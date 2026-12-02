@@ -96,7 +96,7 @@ reading `Location: [[District]]`, and one shared map image.
 and activities. `Map:GTA VI: 100% Completion` combines the completion items into one map with a layer each.
 
 Some articles also carry a generated block: the interactive map and a sortable table of every location (`ARTICLES` in
-`scripts/export-wiki.ts`, for example `Payday Loan`, `Bank Jobs`, `Stick Ups`). The build writes each block to
+`scripts/export-wiki.ts`, for example `Payday Loans`, `Bank Jobs`, `Stick Ups`). The build writes each block to
 `wiki/articles/<n>.wiki`. The block sits between two HTML comments that start with `<!-- Open GTA 6 Map`; the sync
 replaces only the text between them, so the rest of the article stays as editors wrote it. A page without both comments
 is skipped, so to add an article, put the comments on the page and add it to `ARTICLES`.

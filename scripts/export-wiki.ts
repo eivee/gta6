@@ -197,7 +197,7 @@ export function buildCompletionMap(kinds: Kind[], locations: Location[], distric
  * so the article's own text, written by editors, is never touched.
  */
 export const ARTICLES: { title: string; kind: string; type?: RegExp }[] = [
-  { title: "Payday Loan", kind: "payday" },
+  { title: "Payday Loans", kind: "payday" },
   { title: "Bank Jobs", kind: "bank", type: /^bank$/i }, // the bank kind also holds ATMs
   { title: "Gang Operations", kind: "gang", type: /^gang operation$/i }, // and compounds
   { title: "Stick Ups", kind: "store" },
