@@ -25,6 +25,11 @@
       "markers": 157
     },
     {
+      "title": "Map:GTA VI: Underwater Discoveries",
+      "path": "maps/underwater.json",
+      "markers": 25
+    },
+    {
       "title": "Map:GTA VI: Unique Playlists",
       "path": "maps/playlist.json",
       "markers": 7
@@ -173,6 +178,32 @@
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
       "markers": 2105
+    }
+  ],
+  "articles": [
+    {
+      "title": "Payday Loan",
+      "path": "articles/1.wiki"
+    },
+    {
+      "title": "Bank Jobs",
+      "path": "articles/2.wiki"
+    },
+    {
+      "title": "Gang Operations",
+      "path": "articles/3.wiki"
+    },
+    {
+      "title": "Stick Ups",
+      "path": "articles/4.wiki"
+    },
+    {
+      "title": "Underwater Discoveries",
+      "path": "articles/5.wiki"
+    },
+    {
+      "title": "Unique Races",
+      "path": "articles/6.wiki"
     }
   ]
 }
