@@ -9562,6 +9562,86 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "597",
+			"position": [
+				833.75,
+				2174.53
+			],
+			"popup": {
+				"title": "America's Next Top Hooker card: Crystal (Standard)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the Newlyweds' House. Members report the house only opens after visiting it several times (the first time you hear them in the bedroom).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "598",
+			"position": [
+				2149.22,
+				1819.69
+			],
+			"popup": {
+				"title": "Crystal",
+				"description": "Location: [[Vice Beach]]<br/>found in yellow box on roof. I parachuted from building across street which had a parachute at the very top. above the bar",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "599",
+			"position": [
+				1343.75,
+				2685.31
+			],
+			"popup": {
+				"title": "card & cash in yellow container",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>if you break in the yellow shipping container here, you’re find a collectible card, some cash",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "600",
+			"position": [
+				1343.28,
+				2684.06
+			],
+			"popup": {
+				"title": "Charlie Spears",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside Scoops Container.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "601",
+			"position": [
+				2184.38,
+				1777.5
+			],
+			"popup": {
+				"title": "ATONGA ALAALATOA",
+				"description": "Location: [[Vice Beach]]<br/>on the top of the building",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

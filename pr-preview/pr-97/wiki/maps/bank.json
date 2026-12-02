@@ -426,6 +426,502 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				1426.72,
+				2690.16
+			],
+			"popup": {
+				"title": "ATM: Lummox County",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				1218.44,
+				1635
+			],
+			"popup": {
+				"title": "ATM: Vice-Dale County #8",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				1699.53,
+				1994.06
+			],
+			"popup": {
+				"title": "ATM: Belville #2",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				1697.34,
+				2595.16
+			],
+			"popup": {
+				"title": "ATM: Millport",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				1150.16,
+				1064.53
+			],
+			"popup": {
+				"title": "ATM: Watson Bay",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				1745.31,
+				2612.97
+			],
+			"popup": {
+				"title": "ATM: Millport #2",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				850.31,
+				1683.59
+			],
+			"popup": {
+				"title": "ATM: Capri #3",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				1505.63,
+				2248.75
+			],
+			"popup": {
+				"title": "ATM: Ambrosia",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				1116.41,
+				1100.94
+			],
+			"popup": {
+				"title": "ATM: Watson Bay #2",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				2235.78,
+				1785.31
+			],
+			"popup": {
+				"title": "ATM: Ocean Beach #8",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "36",
+			"position": [
+				1287.81,
+				2721.09
+			],
+			"popup": {
+				"title": "ATM: Lummox County #2",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				1020.16,
+				2633.75
+			],
+			"popup": {
+				"title": "ATM: Lummox County #3",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "38",
+			"position": [
+				1677.66,
+				2045.47
+			],
+			"popup": {
+				"title": "ATM: Belville #3",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "39",
+			"position": [
+				1130.78,
+				1087.5
+			],
+			"popup": {
+				"title": "ATM: Watson Bay #3",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "40",
+			"position": [
+				838.44,
+				1605.94
+			],
+			"popup": {
+				"title": "ATM: Capri #4",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "41",
+			"position": [
+				1866.41,
+				2215.16
+			],
+			"popup": {
+				"title": "ATM: Waning Sands #8",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "42",
+			"position": [
+				2236.88,
+				1780.94
+			],
+			"popup": {
+				"title": "ATM: Ocean Beach #9",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "43",
+			"position": [
+				2231.25,
+				1782.5
+			],
+			"popup": {
+				"title": "ATM: Ocean Beach #10",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "44",
+			"position": [
+				1747.66,
+				2614.06
+			],
+			"popup": {
+				"title": "ATM: Millport #3",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "45",
+			"position": [
+				1487.5,
+				2277.19
+			],
+			"popup": {
+				"title": "ATM: Ambrosia #2",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "46",
+			"position": [
+				1946.56,
+				2230.94
+			],
+			"popup": {
+				"title": "ATM: Waning Sands #9",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "47",
+			"position": [
+				1084.84,
+				2148.28
+			],
+			"popup": {
+				"title": "ATM: Kelly County #6",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "48",
+			"position": [
+				1488.44,
+				2283.91
+			],
+			"popup": {
+				"title": "ATM: Ambrosia #3",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "49",
+			"position": [
+				1162.81,
+				1072.34
+			],
+			"popup": {
+				"title": "ATM: Watson Bay #4",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "50",
+			"position": [
+				1702.81,
+				2037.97
+			],
+			"popup": {
+				"title": "ATM: Belville #4",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "51",
+			"position": [
+				899.38,
+				1571.56
+			],
+			"popup": {
+				"title": "ATM: Capri #5",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "52",
+			"position": [
+				1889.38,
+				2228.13
+			],
+			"popup": {
+				"title": "ATM: Waning Sands #10",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "53",
+			"position": [
+				1890.16,
+				2220.94
+			],
+			"popup": {
+				"title": "ATM: Waning Sands #11",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "54",
+			"position": [
+				1871.56,
+				1309.06
+			],
+			"popup": {
+				"title": "ATM: Catalan Key #3",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "55",
+			"position": [
+				1682.81,
+				1635
+			],
+			"popup": {
+				"title": "ATM: Little Cuba #10",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "56",
+			"position": [
+				1661.25,
+				1279.22
+			],
+			"popup": {
+				"title": "ATM: Southside #6",
+				"description": "Location: [[Vice City]]<br/>Next to ATM: Southside #2.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

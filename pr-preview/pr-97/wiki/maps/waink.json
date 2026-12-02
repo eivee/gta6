@@ -2042,6 +2042,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "127",
+			"position": [
+				1798.59,
+				1675.16
+			],
+			"popup": {
+				"title": "The Vault Poster",
+				"description": "Location: [[Vice City]]<br/>Scan “THE VAULT” poster with WAiNK at the entrance of the club.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

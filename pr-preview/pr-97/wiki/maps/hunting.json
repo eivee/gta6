@@ -282,6 +282,262 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				1371.88,
+				996.72
+			],
+			"popup": {
+				"title": "Mutated American Crocodiles",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Several mutated American crocodiles can be found in this area (members report).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				1124.53,
+				2206.56
+			],
+			"popup": {
+				"title": "Northern Albino Raccoon",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				1617.03,
+				975.31
+			],
+			"popup": {
+				"title": "Mutated American Herring Gull",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Found swimming in the water of the plant cooling basin.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				1224.06,
+				886.41
+			],
+			"popup": {
+				"title": "Karkinos (Giant Crab)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Once you’ve completed the Crab Lab puzzle and have been attacked by the Giant Crab (Karkinos.) Come to this island to kill it. Landing a perfect shot will get you $20,250 from Brett.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				1407.66,
+				807.5
+			],
+			"popup": {
+				"title": "Mutated American Crocodile",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A grotesquely mutated crocodile with an extra appendage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				744.06,
+				2110.63
+			],
+			"popup": {
+				"title": "Unique wild hog",
+				"description": "Location: [[Port Gellhorn]]<br/>Sanglier unique",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				1424.06,
+				904.06
+			],
+			"popup": {
+				"title": "Albino American Alligator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The albino American Alligator can be found in the swamps around this area, you can't miss it because it's albino and stands out like s sore thumb in the murky swamp water",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				1450.94,
+				959.53
+			],
+			"popup": {
+				"title": "Pristine Northern Albino Raccoon",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Runs along the grass here and is easy to spot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				1147.03,
+				2206.88
+			],
+			"popup": {
+				"title": "Piebald Whitetail Buck",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can be spotted around here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				1027.03,
+				2337.19
+			],
+			"popup": {
+				"title": "North American White River Otter",
+				"description": "Location: [[Port Gellhorn]]<br/>In the water or along the shore.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				1226.88,
+				1905.31
+			],
+			"popup": {
+				"title": "Albino Alligator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the water, across the river from the meditation camp.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				513.44,
+				1377.03
+			],
+			"popup": {
+				"title": "Humpback Whale",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Swims in the open sea here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				1017.34,
+				2149.69
+			],
+			"popup": {
+				"title": "Leonida Black Panther",
+				"description": "Location: [[Port Gellhorn]]<br/>Roams the forest north of the street.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				1506.88,
+				868.75
+			],
+			"popup": {
+				"title": "Blue Peacocks",
+				"description": "Location: [[Key Lento]]<br/>Two blue peacocks.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				1299.06,
+				1829.84
+			],
+			"popup": {
+				"title": "Unique Swamp Alligator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can spawn here in the morning, to the left of the circle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				1505.31,
+				1000.16
+			],
+			"popup": {
+				"title": "Mutant Pelican",
+				"description": "Location: [[Hamlet]]<br/>A mutant creature in the water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

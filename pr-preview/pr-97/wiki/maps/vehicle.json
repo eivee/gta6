@@ -7306,6 +7306,1526 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "456",
+			"position": [
+				2160.47,
+				1767.81
+			],
+			"popup": {
+				"title": "Benefactor Lagoon Schafter",
+				"description": "Location: [[Vice Beach]]<br/>In a SCOOP container next to the baseball field.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "457",
+			"position": [
+				1562.19,
+				736.09
+			],
+			"popup": {
+				"title": "Maibatsu Penumbra (Shirley's)",
+				"description": "Location: [[Key Lento]]<br/>Located beside Shirley’s house. Anytime you need to you can access this vehicle without wink or breaking into it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "458",
+			"position": [
+				860.94,
+				2208.91
+			],
+			"popup": {
+				"title": "Vapid Dominator ASP",
+				"description": "Location: [[Port Gellhorn]]<br/>A Dominator ASP for off-road and mud.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "459",
+			"position": [
+				1942.97,
+				2155.94
+			],
+			"popup": {
+				"title": "Pfister Comet S2 ('SO SALTY' plate)",
+				"description": "Location: [[Waning Sands]]<br/>Inside the garage there is a custom Comet S2 with a special license plate (need a key cloner and it has an Advanced Tracker)",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "460",
+			"position": [
+				1777.97,
+				1608.91
+			],
+			"popup": {
+				"title": "Buckingham SuperVolito (helicopter)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "461",
+			"position": [
+				1848.75,
+				1842.66
+			],
+			"popup": {
+				"title": "Progen Emerus",
+				"description": "Location: [[Vice City]]<br/>Behind the wall on the ground floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "462",
+			"position": [
+				1536.09,
+				726.72
+			],
+			"popup": {
+				"title": "Nagasaki Tao (boat)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "463",
+			"position": [
+				1509.38,
+				2240.94
+			],
+			"popup": {
+				"title": "Sungrazer (garage behind the building)",
+				"description": "Location: [[Ambrosia]]<br/>In the back of the building in the garage there is a 1961 sungrazer. There is also a yellow box that is already added.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "464",
+			"position": [
+				1866.56,
+				1861.41
+			],
+			"popup": {
+				"title": "Invetero Coquette Classic (Raul's)",
+				"description": "Location: [[Vice City]]<br/>Invetero Coquette Classic, Retro collection, also found at Ocean Beach Marina. This is during Ch 3 before the final heist you can scan it as you walk in the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "465",
+			"position": [
+				1463.28,
+				821.88
+			],
+			"popup": {
+				"title": "Canis Mesa",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>An off-road vehicle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "466",
+			"position": [
+				2022.5,
+				1677.19
+			],
+			"popup": {
+				"title": "Pegassi Vitello",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "467",
+			"position": [
+				1786.56,
+				1828.91
+			],
+			"popup": {
+				"title": "Bravado Aphid",
+				"description": "Location: [[Vice City]]<br/>A small naked bike.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "468",
+			"position": [
+				1923.13,
+				2172.34
+			],
+			"popup": {
+				"title": "Devanity '59 (garage)",
+				"description": "Location: [[Waning Sands]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "469",
+			"position": [
+				1991.09,
+				1814.69
+			],
+			"popup": {
+				"title": "Albany Manana",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "470",
+			"position": [
+				1740.31,
+				1813.44
+			],
+			"popup": {
+				"title": "Annis Elegy '90",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "471",
+			"position": [
+				1817.03,
+				1675.94
+			],
+			"popup": {
+				"title": "Pegassi Toros",
+				"description": "Location: [[Vice City]]<br/>High chances to appear across from the entrance to the Nine1Nine",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "472",
+			"position": [
+				1675.16,
+				2062.66
+			],
+			"popup": {
+				"title": "Imponte '77 Phoenix",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In front of the garage door of the yellow house with the horse garden statues.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "473",
+			"position": [
+				1811.25,
+				1817.97
+			],
+			"popup": {
+				"title": "Annis Elegy '90 (wreck)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "474",
+			"position": [
+				972.66,
+				835.94
+			],
+			"popup": {
+				"title": "S23 CCS (riverboat)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A two-seater riverboat that spawns here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "475",
+			"position": [
+				1831.72,
+				1828.75
+			],
+			"popup": {
+				"title": "Buckingham Jubilee (dealership)",
+				"description": "Location: [[Vice City]]<br/>Inside the dealership.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "476",
+			"position": [
+				1283.75,
+				1201.09
+			],
+			"popup": {
+				"title": "Bravado Swamp Blaster",
+				"description": "Location: [[Watson Bay]]<br/>A towering, open-air swamp buggy with massive tractor tires and elevated multi-row seating.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "477",
+			"position": [
+				1688.59,
+				1700
+			],
+			"popup": {
+				"title": "Donk Verus (Leonida Man)",
+				"description": "Location: [[Vice City]]<br/>Inside a SCOOP container next to the water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "478",
+			"position": [
+				1102.81,
+				2714.84
+			],
+			"popup": {
+				"title": "Maibatsu Sunset Sanchez",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Found near the staircase",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "479",
+			"position": [
+				1571.25,
+				681.25
+			],
+			"popup": {
+				"title": "Bravado Gauntlet Hellfire (under the house)",
+				"description": "Location: [[Key Lento]]<br/>Under the house outside the garage",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "480",
+			"position": [
+				887.97,
+				2072.19
+			],
+			"popup": {
+				"title": "HVY TH42 Telehandler",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "481",
+			"position": [
+				1441.88,
+				568.28
+			],
+			"popup": {
+				"title": "Brute Taco Truck",
+				"description": "Location: [[Key Lento]]<br/>\"Large food truck, with service windows and a generous preparation area\"",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "482",
+			"position": [
+				1506.88,
+				2280.63
+			],
+			"popup": {
+				"title": "Declasse Akane (anime wrap)",
+				"description": "Location: [[Ambrosia]]<br/>Parked in the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "483",
+			"position": [
+				1574.38,
+				1476.09
+			],
+			"popup": {
+				"title": "Helicopter: Buckingham Maverick",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "484",
+			"position": [
+				2000.78,
+				1787.66
+			],
+			"popup": {
+				"title": "PFISTER COMET 88",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No tracker No allarm, you find that from 12 to 13 !",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "485",
+			"position": [
+				1894.06,
+				2090.63
+			],
+			"popup": {
+				"title": "Pfister Pink-Licorice-Astron",
+				"description": "Location: [[Waning Sands]]<br/>In the Garage and Cats",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "486",
+			"position": [
+				1484.38,
+				2976.72
+			],
+			"popup": {
+				"title": "Gagasaki Sea Sparrow",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Un elicottero in grado di parcheggiare nell'acqua trovato all'isola \"Hyde Island\" al molo davanti al cancello",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "487",
+			"position": [
+				758.44,
+				1703.59
+			],
+			"popup": {
+				"title": "Infernus 1996",
+				"description": "Location: [[Capri]]<br/>Super carro emblemático dos anos 1990",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "488",
+			"position": [
+				863.75,
+				1565
+			],
+			"popup": {
+				"title": "Ascot Paragon",
+				"description": "Location: [[Capri]]<br/>In the Garage",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "489",
+			"position": [
+				1465,
+				2258.44
+			],
+			"popup": {
+				"title": "Vapid Hustler",
+				"description": "Location: [[Ambrosia]]<br/>Requires finishing the Dubious Provenance mission where it will spawn in Halifax's storage unit.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "490",
+			"position": [
+				1662.19,
+				1325.47
+			],
+			"popup": {
+				"title": "PFISTER GROWLER",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "491",
+			"position": [
+				925,
+				2305.63
+			],
+			"popup": {
+				"title": "Albany Primo (wreck)",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "492",
+			"position": [
+				1550.94,
+				691.25
+			],
+			"popup": {
+				"title": "Tractor Trailer",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "493",
+			"position": [
+				1555.47,
+				693.59
+			],
+			"popup": {
+				"title": "Bucket Truck",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "494",
+			"position": [
+				1187.34,
+				2724.38
+			],
+			"popup": {
+				"title": "Bravado bison 900 (1995) (wreck)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "495",
+			"position": [
+				909.06,
+				2096.09
+			],
+			"popup": {
+				"title": "HVY B3000 Excavator",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "496",
+			"position": [
+				763.13,
+				1658.13
+			],
+			"popup": {
+				"title": "Buckingham Diamond Jubilee",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "497",
+			"position": [
+				1481.72,
+				627.5
+			],
+			"popup": {
+				"title": "Cement Truck",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "498",
+			"position": [
+				1879.69,
+				1925.16
+			],
+			"popup": {
+				"title": "'65 Albany Buccaneer",
+				"description": "Location: [[Vice City]]<br/>3rd or 4th floor of parking garage",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "499",
+			"position": [
+				935.16,
+				1635.31
+			],
+			"popup": {
+				"title": "coquette 1964",
+				"description": "Location: [[Capri]]<br/>behind the Fontana motorsports",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "500",
+			"position": [
+				1487.34,
+				942.66
+			],
+			"popup": {
+				"title": "Grapple Truck",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "501",
+			"position": [
+				2005.47,
+				1766.41
+			],
+			"popup": {
+				"title": "Pegassi Toros",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "502",
+			"position": [
+				1056.56,
+				2184.06
+			],
+			"popup": {
+				"title": "MTL Dumper",
+				"description": "Location: [[Port Gellhorn]]<br/>At the processing plant near the construction site.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "503",
+			"position": [
+				923.28,
+				2064.84
+			],
+			"popup": {
+				"title": "Übermacht Cypher",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "504",
+			"position": [
+				976.25,
+				1220.47
+			],
+			"popup": {
+				"title": "Sea Sparrow",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the water next to the warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "505",
+			"position": [
+				1078.75,
+				2691.09
+			],
+			"popup": {
+				"title": "Bravado Gauntlet (for sale)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Car for sale for $3,300.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "506",
+			"position": [
+				1815.94,
+				1849.84
+			],
+			"popup": {
+				"title": "Dundreary Chino '65",
+				"description": "Location: [[Vice City]]<br/>A beat-up black and tan Chino spawns here, next to a broken school bus.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "507",
+			"position": [
+				1989.84,
+				1819.84
+			],
+			"popup": {
+				"title": "Pegassi Infernus '96",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "508",
+			"position": [
+				1393.59,
+				1105.31
+			],
+			"popup": {
+				"title": "HVY Wastelander",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "509",
+			"position": [
+				1079.84,
+				2691.41
+			],
+			"popup": {
+				"title": "Endurex Aerobike",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A good bike for the Southwind cycling ride.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "510",
+			"position": [
+				1572.5,
+				730.16
+			],
+			"popup": {
+				"title": "Rare Bicycle",
+				"description": "Location: [[Key Lento]]<br/>Leaning on the fence.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "511",
+			"position": [
+				1558.28,
+				720.63
+			],
+			"popup": {
+				"title": "Nagasaki Trail Blazer",
+				"description": "Location: [[Key Lento]]<br/>Next to the house with the yellow box and the card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "512",
+			"position": [
+				1567.97,
+				725.31
+			],
+			"popup": {
+				"title": "Declasse Walton '81",
+				"description": "Location: [[Key Lento]]<br/>Old white pickup in the corner garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "513",
+			"position": [
+				929.84,
+				2287.03
+			],
+			"popup": {
+				"title": "Vapid Caracara 4x4 (doorless)",
+				"description": "Location: [[Port Gellhorn]]<br/>A doorless Caracara spawns here, a bit above the stash house, right of Brooks Boatworks.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "514",
+			"position": [
+				1540,
+				2252.5
+			],
+			"popup": {
+				"title": "Maibatsu Independence Boomazoom",
+				"description": "Location: [[Ambrosia]]<br/>A mobility scooter with a patriotic livery, parked outside the building, in the corner of the carpark.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "515",
+			"position": [
+				1740.63,
+				1204.84
+			],
+			"popup": {
+				"title": "Pegassi Vitello",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "516",
+			"position": [
+				1742.81,
+				1203.28
+			],
+			"popup": {
+				"title": "Piccia Furia",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "517",
+			"position": [
+				1624.38,
+				750
+			],
+			"popup": {
+				"title": "Nagasaki Tao (Kraken paint)",
+				"description": "Location: [[Key Lento]]<br/>Custom Kraken paint job, one building north of the Manatee's Rest.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "518",
+			"position": [
+				2047.03,
+				1815.78
+			],
+			"popup": {
+				"title": "Pfister Comet '88 (purple, custom rims)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Purple Comet with custom teal rims and interior.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "519",
+			"position": [
+				2072.5,
+				1805.94
+			],
+			"popup": {
+				"title": "Albany Devanity '59 (lowrider)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A restored 1950s lowrider inside a locked garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "520",
+			"position": [
+				1232.66,
+				1022.66
+			],
+			"popup": {
+				"title": "Nagasaki Sea Sparrow",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the oil tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "521",
+			"position": [
+				1205,
+				2671.56
+			],
+			"popup": {
+				"title": "Dinka Flipside Enduro",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Found inside the SCOOP container",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "522",
+			"position": [
+				1797.19,
+				1829.22
+			],
+			"popup": {
+				"title": "Annis '90 Elegy",
+				"description": "Location: [[Vice City]]<br/>Stock Elegy (no tracker, no alarm) parked across the street from Tyrone's apartment parking lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "523",
+			"position": [
+				1485.47,
+				1042.03
+			],
+			"popup": {
+				"title": "Bravado Banshee",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "524",
+			"position": [
+				1734.06,
+				1644.53
+			],
+			"popup": {
+				"title": "Vapid Shifter (Café Caballo van)",
+				"description": "Location: [[Vice City]]<br/>A Vapid Shifter van with the Café Caballo livery.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "525",
+			"position": [
+				928.75,
+				2139.22
+			],
+			"popup": {
+				"title": "Vapid Shifter (Uncle Jack's Liquor van)",
+				"description": "Location: [[Port Gellhorn]]<br/>A Vapid Shifter van with the Uncle Jack's Liquor livery and cargo.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "526",
+			"position": [
+				1144.53,
+				956.72
+			],
+			"popup": {
+				"title": "Airboat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>An airboat parked at the water's edge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "527",
+			"position": [
+				920,
+				2204.22
+			],
+			"popup": {
+				"title": "Vapid Shifter (Uncle Jack's Liquor van, garage)",
+				"description": "Location: [[Port Gellhorn]]<br/>A Vapid Shifter van with the Uncle Jack's Liquor livery and cargo, inside the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "528",
+			"position": [
+				942.66,
+				568.75
+			],
+			"popup": {
+				"title": "Buckingham Maverick (helipad)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A Maverick helicopter parked on the helipad.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "529",
+			"position": [
+				1373.28,
+				2786.41
+			],
+			"popup": {
+				"title": "Vapid Caracara 4x4 (garage)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Go in through the roof and open the garage from inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "530",
+			"position": [
+				1573.59,
+				749.06
+			],
+			"popup": {
+				"title": "Übermacht Apoc (Mandy's house)",
+				"description": "Location: [[Key Lento]]<br/>Parked in front of Mandy's house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "531",
+			"position": [
+				1748.13,
+				2225
+			],
+			"popup": {
+				"title": "Small Plane (hangar)",
+				"description": "Location: [[Waning Sands]]<br/>A small plane in a hangar: get in through the open window.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "532",
+			"position": [
+				1781.56,
+				1823.59
+			],
+			"popup": {
+				"title": "Declasse '20 Impaler (pink)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "533",
+			"position": [
+				1666.09,
+				1306.09
+			],
+			"popup": {
+				"title": "Übermacht '85 Sentinel",
+				"description": "Location: [[Vice City]]<br/>Spawns at the Übermacht showroom, in the round glass structure.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "534",
+			"position": [
+				1363.44,
+				2221.56
+			],
+			"popup": {
+				"title": "Dundreary '65 Chino (driveway)",
+				"description": "Location: [[Ambrosia]]<br/>In the driveway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "535",
+			"position": [
+				1488.44,
+				933.28
+			],
+			"popup": {
+				"title": "Bottom Duster (biplane)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A biplane on the runway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "536",
+			"position": [
+				1711.25,
+				1705.78
+			],
+			"popup": {
+				"title": "Willard Transient (tuned gang car)",
+				"description": "Location: [[Vice City]]<br/>A tuned Transient gang car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "537",
+			"position": [
+				2071.25,
+				1684.22
+			],
+			"popup": {
+				"title": "Ascot Paragon (garage)",
+				"description": "Location: [[Vice Beach]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "538",
+			"position": [
+				882.66,
+				1612.81
+			],
+			"popup": {
+				"title": "Declasse Akane (Anime wrap)",
+				"description": "Location: [[Capri]]<br/>In the garage of this house in Capri.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "539",
+			"position": [
+				1099.53,
+				2708.13
+			],
+			"popup": {
+				"title": "Declasse '55 Bobcat 500",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A maroon '55 Bobcat 500 spawns here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "540",
+			"position": [
+				1662.81,
+				1342.19
+			],
+			"popup": {
+				"title": "Maibatsu Manchez (roof hatch)",
+				"description": "Location: [[Vice City]]<br/>Take the stairs on the left of the building and go in through a hatch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "541",
+			"position": [
+				901.88,
+				2054.06
+			],
+			"popup": {
+				"title": "BMX (on the lawn)",
+				"description": "Location: [[Port Gellhorn]]<br/>A BMX lying on the lawn.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "542",
+			"position": [
+				1528.75,
+				2425.94
+			],
+			"popup": {
+				"title": "Nagasaki Street Blazer (under the bridge)",
+				"description": "Location: [[Ambrosia]]<br/>A two-stroke quad bike with nitro, under the bridge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "543",
+			"position": [
+				1997.19,
+				1625.78
+			],
+			"popup": {
+				"title": "Albany Manana (Scarface car)",
+				"description": "Location: [[Vice City]]<br/>A Scarface-style Albany Manana parked by the dock, with no tracker. A Scarface shirt is in the trunk.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "544",
+			"position": [
+				1775.94,
+				1732.03
+			],
+			"popup": {
+				"title": "Vapid Garado '70",
+				"description": "Location: [[Vice City]]<br/>Under the overpass: a Vapid Garado spawns here every time.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "545",
+			"position": [
+				1783.91,
+				1744.06
+			],
+			"popup": {
+				"title": "Vapid Slamvan '56 (on a trailer)",
+				"description": "Location: [[Vice City]]<br/>Spawns on a trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "546",
+			"position": [
+				2205,
+				1831.09
+			],
+			"popup": {
+				"title": "Pegassi Interceptor (police recruitment event)",
+				"description": "Location: [[Vice Beach]]<br/>A police recruitment event with 5 police cars, including a Pegassi Interceptor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "547",
+			"position": [
+				2014.06,
+				1672.03
+			],
+			"popup": {
+				"title": "Golden Jet Ski (garage)",
+				"description": "Location: [[Vice City]]<br/>A golden jet ski in the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "548",
+			"position": [
+				1397.97,
+				2295.78
+			],
+			"popup": {
+				"title": "Vapid Reclaimer '70 (needs restoration)",
+				"description": "Location: [[Ambrosia]]<br/>In front of Andy's Auto Garage, needs restoring.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "549",
+			"position": [
+				2027.03,
+				1314.06
+			],
+			"popup": {
+				"title": "Progen Emerus (parking lot)",
+				"description": "Location: [[Gloriana Key]]<br/>In the parking lot, with no tracker.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "550",
+			"position": [
+				832.5,
+				2186.56
+			],
+			"popup": {
+				"title": "Vapid Sandking XT",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

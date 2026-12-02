@@ -794,6 +794,166 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "49",
+			"position": [
+				1846.72,
+				776.56
+			],
+			"popup": {
+				"title": "Gold Doubloons (Nuestra Señora del Ocio)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "50",
+			"position": [
+				1848.44,
+				777.66
+			],
+			"popup": {
+				"title": "Gold Doubloon (Nuestra Señora del Ocio)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "51",
+			"position": [
+				1846.72,
+				775.63
+			],
+			"popup": {
+				"title": "Gold Doubloon (Nuestra Señora del Ocio) #2",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "52",
+			"position": [
+				1848.91,
+				777.19
+			],
+			"popup": {
+				"title": "Gold Doubloon (Nuestra Señora del Ocio) #3",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "53",
+			"position": [
+				2065.16,
+				2343.59
+			],
+			"popup": {
+				"title": "Gold Doubloon",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "54",
+			"position": [
+				1707.03,
+				609.22
+			],
+			"popup": {
+				"title": "Gold Doubloon",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Hard to pinpoint: use the metal detector around here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "55",
+			"position": [
+				612.34,
+				1956.88
+			],
+			"popup": {
+				"title": "Gold Doubloon",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near a guard post.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "56",
+			"position": [
+				1263.28,
+				551.72
+			],
+			"popup": {
+				"title": "Gold Doubloon",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater at the base of the pier. Use the metal detector.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "57",
+			"position": [
+				908.13,
+				1137.5
+			],
+			"popup": {
+				"title": "Gold Doubloon",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater: use the metal detector.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "58",
+			"position": [
+				953.13,
+				1047.34
+			],
+			"popup": {
+				"title": "Gold Doubloon",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater: use the metal detector.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
