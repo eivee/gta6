@@ -1,6 +1,6 @@
 /**
  * Keeps the gta.wiki maps in step with the data: after each deploy to main, compares every page in
- * dist/wiki/index.json and the map image with what the wiki has, and only edits what changed. In the
+ * dist/wiki/index.json with what the wiki has, and only edits what changed. In the
  * articles (index.articles) it replaces only the Open GTA 6 Map block, leaving editors' text alone.
  * Uses the MediaWiki Action API with a bot password (Special:BotPasswords):
  *
@@ -8,7 +8,6 @@
  *
  * Without the two variables it does nothing, so forks and local builds never touch the wiki.
  */
-import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { replaceSection } from "./export-wiki.ts";
 
@@ -17,7 +16,7 @@ const EDIT_GAP_MS = 9000; // new accounts may make 8 edits a minute
 const RATE_LIMIT_WAIT_MS = 65000;
 
 type Page = { title: string; path: string };
-type Index = { image: { wikiFile: string; path: string }; maps: Page[]; articles?: Page[] };
+type Index = { maps: Page[]; articles?: Page[] };
 type ApiError = { code: string; info: string };
 
 /** True when the wiki page holds the same JSON, ignoring formatting (the wiki re-indents it). */
@@ -143,29 +142,6 @@ async function main() {
     edited++;
     console.log(`wiki sync: ${current === undefined ? "created" : "updated"} ${m.title}`);
     await sleep(EDIT_GAP_MS);
-  }
-
-  const image = readFileSync(`dist/wiki/${index.image.path}`);
-  const localSha1 = createHash("sha1").update(image).digest("hex");
-  const info = (await call({ action: "query", prop: "imageinfo", titles: index.image.wikiFile, iiprop: "sha1" })) as {
-    query: { pages: { imageinfo?: { sha1: string }[] }[] };
-  };
-  if (info.query.pages[0].imageinfo?.[0]?.sha1 !== localSha1 && dryRun) {
-    console.log(`wiki sync (dry run): would upload ${index.image.wikiFile}`);
-    edited++;
-  } else if (info.query.pages[0].imageinfo?.[0]?.sha1 !== localSha1) {
-    const r = await write(
-      {
-        action: "upload",
-        filename: index.image.wikiFile.replace(/^File:/, ""),
-        comment: `Sync from Open GTA 6 Map (${sha})`,
-        ignorewarnings: "1",
-      },
-      (f) => f.set("file", new Blob([image], { type: "image/jpeg" }), index.image.path),
-    );
-    if (r.error) throw new Error(`image upload: ${r.error.code} ${r.error.info}`);
-    edited++;
-    console.log(`wiki sync: uploaded ${index.image.wikiFile}`);
   }
 
   console.log(`wiki sync: ${edited} change(s), ${pages.length - edited - skipped.length} unchanged`);

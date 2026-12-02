@@ -4,11 +4,10 @@ import {
   buildCompletionMap,
   buildSection,
   buildWikiMaps,
-  MAP_IMAGE,
+  LEONIDA_TILES,
   replaceSection,
   SECTION_END,
   SECTION_START,
-  toImage,
   WIKI_NAMES,
 } from "./export-wiki.ts";
 
@@ -34,20 +33,12 @@ const locations = [
   { id: "clothing-001", kind: "shop", x: 510, y: 510, name: "Stock 305" },
 ];
 
-describe("toImage", () => {
-  it("maps the image's corners, with the origin at the bottom-left", () => {
-    expect(toImage(128, 832)).toEqual([0, 0]);
-    expect(toImage(832, 128)).toEqual([3520, 3520]);
-    expect(toImage(480, 480)).toEqual([1760, 1760]);
-  });
-});
-
 describe("buildWikiMaps", () => {
   const maps = buildWikiMaps(kinds, locations, [square], "https://github.com/o/r");
 
   it("makes one page per exported kind, named like the wiki's maps", () => {
     expect(maps.map((m) => m.title)).toEqual(["Map:GTA VI: Hidden Packages"]);
-    expect(maps[0].json.mapImage).toBe(MAP_IMAGE);
+    expect(maps[0].json).toMatchObject(LEONIDA_TILES);
     expect(maps[0].json.categories).toEqual([
       { id: "1", listId: 1, name: "Hidden Package", color: "#ffb703", symbol: "", symbolColor: "" },
     ]);
@@ -59,6 +50,7 @@ describe("buildWikiMaps", () => {
     expect(inTown.popup.description).toBe("Location: [[Vice City]]<br/>Under the pier");
     expect(outside.popup.description).toBe("Location: [[State of Leonida|Leonida]]");
     expect(inTown.popup.link).toEqual({ url: "", label: "" });
+    expect(inTown.position).toEqual([-64, 64]); // game coordinates, as Map:LeonidaDay uses
   });
 
   it("credits the source once, in the map description", () => {
