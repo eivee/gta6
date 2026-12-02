@@ -83679,5 +83679,25 @@
         "type": "Unique Weapon",
         "description": "Unique pistol, missable: pick it up during the Chapter 4 mission Headliners. After the fight with DWNPLY, say you want to stay in Club VYB, go past the DJ booth into the storage room left of the stairs, then through the next door: the gun is on the floor.",
         "screenshot": "screenshots/gta6-unique-weapon-092.webp"
+    },
+    {
+        "id": "marina-019",
+        "kind": "transport",
+        "x": 452.78125,
+        "y": 681.5625,
+        "name": "Key Lento Marina",
+        "type": "Marina",
+        "description": "A marina in Key Lento.",
+        "screenshot": "screenshots/gta6-marina-019.webp"
+    },
+    {
+        "id": "yellow-loot-box-673",
+        "kind": "other",
+        "x": 363.75,
+        "y": 325.1875,
+        "name": "Yellow Loot Box (Side door)",
+        "type": "Yellow Loot Box",
+        "description": "Found inside the generator room",
+        "screenshot": "screenshots/gta6-yellow-loot-box-673.webp"
     }
 ]
