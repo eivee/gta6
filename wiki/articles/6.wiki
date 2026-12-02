@@ -3,7 +3,7 @@
 {{Map|data=Map:GTA VI: Races}}
 
 ==Locations==
-54 locations recorded on [https://fbritoferreira.github.io/gta6/ Open GTA 6 Map].
+54 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
 {| class="wikitable sortable"
 ! Name
 ! Area

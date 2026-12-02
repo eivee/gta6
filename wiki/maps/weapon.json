@@ -1,20 +1,19 @@
 {
-	"mapImage": "Leonida-GTAVI-Map.jpg",
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
-	"coordinateOrder": "xy",
-	"mapBounds": [
-		[
-			0,
-			0
-		],
-		[
-			3520,
-			3520
-		]
-	],
-	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -31,8 +30,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				1224,
-				517
+				-4454,
+				-6931
 			],
 			"popup": {
 				"title": "Sniper Rifle",
@@ -47,8 +46,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				1052.5,
-				548.5
+				-5552,
+				-6730
 			],
 			"popup": {
 				"title": "Assassin Pistol",
@@ -63,8 +62,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				964.5,
-				675
+				-6115,
+				-5920
 			],
 			"popup": {
 				"title": "Legendary Shotgun",
@@ -79,8 +78,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				1485,
-				584
+				-2784,
+				-6502
 			],
 			"popup": {
 				"title": "Gun Nut House",
@@ -95,8 +94,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				1507.5,
-				656.5
+				-2640,
+				-6038
 			],
 			"popup": {
 				"title": "Sniper SM69 - Early game",
@@ -111,8 +110,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				1527.5,
-				1035
+				-2512,
+				-3616
 			],
 			"popup": {
 				"title": "Hobo Shotgun (Marabunta Grande warehouse)",
@@ -127,8 +126,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				1142.5,
-				1083
+				-4976,
+				-3309
 			],
 			"popup": {
 				"title": "Hobo Shotgun",
@@ -143,8 +142,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				1136,
-				1119.5
+				-5018,
+				-3075
 			],
 			"popup": {
 				"title": "Molotov Cocktails",
@@ -159,8 +158,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				1572,
-				757.5
+				-2227,
+				-5392
 			],
 			"popup": {
 				"title": "Gun Nut House: SMS-01",
@@ -175,8 +174,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				1639,
-				1156
+				-1798,
+				-2842
 			],
 			"popup": {
 				"title": "Sticky Bombs",
@@ -191,8 +190,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				989,
-				1819
+				-5958,
+				1402
 			],
 			"popup": {
 				"title": "Laird 350 Sniper Rifle",
@@ -207,8 +206,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				1474,
-				623.5
+				-2854,
+				-6250
 			],
 			"popup": {
 				"title": "Comshot 12",
@@ -223,8 +222,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				1449.5,
-				954.5
+				-3011,
+				-4131
 			],
 			"popup": {
 				"title": "Kingfishers Laird 350 (Legendary Sniper Rifle)",
@@ -239,8 +238,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				1218,
-				906
+				-4493,
+				-4442
 			],
 			"popup": {
 				"title": "Kingfishers W-22 (Legendary)",
@@ -255,8 +254,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				1489,
-				648
+				-2758,
+				-6093
 			],
 			"popup": {
 				"title": "Pump Shotgun",
@@ -271,8 +270,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				1050.5,
-				1346
+				-5565,
+				-1626
 			],
 			"popup": {
 				"title": "Laird 350 Longarm Rifle (Hunters event reward)",
@@ -287,8 +286,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				1317,
-				824
+				-3859,
+				-4966
 			],
 			"popup": {
 				"title": "Kozlov KZ-59 Assault Rifle",
@@ -303,8 +302,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				1577,
-				780.5
+				-2195,
+				-5245
 			],
 			"popup": {
 				"title": "Golf Clubs",
@@ -319,8 +318,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				1594,
-				711.5
+				-2086,
+				-5686
 			],
 			"popup": {
 				"title": "Los Santos Corkers Baseball Bat",
@@ -335,8 +334,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				1512,
-				1816
+				-2611,
+				1382
 			],
 			"popup": {
 				"title": "M306 TMR Rifle (Black Eagle Import)",
@@ -351,8 +350,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				865.5,
-				2231
+				-6749,
+				4038
 			],
 			"popup": {
 				"title": "Darknite Drifter (Legendary)",
@@ -367,8 +366,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				671.5,
-				556
+				-7990,
+				-6682
 			],
 			"popup": {
 				"title": "Deever Tech DSG, Girardi Super400, Fortune & Son Laird 350",
@@ -383,8 +382,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				866.5,
-				2213.5
+				-6742,
+				3926
 			],
 			"popup": {
 				"title": "Molotov Cocktails",
@@ -399,8 +398,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				1299,
-				962
+				-3974,
+				-4083
 			],
 			"popup": {
 				"title": "Crabshack VF5 SMG (Unique Variant)",
@@ -415,8 +414,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				1362,
-				962.5
+				-3571,
+				-4080
 			],
 			"popup": {
 				"title": "Gold Revolver",
@@ -431,8 +430,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				1361.5,
-				961
+				-3574,
+				-4090
 			],
 			"popup": {
 				"title": "Sniper Rifle",
@@ -447,8 +446,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				1123,
-				447.5
+				-5101,
+				-7376
 			],
 			"popup": {
 				"title": "Baseball Bat",
@@ -463,8 +462,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				1544.5,
-				1785
+				-2403,
+				1184
 			],
 			"popup": {
 				"title": "Conspiracist Type 9 SMG",
@@ -479,8 +478,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				929,
-				2025.5
+				-6342,
+				2723
 			],
 			"popup": {
 				"title": "Grenade Launcher",
@@ -495,8 +494,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				1453.5,
-				2262.5
+				-2986,
+				4240
 			],
 			"popup": {
 				"title": "Shrewsbury SM69 Sniper Rifle",
@@ -511,8 +510,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				1605.5,
-				767.5
+				-2013,
+				-5328
 			],
 			"popup": {
 				"title": "Scorpio Nipper .38",
@@ -527,8 +526,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				1217.97,
-				908.44
+				-4493,
+				-4426
 			],
 			"popup": {
 				"title": "Duke 556 Assault Rifle",
@@ -543,8 +542,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				1223.59,
-				2209.38
+				-4457,
+				3900
 			],
 			"popup": {
 				"title": "Bat Batesaurio",
@@ -559,8 +558,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				900.63,
-				2276.41
+				-6524,
+				4329
 			],
 			"popup": {
 				"title": "556 Shortcut",
@@ -575,8 +574,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				1322.19,
-				2765.63
+				-3826,
+				7460
 			],
 			"popup": {
 				"title": "Redneck W-22",
@@ -591,8 +590,8 @@
 			"categoryId": "1",
 			"id": "36",
 			"position": [
-				1047.97,
-				2302.19
+				-5581,
+				4494
 			],
 			"popup": {
 				"title": "Machete",
@@ -607,8 +606,8 @@
 			"categoryId": "1",
 			"id": "37",
 			"position": [
-				1771.88,
-				1454.22
+				-948,
+				-933
 			],
 			"popup": {
 				"title": "Cockroach Xtreme 556 Assault Rifle",
@@ -623,8 +622,8 @@
 			"categoryId": "1",
 			"id": "38",
 			"position": [
-				1634.84,
-				1149.84
+				-1825,
+				-2881
 			],
 			"popup": {
 				"title": ".50 Pistol",
@@ -639,8 +638,8 @@
 			"categoryId": "1",
 			"id": "39",
 			"position": [
-				752.66,
-				765.78
+				-7471,
+				-5339
 			],
 			"popup": {
 				"title": "Drug Mule KZ-59",
@@ -655,8 +654,8 @@
 			"categoryId": "1",
 			"id": "40",
 			"position": [
-				1106.41,
-				2869.53
+				-5207,
+				8125
 			],
 			"popup": {
 				"title": "Rocket Launcher",
@@ -671,8 +670,8 @@
 			"categoryId": "1",
 			"id": "41",
 			"position": [
-				879.84,
-				2266.88
+				-6657,
+				4268
 			],
 			"popup": {
 				"title": "Frag Grenades",
@@ -687,8 +686,8 @@
 			"categoryId": "1",
 			"id": "42",
 			"position": [
-				901.72,
-				2209.53
+				-6517,
+				3901
 			],
 			"popup": {
 				"title": "Sticky Bombs",
@@ -703,8 +702,8 @@
 			"categoryId": "1",
 			"id": "43",
 			"position": [
-				926.72,
-				2297.81
+				-6357,
+				4466
 			],
 			"popup": {
 				"title": "Sticky Bombs",
@@ -719,8 +718,8 @@
 			"categoryId": "1",
 			"id": "44",
 			"position": [
-				915,
-				2175.63
+				-6432,
+				3684
 			],
 			"popup": {
 				"title": "AT-T",
@@ -735,8 +734,8 @@
 			"categoryId": "1",
 			"id": "45",
 			"position": [
-				968.28,
-				2350.16
+				-6091,
+				4801
 			],
 			"popup": {
 				"title": "Frag Grenades",
@@ -751,8 +750,8 @@
 			"categoryId": "1",
 			"id": "46",
 			"position": [
-				880.78,
-				2169.22
+				-6651,
+				3643
 			],
 			"popup": {
 				"title": "Sticky Bombs",
@@ -767,8 +766,8 @@
 			"categoryId": "1",
 			"id": "47",
 			"position": [
-				1411.25,
-				2230.78
+				-3256,
+				4037
 			],
 			"popup": {
 				"title": "Gun Nut House: SM-01",
@@ -783,8 +782,8 @@
 			"categoryId": "1",
 			"id": "48",
 			"position": [
-				849.84,
-				2223.59
+				-6849,
+				3991
 			],
 			"popup": {
 				"title": "Scraper VF5C",
@@ -799,8 +798,8 @@
 			"categoryId": "1",
 			"id": "49",
 			"position": [
-				1102.66,
-				1153.13
+				-5231,
+				-2860
 			],
 			"popup": {
 				"title": "Molotov Cocktails",
@@ -815,8 +814,8 @@
 			"categoryId": "1",
 			"id": "50",
 			"position": [
-				1633.13,
-				1153.91
+				-1836,
+				-2855
 			],
 			"popup": {
 				"title": "Molotov Cocktails",
@@ -831,8 +830,8 @@
 			"categoryId": "1",
 			"id": "51",
 			"position": [
-				1514.84,
-				1815.31
+				-2593,
+				1378
 			],
 			"popup": {
 				"title": "Black Eagle Import Kalinga .50",
@@ -847,8 +846,8 @@
 			"categoryId": "1",
 			"id": "52",
 			"position": [
-				1504.84,
-				1812.97
+				-2657,
+				1363
 			],
 			"popup": {
 				"title": "Hillinger Boomer",
@@ -863,8 +862,8 @@
 			"categoryId": "1",
 			"id": "53",
 			"position": [
-				1142.81,
-				1912.5
+				-4974,
+				2000
 			],
 			"popup": {
 				"title": "Convict Kalinga .50",
@@ -879,8 +878,8 @@
 			"categoryId": "1",
 			"id": "54",
 			"position": [
-				1345,
-				1845.78
+				-3680,
+				1573
 			],
 			"popup": {
 				"title": "Swamp Bait Akulus",
@@ -895,8 +894,8 @@
 			"categoryId": "1",
 			"id": "55",
 			"position": [
-				1525.78,
-				987.97
+				-2523,
+				-3917
 			],
 			"popup": {
 				"title": "Rocket Launcher",
@@ -911,8 +910,8 @@
 			"categoryId": "1",
 			"id": "56",
 			"position": [
-				1797.03,
-				1867.19
+				-787,
+				1710
 			],
 			"popup": {
 				"title": "Chromium W-10",
@@ -927,8 +926,8 @@
 			"categoryId": "1",
 			"id": "57",
 			"position": [
-				1742.5,
-				1533.44
+				-1136,
+				-426
 			],
 			"popup": {
 				"title": "Sticky Bombs",
@@ -943,8 +942,8 @@
 			"categoryId": "1",
 			"id": "58",
 			"position": [
-				1650.31,
-				1667.34
+				-1726,
+				431
 			],
 			"popup": {
 				"title": "Spangled Vatra",
@@ -959,8 +958,8 @@
 			"categoryId": "1",
 			"id": "59",
 			"position": [
-				1676.72,
-				1693.59
+				-1557,
+				599
 			],
 			"popup": {
 				"title": "Guardia Brothers VF5",
@@ -975,8 +974,8 @@
 			"categoryId": "1",
 			"id": "60",
 			"position": [
-				1543.75,
-				1665
+				-2408,
+				416
 			],
 			"popup": {
 				"title": "Laird 350 Sniper Rifle",
@@ -991,8 +990,8 @@
 			"categoryId": "1",
 			"id": "61",
 			"position": [
-				906.09,
-				2155.63
+				-6489,
+				3556
 			],
 			"popup": {
 				"title": "Kolt & Associates Vatra",
@@ -1007,8 +1006,8 @@
 			"categoryId": "1",
 			"id": "62",
 			"position": [
-				1076.56,
-				1113.91
+				-5398,
+				-3111
 			],
 			"popup": {
 				"title": "La Polilla Negra KZ-59",
@@ -1023,8 +1022,8 @@
 			"categoryId": "1",
 			"id": "63",
 			"position": [
-				2202.19,
-				1694.69
+				1806,
+				606
 			],
 			"popup": {
 				"title": "Zodiac Nipper .38",
@@ -1039,8 +1038,8 @@
 			"categoryId": "1",
 			"id": "64",
 			"position": [
-				897.66,
-				2277.19
+				-6543,
+				4334
 			],
 			"popup": {
 				"title": "Rocket Launcher",
@@ -1055,8 +1054,8 @@
 			"categoryId": "1",
 			"id": "65",
 			"position": [
-				1576.41,
-				2845.16
+				-2199,
+				7969
 			],
 			"popup": {
 				"title": "Money Bag & Deadringer 1922 Pistols",
@@ -1071,8 +1070,8 @@
 			"categoryId": "1",
 			"id": "66",
 			"position": [
-				1363.59,
-				2872.19
+				-3561,
+				8142
 			],
 			"popup": {
 				"title": "Martha's 1922 Pistol",
@@ -1087,8 +1086,8 @@
 			"categoryId": "1",
 			"id": "67",
 			"position": [
-				1246.41,
-				2232.19
+				-4311,
+				4046
 			],
 			"popup": {
 				"title": "Flare Gun",
@@ -1103,8 +1102,8 @@
 			"categoryId": "1",
 			"id": "68",
 			"position": [
-				799.38,
-				1221.88
+				-7172,
+				-2420
 			],
 			"popup": {
 				"title": "Double Cross Vatra (Heavy SMG)",
@@ -1119,8 +1118,8 @@
 			"categoryId": "1",
 			"id": "69",
 			"position": [
-				926.25,
-				2274.22
+				-6360,
+				4315
 			],
 			"popup": {
 				"title": "Kolt & Associates 556",
@@ -1135,8 +1134,8 @@
 			"categoryId": "1",
 			"id": "70",
 			"position": [
-				2057.81,
-				1546.88
+				882,
+				-340
 			],
 			"popup": {
 				"title": "Cargo H&L .38",
@@ -1151,8 +1150,8 @@
 			"categoryId": "1",
 			"id": "71",
 			"position": [
-				924.53,
-				2100.31
+				-6371,
+				3202
 			],
 			"popup": {
 				"title": "ADB M350 Longarm",
@@ -1167,8 +1166,8 @@
 			"categoryId": "1",
 			"id": "72",
 			"position": [
-				1378.91,
-				898.91
+				-3463,
+				-4487
 			],
 			"popup": {
 				"title": "Kingfishers Akulus",
@@ -1183,8 +1182,8 @@
 			"categoryId": "1",
 			"id": "73",
 			"position": [
-				1746.88,
-				1807.03
+				-1108,
+				1325
 			],
 			"popup": {
 				"title": "Hobo Shotgun (for sale)",
@@ -1199,8 +1198,8 @@
 			"categoryId": "1",
 			"id": "74",
 			"position": [
-				1995.78,
-				1789.69
+				485,
+				1214
 			],
 			"popup": {
 				"title": "Kingpin Heathen",
@@ -1215,8 +1214,8 @@
 			"categoryId": "1",
 			"id": "75",
 			"position": [
-				769.38,
-				1490
+				-7364,
+				-704
 			],
 			"popup": {
 				"title": "Turnt Nipper .38",
@@ -1231,8 +1230,8 @@
 			"categoryId": "1",
 			"id": "76",
 			"position": [
-				1207.66,
-				2021.09
+				-4559,
+				2695
 			],
 			"popup": {
 				"title": "Explorer's Knife",
@@ -1247,8 +1246,8 @@
 			"categoryId": "1",
 			"id": "77",
 			"position": [
-				910.78,
-				2175.16
+				-6459,
+				3681
 			],
 			"popup": {
 				"title": "Couch Potato Mustang .357",
@@ -1263,8 +1262,8 @@
 			"categoryId": "1",
 			"id": "78",
 			"position": [
-				929.69,
-				2130.63
+				-6338,
+				3396
 			],
 			"popup": {
 				"title": "Basher Gorse 425",
@@ -1279,8 +1278,8 @@
 			"categoryId": "1",
 			"id": "79",
 			"position": [
-				1477.5,
-				627.97
+				-2832,
+				-6221
 			],
 			"popup": {
 				"title": "Wortham WCR-1",
@@ -1295,8 +1294,8 @@
 			"categoryId": "1",
 			"id": "80",
 			"position": [
-				1906.09,
-				1965.47
+				-89,
+				2339
 			],
 			"popup": {
 				"title": "Molotov Cocktails & Hammer",
@@ -1311,8 +1310,8 @@
 			"categoryId": "1",
 			"id": "81",
 			"position": [
-				922.81,
-				2104.06
+				-6382,
+				3226
 			],
 			"popup": {
 				"title": "Shotgun (Kingpin Bowling)",
@@ -1327,8 +1326,8 @@
 			"categoryId": "1",
 			"id": "82",
 			"position": [
-				979.38,
-				1218.28
+				-6020,
+				-2443
 			],
 			"popup": {
 				"title": "Flare Gun",
@@ -1343,8 +1342,8 @@
 			"categoryId": "1",
 			"id": "83",
 			"position": [
-				1226.41,
-				907.66
+				-4439,
+				-4431
 			],
 			"popup": {
 				"title": "Fortune & Son Laird 350",
@@ -1359,8 +1358,8 @@
 			"categoryId": "1",
 			"id": "84",
 			"position": [
-				922.81,
-				2104.06
+				-6382,
+				3226
 			],
 			"popup": {
 				"title": "Gutterball Moreland 850",
@@ -1375,8 +1374,8 @@
 			"categoryId": "1",
 			"id": "85",
 			"position": [
-				1939.69,
-				1656.09
+				126,
+				359
 			],
 			"popup": {
 				"title": "Quarter Mile ES9",
@@ -1391,8 +1390,8 @@
 			"categoryId": "1",
 			"id": "86",
 			"position": [
-				1657.19,
-				1292.19
+				-1682,
+				-1970
 			],
 			"popup": {
 				"title": "PTT Youngin$ K17",
@@ -1407,8 +1406,8 @@
 			"categoryId": "1",
 			"id": "87",
 			"position": [
-				1859.06,
-				1900.16
+				-390,
+				1921
 			],
 			"popup": {
 				"title": "San4San K17",
@@ -1423,8 +1422,8 @@
 			"categoryId": "1",
 			"id": "88",
 			"position": [
-				1160.78,
-				2398.28
+				-4859,
+				5109
 			],
 			"popup": {
 				"title": "Hellspawn Comshot 12",
@@ -1439,8 +1438,8 @@
 			"categoryId": "1",
 			"id": "89",
 			"position": [
-				1481.56,
-				2304.84
+				-2806,
+				4511
 			],
 			"popup": {
 				"title": "Stoner K17 MCD",
@@ -1455,8 +1454,8 @@
 			"categoryId": "1",
 			"id": "90",
 			"position": [
-				1461.56,
-				2633.28
+				-2934,
+				6613
 			],
 			"popup": {
 				"title": "The Patriarch DRX",
@@ -1471,8 +1470,8 @@
 			"categoryId": "1",
 			"id": "91",
 			"position": [
-				1293.44,
-				2896.09
+				-4010,
+				8295
 			],
 			"popup": {
 				"title": "Lyle's H&L .38",
@@ -1487,8 +1486,8 @@
 			"categoryId": "1",
 			"id": "92",
 			"position": [
-				1312.34,
-				2910.63
+				-3889,
+				8388
 			],
 			"popup": {
 				"title": "Dirty Drifter",
@@ -1503,8 +1502,8 @@
 			"categoryId": "1",
 			"id": "93",
 			"position": [
-				2219.22,
-				1665.16
+				1915,
+				417
 			],
 			"popup": {
 				"title": "Little Friend W-10",
@@ -1519,8 +1518,8 @@
 			"categoryId": "1",
 			"id": "94",
 			"position": [
-				1029.69,
-				1354.38
+				-5698,
+				-1572
 			],
 			"popup": {
 				"title": "Cold War 556",
@@ -1535,8 +1534,8 @@
 			"categoryId": "1",
 			"id": "95",
 			"position": [
-				1509.06,
-				2664.06
+				-2630,
+				6810
 			],
 			"popup": {
 				"title": "Twin's Laird 350",
@@ -1551,8 +1550,8 @@
 			"categoryId": "1",
 			"id": "96",
 			"position": [
-				2152.66,
-				2008.91
+				1489,
+				2617
 			],
 			"popup": {
 				"title": "IAA SMS-01",
@@ -1567,8 +1566,8 @@
 			"categoryId": "1",
 			"id": "97",
 			"position": [
-				2170.63,
-				1996.72
+				1604,
+				2539
 			],
 			"popup": {
 				"title": "Internal Affairs FF-SR",
@@ -1583,8 +1582,8 @@
 			"categoryId": "1",
 			"id": "98",
 			"position": [
-				2183.75,
-				1961.56
+				1688,
+				2314
 			],
 			"popup": {
 				"title": "FIB SM-69",
@@ -1599,8 +1598,8 @@
 			"categoryId": "1",
 			"id": "99",
 			"position": [
-				1771.88,
-				1454.22
+				-948,
+				-933
 			],
 			"popup": {
 				"title": "Deever Tech GLR40",
@@ -1615,8 +1614,8 @@
 			"categoryId": "1",
 			"id": "100",
 			"position": [
-				1624.38,
-				2698.44
+				-1892,
+				7030
 			],
 			"popup": {
 				"title": "Tallaloko Knife",
@@ -1631,8 +1630,8 @@
 			"categoryId": "1",
 			"id": "101",
 			"position": [
-				1401.25,
-				3033.13
+				-3320,
+				9172
 			],
 			"popup": {
 				"title": "Shark Knife",
@@ -1647,8 +1646,8 @@
 			"categoryId": "1",
 			"id": "102",
 			"position": [
-				2057.5,
-				1565.63
+				880,
+				-220
 			],
 			"popup": {
 				"title": "Mercenary LMG 6",
@@ -1663,8 +1662,8 @@
 			"categoryId": "1",
 			"id": "103",
 			"position": [
-				883.75,
-				1331.25
+				-6632,
+				-1720
 			],
 			"popup": {
 				"title": "Soldier's Combat Knife",
@@ -1679,8 +1678,8 @@
 			"categoryId": "1",
 			"id": "104",
 			"position": [
-				1608.59,
-				2215.94
+				-1993,
+				3942
 			],
 			"popup": {
 				"title": "Ride Free H&L .38",
@@ -1695,8 +1694,8 @@
 			"categoryId": "1",
 			"id": "105",
 			"position": [
-				1711.41,
-				2716.41
+				-1335,
+				7145
 			],
 			"popup": {
 				"title": "Marabunta Grande Type 9",
@@ -1711,8 +1710,8 @@
 			"categoryId": "1",
 			"id": "106",
 			"position": [
-				1657.34,
-				1320.16
+				-1681,
+				-1791
 			],
 			"popup": {
 				"title": "Eris Fresh DSG",
@@ -1727,8 +1726,8 @@
 			"categoryId": "1",
 			"id": "107",
 			"position": [
-				1089.53,
-				1421.25
+				-5315,
+				-1144
 			],
 			"popup": {
 				"title": "Chronic Vatra",
@@ -1743,8 +1742,8 @@
 			"categoryId": "1",
 			"id": "108",
 			"position": [
-				1715.31,
-				1712.81
+				-1310,
+				722
 			],
 			"popup": {
 				"title": "San4San Gorse 425",
@@ -1759,8 +1758,8 @@
 			"categoryId": "1",
 			"id": "109",
 			"position": [
-				1491.72,
-				2238.75
+				-2741,
+				4088
 			],
 			"popup": {
 				"title": "Final Chapter Shortstraw",
@@ -1775,8 +1774,8 @@
 			"categoryId": "1",
 			"id": "110",
 			"position": [
-				1736.88,
-				2185.47
+				-1172,
+				3747
 			],
 			"popup": {
 				"title": "Throttler Verro",
@@ -1791,8 +1790,8 @@
 			"categoryId": "1",
 			"id": "111",
 			"position": [
-				1150.94,
-				1205.94
+				-4922,
+				-2522
 			],
 			"popup": {
 				"title": "Hostile Super400",
@@ -1807,8 +1806,8 @@
 			"categoryId": "1",
 			"id": "112",
 			"position": [
-				1452.03,
-				2223.13
+				-2995,
+				3988
 			],
 			"popup": {
 				"title": "Final Chapter KVGA-12",
@@ -1823,8 +1822,8 @@
 			"categoryId": "1",
 			"id": "113",
 			"position": [
-				899.69,
-				2281.72
+				-6530,
+				4363
 			],
 			"popup": {
 				"title": "Clunker 556",
@@ -1839,8 +1838,8 @@
 			"categoryId": "1",
 			"id": "114",
 			"position": [
-				1557.81,
-				1712.03
+				-2318,
+				717
 			],
 			"popup": {
 				"title": "GRX 556",
@@ -1855,8 +1854,8 @@
 			"categoryId": "1",
 			"id": "115",
 			"position": [
-				1537.03,
-				1071.25
+				-2451,
+				-3384
 			],
 			"popup": {
 				"title": "Marabunta Grande KZ-59",
@@ -1871,8 +1870,8 @@
 			"categoryId": "1",
 			"id": "116",
 			"position": [
-				1726.25,
-				1791.72
+				-1240,
+				1227
 			],
 			"popup": {
 				"title": "San4San KZ-59",
@@ -1887,8 +1886,8 @@
 			"categoryId": "1",
 			"id": "117",
 			"position": [
-				1747.66,
-				1664.69
+				-1103,
+				414
 			],
 			"popup": {
 				"title": "Guardia Brothers FRA",
@@ -1903,8 +1902,8 @@
 			"categoryId": "1",
 			"id": "118",
 			"position": [
-				2183.13,
-				1813.91
+				1684,
+				1369
 			],
 			"popup": {
 				"title": "Vice City Heathen",
@@ -1919,8 +1918,8 @@
 			"categoryId": "1",
 			"id": "119",
 			"position": [
-				1882.34,
-				1955.47
+				-241,
+				2275
 			],
 			"popup": {
 				"title": "Sticky Bombs (crate)",
@@ -1935,8 +1934,8 @@
 			"categoryId": "1",
 			"id": "120",
 			"position": [
-				846.88,
-				2219.53
+				-6868,
+				3965
 			],
 			"popup": {
 				"title": "LMG 6",
@@ -1951,8 +1950,8 @@
 			"categoryId": "1",
 			"id": "121",
 			"position": [
-				1557.34,
-				706.25
+				-2321,
+				-5720
 			],
 			"popup": {
 				"title": "Baseball Bat",
@@ -1967,8 +1966,8 @@
 			"categoryId": "1",
 			"id": "122",
 			"position": [
-				862.97,
-				2190.47
+				-6765,
+				3779
 			],
 			"popup": {
 				"title": "Duke Mustang .357 (trailer)",
@@ -1983,8 +1982,8 @@
 			"categoryId": "1",
 			"id": "123",
 			"position": [
-				1574.69,
-				784.69
+				-2210,
+				-5218
 			],
 			"popup": {
 				"title": "Hammer",
@@ -1999,8 +1998,8 @@
 			"categoryId": "1",
 			"id": "124",
 			"position": [
-				1499.06,
-				1102.19
+				-2694,
+				-3186
 			],
 			"popup": {
 				"title": "Weapons in Two Parked Cars",
@@ -2015,8 +2014,8 @@
 			"categoryId": "1",
 			"id": "125",
 			"position": [
-				1618.44,
-				784.84
+				-1930,
+				-5217
 			],
 			"popup": {
 				"title": "Wrench",
@@ -2031,8 +2030,8 @@
 			"categoryId": "1",
 			"id": "126",
 			"position": [
-				946.88,
-				2175.31
+				-6228,
+				3682
 			],
 			"popup": {
 				"title": "Molotov Cocktails (box)",
@@ -2047,8 +2046,8 @@
 			"categoryId": "1",
 			"id": "127",
 			"position": [
-				922.66,
-				624.06
+				-6383,
+				-6246
 			],
 			"popup": {
 				"title": "Molotov Cocktails (crate)",
@@ -2063,8 +2062,8 @@
 			"categoryId": "1",
 			"id": "128",
 			"position": [
-				1363.44,
-				962.81
+				-3562,
+				-4078
 			],
 			"popup": {
 				"title": "Cruel Huntsman's SM-69",
@@ -2079,8 +2078,8 @@
 			"categoryId": "1",
 			"id": "129",
 			"position": [
-				1827.19,
-				1704.22
+				-594,
+				667
 			],
 			"popup": {
 				"title": "Sniper Rifle & Cleaver (butcher's workshop)",
@@ -2095,8 +2094,8 @@
 			"categoryId": "1",
 			"id": "130",
 			"position": [
-				1486.88,
-				585.31
+				-2772,
+				-6494
 			],
 			"popup": {
 				"title": "Gun Nut SMS-01",
@@ -2111,8 +2110,8 @@
 			"categoryId": "1",
 			"id": "131",
 			"position": [
-				1500.47,
-				653.75
+				-2685,
+				-6056
 			],
 			"popup": {
 				"title": "Donnie's H&L .38",
@@ -2127,8 +2126,8 @@
 			"categoryId": "1",
 			"id": "132",
 			"position": [
-				1945,
-				2427.5
+				160,
+				5296
 			],
 			"popup": {
 				"title": "President Russo's Pistol",
@@ -2143,8 +2142,8 @@
 			"categoryId": "1",
 			"id": "133",
 			"position": [
-				1578.44,
-				2566.56
+				-2186,
+				6186
 			],
 			"popup": {
 				"title": "Hunter's Sniper Rifle (reward)",
@@ -2159,8 +2158,8 @@
 			"categoryId": "1",
 			"id": "134",
 			"position": [
-				848.75,
-				2221.09
+				-6856,
+				3975
 			],
 			"popup": {
 				"title": "Grenade Launcher & Body Armor",
@@ -2175,8 +2174,8 @@
 			"categoryId": "1",
 			"id": "135",
 			"position": [
-				1482.34,
-				1378.44
+				-2801,
+				-1418
 			],
 			"popup": {
 				"title": "Hauners H-AT",
@@ -2191,8 +2190,8 @@
 			"categoryId": "1",
 			"id": "136",
 			"position": [
-				1116.72,
-				1317.03
+				-5141,
+				-1811
 			],
 			"popup": {
 				"title": "Donnie's Knife",
@@ -2207,8 +2206,8 @@
 			"categoryId": "1",
 			"id": "137",
 			"position": [
-				1404.69,
-				2262.66
+				-3298,
+				4241
 			],
 			"popup": {
 				"title": "Jack Sheepe H&L .38",
@@ -2223,8 +2222,8 @@
 			"categoryId": "1",
 			"id": "138",
 			"position": [
-				864.22,
-				1583.75
+				-6757,
+				-104
 			],
 			"popup": {
 				"title": "Woodhatch Longshot",
@@ -2239,8 +2238,8 @@
 			"categoryId": "1",
 			"id": "139",
 			"position": [
-				1585.63,
-				734.84
+				-2140,
+				-5537
 			],
 			"popup": {
 				"title": "Mahi Nipper .38",
@@ -2255,8 +2254,8 @@
 			"categoryId": "1",
 			"id": "140",
 			"position": [
-				1209.06,
-				1144.84
+				-4550,
+				-2913
 			],
 			"popup": {
 				"title": "La Polilla Negra VF-G1",
@@ -2271,8 +2270,8 @@
 			"categoryId": "1",
 			"id": "141",
 			"position": [
-				1702.19,
-				1632.19
+				-1394,
+				206
 			],
 			"popup": {
 				"title": "The Guardian ES18",
@@ -2287,8 +2286,8 @@
 			"categoryId": "1",
 			"id": "142",
 			"position": [
-				1729.38,
-				1620.78
+				-1220,
+				133
 			],
 			"popup": {
 				"title": "Little Cuba Hind",
@@ -2303,8 +2302,8 @@
 			"categoryId": "1",
 			"id": "143",
 			"position": [
-				1555.78,
-				1794.84
+				-2331,
+				1247
 			],
 			"popup": {
 				"title": "Pocketblast DSG",
@@ -2319,8 +2318,8 @@
 			"categoryId": "1",
 			"id": "144",
 			"position": [
-				985.94,
-				2311.09
+				-5978,
+				4551
 			],
 			"popup": {
 				"title": "Nightmare KZ-59",
@@ -2335,8 +2334,8 @@
 			"categoryId": "1",
 			"id": "145",
 			"position": [
-				1048.28,
-				1374.53
+				-5579,
+				-1443
 			],
 			"popup": {
 				"title": "Shack Attack W-14",
@@ -2351,8 +2350,8 @@
 			"categoryId": "1",
 			"id": "146",
 			"position": [
-				1425.16,
-				2687.81
+				-3167,
+				6962
 			],
 			"popup": {
 				"title": "Firebreak SM-69",
@@ -2367,8 +2366,8 @@
 			"categoryId": "1",
 			"id": "147",
 			"position": [
-				1162.34,
-				1072.97
+				-4849,
+				-3373
 			],
 			"popup": {
 				"title": "Fincredible Laird 350",
@@ -2383,8 +2382,8 @@
 			"categoryId": "1",
 			"id": "148",
 			"position": [
-				914.38,
-				607.97
+				-6436,
+				-6349
 			],
 			"popup": {
 				"title": "Mossy Mediator",
@@ -2399,8 +2398,8 @@
 			"categoryId": "1",
 			"id": "149",
 			"position": [
-				1639.22,
-				1213.28
+				-1797,
+				-2475
 			],
 			"popup": {
 				"title": "Star Spangled 556",
@@ -2415,8 +2414,8 @@
 			"categoryId": "1",
 			"id": "150",
 			"position": [
-				1722.81,
-				1701.09
+				-1262,
+				647
 			],
 			"popup": {
 				"title": "Bruiser Super400",
@@ -2431,8 +2430,8 @@
 			"categoryId": "1",
 			"id": "151",
 			"position": [
-				1517.34,
-				1815
+				-2577,
+				1376
 			],
 			"popup": {
 				"title": "Nitepower AZ1200",
@@ -2447,8 +2446,8 @@
 			"categoryId": "1",
 			"id": "152",
 			"position": [
-				1743.28,
-				1806.25
+				-1131,
+				1320
 			],
 			"popup": {
 				"title": "Backdoor Hobo",
@@ -2463,8 +2462,8 @@
 			"categoryId": "1",
 			"id": "153",
 			"position": [
-				1603.59,
-				2039.69
+				-2025,
+				2814
 			],
 			"popup": {
 				"title": "Watcher Pro Moreland 850",
@@ -2479,8 +2478,8 @@
 			"categoryId": "1",
 			"id": "154",
 			"position": [
-				1706.41,
-				1507.19
+				-1367,
+				-594
 			],
 			"popup": {
 				"title": "Neon Sunset Type 9",
@@ -2495,8 +2494,8 @@
 			"categoryId": "1",
 			"id": "155",
 			"position": [
-				1734.53,
-				1413.13
+				-1187,
+				-1196
 			],
 			"popup": {
 				"title": "Moneymaker W-10",
@@ -2511,8 +2510,8 @@
 			"categoryId": "1",
 			"id": "156",
 			"position": [
-				1643.28,
-				1213.28
+				-1771,
+				-2475
 			],
 			"popup": {
 				"title": "Honky Tonk Mustang .357",
@@ -2527,8 +2526,8 @@
 			"categoryId": "1",
 			"id": "157",
 			"position": [
-				1877.81,
-				1888.44
+				-270,
+				1846
 			],
 			"popup": {
 				"title": "Iron & Oak WCR-1",
@@ -2543,8 +2542,8 @@
 			"categoryId": "1",
 			"id": "158",
 			"position": [
-				1815.78,
-				1633.91
+				-667,
+				217
 			],
 			"popup": {
 				"title": "Rogue Alpha DRX",
@@ -2559,8 +2558,8 @@
 			"categoryId": "1",
 			"id": "159",
 			"position": [
-				1521.41,
-				1815
+				-2551,
+				1376
 			],
 			"popup": {
 				"title": "Nite Raptor K17",
@@ -2575,8 +2574,8 @@
 			"categoryId": "1",
 			"id": "160",
 			"position": [
-				1556.72,
-				1068.28
+				-2325,
+				-3403
 			],
 			"popup": {
 				"title": "Sand Storm ES9",
@@ -2591,8 +2590,8 @@
 			"categoryId": "1",
 			"id": "161",
 			"position": [
-				1560.78,
-				1068.28
+				-2299,
+				-3403
 			],
 			"popup": {
 				"title": "The Silver 1922",
@@ -2607,8 +2606,8 @@
 			"categoryId": "1",
 			"id": "162",
 			"position": [
-				1881.88,
-				1888.44
+				-244,
+				1846
 			],
 			"popup": {
 				"title": "Dazzler DW-9",
@@ -2623,8 +2622,8 @@
 			"categoryId": "1",
 			"id": "163",
 			"position": [
-				1510.16,
-				2664.38
+				-2623,
+				6812
 			],
 			"popup": {
 				"title": "Twin Laird 350 Sniper Rifle",
@@ -2639,8 +2638,8 @@
 			"categoryId": "1",
 			"id": "164",
 			"position": [
-				921.41,
-				2313.13
+				-6391,
+				4564
 			],
 			"popup": {
 				"title": "H&L .38 Revolver",
@@ -2655,8 +2654,8 @@
 			"categoryId": "1",
 			"id": "165",
 			"position": [
-				1572.34,
-				757.5
+				-2225,
+				-5392
 			],
 			"popup": {
 				"title": "Gun Nut SMS-01",
@@ -2671,8 +2670,8 @@
 			"categoryId": "1",
 			"id": "166",
 			"position": [
-				1569.84,
-				757.66
+				-2241,
+				-5391
 			],
 			"popup": {
 				"title": "Gun Stash House",
@@ -2687,8 +2686,8 @@
 			"categoryId": "1",
 			"id": "167",
 			"position": [
-				1290.31,
-				2234.06
+				-4030,
+				4058
 			],
 			"popup": {
 				"title": "Shovels (hangar wall)",
@@ -2703,8 +2702,8 @@
 			"categoryId": "1",
 			"id": "168",
 			"position": [
-				1559.22,
-				746.09
+				-2309,
+				-5465
 			],
 			"popup": {
 				"title": "W-22 Small Hunting Rifle",
@@ -2719,8 +2718,8 @@
 			"categoryId": "1",
 			"id": "169",
 			"position": [
-				1121.56,
-				1220
+				-5110,
+				-2432
 			],
 			"popup": {
 				"title": "Laird 350 Sniper Rifle (tower)",
@@ -2735,8 +2734,8 @@
 			"categoryId": "1",
 			"id": "170",
 			"position": [
-				1028.28,
-				2133.13
+				-5707,
+				3412
 			],
 			"popup": {
 				"title": "Sniper Rifle (hunter stand)",
@@ -2751,8 +2750,8 @@
 			"categoryId": "1",
 			"id": "171",
 			"position": [
-				1381.72,
-				916.56
+				-3445,
+				-4374
 			],
 			"popup": {
 				"title": "Molotov Cocktails (crate)",
@@ -2767,8 +2766,8 @@
 			"categoryId": "1",
 			"id": "172",
 			"position": [
-				1377.03,
-				904.38
+				-3475,
+				-4452
 			],
 			"popup": {
 				"title": "Sticky Bombs (Wastelander crate)",
@@ -2783,8 +2782,8 @@
 			"categoryId": "1",
 			"id": "173",
 			"position": [
-				1491.72,
-				650.63
+				-2741,
+				-6076
 			],
 			"popup": {
 				"title": "Comshot",
@@ -2799,8 +2798,8 @@
 			"categoryId": "1",
 			"id": "174",
 			"position": [
-				1777.81,
-				2679.06
+				-910,
+				6906
 			],
 			"popup": {
 				"title": "Copperheads W-14",
@@ -2815,8 +2814,8 @@
 			"categoryId": "1",
 			"id": "175",
 			"position": [
-				1033.44,
-				1356.56
+				-5674,
+				-1558
 			],
 			"popup": {
 				"title": "Brainwasher 1922",
@@ -2831,8 +2830,8 @@
 			"categoryId": "1",
 			"id": "176",
 			"position": [
-				1099.06,
-				2081.25
+				-5254,
+				3080
 			],
 			"popup": {
 				"title": "Shrewsbury SM-69 Longarm",
@@ -2847,8 +2846,8 @@
 			"categoryId": "1",
 			"id": "177",
 			"position": [
-				1797.81,
-				2286.09
+				-782,
+				4391
 			],
 			"popup": {
 				"title": "Pete's KZ-59",
@@ -2863,8 +2862,8 @@
 			"categoryId": "1",
 			"id": "178",
 			"position": [
-				2015.31,
-				2186.09
+				610,
+				3751
 			],
 			"popup": {
 				"title": "Wrench",
@@ -2879,8 +2878,8 @@
 			"categoryId": "1",
 			"id": "179",
 			"position": [
-				1444.84,
-				1287.66
+				-3041,
+				-1999
 			],
 			"popup": {
 				"title": "Hillinger M306 TMR",
@@ -2895,8 +2894,8 @@
 			"categoryId": "1",
 			"id": "180",
 			"position": [
-				1225.16,
-				2202.66
+				-4447,
+				3857
 			],
 			"popup": {
 				"title": "Golf Clubs (mini golf)",
@@ -2911,8 +2910,8 @@
 			"categoryId": "1",
 			"id": "181",
 			"position": [
-				1533.13,
-				654.84
+				-2476,
+				-6049
 			],
 			"popup": {
 				"title": "Ratchet Wrench",
@@ -2927,8 +2926,8 @@
 			"categoryId": "1",
 			"id": "182",
 			"position": [
-				1414.38,
-				1279.38
+				-3236,
+				-2052
 			],
 			"popup": {
 				"title": "Rocket Launcher H-AT",
@@ -2943,8 +2942,8 @@
 			"categoryId": "1",
 			"id": "183",
 			"position": [
-				1485.63,
-				3000.94
+				-2780,
+				8966
 			],
 			"popup": {
 				"title": "Island Poacher FF-50",
@@ -2959,8 +2958,8 @@
 			"categoryId": "1",
 			"id": "184",
 			"position": [
-				1561.72,
-				686.41
+				-2293,
+				-5847
 			],
 			"popup": {
 				"title": "Wrench",
@@ -2975,8 +2974,8 @@
 			"categoryId": "1",
 			"id": "185",
 			"position": [
-				1571.41,
-				757.34
+				-2231,
+				-5393
 			],
 			"popup": {
 				"title": "Golf Club",
@@ -2991,8 +2990,8 @@
 			"categoryId": "1",
 			"id": "186",
 			"position": [
-				605.16,
-				2357.81
+				-8415,
+				4850
 			],
 			"popup": {
 				"title": "Hauners H-AT Rocket Launchers",
@@ -3007,8 +3006,8 @@
 			"categoryId": "1",
 			"id": "187",
 			"position": [
-				1592.5,
-				696.88
+				-2096,
+				-5780
 			],
 			"popup": {
 				"title": "W-22 Small Game Rifle",
@@ -3023,8 +3022,8 @@
 			"categoryId": "1",
 			"id": "188",
 			"position": [
-				1582.81,
-				767.81
+				-2158,
+				-5326
 			],
 			"popup": {
 				"title": "Baseball Bat (trailer)",
@@ -3039,8 +3038,8 @@
 			"categoryId": "1",
 			"id": "189",
 			"position": [
-				1189.69,
-				1022.19
+				-4674,
+				-3698
 			],
 			"popup": {
 				"title": "Hunter's Laird 350",
@@ -3055,8 +3054,8 @@
 			"categoryId": "1",
 			"id": "190",
 			"position": [
-				1404.69,
-				803.13
+				-3298,
+				-5100
 			],
 			"popup": {
 				"title": "Mister Mangrove Laird 350",
@@ -3071,8 +3070,8 @@
 			"categoryId": "1",
 			"id": "191",
 			"position": [
-				940.16,
-				2207.97
+				-6271,
+				3891
 			],
 			"popup": {
 				"title": "W-10 SMG (roadhouse)",
@@ -3087,8 +3086,8 @@
 			"categoryId": "1",
 			"id": "192",
 			"position": [
-				1232.66,
-				2468.75
+				-4399,
+				5560
 			],
 			"popup": {
 				"title": "Midlife Crisis VF5",
@@ -3103,8 +3102,8 @@
 			"categoryId": "1",
 			"id": "193",
 			"position": [
-				1426.09,
-				2033.44
+				-3161,
+				2774
 			],
 			"popup": {
 				"title": "Sticky Bombs (highway construction site)",
@@ -3119,8 +3118,8 @@
 			"categoryId": "1",
 			"id": "194",
 			"position": [
-				1762.81,
-				2258.28
+				-1006,
+				4213
 			],
 			"popup": {
 				"title": "Pete's KZ-59 Assault Rifle",
@@ -3135,8 +3134,8 @@
 			"categoryId": "1",
 			"id": "195",
 			"position": [
-				1755.63,
-				1182.19
+				-1052,
+				-2674
 			],
 			"popup": {
 				"title": "Candy Suxxx Bat",
@@ -3151,8 +3150,8 @@
 			"categoryId": "1",
 			"id": "196",
 			"position": [
-				605.63,
-				2358.44
+				-8412,
+				4854
 			],
 			"popup": {
 				"title": "2 Crates (Focus)",
@@ -3167,8 +3166,8 @@
 			"categoryId": "1",
 			"id": "197",
 			"position": [
-				919.06,
-				2150.63
+				-6406,
+				3524
 			],
 			"popup": {
 				"title": "Sticky Bombs (ammo box)",
@@ -3183,8 +3182,8 @@
 			"categoryId": "1",
 			"id": "198",
 			"position": [
-				1458.28,
-				962.19
+				-2955,
+				-4082
 			],
 			"popup": {
 				"title": "Machete",
@@ -3199,8 +3198,8 @@
 			"categoryId": "1",
 			"id": "199",
 			"position": [
-				1663.75,
-				1511.88
+				-1640,
+				-564
 			],
 			"popup": {
 				"title": "Nipper .38 Pistol",
@@ -3215,8 +3214,8 @@
 			"categoryId": "1",
 			"id": "200",
 			"position": [
-				849.53,
-				2206.25
+				-6851,
+				3880
 			],
 			"popup": {
 				"title": "Fortune & Son Laird 350",
@@ -3231,8 +3230,8 @@
 			"categoryId": "1",
 			"id": "201",
 			"position": [
-				2020,
-				2579.69
+				640,
+				6270
 			],
 			"popup": {
 				"title": "Cursed Knife",
@@ -3247,8 +3246,8 @@
 			"categoryId": "1",
 			"id": "202",
 			"position": [
-				901.88,
-				2230.16
+				-6516,
+				4033
 			],
 			"popup": {
 				"title": "Small Hunting Rifle (rooftop)",
@@ -3263,8 +3262,8 @@
 			"categoryId": "1",
 			"id": "203",
 			"position": [
-				1574.38,
-				2845.16
+				-2212,
+				7969
 			],
 			"popup": {
 				"title": "Deadringer 1922",
@@ -3279,8 +3278,8 @@
 			"categoryId": "1",
 			"id": "204",
 			"position": [
-				1263.59,
-				1899.69
+				-4201,
+				1918
 			],
 			"popup": {
 				"title": "ADB M350",
@@ -3295,8 +3294,8 @@
 			"categoryId": "1",
 			"id": "205",
 			"position": [
-				835.94,
-				1630.78
+				-6938,
+				197
 			],
 			"popup": {
 				"title": "CPD Moreland 850",
@@ -3311,8 +3310,8 @@
 			"categoryId": "1",
 			"id": "206",
 			"position": [
-				1541.88,
-				1785.16
+				-2420,
+				1185
 			],
 			"popup": {
 				"title": "Rocket Launcher (bunker)",
@@ -3327,8 +3326,8 @@
 			"categoryId": "1",
 			"id": "207",
 			"position": [
-				1723.13,
-				1789.53
+				-1260,
+				1213
 			],
 			"popup": {
 				"title": "San4San KZ-59 Assault Rifle",
@@ -3343,8 +3342,8 @@
 			"categoryId": "1",
 			"id": "208",
 			"position": [
-				862.19,
-				2208.59
+				-6770,
+				3895
 			],
 			"popup": {
 				"title": "SM-69 Sniper Rifle",
@@ -3359,8 +3358,8 @@
 			"categoryId": "1",
 			"id": "209",
 			"position": [
-				1790.47,
-				1770.16
+				-829,
+				1089
 			],
 			"popup": {
 				"title": "ES9 (Quarter Mile)",
@@ -3375,8 +3374,8 @@
 			"categoryId": "1",
 			"id": "210",
 			"position": [
-				1068.59,
-				1118.44
+				-5449,
+				-3082
 			],
 			"popup": {
 				"title": "FF-SR Sniper Rifle",
@@ -3391,8 +3390,8 @@
 			"categoryId": "1",
 			"id": "211",
 			"position": [
-				1715.16,
-				1669.06
+				-1311,
+				442
 			],
 			"popup": {
 				"title": "Low Point Nipper .38",
@@ -3407,8 +3406,8 @@
 			"categoryId": "1",
 			"id": "212",
 			"position": [
-				1723.28,
-				1785.78
+				-1259,
+				1189
 			],
 			"popup": {
 				"title": "Hawk & Little Mediator",
@@ -3423,8 +3422,8 @@
 			"categoryId": "1",
 			"id": "213",
 			"position": [
-				1224.69,
-				2211.88
+				-4450,
+				3916
 			],
 			"popup": {
 				"title": "Baseball Bat (souvenir)",
@@ -3439,8 +3438,8 @@
 			"categoryId": "1",
 			"id": "214",
 			"position": [
-				961.25,
-				2280
+				-6136,
+				4352
 			],
 			"popup": {
 				"title": "Aluminum Bat (motel, 2nd floor)",
@@ -3455,8 +3454,8 @@
 			"categoryId": "1",
 			"id": "215",
 			"position": [
-				920.94,
-				2207.81
+				-6394,
+				3890
 			],
 			"popup": {
 				"title": "Nipper .38 Pistol",
@@ -3471,8 +3470,8 @@
 			"categoryId": "1",
 			"id": "216",
 			"position": [
-				918.91,
-				2225.16
+				-6407,
+				4001
 			],
 			"popup": {
 				"title": "Smasher Baseball Bat",
@@ -3487,8 +3486,8 @@
 			"categoryId": "1",
 			"id": "217",
 			"position": [
-				913.44,
-				2104.38
+				-6442,
+				3228
 			],
 			"popup": {
 				"title": "Pool Cue",
@@ -3503,8 +3502,8 @@
 			"categoryId": "1",
 			"id": "218",
 			"position": [
-				918.91,
-				2105.63
+				-6407,
+				3236
 			],
 			"popup": {
 				"title": "Baseball Bat (by a container)",
@@ -3519,8 +3518,8 @@
 			"categoryId": "1",
 			"id": "219",
 			"position": [
-				910.63,
-				2125
+				-6460,
+				3360
 			],
 			"popup": {
 				"title": "Wrench",
@@ -3535,8 +3534,8 @@
 			"categoryId": "1",
 			"id": "220",
 			"position": [
-				1752.34,
-				1185
+				-1073,
+				-2656
 			],
 			"popup": {
 				"title": "Golf Clubs & Shovel (garage)",
@@ -3551,8 +3550,8 @@
 			"categoryId": "1",
 			"id": "221",
 			"position": [
-				2159.22,
-				1555.78
+				1531,
+				-283
 			],
 			"popup": {
 				"title": "Duke Mustang .357 Revolver",
@@ -3567,8 +3566,8 @@
 			"categoryId": "1",
 			"id": "222",
 			"position": [
-				1553.59,
-				732.81
+				-2345,
+				-5550
 			],
 			"popup": {
 				"title": "Hammer",
@@ -3583,8 +3582,8 @@
 			"categoryId": "1",
 			"id": "223",
 			"position": [
-				1531.25,
-				655.78
+				-2488,
+				-6043
 			],
 			"popup": {
 				"title": "Girardi ES9 Pistol (Pay 'n' Spray office)",
@@ -3599,8 +3598,8 @@
 			"categoryId": "1",
 			"id": "224",
 			"position": [
-				1565.31,
-				744.06
+				-2270,
+				-5478
 			],
 			"popup": {
 				"title": "Golf Club (under the house)",
@@ -3615,8 +3614,8 @@
 			"categoryId": "1",
 			"id": "225",
 			"position": [
-				900.94,
-				2153.75
+				-6522,
+				3544
 			],
 			"popup": {
 				"title": "Wrench",
@@ -3631,8 +3630,8 @@
 			"categoryId": "1",
 			"id": "226",
 			"position": [
-				903.13,
-				2156.09
+				-6508,
+				3559
 			],
 			"popup": {
 				"title": "Gorse Shotgun (June Warehouse)",
@@ -3647,8 +3646,8 @@
 			"categoryId": "1",
 			"id": "227",
 			"position": [
-				907.5,
-				2159.22
+				-6480,
+				3579
 			],
 			"popup": {
 				"title": "Vatra SMG",
@@ -3663,8 +3662,8 @@
 			"categoryId": "1",
 			"id": "228",
 			"position": [
-				923.13,
-				2108.75
+				-6380,
+				3256
 			],
 			"popup": {
 				"title": "Wrench (trailer tool box)",
@@ -3679,8 +3678,8 @@
 			"categoryId": "1",
 			"id": "229",
 			"position": [
-				1167.81,
-				2365.47
+				-4814,
+				4899
 			],
 			"popup": {
 				"title": "EJ's K17",
@@ -3695,8 +3694,8 @@
 			"categoryId": "1",
 			"id": "230",
 			"position": [
-				1484.53,
-				2753.44
+				-2787,
+				7382
 			],
 			"popup": {
 				"title": "Killtelligence SM-69",
@@ -3711,8 +3710,8 @@
 			"categoryId": "1",
 			"id": "231",
 			"position": [
-				905.63,
-				2056.41
+				-6492,
+				2921
 			],
 			"popup": {
 				"title": "Spade",
@@ -3727,8 +3726,8 @@
 			"categoryId": "1",
 			"id": "232",
 			"position": [
-				1578.44,
-				781.72
+				-2186,
+				-5237
 			],
 			"popup": {
 				"title": "Fuel",
@@ -3743,8 +3742,8 @@
 			"categoryId": "1",
 			"id": "233",
 			"position": [
-				1556.88,
-				689.84
+				-2324,
+				-5825
 			],
 			"popup": {
 				"title": "Molotov's",
@@ -3759,8 +3758,8 @@
 			"categoryId": "1",
 			"id": "234",
 			"position": [
-				898.59,
-				2183.13
+				-6537,
+				3732
 			],
 			"popup": {
 				"title": "Molotov Cocktail (garden box)",
@@ -3775,8 +3774,8 @@
 			"categoryId": "1",
 			"id": "235",
 			"position": [
-				907.5,
-				2085
+				-6480,
+				3104
 			],
 			"popup": {
 				"title": "Spade",
@@ -3791,8 +3790,8 @@
 			"categoryId": "1",
 			"id": "236",
 			"position": [
-				907.66,
-				2094.69
+				-6479,
+				3166
 			],
 			"popup": {
 				"title": "Spade",
@@ -3807,8 +3806,8 @@
 			"categoryId": "1",
 			"id": "237",
 			"position": [
-				1557.34,
-				1064.84
+				-2321,
+				-3425
 			],
 			"popup": {
 				"title": "Brian's 1922",
@@ -3823,8 +3822,8 @@
 			"categoryId": "1",
 			"id": "238",
 			"position": [
-				1656.09,
-				2525.16
+				-1689,
+				5921
 			],
 			"popup": {
 				"title": "W-22 Small Game Rifle",
@@ -3839,8 +3838,8 @@
 			"categoryId": "1",
 			"id": "239",
 			"position": [
-				1055.47,
-				2183.91
+				-5533,
+				3737
 			],
 			"popup": {
 				"title": "Shovel and Spade",
@@ -3855,8 +3854,8 @@
 			"categoryId": "1",
 			"id": "240",
 			"position": [
-				988.91,
-				2304.38
+				-5959,
+				4508
 			],
 			"popup": {
 				"title": "WCR-1 Compact Revolver",
@@ -3871,8 +3870,8 @@
 			"categoryId": "1",
 			"id": "241",
 			"position": [
-				921.25,
-				2259.84
+				-6392,
+				4223
 			],
 			"popup": {
 				"title": "Cut Shovel",
@@ -3887,8 +3886,8 @@
 			"categoryId": "1",
 			"id": "242",
 			"position": [
-				992.5,
-				2311.09
+				-5936,
+				4551
 			],
 			"popup": {
 				"title": "556 Assault Rifle (Rodgers Ranch, stand 8)",
@@ -3903,8 +3902,8 @@
 			"categoryId": "1",
 			"id": "243",
 			"position": [
-				922.03,
-				2292.66
+				-6387,
+				4433
 			],
 			"popup": {
 				"title": "Gas Can",
@@ -3919,8 +3918,8 @@
 			"categoryId": "1",
 			"id": "244",
 			"position": [
-				932.34,
-				2315.63
+				-6321,
+				4580
 			],
 			"popup": {
 				"title": "Wrench",
@@ -3935,8 +3934,8 @@
 			"categoryId": "1",
 			"id": "245",
 			"position": [
-				931.72,
-				2303.28
+				-6325,
+				4501
 			],
 			"popup": {
 				"title": "WCR-1 Compact Revolver",
@@ -3951,8 +3950,8 @@
 			"categoryId": "1",
 			"id": "246",
 			"position": [
-				907.03,
-				2142.66
+				-6483,
+				3473
 			],
 			"popup": {
 				"title": "Hammer",
@@ -3967,8 +3966,8 @@
 			"categoryId": "1",
 			"id": "247",
 			"position": [
-				906.56,
-				2148.44
+				-6486,
+				3510
 			],
 			"popup": {
 				"title": "Gas Can",
@@ -3983,8 +3982,8 @@
 			"categoryId": "1",
 			"id": "248",
 			"position": [
-				907.19,
-				2165.47
+				-6482,
+				3619
 			],
 			"popup": {
 				"title": "Shovel",
@@ -3999,8 +3998,8 @@
 			"categoryId": "1",
 			"id": "249",
 			"position": [
-				915.47,
-				2172.97
+				-6429,
+				3667
 			],
 			"popup": {
 				"title": "Baseball Bat",
@@ -4015,8 +4014,8 @@
 			"categoryId": "1",
 			"id": "250",
 			"position": [
-				1122.5,
-				2264.38
+				-5104,
+				4252
 			],
 			"popup": {
 				"title": "Baseball Bat and Melee Weapons",
@@ -4031,8 +4030,8 @@
 			"categoryId": "1",
 			"id": "251",
 			"position": [
-				2037.19,
-				1687.34
+				750,
+				559
 			],
 			"popup": {
 				"title": "Furry DW-9",
@@ -4047,8 +4046,8 @@
 			"categoryId": "1",
 			"id": "252",
 			"position": [
-				1857.34,
-				1956.72
+				-401,
+				2283
 			],
 			"popup": {
 				"title": "Fairview FF-SR Sniper Rifle (billboard)",
@@ -4063,8 +4062,8 @@
 			"categoryId": "1",
 			"id": "253",
 			"position": [
-				1514.53,
-				672.19
+				-2595,
+				-5938
 			],
 			"popup": {
 				"title": "Baseball Bat (apartment 1)",
@@ -4079,8 +4078,8 @@
 			"categoryId": "1",
 			"id": "254",
 			"position": [
-				1570.31,
-				732.19
+				-2238,
+				-5554
 			],
 			"popup": {
 				"title": "Baseball Bat (trailer steps)",
@@ -4095,8 +4094,8 @@
 			"categoryId": "1",
 			"id": "255",
 			"position": [
-				1458.28,
-				2767.19
+				-2955,
+				7470
 			],
 			"popup": {
 				"title": "Sticky Bombs (monster truck shed)",
@@ -4111,8 +4110,8 @@
 			"categoryId": "1",
 			"id": "256",
 			"position": [
-				1409.38,
-				999.53
+				-3268,
+				-3843
 			],
 			"popup": {
 				"title": "Laird 350 Sniper Rifle (shack)",
@@ -4127,8 +4126,8 @@
 			"categoryId": "1",
 			"id": "257",
 			"position": [
-				1744.69,
-				2605.94
+				-1122,
+				6438
 			],
 			"popup": {
 				"title": "Cleaver",
@@ -4143,8 +4142,8 @@
 			"categoryId": "1",
 			"id": "258",
 			"position": [
-				1867.5,
-				1861.41
+				-336,
+				1673
 			],
 			"popup": {
 				"title": "Raul's 1922",
@@ -4159,8 +4158,8 @@
 			"categoryId": "1",
 			"id": "259",
 			"position": [
-				924.06,
-				2110.78
+				-6374,
+				3269
 			],
 			"popup": {
 				"title": "Smasher Aluminum Bat",
@@ -4175,8 +4174,8 @@
 			"categoryId": "1",
 			"id": "260",
 			"position": [
-				1816.25,
-				1782.66
+				-664,
+				1169
 			],
 			"popup": {
 				"title": "Sledgehammer",
@@ -4191,8 +4190,8 @@
 			"categoryId": "1",
 			"id": "261",
 			"position": [
-				1491.72,
-				934.38
+				-2741,
+				-4260
 			],
 			"popup": {
 				"title": "Wrench, Shovel and Gasoline (barn)",
@@ -4207,8 +4206,8 @@
 			"categoryId": "1",
 			"id": "262",
 			"position": [
-				1615.78,
-				2700.63
+				-1947,
+				7044
 			],
 			"popup": {
 				"title": "Laird 350 Sniper Rifle (hallway table)",
@@ -4223,8 +4222,8 @@
 			"categoryId": "1",
 			"id": "263",
 			"position": [
-				1743.59,
-				1658.91
+				-1129,
+				377
 			],
 			"popup": {
 				"title": "Hauners H-AT Rocket Launcher (Casa Guardia roof)",
@@ -4239,8 +4238,8 @@
 			"categoryId": "1",
 			"id": "264",
 			"position": [
-				946.88,
-				2123.91
+				-6228,
+				3353
 			],
 			"popup": {
 				"title": "Scorpio Revolver (billboard)",
@@ -4255,8 +4254,8 @@
 			"categoryId": "1",
 			"id": "265",
 			"position": [
-				1220.31,
-				905.16
+				-4478,
+				-4447
 			],
 			"popup": {
 				"title": "Molotov Cocktails (barrels)",
@@ -4271,8 +4270,8 @@
 			"categoryId": "1",
 			"id": "266",
 			"position": [
-				1667.97,
-				1444.38
+				-1613,
+				-996
 			],
 			"popup": {
 				"title": "Rocket Launcher (crate)",
@@ -4287,8 +4286,8 @@
 			"categoryId": "1",
 			"id": "267",
 			"position": [
-				1703.75,
-				1412.66
+				-1384,
+				-1199
 			],
 			"popup": {
 				"title": "Dumpster K17 MCD",
@@ -4303,8 +4302,8 @@
 			"categoryId": "1",
 			"id": "268",
 			"position": [
-				1411.25,
-				2238.13
+				-3256,
+				4084
 			],
 			"popup": {
 				"title": "Gun Nut SMS-01",
@@ -4319,8 +4318,8 @@
 			"categoryId": "1",
 			"id": "269",
 			"position": [
-				1992.03,
-				1832.03
+				461,
+				1485
 			],
 			"popup": {
 				"title": "Monty's 1922",
@@ -4335,8 +4334,8 @@
 			"categoryId": "1",
 			"id": "270",
 			"position": [
-				2228.75,
-				1782.19
+				1976,
+				1166
 			],
 			"popup": {
 				"title": "DWNPLY's K17",

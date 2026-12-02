@@ -1,20 +1,19 @@
 {
-	"mapImage": "Leonida-GTAVI-Map.jpg",
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
-	"coordinateOrder": "xy",
-	"mapBounds": [
-		[
-			0,
-			0
-		],
-		[
-			3520,
-			3520
-		]
-	],
-	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -31,8 +30,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				1816.5,
-				1783
+				-662,
+				1171
 			],
 			"popup": {
 				"title": "Vice City Pawn",
@@ -47,8 +46,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				1823.5,
-				1858.5
+				-618,
+				1654
 			],
 			"popup": {
 				"title": "La Perle Pawn Shop",
@@ -63,8 +62,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				1694,
-				1505.5
+				-1446,
+				-605
 			],
 			"popup": {
 				"title": "Salton Pawn Shop",
@@ -79,8 +78,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				1522,
-				1033
+				-2547,
+				-3629
 			],
 			"popup": {
 				"title": "Hamlet Pawn",
@@ -95,8 +94,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				1412,
-				576
+				-3251,
+				-6554
 			],
 			"popup": {
 				"title": "Brian's Lockup",
@@ -111,8 +110,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				1501,
-				654
+				-2682,
+				-6054
 			],
 			"popup": {
 				"title": "Donnie",
@@ -127,8 +126,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				913,
-				2113
+				-6445,
+				3283
 			],
 			"popup": {
 				"title": "Moses",
@@ -143,8 +142,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				915,
-				2177.5
+				-6432,
+				3696
 			],
 			"popup": {
 				"title": "Dunk's Trailer",
@@ -159,8 +158,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				1508.5,
-				1733.5
+				-2634,
+				854
 			],
 			"popup": {
 				"title": "Randy",
@@ -175,8 +174,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				915,
-				618.5
+				-6432,
+				-6282
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Southwind",
@@ -191,8 +190,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				1532.5,
-				655.5
+				-2480,
+				-6045
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Key Lento",
@@ -207,8 +206,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				1142,
-				1062
+				-4979,
+				-3443
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Watson Bay",
@@ -223,8 +222,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				935,
-				1496
+				-6304,
+				-666
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Grassrivers",
@@ -239,8 +238,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				1458,
-				1062
+				-2957,
+				-3443
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Hamlet",
@@ -255,8 +254,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				1674.5,
-				1345
+				-1571,
+				-1632
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Salton",
@@ -271,8 +270,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				1263,
-				1559
+				-4205,
+				-262
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - West Vice-Dale County",
@@ -287,8 +286,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				1822,
-				1560.5
+				-627,
+				-253
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Downtown",
@@ -303,8 +302,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				1635,
-				1656
+				-1824,
+				358
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Balsero",
@@ -319,8 +318,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				1744,
-				1789
+				-1126,
+				1210
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - La Perle",
@@ -335,8 +334,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				1852,
-				1873
+				-435,
+				1747
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Stockyard",
@@ -351,8 +350,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				1941.5,
-				1645.5
+				138,
+				291
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Waxman Island",
@@ -367,8 +366,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				2207,
-				1743.5
+				1837,
+				918
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Ocean Beach",
@@ -383,8 +382,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				2153.5,
-				1935.5
+				1494,
+				2147
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Washington Beach",
@@ -399,8 +398,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				1970,
-				2187
+				320,
+				3757
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Waning Sands",
@@ -415,8 +414,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				891.5,
-				2210.5
+				-6582,
+				3907
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Port Gellhorn",
@@ -431,8 +430,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				1498,
-				2227.5
+				-2701,
+				4016
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Ambrosia",
@@ -447,8 +446,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				1022,
-				2637.5
+				-5747,
+				6640
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Grayson",
@@ -463,8 +462,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				1751,
-				2619
+				-1082,
+				6522
 			],
 			"popup": {
 				"title": "Pay 'n' Spray - Millport",
@@ -479,8 +478,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				1484,
-				2752.5
+				-2790,
+				7376
 			],
 			"popup": {
 				"title": "Killtelligence Provisions",
@@ -495,8 +494,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				796,
-				2147.5
+				-7194,
+				3504
 			],
 			"popup": {
 				"title": "Pete",
@@ -511,8 +510,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				1793.5,
-				1822
+				-810,
+				1421
 			],
 			"popup": {
 				"title": "Tyrone",
@@ -527,8 +526,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				1731,
-				1613.5
+				-1210,
+				86
 			],
 			"popup": {
 				"title": "Yasmani",
@@ -543,8 +542,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				1607.5,
-				707.5
+				-2000,
+				-5712
 			],
 			"popup": {
 				"title": "Kenton",
