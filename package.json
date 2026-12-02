@@ -25,15 +25,15 @@
     "export:pages": "node scripts/export-pages.ts"
   },
   "dependencies": {
-    "@solidjs/web": "2.0.3",
+    "@solidjs/web": "2.0.4",
     "maplibre-gl": "6.19.0",
-    "solid-js": "2.0.3"
+    "solid-js": "2.0.4"
   },
   "devDependencies": {
     "@babel/core": "8.1.2",
     "@eslint/js": "10.0.1",
     "@playwright/test": "1.65.1",
-    "@solidjs/babel-plugin": "2.0.2",
+    "@solidjs/babel-plugin": "2.0.3",
     "@solidjs/vite-plugin": "3.0.1",
     "@types/d3-delaunay": "6.0.4",
     "@types/geojson": "7946.0.16",
