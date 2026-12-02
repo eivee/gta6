@@ -1,20 +1,19 @@
 {
-	"mapImage": "Leonida-GTAVI-Map.jpg",
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
-	"coordinateOrder": "xy",
-	"mapBounds": [
-		[
-			0,
-			0
-		],
-		[
-			3520,
-			3520
-		]
-	],
-	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -31,8 +30,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				1492,
-				442
+				-2739,
+				-7411
 			],
 			"popup": {
 				"title": "Nuestra Señora de la Noche Treasure 1/7",
@@ -47,8 +46,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				1406,
-				442.5
+				-3290,
+				-7408
 			],
 			"popup": {
 				"title": "Nuestra Señora de la Ética Laxa Treasure",
@@ -63,8 +62,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				1625,
-				504.5
+				-1888,
+				-7011
 			],
 			"popup": {
 				"title": "Urca de Santa Sierra Treasure",
@@ -79,8 +78,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				1514,
-				537
+				-2598,
+				-6803
 			],
 			"popup": {
 				"title": "Urca de Cinco Torres Treasure",
@@ -95,8 +94,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				1483.5,
-				515.5
+				-2794,
+				-6941
 			],
 			"popup": {
 				"title": "Nuestra Señora Lujuriosa Treasure",
@@ -111,8 +110,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				898.28,
-				1226.88
+				-6539,
+				-2388
 			],
 			"popup": {
 				"title": "Gold Doubloon",
@@ -127,8 +126,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				2061.72,
-				2468.13
+				907,
+				5556
 			],
 			"popup": {
 				"title": "Ancient Bracelet (under the sea base)",
@@ -143,8 +142,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				725.94,
-				1467.81
+				-7642,
+				-846
 			],
 			"popup": {
 				"title": "Lover's Grail (Belpoint Strait)",
@@ -159,8 +158,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				722.81,
-				1466.56
+				-7662,
+				-854
 			],
 			"popup": {
 				"title": "Ancient Bracelet (Belpoint Strait)",
@@ -175,8 +174,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				731.56,
-				1464.84
+				-7606,
+				-865
 			],
 			"popup": {
 				"title": "Avian Plate (Belpoint Strait)",
@@ -191,8 +190,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				728.44,
-				1464.69
+				-7626,
+				-866
 			],
 			"popup": {
 				"title": "Ancient Ingot (Belpoint Strait)",
@@ -207,8 +206,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				728.75,
-				1462.97
+				-7624,
+				-877
 			],
 			"popup": {
 				"title": "Golden Fish (Belpoint Strait)",
@@ -223,8 +222,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				811.56,
-				1202.81
+				-7094,
+				-2542
 			],
 			"popup": {
 				"title": "Ceramic Pirate (Bobcat Dive Site)",
@@ -239,8 +238,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				815.63,
-				1202.34
+				-7068,
+				-2545
 			],
 			"popup": {
 				"title": "Astrolabe (Bobcat Dive Site)",
@@ -255,8 +254,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				818.28,
-				1198.59
+				-7051,
+				-2569
 			],
 			"popup": {
 				"title": "Captain's Whistle (Bobcat Dive Site)",
@@ -271,8 +270,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				810,
-				1197.66
+				-7104,
+				-2575
 			],
 			"popup": {
 				"title": "Naval Hourglass (Bobcat Dive Site)",
@@ -287,8 +286,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				813.75,
-				1197.03
+				-7080,
+				-2579
 			],
 			"popup": {
 				"title": "Ivory Sundial (Bobcat Dive Site)",
@@ -303,8 +302,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				816.88,
-				1196.56
+				-7060,
+				-2582
 			],
 			"popup": {
 				"title": "Pirate's Buckle (Bobcat Dive Site)",
@@ -319,8 +318,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				1518.13,
-				537.34
+				-2572,
+				-6801
 			],
 			"popup": {
 				"title": "Ceremonial Plate (Urca de Cinco Torres)",
@@ -335,8 +334,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				1520,
-				536.09
+				-2560,
+				-6809
 			],
 			"popup": {
 				"title": "Golden Glove (Urca de Cinco Torres)",
@@ -351,8 +350,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				1516.09,
-				535.78
+				-2585,
+				-6811
 			],
 			"popup": {
 				"title": "Jade-Eye Cup (Urca de Cinco Torres)",
@@ -367,8 +366,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				1517.81,
-				535.16
+				-2574,
+				-6815
 			],
 			"popup": {
 				"title": "Rusty Doubloon (Urca de Cinco Torres)",
@@ -383,8 +382,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				1519.84,
-				534.38
+				-2561,
+				-6820
 			],
 			"popup": {
 				"title": "Sacred Necklace (Urca de Cinco Torres)",
@@ -399,8 +398,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				1518.13,
-				533.75
+				-2572,
+				-6824
 			],
 			"popup": {
 				"title": "Ancient Ceremonial Mask (Urca de Cinco Torres)",
@@ -415,8 +414,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				1483.59,
-				522.97
+				-2793,
+				-6893
 			],
 			"popup": {
 				"title": "Ceremonial Knife (Nuestra Señora Lujuriosa)",
@@ -431,8 +430,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				1480.16,
-				521.56
+				-2815,
+				-6902
 			],
 			"popup": {
 				"title": "Shiny Doubloon (Nuestra Señora Lujuriosa)",
@@ -447,8 +446,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				1485.47,
-				521.25
+				-2781,
+				-6904
 			],
 			"popup": {
 				"title": "Golden Statuette (Nuestra Señora Lujuriosa)",
@@ -463,8 +462,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				1483.44,
-				520.63
+				-2794,
+				-6908
 			],
 			"popup": {
 				"title": "Jade-Lobe Tankard (Nuestra Señora Lujuriosa)",
@@ -479,8 +478,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				1487.19,
-				520.31
+				-2770,
+				-6910
 			],
 			"popup": {
 				"title": "Golden Llama (Nuestra Señora Lujuriosa)",
@@ -495,8 +494,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				1488.44,
-				518.13
+				-2762,
+				-6924
 			],
 			"popup": {
 				"title": "Ceremonial Bowl (Nuestra Señora Lujuriosa)",
@@ -511,8 +510,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				1628.91,
-				508.13
+				-1863,
+				-6988
 			],
 			"popup": {
 				"title": "Worn Doubloon (Urca de Santa Sierra)",
@@ -527,8 +526,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				1628.28,
-				505.94
+				-1867,
+				-7002
 			],
 			"popup": {
 				"title": "Ornate Pocket Watch (Urca de Santa Sierra)",
@@ -543,8 +542,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				1626.72,
-				503.59
+				-1877,
+				-7017
 			],
 			"popup": {
 				"title": "Santa Sierra Bell (Urca de Santa Sierra)",
@@ -559,8 +558,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				1626.56,
-				502.19
+				-1878,
+				-7026
 			],
 			"popup": {
 				"title": "Dividing Compass (Urca de Santa Sierra)",
@@ -575,8 +574,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				1629.06,
-				501.41
+				-1862,
+				-7031
 			],
 			"popup": {
 				"title": "Silver Hip Flask (Urca de Santa Sierra)",
@@ -591,8 +590,8 @@
 			"categoryId": "1",
 			"id": "36",
 			"position": [
-				1627.5,
-				500.16
+				-1872,
+				-7039
 			],
 			"popup": {
 				"title": "Brass Spyglass (Urca de Santa Sierra)",
@@ -607,8 +606,8 @@
 			"categoryId": "1",
 			"id": "37",
 			"position": [
-				1507.66,
-				481.72
+				-2639,
+				-7157
 			],
 			"popup": {
 				"title": "Pewter Gauntlet (Nuestra Señora de la Noche)",
@@ -623,8 +622,8 @@
 			"categoryId": "1",
 			"id": "38",
 			"position": [
-				1509.38,
-				481.72
+				-2628,
+				-7157
 			],
 			"popup": {
 				"title": "Ivory Saint (Nuestra Señora de la Noche)",
@@ -639,8 +638,8 @@
 			"categoryId": "1",
 			"id": "39",
 			"position": [
-				1514.69,
-				480.94
+				-2594,
+				-7162
 			],
 			"popup": {
 				"title": "Stained Doubloon (Nuestra Señora de la Noche)",
@@ -655,8 +654,8 @@
 			"categoryId": "1",
 			"id": "40",
 			"position": [
-				1506.25,
-				480.63
+				-2648,
+				-7164
 			],
 			"popup": {
 				"title": "Serpentine Statue (Nuestra Señora de la Noche)",
@@ -671,8 +670,8 @@
 			"categoryId": "1",
 			"id": "41",
 			"position": [
-				1512.03,
-				480.63
+				-2611,
+				-7164
 			],
 			"popup": {
 				"title": "Purple Gemstone (Nuestra Señora de la Noche)",
@@ -687,8 +686,8 @@
 			"categoryId": "1",
 			"id": "42",
 			"position": [
-				1510.31,
-				479.69
+				-2622,
+				-7170
 			],
 			"popup": {
 				"title": "Dragon Pipe (Nuestra Señora de la Noche)",
@@ -703,8 +702,8 @@
 			"categoryId": "1",
 			"id": "43",
 			"position": [
-				1507.5,
-				479.38
+				-2640,
+				-7172
 			],
 			"popup": {
 				"title": "Antique Candlestick (Nuestra Señora de la Noche)",
@@ -719,8 +718,8 @@
 			"categoryId": "1",
 			"id": "44",
 			"position": [
-				1412.19,
-				429.06
+				-3250,
+				-7494
 			],
 			"popup": {
 				"title": "Ancient Snuff Box (Nuestra Señora de la Ética Laxa)",
@@ -735,8 +734,8 @@
 			"categoryId": "1",
 			"id": "45",
 			"position": [
-				1412.5,
-				428.91
+				-3248,
+				-7495
 			],
 			"popup": {
 				"title": "Golden Chalice (Nuestra Señora de la Ética Laxa)",
@@ -751,8 +750,8 @@
 			"categoryId": "1",
 			"id": "46",
 			"position": [
-				1413.13,
-				427.81
+				-3244,
+				-7502
 			],
 			"popup": {
 				"title": "Golden Pendant (Nuestra Señora de la Ética Laxa)",
@@ -767,8 +766,8 @@
 			"categoryId": "1",
 			"id": "47",
 			"position": [
-				1416.09,
-				426.56
+				-3225,
+				-7510
 			],
 			"popup": {
 				"title": "Ceremonial Spoon (Nuestra Señora de la Ética Laxa)",
@@ -783,8 +782,8 @@
 			"categoryId": "1",
 			"id": "48",
 			"position": [
-				1413.59,
-				424.38
+				-3241,
+				-7524
 			],
 			"popup": {
 				"title": "Battered Doubloon (Nuestra Señora de la Ética Laxa)",
@@ -799,8 +798,8 @@
 			"categoryId": "1",
 			"id": "49",
 			"position": [
-				1846.72,
-				776.56
+				-469,
+				-5270
 			],
 			"popup": {
 				"title": "Gold Doubloons (Nuestra Señora del Ocio)",
@@ -815,8 +814,8 @@
 			"categoryId": "1",
 			"id": "50",
 			"position": [
-				1848.44,
-				777.66
+				-458,
+				-5263
 			],
 			"popup": {
 				"title": "Gold Doubloon (Nuestra Señora del Ocio)",
@@ -831,8 +830,8 @@
 			"categoryId": "1",
 			"id": "51",
 			"position": [
-				1846.72,
-				775.63
+				-469,
+				-5276
 			],
 			"popup": {
 				"title": "Gold Doubloon (Nuestra Señora del Ocio) #2",
@@ -847,8 +846,8 @@
 			"categoryId": "1",
 			"id": "52",
 			"position": [
-				1848.91,
-				777.19
+				-455,
+				-5266
 			],
 			"popup": {
 				"title": "Gold Doubloon (Nuestra Señora del Ocio) #3",
@@ -863,8 +862,8 @@
 			"categoryId": "1",
 			"id": "53",
 			"position": [
-				2065.16,
-				2343.59
+				929,
+				4759
 			],
 			"popup": {
 				"title": "Gold Doubloon",
@@ -879,8 +878,8 @@
 			"categoryId": "1",
 			"id": "54",
 			"position": [
-				1707.03,
-				609.22
+				-1363,
+				-6341
 			],
 			"popup": {
 				"title": "Gold Doubloon",
@@ -895,8 +894,8 @@
 			"categoryId": "1",
 			"id": "55",
 			"position": [
-				612.34,
-				1956.88
+				-8369,
+				2284
 			],
 			"popup": {
 				"title": "Gold Doubloon",
@@ -911,8 +910,8 @@
 			"categoryId": "1",
 			"id": "56",
 			"position": [
-				1263.28,
-				551.72
+				-4203,
+				-6709
 			],
 			"popup": {
 				"title": "Gold Doubloon",
@@ -927,8 +926,8 @@
 			"categoryId": "1",
 			"id": "57",
 			"position": [
-				908.13,
-				1137.5
+				-6476,
+				-2960
 			],
 			"popup": {
 				"title": "Gold Doubloon",
@@ -943,8 +942,8 @@
 			"categoryId": "1",
 			"id": "58",
 			"position": [
-				953.13,
-				1047.34
+				-6188,
+				-3537
 			],
 			"popup": {
 				"title": "Gold Doubloon",

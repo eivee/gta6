@@ -1,20 +1,19 @@
 {
-	"mapImage": "Leonida-GTAVI-Map.jpg",
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
-	"coordinateOrder": "xy",
-	"mapBounds": [
-		[
-			0,
-			0
-		],
-		[
-			3520,
-			3520
-		]
-	],
-	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -31,8 +30,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				1532,
-				715.5
+				-2483,
+				-5661
 			],
 			"popup": {
 				"title": "Tiki Touchdown",
@@ -47,8 +46,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				1627,
-				2848.5
+				-1875,
+				7990
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -63,8 +62,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				1116,
-				2677.5
+				-5146,
+				6896
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -79,8 +78,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				1748,
-				2614.5
+				-1101,
+				6493
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -95,8 +94,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				1484.5,
-				2305
+				-2787,
+				4512
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -111,8 +110,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				1604,
-				2209
+				-2022,
+				3898
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -127,8 +126,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				1604,
-				2209
+				-2022,
+				3898
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -143,8 +142,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				925,
-				2206
+				-6368,
+				3878
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -159,8 +158,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				925,
-				2206
+				-6368,
+				3878
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -175,8 +174,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				927,
-				2032.5
+				-6355,
+				2768
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -191,8 +190,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				2209.5,
-				1893.5
+				1853,
+				1878
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -207,8 +206,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				1861,
-				1883.5
+				-378,
+				1814
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -223,8 +222,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				1859.5,
-				1845
+				-387,
+				1568
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -239,8 +238,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				1089,
-				1769.5
+				-5318,
+				1085
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -255,8 +254,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				1748.5,
-				1714.5
+				-1098,
+				733
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -271,8 +270,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				1490,
-				1710
+				-2752,
+				704
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -287,8 +286,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				1964.5,
-				1682
+				285,
+				525
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -303,8 +302,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				2170,
-				1647
+				1600,
+				301
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -319,8 +318,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				2170,
-				1647
+				1600,
+				301
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -335,8 +334,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				1876.5,
-				1593
+				-278,
+				-45
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -351,8 +350,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				1876.5,
-				1593
+				-278,
+				-45
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -367,8 +366,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				1814,
-				1584
+				-678,
+				-102
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -383,8 +382,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				1814,
-				1584
+				-678,
+				-102
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -399,8 +398,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				1999.5,
-				1522.5
+				509,
+				-496
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -415,8 +414,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				1650,
-				1220.5
+				-1728,
+				-2429
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -431,8 +430,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				1650,
-				1220.5
+				-1728,
+				-2429
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -447,8 +446,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				1299,
-				1122.5
+				-3974,
+				-3056
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -463,8 +462,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				1517,
-				1085.5
+				-2579,
+				-3293
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -479,8 +478,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				1104.5,
-				1060.5
+				-5219,
+				-3453
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -495,8 +494,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				1516.5,
-				997.5
+				-2582,
+				-3856
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -511,8 +510,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				1569,
-				776.5
+				-2246,
+				-5270
 			],
 			"popup": {
 				"title": "Bang For Your Buck",
@@ -527,8 +526,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				916,
-				608
+				-6426,
+				-6349
 			],
 			"popup": {
 				"title": "Street Trash 3: Dezombifier",
@@ -543,8 +542,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				1217.5,
-				2199.5
+				-4496,
+				3837
 			],
 			"popup": {
 				"title": "Dino Golf Challenge",
@@ -559,8 +558,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				1877.5,
-				2184
+				-272,
+				3738
 			],
 			"popup": {
 				"title": "Frontier Adventure Golf",
@@ -575,8 +574,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				1314,
-				1710.5
+				-3878,
+				707
 			],
 			"popup": {
 				"title": "King Gator Adventure Golf",
@@ -591,8 +590,8 @@
 			"categoryId": "1",
 			"id": "36",
 			"position": [
-				1748,
-				2615
+				-1101,
+				6496
 			],
 			"popup": {
 				"title": "Opponent Pool - Jacob's Tavern",
@@ -607,8 +606,8 @@
 			"categoryId": "1",
 			"id": "37",
 			"position": [
-				1975.5,
-				2291
+				355,
+				4422
 			],
 			"popup": {
 				"title": "Pool - Sands Of Time",
@@ -623,8 +622,8 @@
 			"categoryId": "1",
 			"id": "38",
 			"position": [
-				1605,
-				2211
+				-2016,
+				3910
 			],
 			"popup": {
 				"title": "Opponent Pool - The Thirsty Wolf",
@@ -639,8 +638,8 @@
 			"categoryId": "1",
 			"id": "39",
 			"position": [
-				923,
-				2158
+				-6381,
+				3571
 			],
 			"popup": {
 				"title": "Opponent Pool - Delights",
@@ -655,8 +654,8 @@
 			"categoryId": "1",
 			"id": "40",
 			"position": [
-				1272.5,
-				1758.5
+				-4144,
+				1014
 			],
 			"popup": {
 				"title": "Opponent Pool - Kowaachobee",
@@ -671,8 +670,8 @@
 			"categoryId": "1",
 			"id": "41",
 			"position": [
-				1877.5,
-				1740
+				-272,
+				896
 			],
 			"popup": {
 				"title": "Pool - Sumerian Hotel",
@@ -687,8 +686,8 @@
 			"categoryId": "1",
 			"id": "42",
 			"position": [
-				1477.5,
-				1730
+				-2832,
+				832
 			],
 			"popup": {
 				"title": "Opponent Pool - Zotico's",
@@ -703,8 +702,8 @@
 			"categoryId": "1",
 			"id": "43",
 			"position": [
-				1483.5,
-				1716.5
+				-2794,
+				746
 			],
 			"popup": {
 				"title": "Pool - Tisha-Wocka Flea Market",
@@ -719,8 +718,8 @@
 			"categoryId": "1",
 			"id": "44",
 			"position": [
-				1922,
-				1453.5
+				13,
+				-938
 			],
 			"popup": {
 				"title": "Pool - Pegassi Residences",
@@ -735,8 +734,8 @@
 			"categoryId": "1",
 			"id": "45",
 			"position": [
-				2237.5,
-				1401.5
+				2032,
+				-1270
 			],
 			"popup": {
 				"title": "Pool - Dalton Island",
@@ -751,8 +750,8 @@
 			"categoryId": "1",
 			"id": "46",
 			"position": [
-				1758,
-				1396.5
+				-1037,
+				-1302
 			],
 			"popup": {
 				"title": "Pool - Grand Majestic",
@@ -767,8 +766,8 @@
 			"categoryId": "1",
 			"id": "47",
 			"position": [
-				1093,
-				1137.5
+				-5293,
+				-2960
 			],
 			"popup": {
 				"title": "Pool - The White Clam",
@@ -783,8 +782,8 @@
 			"categoryId": "1",
 			"id": "48",
 			"position": [
-				1515.5,
-				991
+				-2589,
+				-3898
 			],
 			"popup": {
 				"title": "Opponent Pool - Skeeter's Bar",
@@ -799,8 +798,8 @@
 			"categoryId": "1",
 			"id": "49",
 			"position": [
-				1568.5,
-				775
+				-2250,
+				-5280
 			],
 			"popup": {
 				"title": "Opponent Pool - Rusty Anchor",
@@ -815,8 +814,8 @@
 			"categoryId": "1",
 			"id": "50",
 			"position": [
-				931.5,
-				593
+				-6326,
+				-6445
 			],
 			"popup": {
 				"title": "Pool - Riquezas Keys",
@@ -831,8 +830,8 @@
 			"categoryId": "1",
 			"id": "51",
 			"position": [
-				1414,
-				580
+				-3238,
+				-6528
 			],
 			"popup": {
 				"title": "Pool - Isla Tropical",

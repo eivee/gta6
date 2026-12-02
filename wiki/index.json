@@ -1,13 +1,5 @@
 {
-  "note": "GloopMaps pages for gta.wiki. Upload the image as File:Leonida-GTAVI-Map.jpg, then create each page with its JSON.",
-  "image": {
-    "wikiFile": "File:Leonida-GTAVI-Map.jpg",
-    "path": "Leonida-GTAVI-Map.jpg",
-    "size": [
-      3520,
-      3520
-    ]
-  },
+  "note": "GloopMaps pages and article blocks for gta.wiki; scripts/sync-wiki.ts publishes them.",
   "maps": [
     {
       "title": "Map:GTA VI: Collectible Cards",
