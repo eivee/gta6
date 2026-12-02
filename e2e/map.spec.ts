@@ -119,12 +119,9 @@ test("embed mode starts with the panel closed and links to the full map", async 
 test("publishes the asset index and the wiki export", async ({ request }) => {
   const assets = (await (await request.get("./assets.json")).json()) as { data: Record<string, string> };
   expect(assets.data.locations).toBe("data/locations.json");
-  const wiki = (await (await request.get("./wiki/index.json")).json()) as {
-    maps: unknown[];
-    articles: { path: string }[];
-  };
+  const wiki = (await (await request.get("./wiki/index.json")).json()) as { maps: unknown[]; image: { path: string } };
   expect(wiki.maps.length).toBeGreaterThanOrEqual(31);
-  expect((await request.get(`./wiki/${wiki.articles[0].path}`)).ok()).toBe(true);
+  expect((await request.get(`./wiki/${wiki.image.path}`)).ok()).toBe(true);
 });
 
 test("a location link opens its popup even though it is requested before the map has loaded", async ({ page }) => {

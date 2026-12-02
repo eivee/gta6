@@ -85,13 +85,12 @@ Credit "Open GTA 6 Map" with a link to this repository; see [License](#license).
 
 Every build also exports the collectibles and activities as [gta.wiki](https://gta.wiki/) interactive maps, in the
 same format as the wiki's own maps (for example `Map:GTA Vice City: Hidden Packages`): one page per category, popups
-reading `Location: [[District]]`, drawn on the wiki's own tiled Leonida map (`Map:LeonidaDay`, the
-[Weird Gloop tiles](https://maps.weirdgloop.org/tiles/gta/leonida-day/1795106372277/view?map=LeonidaDay)), with markers
-in game coordinates. When that page moves to a new tile version, update `LEONIDA_TILES` in `scripts/export-wiki.ts`.
+reading `Location: [[District]]`, and one shared map image.
 
 - `https://fbritoferreira.github.io/gta6/wiki/index.json`: the page titles and where to get each one
 - `https://fbritoferreira.github.io/gta6/wiki/maps/<kind>.json`: the JSON for a `Map:GTA VI: ...` page
-- `https://fbritoferreira.github.io/gta6/wiki/articles/<n>.wiki`: the generated block of an article (below)
+- `https://fbritoferreira.github.io/gta6/wiki/Leonida-GTAVI-Map.jpg`: the map image, uploaded as
+  `File:Leonida-GTAVI-Map.jpg`
 
 `scripts/export-wiki.ts` builds them; Places (shops, food, transport) are left out, as the wiki maps only collectibles
 and activities. `Map:GTA VI: 100% Completion` combines the completion items into one map with a layer each.
@@ -103,8 +102,8 @@ replaces only the text between them, so the rest of the article stays as editors
 is skipped, so to add an article, put the comments on the page and add it to `ARTICLES`.
 
 After every deploy to `main`, `scripts/sync-wiki.ts` (`pnpm sync:wiki`) logs in to the
-[MediaWiki API](https://www.mediawiki.org/wiki/API:Main_page) with a bot password and edits only the map pages and article blocks
-that changed. To enable it:
+[MediaWiki API](https://www.mediawiki.org/wiki/API:Main_page) with a bot password and edits only the map pages, article blocks and
+image that changed. To enable it:
 
 1. On gta.wiki, open [Special:BotPasswords](https://gta.wiki/w/Special:BotPasswords), create a bot (for example
    `map-sync`) with the grants "Edit existing pages", "Create, edit, and move pages", "Upload new files" and "Upload,
