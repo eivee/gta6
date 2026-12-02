@@ -3130,6 +3130,1222 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "195",
+			"position": [
+				756.25,
+				1705.31
+			],
+			"popup": {
+				"title": "Jewelry (main bedroom)",
+				"description": "Location: [[Capri]]<br/>In the main bedroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "196",
+			"position": [
+				1282.97,
+				2755.94
+			],
+			"popup": {
+				"title": "Weed (pallet behind the yellow box)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Right behind the yellow box on a pallet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "197",
+			"position": [
+				1884.69,
+				1961.41
+			],
+			"popup": {
+				"title": "Cash (electrical box, store roof)",
+				"description": "Location: [[Vice City]]<br/>On the roof of clothing store. $ is in electrical box on the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "198",
+			"position": [
+				1611.25,
+				2691.88
+			],
+			"popup": {
+				"title": "Shrooms (by the sofa)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Shrooms by the sofa, on top of a magazine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "199",
+			"position": [
+				1465.94,
+				634.22
+			],
+			"popup": {
+				"title": "Walrus Mailbox",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Half a brick of cocaine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "200",
+			"position": [
+				1283.59,
+				2755.78
+			],
+			"popup": {
+				"title": "Weed (ruins)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Bags of weed near meditation spot inside the ruins ( on the wooden pallet next to the box)",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "201",
+			"position": [
+				1519.22,
+				620
+			],
+			"popup": {
+				"title": "Dolphin Mailbox",
+				"description": "Location: [[Key Lento]]<br/>Random contents (a card, cash, jewelry.). Kick or shoot to open",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "202",
+			"position": [
+				877.66,
+				1604.22
+			],
+			"popup": {
+				"title": "Mailbox (use Focus)",
+				"description": "Location: [[Capri]]<br/>Use Focus to make the mailbox light up. Contained a Liberty City Wrath card (Armando Ibarra Jr).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "203",
+			"position": [
+				871.25,
+				1591.25
+			],
+			"popup": {
+				"title": "Mailbox (use Focus)",
+				"description": "Location: [[Capri]]<br/>Use Focus to highlight the mailbox. Contained a Backyard Wrestling card (Katie K).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "204",
+			"position": [
+				1697.5,
+				2067.66
+			],
+			"popup": {
+				"title": "Cash Box (Andy's bedroom)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the bedroom of Andy's home.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "205",
+			"position": [
+				1693.91,
+				1507.97
+			],
+			"popup": {
+				"title": "Ecstasy (pawn shop garage)",
+				"description": "Location: [[Vice City]]<br/>Inside the pawn shop garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "206",
+			"position": [
+				905.31,
+				2205
+			],
+			"popup": {
+				"title": "Weed (two bags, in the drawer)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the drawer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "207",
+			"position": [
+				1206.25,
+				1096.25
+			],
+			"popup": {
+				"title": "Jewelry (Marina warehouse)",
+				"description": "Location: [[Watson Bay]]<br/>Inside a box, go up the stairs on the right-hand side before entering the door with the code.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "208",
+			"position": [
+				1016.88,
+				2605.78
+			],
+			"popup": {
+				"title": "Weed (7 bags, on the table)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "209",
+			"position": [
+				1730.78,
+				1593.75
+			],
+			"popup": {
+				"title": "Pills (apartment above the pharmacy)",
+				"description": "Location: [[Vice City]]<br/>Pills and a safe in the apartment.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "210",
+			"position": [
+				803.44,
+				1665.78
+			],
+			"popup": {
+				"title": "Mailbox",
+				"description": "Location: [[Capri]]<br/>Contained a Vice City Manatees card (Delord Nathan Alford).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "211",
+			"position": [
+				903.59,
+				2156.56
+			],
+			"popup": {
+				"title": "Stash Bag (June Warehouse)",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the dog cage. Contained pills.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "212",
+			"position": [
+				1034.84,
+				2653.91
+			],
+			"popup": {
+				"title": "Mailbox (use Focus)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>It lights up in Focus mode: shoot it a few times. Contained a Vice City Narcos card (Andre Stevenson).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "213",
+			"position": [
+				855.94,
+				1433.75
+			],
+			"popup": {
+				"title": "Cocaine (green luggage bag)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Look for the green luggage bag near the boat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "214",
+			"position": [
+				911.88,
+				2174.69
+			],
+			"popup": {
+				"title": "Mailbox",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the mailbox in front of the hanging couch. Contained a Delights card (Crystal).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "215",
+			"position": [
+				927.34,
+				2029.69
+			],
+			"popup": {
+				"title": "Pills (convenience store bathroom)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the bathroom of the convenience store",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "216",
+			"position": [
+				1514.53,
+				1086.88
+			],
+			"popup": {
+				"title": "Cannabis Vape Oil (Ramon's Groceries)",
+				"description": "Location: [[Hamlet]]<br/>Worth $60, located in the storeroom of Ramon’s Groceries, on a metal storage shelf among cardboard boxes, near the door and wall-mounted first aid kit.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "217",
+			"position": [
+				911.88,
+				2040.16
+			],
+			"popup": {
+				"title": "Mailbox (cash)",
+				"description": "Location: [[Port Gellhorn]]<br/>Contained cash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "218",
+			"position": [
+				1219.38,
+				2000.47
+			],
+			"popup": {
+				"title": "Cash (men's bathroom)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the men’s bathroom",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "219",
+			"position": [
+				922.81,
+				2105.63
+			],
+			"popup": {
+				"title": "Cash (wall vent, back rooms)",
+				"description": "Location: [[Port Gellhorn]]<br/>in the back rooms by the Blowing pin organizer wall vent",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "220",
+			"position": [
+				1728.75,
+				2727.5
+			],
+			"popup": {
+				"title": "Wooden Boxes (grenade launcher, wallet)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two wooden boxes: one with a Deever Tech GLR40 grenade launcher, the other with a wallet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "221",
+			"position": [
+				2155.31,
+				1783.13
+			],
+			"popup": {
+				"title": "Weed (rooftop)",
+				"description": "Location: [[Vice Beach]]<br/>On the rooftop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "222",
+			"position": [
+				2124.69,
+				1796.09
+			],
+			"popup": {
+				"title": "Cocaine (rooftop)",
+				"description": "Location: [[Vice Beach]]<br/>On the rooftop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "223",
+			"position": [
+				1818.59,
+				1773.59
+			],
+			"popup": {
+				"title": "Wall vent (Cash)",
+				"description": "Location: [[Vice City]]<br/>Wall vent inside the lab apartment, cash inside",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "224",
+			"position": [
+				1776.72,
+				1307.66
+			],
+			"popup": {
+				"title": "Harvest Market",
+				"description": "Location: [[Vice City]]<br/>Inside the Harvest Market Hall there’s a box that has different stuff every time opened.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "225",
+			"position": [
+				1785.94,
+				1309.38
+			],
+			"popup": {
+				"title": "Harvest Market",
+				"description": "Location: [[Vice City]]<br/>On the side right by the driveway, there’s a Box that has random stuff",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "226",
+			"position": [
+				1401.09,
+				772.19
+			],
+			"popup": {
+				"title": "Cocaine (in the tree)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Packages stuck up in the tree: shoot them to make them drop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "227",
+			"position": [
+				1350,
+				2838.59
+			],
+			"popup": {
+				"title": "Cash in fireplace",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>You can find cash ~300$ if you search in the fireplace.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "228",
+			"position": [
+				897.81,
+				1593.75
+			],
+			"popup": {
+				"title": "Poisened house with cash and drugs",
+				"description": "Location: [[Capri]]<br/>Go behind the house, you can enter but be carefull if you are low life, weed, cash and box with cash inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "229",
+			"position": [
+				1021.72,
+				1588.75
+			],
+			"popup": {
+				"title": "Cash",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Little box off cash, on the two small stalls",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "230",
+			"position": [
+				896.09,
+				2103.59
+			],
+			"popup": {
+				"title": "Crystal (inside the car)",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the car",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "231",
+			"position": [
+				865.16,
+				1567.34
+			],
+			"popup": {
+				"title": "Jewelry (bedroom upstairs)",
+				"description": "Location: [[Capri]]<br/>In the berdroom, upstairs",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "232",
+			"position": [
+				1778.13,
+				1790.47
+			],
+			"popup": {
+				"title": "Weed (on the railing)",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "233",
+			"position": [
+				1570.31,
+				2841.88
+			],
+			"popup": {
+				"title": "Metal Box (with weed)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Caja amarilla con Hierba",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "234",
+			"position": [
+				1507.81,
+				872.34
+			],
+			"popup": {
+				"title": "Adrenaline Pills in First Aid Box",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "235",
+			"position": [
+				868.75,
+				1991.88
+			],
+			"popup": {
+				"title": "Money Box (security room)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the security room inside the building: a black box on a table with a random amount of cash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "236",
+			"position": [
+				895.94,
+				2103.59
+			],
+			"popup": {
+				"title": "Drug Stash (car next to a gnome)",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the car next to the gnome.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "237",
+			"position": [
+				1861.56,
+				1886.25
+			],
+			"popup": {
+				"title": "Drug Stash and Cash",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "238",
+			"position": [
+				1751.09,
+				1723.91
+			],
+			"popup": {
+				"title": "Wall Vent Cash (Kitty Litter Lab)",
+				"description": "Location: [[Vice City]]<br/>Cash in a wall vent inside the Kitty Litter Lab.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "239",
+			"position": [
+				840,
+				1592.03
+			],
+			"popup": {
+				"title": "Black Box (site office)",
+				"description": "Location: [[Capri]]<br/>Inside the site office. Contents are random.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "240",
+			"position": [
+				1422.19,
+				2187.34
+			],
+			"popup": {
+				"title": "Candy Cane Fishing Lure",
+				"description": "Location: [[Ambrosia]]<br/>In the garage next to the card. You need this lure to catch the candy fish.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "241",
+			"position": [
+				2003.59,
+				2553.59
+			],
+			"popup": {
+				"title": "Weed Stash (big tree)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Three packages of weed by the big tree.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "242",
+			"position": [
+				2204.38,
+				1764.53
+			],
+			"popup": {
+				"title": "Three Bags of Cocaine (garage)",
+				"description": "Location: [[Vice Beach]]<br/>Inside the open garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "243",
+			"position": [
+				932.03,
+				2304.22
+			],
+			"popup": {
+				"title": "Car Trunk Loot",
+				"description": "Location: [[Port Gellhorn]]<br/>In the yard a gang member is checking a car: the trunk has cash and a hat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "244",
+			"position": [
+				1117.66,
+				1666.09
+			],
+			"popup": {
+				"title": "Wooden Crate (Trauma Kit and Adrenaline)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind a fence, next to the large building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "245",
+			"position": [
+				896.09,
+				2164.53
+			],
+			"popup": {
+				"title": "Black Loot Box (fruit stand)",
+				"description": "Location: [[Port Gellhorn]]<br/>Outside the store, at the side of the fruit stands. Contains cash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "246",
+			"position": [
+				1364.69,
+				1132.66
+			],
+			"popup": {
+				"title": "Black Loot Box (near the hot dog stand)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the hot dog stand.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "247",
+			"position": [
+				895.78,
+				899.22
+			],
+			"popup": {
+				"title": "Four Bags of Cocaine (plane wreck)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater by the plane wreck, near the ship: follow the debris.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "248",
+			"position": [
+				1589.22,
+				2855.47
+			],
+			"popup": {
+				"title": "Cocaine in Shallow Water",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Three packages in the shallow water before the headland.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "249",
+			"position": [
+				965.94,
+				583.59
+			],
+			"popup": {
+				"title": "Jewelry Box (wrecked boat)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the wrecked boat, next to the helm: a box with about $600 of jewelry.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "250",
+			"position": [
+				1028.13,
+				1178.59
+			],
+			"popup": {
+				"title": "Cocaine (wooden crate)",
+				"description": "Location: [[Watson Bay]]<br/>Break open the wooden crate.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "251",
+			"position": [
+				846.09,
+				1688.44
+			],
+			"popup": {
+				"title": "Toolbox (car wash)",
+				"description": "Location: [[Capri]]<br/>On the table in the corner, under the car wash canopy. Contains cash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "252",
+			"position": [
+				893.44,
+				2191.25
+			],
+			"popup": {
+				"title": "Cash Box (McCarthy's Fresh Fruit & Veg)",
+				"description": "Location: [[Port Gellhorn]]<br/>On the table of McCarthy's fruit & veg stand.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "253",
+			"position": [
+				1774.53,
+				2590
+			],
+			"popup": {
+				"title": "Weed Jar (by the gnome)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Weed in a jar next to a garden gnome.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "254",
+			"position": [
+				1627.5,
+				2697.19
+			],
+			"popup": {
+				"title": "Jewelry Box ($67,200)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Open the box on the floor with a knife: about $67,200 in jewelry.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "255",
+			"position": [
+				1868.13,
+				1862.5
+			],
+			"popup": {
+				"title": "Cash ($10,000+, Raul's garage)",
+				"description": "Location: [[Vice City]]<br/>Over $10,000 in cash, on the second floor of Raul's heist planning garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "256",
+			"position": [
+				1741.09,
+				2435.78
+			],
+			"popup": {
+				"title": "Drugs (packages around the room)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Many packages scattered around the room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "257",
+			"position": [
+				1693.59,
+				1395.94
+			],
+			"popup": {
+				"title": "Cash (wall vent, Kitty Litter Lab)",
+				"description": "Location: [[Vice City]]<br/>In the wall vent inside the Kitty Litter Lab.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "258",
+			"position": [
+				1497.34,
+				2763.44
+			],
+			"popup": {
+				"title": "Weed and Shrooms (tower)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>One package of weed and one of shrooms, in the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "259",
+			"position": [
+				978.75,
+				1218.75
+			],
+			"popup": {
+				"title": "Cocaine (upstairs crate)",
+				"description": "Location: [[Watson Bay]]<br/>Upstairs, in a crate.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "260",
+			"position": [
+				1490,
+				1718.59
+			],
+			"popup": {
+				"title": "Lockbox (table behind the sofas)",
+				"description": "Location: [[Vice City]]<br/>On the table behind the sofas.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "261",
+			"position": [
+				1502.34,
+				1691.88
+			],
+			"popup": {
+				"title": "Weed (back room)",
+				"description": "Location: [[Vice City]]<br/>In a back room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "262",
+			"position": [
+				1738.44,
+				1794.69
+			],
+			"popup": {
+				"title": "Weed (second floor)",
+				"description": "Location: [[Vice City]]<br/>Weed on the second floor, and one more package downstairs next to the collectible card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "263",
+			"position": [
+				1921.72,
+				1326.41
+			],
+			"popup": {
+				"title": "Scuba Gear (garage door)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Scuba gear by the garage door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "264",
+			"position": [
+				1167.19,
+				1334.06
+			],
+			"popup": {
+				"title": "Drugs (on the table)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Drugs on the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "265",
+			"position": [
+				1365.31,
+				780
+			],
+			"popup": {
+				"title": "Drugs (hovercraft)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A black box with drugs on the hovercraft.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "266",
+			"position": [
+				1499.84,
+				1665.78
+			],
+			"popup": {
+				"title": "Crystal (2 bags, trailer)",
+				"description": "Location: [[Vice City]]<br/>Two bags of crystal inside the trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "267",
+			"position": [
+				1079.38,
+				1641.56
+			],
+			"popup": {
+				"title": "Cocaine Brick (toilet)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A full brick of cocaine hidden in the toilet of the women's restroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "268",
+			"position": [
+				1301.41,
+				1068.75
+			],
+			"popup": {
+				"title": "Weed Package (shoreline)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the shoreline, by the plant and the barrel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "269",
+			"position": [
+				1754.38,
+				2915.16
+			],
+			"popup": {
+				"title": "Cocaine Bag (boat)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A bag of cocaine in the boat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "270",
+			"position": [
+				1047.66,
+				2659.53
+			],
+			"popup": {
+				"title": "Mailbox (Use focus)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Random contents (a card, cash, jewelry.). Kick or shoot to open",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

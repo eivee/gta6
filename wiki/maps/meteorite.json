@@ -1898,6 +1898,582 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "118",
+			"position": [
+				793.44,
+				2508.91
+			],
+			"popup": {
+				"title": "Meteorite Fragment",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "119",
+			"position": [
+				1472.03,
+				2549.69
+			],
+			"popup": {
+				"title": "Meteorite Fragment (behind the waterfall)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Walk behind the waterfall to find the Meteorite",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "120",
+			"position": [
+				1787.19,
+				556.56
+			],
+			"popup": {
+				"title": "Meteorite Fragment (plane crash)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Airplane crash with a Meatorite in the cockpit window. Shouldn't need scuba gear, and going during the afternoon/evening you should see a diving boat above the Underwater discovery, as well as having scuba gear if you'd like some.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "121",
+			"position": [
+				1591.25,
+				2862.66
+			],
+			"popup": {
+				"title": "Meteorite Fragment (dead tree)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a dead tree in the shallow water",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "122",
+			"position": [
+				544.38,
+				552.03
+			],
+			"popup": {
+				"title": "Meteorite Fragment (Underwater Facility, north leg)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the seabed by the north leg of the underwater facility, outside it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "123",
+			"position": [
+				1203.13,
+				2021.41
+			],
+			"popup": {
+				"title": "Meteorite Fragment (lake, follow the yellow cable)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under the water: follow the yellow cable.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "124",
+			"position": [
+				1225.63,
+				2570.31
+			],
+			"popup": {
+				"title": "Meteorite Fragment (by the puddle)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to the puddle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "125",
+			"position": [
+				733.75,
+				1515.47
+			],
+			"popup": {
+				"title": "Meteorite Fragment (use the metal detector)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Meteorite, on the right hand if you go north, just spam the metal detector",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "126",
+			"position": [
+				1753.13,
+				2831.88
+			],
+			"popup": {
+				"title": "Meteorite Fragment",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "127",
+			"position": [
+				1540,
+				2608.44
+			],
+			"popup": {
+				"title": "Meteorite Fragments (water mill, 2)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two meteorites in the water at the mill.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "128",
+			"position": [
+				896.41,
+				2633.59
+			],
+			"popup": {
+				"title": "Meteorite Fragment (corner of the water)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>right in the corner of the water",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "129",
+			"position": [
+				1601.72,
+				2893.13
+			],
+			"popup": {
+				"title": "Meteorite Fragment (Frampton Islands)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the other meteorite.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "130",
+			"position": [
+				1674.38,
+				2816.25
+			],
+			"popup": {
+				"title": "Meteorite Fragment (uprooted tree)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Meteorite is on an uprooted tree on this small island",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "131",
+			"position": [
+				1222.5,
+				2036.41
+			],
+			"popup": {
+				"title": "Meteorite Fragment (underwater cave)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "132",
+			"position": [
+				1749.53,
+				745.16
+			],
+			"popup": {
+				"title": "Meteorite Fragment (sunken plane tail)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the tail of the plane.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "133",
+			"position": [
+				1763.28,
+				703.13
+			],
+			"popup": {
+				"title": "Meteorite Fragment (wrecked sailing ship)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the broken ship.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "134",
+			"position": [
+				1037.03,
+				1623.28
+			],
+			"popup": {
+				"title": "Meteorite Fragment (under the deck)",
+				"description": "Location: [[Capri]]<br/>Under the deck, in front of the green gnome.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "135",
+			"position": [
+				1539.53,
+				499.38
+			],
+			"popup": {
+				"title": "Meteorite Fragment (under the fishing vessel)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under the sunken fishing vessel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "136",
+			"position": [
+				1302.19,
+				397.66
+			],
+			"popup": {
+				"title": "Meteorite",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Among the corals near Coral Farm",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "137",
+			"position": [
+				1284.38,
+				402.66
+			],
+			"popup": {
+				"title": "Meteorite",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater in the reef",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "138",
+			"position": [
+				2296.56,
+				1327.5
+			],
+			"popup": {
+				"title": "Meteorite Fragment (underwater, by the Kraken sculpture)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>suche an der stelle mit dem Metalldetektor nach einem Meteoritenstück",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "139",
+			"position": [
+				1023.44,
+				1134.84
+			],
+			"popup": {
+				"title": "Meteorite near Underwater found",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "140",
+			"position": [
+				1829.22,
+				747.34
+			],
+			"popup": {
+				"title": "Meterorite",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under sailboat wreck.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "141",
+			"position": [
+				2039.84,
+				2466.88
+			],
+			"popup": {
+				"title": "METEORITE FRAGMENT",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Second meteorote on the bottom around the base.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "142",
+			"position": [
+				707.81,
+				1519.69
+			],
+			"popup": {
+				"title": "Meteorite Fragment (dinosaur skeleton)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Sur un squelette de dinosaure en haut fond",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "143",
+			"position": [
+				1002.66,
+				1012.03
+			],
+			"popup": {
+				"title": "Meteorite Fragment (next to a skeleton)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater, right next to the skeleton.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "144",
+			"position": [
+				1164.69,
+				2747.34
+			],
+			"popup": {
+				"title": "Meteorite",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>It is located among the rocks, in an alley between the stones.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "145",
+			"position": [
+				1791.88,
+				605
+			],
+			"popup": {
+				"title": "Meteorite Fragment (under the shipwreck)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Right underneath the old shipwreck: use the metal detector.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "146",
+			"position": [
+				1262.81,
+				2020.16
+			],
+			"popup": {
+				"title": "Meteorite Fragment (Selkie Hole)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the Selkie Hole underwater cave.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "147",
+			"position": [
+				1774.69,
+				620.94
+			],
+			"popup": {
+				"title": "Meteorite Fragment (sunken fishing boat)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the cabin of the sunken fishing boat: use the metal detector.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "148",
+			"position": [
+				1002.97,
+				1012.97
+			],
+			"popup": {
+				"title": "Meteorite Fragment (east of the Leonida Bay carcass)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Swim a few metres east from the carcass.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "149",
+			"position": [
+				1219.38,
+				2846.25
+			],
+			"popup": {
+				"title": "Meteorite Fragment (in a hole)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a hole in the ground.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "150",
+			"position": [
+				1532.5,
+				2761.25
+			],
+			"popup": {
+				"title": "Meteorite Fragment (riverbank)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the riverbank.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "151",
+			"position": [
+				1016.25,
+				2735.16
+			],
+			"popup": {
+				"title": "Meteorite Fragment (underwater)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A red meteorite fragment underwater.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "152",
+			"position": [
+				622.97,
+				2397.03
+			],
+			"popup": {
+				"title": "Meteorite Fragment (Draper Island shore)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the rocks near the shoreline.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "153",
+			"position": [
+				1702.97,
+				534.06
+			],
+			"popup": {
+				"title": "Meteorite Fragment (south-east of Facility 5)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the south-eastern side of Facility 5: use the metal detector and follow it south-east.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

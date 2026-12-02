@@ -3418,6 +3418,934 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "213",
+			"position": [
+				1224.69,
+				2211.88
+			],
+			"popup": {
+				"title": "Baseball Bat (souvenir)",
+				"description": "Location: [[Ambrosia]]<br/>baseball bat suvenir",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "214",
+			"position": [
+				961.25,
+				2280
+			],
+			"popup": {
+				"title": "Aluminum Bat (motel, 2nd floor)",
+				"description": "Location: [[Port Gellhorn]]<br/>Pink handle aluminum bat on the 2nd floor the motel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "215",
+			"position": [
+				920.94,
+				2207.81
+			],
+			"popup": {
+				"title": "Nipper .38 Pistol",
+				"description": "Location: [[Port Gellhorn]]<br/>Laying on the floor next to the SCOOP wooden box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "216",
+			"position": [
+				918.91,
+				2225.16
+			],
+			"popup": {
+				"title": "Smasher Baseball Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>Standing next to some fruit boxes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "217",
+			"position": [
+				913.44,
+				2104.38
+			],
+			"popup": {
+				"title": "Pool Cue",
+				"description": "Location: [[Port Gellhorn]]<br/>Next to some broken Arcade Machines",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "218",
+			"position": [
+				918.91,
+				2105.63
+			],
+			"popup": {
+				"title": "Baseball Bat (by a container)",
+				"description": "Location: [[Port Gellhorn]]<br/>Next to a container",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "219",
+			"position": [
+				910.63,
+				2125
+			],
+			"popup": {
+				"title": "Wrench",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "220",
+			"position": [
+				1752.34,
+				1185
+			],
+			"popup": {
+				"title": "Golf Clubs & Shovel (garage)",
+				"description": "Location: [[Vice City]]<br/>Inside of the garage against the wall, you can find a golf bag full of clubs and there’s also a shovel on the same side of the house outside towards the pool",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "221",
+			"position": [
+				2159.22,
+				1555.78
+			],
+			"popup": {
+				"title": "Duke Mustang .357 Revolver",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>I am not 100% sure if it is always there or only there after completing the stuntman mission and watching the explosion but Dive into the water and you will find it at the bottom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "222",
+			"position": [
+				1553.59,
+				732.81
+			],
+			"popup": {
+				"title": "Hammer",
+				"description": "Location: [[Key Lento]]<br/>In front of boat on rope wheel",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "223",
+			"position": [
+				1531.25,
+				655.78
+			],
+			"popup": {
+				"title": "Girardi ES9 Pistol (Pay 'n' Spray office)",
+				"description": "Location: [[Key Lento]]<br/>On the desk in the Pay 'n' Spray office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "224",
+			"position": [
+				1565.31,
+				744.06
+			],
+			"popup": {
+				"title": "Golf Club (under the house)",
+				"description": "Location: [[Key Lento]]<br/>Under the house",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "225",
+			"position": [
+				900.94,
+				2153.75
+			],
+			"popup": {
+				"title": "Wrench",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "226",
+			"position": [
+				903.13,
+				2156.09
+			],
+			"popup": {
+				"title": "Gorse Shotgun (June Warehouse)",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the warehouse",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "227",
+			"position": [
+				907.5,
+				2159.22
+			],
+			"popup": {
+				"title": "Vatra SMG",
+				"description": "Location: [[Port Gellhorn]]<br/>On the yard next to a container",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "228",
+			"position": [
+				923.13,
+				2108.75
+			],
+			"popup": {
+				"title": "Wrench (trailer tool box)",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the trailer in a tool box",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "229",
+			"position": [
+				1167.81,
+				2365.47
+			],
+			"popup": {
+				"title": "EJ's K17",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to the body of dirt racer EJ, near the railroad tracks in Manifest Canyon. It only appears after you finish Billy's mission Twist Wrist, Smash, Grab.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "230",
+			"position": [
+				1484.53,
+				2753.44
+			],
+			"popup": {
+				"title": "Killtelligence SM-69",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can be obtained by doing Bret's first side mission as Jason.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "231",
+			"position": [
+				905.63,
+				2056.41
+			],
+			"popup": {
+				"title": "Spade",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "232",
+			"position": [
+				1578.44,
+				781.72
+			],
+			"popup": {
+				"title": "Fuel",
+				"description": "Location: [[Key Lento]]<br/>In house can find fuel",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "233",
+			"position": [
+				1556.88,
+				689.84
+			],
+			"popup": {
+				"title": "Molotov's",
+				"description": "Location: [[Key Lento]]<br/>Molotov coctails atop the billboard",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "234",
+			"position": [
+				898.59,
+				2183.13
+			],
+			"popup": {
+				"title": "Molotov Cocktail (garden box)",
+				"description": "Location: [[Port Gellhorn]]<br/>Une caisse dans le fond du jardin",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "235",
+			"position": [
+				907.5,
+				2085
+			],
+			"popup": {
+				"title": "Spade",
+				"description": "Location: [[Port Gellhorn]]<br/>Next to garage door",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "236",
+			"position": [
+				907.66,
+				2094.69
+			],
+			"popup": {
+				"title": "Spade",
+				"description": "Location: [[Port Gellhorn]]<br/>On the floor at the construction site",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "237",
+			"position": [
+				1557.34,
+				1064.84
+			],
+			"popup": {
+				"title": "Brian's 1922",
+				"description": "Location: [[Hamlet]]<br/>Unique pistol, in a garage in Hamlet next to Jason's original car. The garage only opens after you finish the main story.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "238",
+			"position": [
+				1656.09,
+				2525.16
+			],
+			"popup": {
+				"title": "W-22 Small Game Rifle",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "239",
+			"position": [
+				1055.47,
+				2183.91
+			],
+			"popup": {
+				"title": "Shovel and Spade",
+				"description": "Location: [[Port Gellhorn]]<br/>At the processing plant near the construction site.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "240",
+			"position": [
+				988.91,
+				2304.38
+			],
+			"popup": {
+				"title": "WCR-1 Compact Revolver",
+				"description": "Location: [[Port Gellhorn]]<br/>At the Logs shooting range stand.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "241",
+			"position": [
+				921.25,
+				2259.84
+			],
+			"popup": {
+				"title": "Cut Shovel",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "242",
+			"position": [
+				992.5,
+				2311.09
+			],
+			"popup": {
+				"title": "556 Assault Rifle (Rodgers Ranch, stand 8)",
+				"description": "Location: [[Port Gellhorn]]<br/>On the counter of shooting stand no. 8 at Rodgers Ranch & Shooting Range.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "243",
+			"position": [
+				922.03,
+				2292.66
+			],
+			"popup": {
+				"title": "Gas Can",
+				"description": "Location: [[Port Gellhorn]]<br/>In the same lockup as the Rancher and the yellow loot box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "244",
+			"position": [
+				932.34,
+				2315.63
+			],
+			"popup": {
+				"title": "Wrench",
+				"description": "Location: [[Port Gellhorn]]<br/>Next to an abandoned car in the abandoned trailer park.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "245",
+			"position": [
+				931.72,
+				2303.28
+			],
+			"popup": {
+				"title": "WCR-1 Compact Revolver",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the building, on a metal stand.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "246",
+			"position": [
+				907.03,
+				2142.66
+			],
+			"popup": {
+				"title": "Hammer",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the building, on the floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "247",
+			"position": [
+				906.56,
+				2148.44
+			],
+			"popup": {
+				"title": "Gas Can",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the building on the floor, next to a metal staircase.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "248",
+			"position": [
+				907.19,
+				2165.47
+			],
+			"popup": {
+				"title": "Shovel",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the garage, hanging on the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "249",
+			"position": [
+				915.47,
+				2172.97
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>Outside the trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "250",
+			"position": [
+				1122.5,
+				2264.38
+			],
+			"popup": {
+				"title": "Baseball Bat and Melee Weapons",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A wooden 'Lowell' baseball bat, a wrench and two kinds of hammer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "251",
+			"position": [
+				2037.19,
+				1687.34
+			],
+			"popup": {
+				"title": "Furry DW-9",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Unique SMG, the reward of the secret No Paws Clause mission: this is where it ends and you get the gun (choose it instead of the cash). The mission starts when you save Chase the fox from the police.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "252",
+			"position": [
+				1857.34,
+				1956.72
+			],
+			"popup": {
+				"title": "Fairview FF-SR Sniper Rifle (billboard)",
+				"description": "Location: [[Vice City]]<br/>On the billboard: climb the ladder and walk all the way around.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "253",
+			"position": [
+				1514.53,
+				672.19
+			],
+			"popup": {
+				"title": "Baseball Bat (apartment 1)",
+				"description": "Location: [[Key Lento]]<br/>By the window of apartment 1.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "254",
+			"position": [
+				1570.31,
+				732.19
+			],
+			"popup": {
+				"title": "Baseball Bat (trailer steps)",
+				"description": "Location: [[Key Lento]]<br/>Leaning on the back steps of the trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "255",
+			"position": [
+				1458.28,
+				2767.19
+			],
+			"popup": {
+				"title": "Sticky Bombs (monster truck shed)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a crate you have to break open, in the shed with the monster truck.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "256",
+			"position": [
+				1409.38,
+				999.53
+			],
+			"popup": {
+				"title": "Laird 350 Sniper Rifle (shack)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the wooden shack.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "257",
+			"position": [
+				1744.69,
+				2605.94
+			],
+			"popup": {
+				"title": "Cleaver",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the store: get in from the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "258",
+			"position": [
+				1867.5,
+				1861.41
+			],
+			"popup": {
+				"title": "Raul's 1922",
+				"description": "Location: [[Vice City]]<br/>Unique pistol, on the table in Raul's office, upstairs in his heist planning garage in Stockyard. It shows up there in Chapter 5 and is still there after the main story.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "259",
+			"position": [
+				924.06,
+				2110.78
+			],
+			"popup": {
+				"title": "Smasher Aluminum Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>A multicolor aluminum bat inside the crackhead's house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "260",
+			"position": [
+				1816.25,
+				1782.66
+			],
+			"popup": {
+				"title": "Sledgehammer",
+				"description": "Location: [[Vice City]]<br/>On the stairs of the pawn shop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "261",
+			"position": [
+				1491.72,
+				934.38
+			],
+			"popup": {
+				"title": "Wrench, Shovel and Gasoline (barn)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside and in front of the barn: a wrench, a shovel, gasoline and a med kit.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "262",
+			"position": [
+				1615.78,
+				2700.63
+			],
+			"popup": {
+				"title": "Laird 350 Sniper Rifle (hallway table)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Upstairs, on the table in the hallway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "263",
+			"position": [
+				1743.59,
+				1658.91
+			],
+			"popup": {
+				"title": "Hauners H-AT Rocket Launcher (Casa Guardia roof)",
+				"description": "Location: [[Vice City]]<br/>On the very top of the gang building, to the left of a guy sitting on a chair.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "264",
+			"position": [
+				946.88,
+				2123.91
+			],
+			"popup": {
+				"title": "Scorpio Revolver (billboard)",
+				"description": "Location: [[Port Gellhorn]]<br/>At the top of the billboard, next to the card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "265",
+			"position": [
+				1220.31,
+				905.16
+			],
+			"popup": {
+				"title": "Molotov Cocktails (barrels)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the barrels.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "266",
+			"position": [
+				1667.97,
+				1444.38
+			],
+			"popup": {
+				"title": "Rocket Launcher (crate)",
+				"description": "Location: [[Vice City]]<br/>A rocket launcher in a crate.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "267",
+			"position": [
+				1703.75,
+				1412.66
+			],
+			"popup": {
+				"title": "Dumpster K17 MCD",
+				"description": "Location: [[Vice City]]<br/>Unique weapon, a gift from the Dumpster Lawyer, the attorney who lives in a dumpster. The second time you meet him, give him drugs and he gives you the gun.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "268",
+			"position": [
+				1411.25,
+				2238.13
+			],
+			"popup": {
+				"title": "Gun Nut SMS-01",
+				"description": "Location: [[Ambrosia]]<br/>Unique sniper rifle, in the case on the kitchen counter. The rifle is only there when the owner is at home: if he isn't, come back later and try again.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "269",
+			"position": [
+				1992.03,
+				1832.03
+			],
+			"popup": {
+				"title": "Monty's 1922",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Unique pistol from the main mission The Missing Link. If you miss it during the mission, come back later: it is in the backyard, by the stairs of the pool.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "270",
+			"position": [
+				2228.75,
+				1782.19
+			],
+			"popup": {
+				"title": "DWNPLY's K17",
+				"description": "Location: [[Vice Beach]]<br/>Unique pistol, missable: pick it up during the Chapter 4 mission Headliners. After the fight with DWNPLY, say you want to stay in Club VYB, go past the DJ booth into the storage room left of the stairs, then through the next door: the gun is on the floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

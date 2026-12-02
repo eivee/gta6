@@ -602,6 +602,166 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				1629.06,
+				1716.56
+			],
+			"popup": {
+				"title": "Parachute (silver silo)",
+				"description": "Location: [[Vice City]]<br/>Pick up a parachute on top of the silver silo; ladders on the side.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "38",
+			"position": [
+				2134.22,
+				1797.34
+			],
+			"popup": {
+				"title": "Parachute (rooftop box)",
+				"description": "Location: [[Vice Beach]]<br/>A box with parachutes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "39",
+			"position": [
+				749.22,
+				2103.75
+			],
+			"popup": {
+				"title": "Parachute (heliport)",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "40",
+			"position": [
+				1705,
+				1522.34
+			],
+			"popup": {
+				"title": "Parachutes (parking garage roof)",
+				"description": "Location: [[Vice City]]<br/>2 parachutes au sommet du parking",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "41",
+			"position": [
+				936.88,
+				537.34
+			],
+			"popup": {
+				"title": "Parachute (radio tower)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "42",
+			"position": [
+				724.22,
+				1909.84
+			],
+			"popup": {
+				"title": "Parachute (Coast Guard radio tower)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the radio tower, next to the yellow loot box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "43",
+			"position": [
+				1106.41,
+				1647.19
+			],
+			"popup": {
+				"title": "Parachute (South Kelly County radio tower)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the radio tower, next to a camping chair and an SM-69 rifle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "44",
+			"position": [
+				1594.22,
+				717.97
+			],
+			"popup": {
+				"title": "Parachute (tower)",
+				"description": "Location: [[Key Lento]]<br/>On top of the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "45",
+			"position": [
+				1860.47,
+				1808.91
+			],
+			"popup": {
+				"title": "Parachutes (Bayside Lofts roof)",
+				"description": "Location: [[Vice City]]<br/>A chest of parachutes on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "46",
+			"position": [
+				2126.09,
+				1794.06
+			],
+			"popup": {
+				"title": "Parachutes (rooftop)",
+				"description": "Location: [[Vice Beach]]<br/>A chest of parachutes on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

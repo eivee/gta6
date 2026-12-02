@@ -1978,6 +1978,566 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "123",
+			"position": [
+				1918.44,
+				1451.25
+			],
+			"popup": {
+				"title": "Book: Orca: A Whole Different Animal",
+				"description": "Location: [[Vice City]]<br/>On the table in Giorgio's penthouse (Chapter 5).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "124",
+			"position": [
+				1612.5,
+				1630
+			],
+			"popup": {
+				"title": "Trigger Happy: Bad Bitch Edition",
+				"description": "Location: [[Vice City]]<br/>On the same magazine shelf as the Ratface comic.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "125",
+			"position": [
+				1945.16,
+				2230.78
+			],
+			"popup": {
+				"title": "Trigger Happy #99",
+				"description": "Location: [[Waning Sands]]<br/>A gun magazine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "126",
+			"position": [
+				1757.81,
+				1617.03
+			],
+			"popup": {
+				"title": "Book: Dicked Down in Deep Space",
+				"description": "Location: [[Vice City]]<br/>On the bedside table in the NW bedroom",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "127",
+			"position": [
+				1874.84,
+				1773.28
+			],
+			"popup": {
+				"title": "Styling Magazine: Rainbow Leopard Buzz Cut",
+				"description": "Location: [[Vice City]]<br/>A hairstyle from a style magazine (Jason), in Bayside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "128",
+			"position": [
+				1938.91,
+				2383.13
+			],
+			"popup": {
+				"title": "Book: Orca: A Whole Different Animal",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "129",
+			"position": [
+				2201.56,
+				1650
+			],
+			"popup": {
+				"title": "Body Copy",
+				"description": "Location: [[Vice Beach]]<br/>On the magazine rack inside the 24/7.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "130",
+			"position": [
+				2201.72,
+				1649.06
+			],
+			"popup": {
+				"title": "High Rollerz",
+				"description": "Location: [[Vice Beach]]<br/>On the magazine rack inside the 24/7.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "131",
+			"position": [
+				857.5,
+				2183.75
+			],
+			"popup": {
+				"title": "Book: Help Me, Help You, Help Me",
+				"description": "Location: [[Port Gellhorn]]<br/>On the kitchen table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "132",
+			"position": [
+				1028.13,
+				2661.09
+			],
+			"popup": {
+				"title": "Tattoo Magazine: Zombie Deer",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A tattoo design from a style magazine, in Lummox County. Part of the pet cemetery easter egg: spot the black cat in Grayson several times (7-10 PM, at the Pay 'n' Spray, the bike shop or the bait store), sleeping a few days between sightings; then the abandoned shop opens.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "133",
+			"position": [
+				2194.38,
+				1568.28
+			],
+			"popup": {
+				"title": "Styling Magazine: Spiky Bun & Framing",
+				"description": "Location: [[Vice Beach]]<br/>A style from a style magazine, in Ocean Beach. On the rooftop of the Annabelle skyscraper: enter from the side of the building on Thompson Avenue, through a white door that leads to the elevator.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "134",
+			"position": [
+				1768.44,
+				1835.63
+			],
+			"popup": {
+				"title": "Styling Magazine: Rose High Twin Buns",
+				"description": "Location: [[Vice City]]<br/>A style from a style magazine, in La Perle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "135",
+			"position": [
+				830.31,
+				2184.84
+			],
+			"popup": {
+				"title": "Styling Magazine: Platinum Undercut Mullet",
+				"description": "Location: [[Port Gellhorn]]<br/>A style from a style magazine, in Port Gellhorn.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "136",
+			"position": [
+				1420.16,
+				2239.38
+			],
+			"popup": {
+				"title": "Tattoo Magazine: Men From Mars / Women From Venus",
+				"description": "Location: [[Ambrosia]]<br/>A tattoo design from a style magazine, in Ambrosia.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "137",
+			"position": [
+				1729.06,
+				1374.53
+			],
+			"popup": {
+				"title": "Styling Magazine: Hipster Mustache",
+				"description": "Location: [[Vice City]]<br/>A style from a style magazine, in Tequesta. On the hotel's terrace level, on an elevated wooden platform.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "138",
+			"position": [
+				1634.38,
+				1217.97
+			],
+			"popup": {
+				"title": "Styling Magazine: Green & Red Shards Buzz Cut",
+				"description": "Location: [[Vice City]]<br/>A style from a style magazine, in Southside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "139",
+			"position": [
+				1071.09,
+				2617.5
+			],
+			"popup": {
+				"title": "Tattoo Magazine: Fairyland Forest Gnome",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A tattoo design from a style magazine, in Lummox County.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "140",
+			"position": [
+				2187.03,
+				1763.28
+			],
+			"popup": {
+				"title": "Styling Magazine: Blonde-Brown Side Part Curtains",
+				"description": "Location: [[Vice Beach]]<br/>A style from a style magazine, in Vice Beach. On the roof of the Emerald Hotel by the pool: go in the front entrance and take the elevator to the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "141",
+			"position": [
+				1666.88,
+				1671.09
+			],
+			"popup": {
+				"title": "Styling Magazine: 80s Pop Shimmer",
+				"description": "Location: [[Vice City]]<br/>A style from a style magazine, in Little Cuba.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "142",
+			"position": [
+				1880.78,
+				1881.09
+			],
+			"popup": {
+				"title": "Are You Manifesting?",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "143",
+			"position": [
+				1255.94,
+				2622.03
+			],
+			"popup": {
+				"title": "Watchpost Log Book",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Part of the fire watchtower mystery: when you read the diary in the room, a fog rolls in. The password is up in the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "144",
+			"position": [
+				2177.81,
+				1870.63
+			],
+			"popup": {
+				"title": "¡Bombazo!",
+				"description": "Location: [[Vice Beach]]<br/>Inside the gas station, left of the cash register.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "145",
+			"position": [
+				2155.31,
+				1784.53
+			],
+			"popup": {
+				"title": "Lethal By Design",
+				"description": "Location: [[Vice Beach]]<br/>Break into the 2nd floor apartment. On the 3rd floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "146",
+			"position": [
+				1442.03,
+				2710.47
+			],
+			"popup": {
+				"title": "Watch guard logbook",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>in tower",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "147",
+			"position": [
+				1919.06,
+				1451.56
+			],
+			"popup": {
+				"title": "Remote Strike: A Modern Military Memoir",
+				"description": "Location: [[Vice City]]<br/>In the penthouse gym, on the benches near the punching bags.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "148",
+			"position": [
+				2217.34,
+				1846.72
+			],
+			"popup": {
+				"title": "Lethal by Design",
+				"description": "Location: [[Vice Beach]]<br/>At the bottom of the staircase leading to the hotel gym.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "149",
+			"position": [
+				2142.66,
+				1872.66
+			],
+			"popup": {
+				"title": "Remote Strike: A Modern Military Memoir",
+				"description": "Location: [[Vice Beach]]<br/>On the pool table at the entrance of the Trauma Floor room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "150",
+			"position": [
+				1061.41,
+				1511.41
+			],
+			"popup": {
+				"title": "Trigger Happy",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the container.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "151",
+			"position": [
+				2065,
+				2058.91
+			],
+			"popup": {
+				"title": "DriveShaft",
+				"description": "Location: [[Vice Beach]]<br/>In the magazine rack of the gas station. Pêche is in the same rack.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "152",
+			"position": [
+				1908.91,
+				1899.69
+			],
+			"popup": {
+				"title": "High Rollerz",
+				"description": "Location: [[Vice City]]<br/>On the magazine stand facing the gas pumps.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "153",
+			"position": [
+				1698.44,
+				1294.53
+			],
+			"popup": {
+				"title": "Two Pricks in the Bush",
+				"description": "Location: [[Vice City]]<br/>First floor, apartment 006, on the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "154",
+			"position": [
+				1828.59,
+				1772.03
+			],
+			"popup": {
+				"title": "Children of Wizard Zang",
+				"description": "Location: [[Vice City]]<br/>First floor, through the white door, in the bedroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "155",
+			"position": [
+				1520.78,
+				2582.66
+			],
+			"popup": {
+				"title": "Fire Watch Logbook (Switchback)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the watchtower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "156",
+			"position": [
+				2204.69,
+				1605.31
+			],
+			"popup": {
+				"title": "Book: Dicked Down in Deep Space",
+				"description": "Location: [[Vice Beach]]<br/>Ground floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "157",
+			"position": [
+				1458.91,
+				610.78
+			],
+			"popup": {
+				"title": "Off the Hook (boat)",
+				"description": "Location: [[Key Lento]]<br/>On the boat in the little marina.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
