@@ -95,8 +95,14 @@ reading `Location: [[District]]`, and one shared map image.
 `scripts/export-wiki.ts` builds them; Places (shops, food, transport) are left out, as the wiki maps only collectibles
 and activities. `Map:GTA VI: 100% Completion` combines the completion items into one map with a layer each.
 
+Some articles also carry a generated block: the interactive map and a sortable table of every location (`ARTICLES` in
+`scripts/export-wiki.ts`, for example `Payday Loan`, `Bank Jobs`, `Stick Ups`). The build writes each block to
+`wiki/articles/<n>.wiki`. The block sits between two HTML comments that start with `<!-- Open GTA 6 Map`; the sync
+replaces only the text between them, so the rest of the article stays as editors wrote it. A page without both comments
+is skipped, so to add an article, put the comments on the page and add it to `ARTICLES`.
+
 After every deploy to `main`, `scripts/sync-wiki.ts` (`pnpm sync:wiki`) logs in to the
-[MediaWiki API](https://www.mediawiki.org/wiki/API:Main_page) with a bot password and edits only the map pages and
+[MediaWiki API](https://www.mediawiki.org/wiki/API:Main_page) with a bot password and edits only the map pages, article blocks and
 image that changed. To enable it:
 
 1. On gta.wiki, open [Special:BotPasswords](https://gta.wiki/w/Special:BotPasswords), create a bot (for example

@@ -1,6 +1,7 @@
 /**
  * Keeps the gta.wiki maps in step with the data: after each deploy to main, compares every page in
- * dist/wiki/index.json and the map image with what the wiki has, and only edits what changed.
+ * dist/wiki/index.json and the map image with what the wiki has, and only edits what changed. In the
+ * articles (index.articles) it replaces only the Open GTA 6 Map block, leaving editors' text alone.
  * Uses the MediaWiki Action API with a bot password (Special:BotPasswords):
  *
  *   WIKI_BOT_USER=Fbritoferreira@map-sync WIKI_BOT_PASSWORD=... node scripts/sync-wiki.ts
@@ -9,12 +10,14 @@
  */
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
+import { replaceSection } from "./export-wiki.ts";
 
 const API = process.env.WIKI_API ?? "https://gta.wiki/api.php";
 const EDIT_GAP_MS = 9000; // new accounts may make 8 edits a minute
 const RATE_LIMIT_WAIT_MS = 65000;
 
-type Index = { image: { wikiFile: string; path: string }; maps: { title: string; path: string }[] };
+type Page = { title: string; path: string };
+type Index = { image: { wikiFile: string; path: string }; maps: Page[]; articles?: Page[] };
 type ApiError = { code: string; info: string };
 
 /** True when the wiki page holds the same JSON, ignoring formatting (the wiki re-indents it). */
@@ -94,8 +97,12 @@ async function main() {
 
   let edited = 0;
   const skipped: string[] = [];
-  for (const m of index.maps) {
-    const next = readFileSync(`dist/wiki/${m.path}`, "utf8");
+  const pages = [
+    ...index.maps.map((m) => ({ ...m, article: false })),
+    ...(index.articles ?? []).map((a) => ({ ...a, article: true })),
+  ];
+  for (const m of pages) {
+    const generated = readFileSync(`dist/wiki/${m.path}`, "utf8");
     const q = (await call({
       action: "query",
       prop: "revisions",
@@ -106,7 +113,16 @@ async function main() {
       query: { pages: { missing?: boolean; revisions?: { slots: { main: { content: string } } }[] }[] };
     };
     const current = q.query.pages[0].revisions?.[0]?.slots.main.content;
-    if (sameJson(current, next)) continue;
+    let next = generated;
+    if (m.article) {
+      const replaced = current === undefined ? undefined : replaceSection(current, generated.trimEnd());
+      if (replaced === undefined) {
+        skipped.push(`${m.title}: no Open GTA 6 Map markers on the page`);
+        continue;
+      }
+      if (replaced === current) continue;
+      next = replaced;
+    } else if (sameJson(current, next)) continue;
     if (dryRun) {
       console.log(`wiki sync (dry run): would ${current === undefined ? "create" : "update"} ${m.title}`);
       edited++;
@@ -152,7 +168,7 @@ async function main() {
     console.log(`wiki sync: uploaded ${index.image.wikiFile}`);
   }
 
-  console.log(`wiki sync: ${edited} change(s), ${index.maps.length - edited - skipped.length} unchanged`);
+  console.log(`wiki sync: ${edited} change(s), ${pages.length - edited - skipped.length} unchanged`);
   for (const s of skipped) console.warn(`wiki sync: skipped ${s}`);
 }
 

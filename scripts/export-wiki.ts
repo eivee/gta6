@@ -11,7 +11,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import sharp from "sharp";
-import { districtAt, type Outline } from "../src/geo.ts";
+import { districtAt, toGame, type Outline } from "../src/geo.ts";
 
 /** The wiki file name of the map image; every map page points at it. */
 export const MAP_IMAGE = "Leonida-GTAVI-Map.jpg";
@@ -58,11 +58,20 @@ export const WIKI_NAMES: Record<string, [plural: string, singular: string]> = {
   safe: ["Safes", "Safe"],
   towatm: ["Towable ATMs", "Towable ATM"],
   payday: ["Payday Loans", "Payday Loan"],
+  underwater: ["Underwater Discoveries", "Underwater Discovery"],
   weapon: ["Weapon Pickups", "Weapon Pickup"],
 };
 
 type Kind = { key: string; colour: string; pinnable: boolean };
-type Location = { id: string; kind: string; x: number; y: number; name: string; description?: string };
+type Location = {
+  id: string;
+  kind: string;
+  x: number;
+  y: number;
+  name: string;
+  type?: string;
+  description?: string;
+};
 
 /** Map units to the image's pixels; GloopMaps puts the origin at the bottom-left. */
 export const toImage = (x: number, y: number): [number, number] => [
@@ -182,6 +191,72 @@ export function buildCompletionMap(kinds: Kind[], locations: Location[], distric
   };
 }
 
+/**
+ * gta.wiki articles that hold a generated block: the interactive map and a table of every location.
+ * The block sits between SECTION_START and SECTION_END; scripts/sync-wiki.ts replaces only that block,
+ * so the article's own text, written by editors, is never touched.
+ */
+export const ARTICLES: { title: string; kind: string; type?: RegExp }[] = [
+  { title: "Payday Loan", kind: "payday" },
+  { title: "Bank Jobs", kind: "bank", type: /^bank$/i }, // the bank kind also holds ATMs
+  { title: "Gang Operations", kind: "gang", type: /^gang operation$/i }, // and compounds
+  { title: "Stick Ups", kind: "store" },
+  { title: "Underwater Discoveries", kind: "underwater" },
+  { title: "Unique Races", kind: "race" },
+];
+
+export const SECTION_START =
+  "<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->";
+export const SECTION_END = "<!-- Open GTA 6 Map: end -->";
+
+/** Splits "Text.; Security: High; Take value: $1" into wiki lines. */
+const details = (d = "") =>
+  d
+    .split(";")
+    .map((p) => plain(p.trim()))
+    .filter(Boolean)
+    .map((p) => p.replace(/^([A-Z][\w ]{1,20}):\s*/, "'''$1:''' "))
+    .join("<br/>");
+
+/** The generated block for one article, markers included. */
+export function buildSection(a: (typeof ARTICLES)[number], locations: Location[], districts: Outline[]) {
+  const rows = locations.filter((l) => l.kind === a.kind && (!a.type || a.type.test(l.type ?? "")));
+  const out = [SECTION_START, "==Interactive Map==", `{{Map|data=Map:GTA VI: ${WIKI_NAMES[a.kind][0]}}}`, ""];
+  out.push(
+    "==Locations==",
+    `${rows.length} locations recorded on [https://fbritoferreira.github.io/gta6/ Open GTA 6 Map].`,
+    '{| class="wikitable sortable"',
+    "! Name",
+    "! Area",
+    "! Details",
+    '! style="width:300px;" | Location',
+  );
+  for (const l of rows) {
+    const district = districtAt(l.x, l.y, districts);
+    const { gx, gy } = toGame(l.x, l.y);
+    out.push(
+      "|-",
+      `|${plain(l.name)}`,
+      `|${district ? `[[${district}]]` : "[[State of Leonida|Leonida]]"}`,
+      `|${details(l.description)}`,
+      `|{{LeonidaDayMap|x:${gx}, y:${gy}|width=300|height=200|zoom=3}}`,
+    );
+  }
+  out.push("|}", SECTION_END);
+  return out.join("\n");
+}
+
+/**
+ * The page with its block replaced by `section`. A page without both markers (new, or restructured by
+ * an editor) gets nothing back, so the sync leaves it alone.
+ */
+export function replaceSection(page: string, section: string): string | undefined {
+  const i = page.indexOf(SECTION_START);
+  const j = page.indexOf(SECTION_END);
+  if (i < 0 || j < i) return undefined;
+  return page.slice(0, i) + section + page.slice(j + SECTION_END.length);
+}
+
 /** Stitches the day tiles into the single map image the wiki pages use. */
 async function stitchMapImage(tilesDir: string, out: string) {
   const [lo, hi] = TILE_RANGE;
@@ -210,6 +285,13 @@ if (import.meta.main) {
     buildCompletionMap(kinds, locations, districts, repoUrl),
   ];
   mkdirSync("dist/wiki/maps", { recursive: true });
+  mkdirSync("dist/wiki/articles", { recursive: true });
+  const articles = ARTICLES.map((a, i) => ({
+    title: a.title,
+    path: `articles/${i + 1}.wiki`,
+    text: buildSection(a, locations, districts),
+  }));
+  for (const a of articles) writeFileSync(`dist/wiki/${a.path}`, a.text + "\n");
   for (const m of maps) writeFileSync(`dist/wiki/maps/${m.kind}.json`, JSON.stringify(m.json, null, "\t") + "\n");
   await stitchMapImage("public/tiles/day", `dist/wiki/${MAP_IMAGE}`);
   const index = {
@@ -217,6 +299,7 @@ if (import.meta.main) {
       "GloopMaps pages for gta.wiki. Upload the image as File:" + MAP_IMAGE + ", then create each page with its JSON.",
     image: { wikiFile: `File:${MAP_IMAGE}`, path: MAP_IMAGE, size: [SIZE, SIZE] },
     maps: maps.map((m) => ({ title: m.title, path: `maps/${m.kind}.json`, markers: m.json.markers.length })),
+    articles: articles.map((a) => ({ title: a.title, path: a.path })),
   };
   writeFileSync("dist/wiki/index.json", JSON.stringify(index, null, 2) + "\n");
   console.log(

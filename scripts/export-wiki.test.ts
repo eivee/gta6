@@ -1,6 +1,16 @@
 import type { Outline } from "../src/geo.ts";
 import { describe, expect, it } from "vitest";
-import { buildCompletionMap, buildWikiMaps, MAP_IMAGE, toImage, WIKI_NAMES } from "./export-wiki.ts";
+import {
+  buildCompletionMap,
+  buildSection,
+  buildWikiMaps,
+  MAP_IMAGE,
+  replaceSection,
+  SECTION_END,
+  SECTION_START,
+  toImage,
+  WIKI_NAMES,
+} from "./export-wiki.ts";
 
 const square: Outline = {
   name: "Vice City",
@@ -56,7 +66,7 @@ describe("buildWikiMaps", () => {
   });
 
   it("has wiki names for every kind outside Places", () => {
-    expect(Object.keys(WIKI_NAMES)).toHaveLength(32);
+    expect(Object.keys(WIKI_NAMES)).toHaveLength(33);
   });
 });
 
@@ -80,5 +90,39 @@ describe("buildCompletionMap", () => {
   it("puts each marker in its layer, with ids unique across layers", () => {
     expect(map.json.markers.map((m) => m.categoryId)).toEqual(["1", "2", "2"]);
     expect(new Set(map.json.markers.map((m) => m.id)).size).toBe(3);
+  });
+});
+
+describe("article blocks", () => {
+  const bank = [
+    {
+      id: "bank-001",
+      kind: "bank",
+      type: "Bank",
+      x: 510,
+      y: 510,
+      name: "Fleeca",
+      description: "Small bank.; Security: High",
+    },
+    { id: "atm-001", kind: "bank", type: "ATM", x: 300, y: 300, name: "ATM" },
+  ];
+
+  it("lists the matching locations with their district, details and a LeonidaDayMap", () => {
+    const section = buildSection({ title: "Bank Jobs", kind: "bank", type: /^bank$/i }, bank, [square]);
+    expect(section.startsWith(SECTION_START)).toBe(true);
+    expect(section.endsWith(SECTION_END)).toBe(true);
+    expect(section).toContain("{{Map|data=Map:GTA VI: Banks and Vaults}}");
+    expect(section).toContain("|[[Vice City]]");
+    expect(section).toContain("|Small bank.<br/>'''Security:''' High");
+    expect(section).toContain("{{LeonidaDayMap|x:-64, y:64|width=300|height=200|zoom=3}}");
+    expect(section).not.toContain("ATM");
+  });
+
+  it("replaces only the block, and leaves a page without markers alone", () => {
+    const page = `Intro text.\n${SECTION_START}\nold table\n${SECTION_END}\n[[Category:GTA VI]]`;
+    expect(replaceSection(page, `${SECTION_START}\nnew\n${SECTION_END}`)).toBe(
+      `Intro text.\n${SECTION_START}\nnew\n${SECTION_END}\n[[Category:GTA VI]]`,
+    );
+    expect(replaceSection("Hand-written page.", "x")).toBeUndefined();
   });
 });
