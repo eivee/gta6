@@ -1,0 +1,138 @@
+<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
+==Interactive Map==
+{{Map|data=Map:GTA VI: Underwater Discoveries}}
+
+==Locations==
+25 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+{| class="wikitable sortable"
+! Name
+! Area
+! Details
+! style="width:300px;" | Location
+|-
+|Sailboat Wreck
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-585, y:-5453|width=300|height=200|zoom=3}}
+|-
+|Urca de Cinco Torres
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-2583, y:-6812|width=300|height=200|zoom=3}}
+|-
+|Wrecked Galleon
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-4371, y:-8117|width=300|height=200|zoom=3}}
+|-
+|Nuestra Señora del Ocio
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-488, y:-5302|width=300|height=200|zoom=3}}
+|-
+|Submerged Fishing Boat
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-902, y:-6230|width=300|height=200|zoom=3}}
+|-
+|Downed Private Jet
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-3307, y:-7978|width=300|height=200|zoom=3}}
+|-
+|Bobcat Key Carcass
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-5739, y:-2972|width=300|height=200|zoom=3}}
+|-
+|Urca de Santa Sierra
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-1873, y:-7047|width=300|height=200|zoom=3}}
+|-
+|Leonida Bay Carcass
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-5874, y:-3758|width=300|height=200|zoom=3}}
+|-
+|Underwater Hotel
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-2996, y:-6292|width=300|height=200|zoom=3}}
+|-
+|Nuestra Señora de la Noche
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-2626, y:-7159|width=300|height=200|zoom=3}}
+|-
+|Kraken Sculpture
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:2443, y:-1750|width=300|height=200|zoom=3}}
+|-
+|Trolley Car Reefs
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-4290, y:-5833|width=300|height=200|zoom=3}}
+|-
+|Wrecked Sailing Ship
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-1009, y:-5738|width=300|height=200|zoom=3}}
+|-
+|Nuestra Señora Lujuriosa
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-2793, y:-6914|width=300|height=200|zoom=3}}
+|-
+|Capri Sound Carcass
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-7772, y:-520|width=300|height=200|zoom=3}}
+|-
+|Sunken Helicopter
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-1463, y:-5986|width=300|height=200|zoom=3}}
+|-
+|Sunken Fishing Vessel
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-2425, y:-7042|width=300|height=200|zoom=3}}
+|-
+|Selfie Circle
+|[[State of Leonida|Leonida]]
+|There is also a meteorite fragment on the southern edge.
+|{{LeonidaDayMap|x:-8003, y:1944|width=300|height=200|zoom=3}}
+|-
+|Sunken Fighter Plane
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-1097, y:-5471|width=300|height=200|zoom=3}}
+|-
+|Old Shipwreck
+|[[State of Leonida|Leonida]]
+|A red meteorite fragment lies below the boat.
+|{{LeonidaDayMap|x:-800, y:-6351|width=300|height=200|zoom=3}}
+|-
+|Coral Farm
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-3881, y:-7581|width=300|height=200|zoom=3}}
+|-
+|Nuestra Señora de la Ética Laxa
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-3230, y:-7506|width=300|height=200|zoom=3}}
+|-
+|Sunken Yacht
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-1401, y:-5669|width=300|height=200|zoom=3}}
+|-
+|Sunken Passenger Jet
+|[[State of Leonida|Leonida]]
+|
+|{{LeonidaDayMap|x:-760, y:-6601|width=300|height=200|zoom=3}}
+|}
+<!-- Open GTA 6 Map: end -->

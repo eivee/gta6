@@ -1,0 +1,201 @@
+{
+  "note": "GloopMaps pages and article blocks for gta.wiki; scripts/sync-wiki.ts publishes them.",
+  "maps": [
+    {
+      "title": "Map:GTA VI: Collectible Cards",
+      "path": "maps/card.json",
+      "markers": 601
+    },
+    {
+      "title": "Map:GTA VI: WAiNK Scans",
+      "path": "maps/waink.json",
+      "markers": 127
+    },
+    {
+      "title": "Map:GTA VI: Magazines, Books and Comics",
+      "path": "maps/magazine.json",
+      "markers": 157
+    },
+    {
+      "title": "Map:GTA VI: Underwater Discoveries",
+      "path": "maps/underwater.json",
+      "markers": 25
+    },
+    {
+      "title": "Map:GTA VI: Unique Playlists",
+      "path": "maps/playlist.json",
+      "markers": 7
+    },
+    {
+      "title": "Map:GTA VI: Basketball Hoops",
+      "path": "maps/hoop.json",
+      "markers": 100
+    },
+    {
+      "title": "Map:GTA VI: Stunt Jumps",
+      "path": "maps/stunt.json",
+      "markers": 130
+    },
+    {
+      "title": "Map:GTA VI: Races",
+      "path": "maps/race.json",
+      "markers": 54
+    },
+    {
+      "title": "Map:GTA VI: Drone Time Trials",
+      "path": "maps/drone.json",
+      "markers": 42
+    },
+    {
+      "title": "Map:GTA VI: Shooting Ranges",
+      "path": "maps/range.json",
+      "markers": 15
+    },
+    {
+      "title": "Map:GTA VI: Video Games, Pool and Mini Golf",
+      "path": "maps/arcade.json",
+      "markers": 51
+    },
+    {
+      "title": "Map:GTA VI: Gang Operations",
+      "path": "maps/gang.json",
+      "markers": 44
+    },
+    {
+      "title": "Map:GTA VI: Banks and Vaults",
+      "path": "maps/bank.json",
+      "markers": 56
+    },
+    {
+      "title": "Map:GTA VI: Smash 'n' Grabs",
+      "path": "maps/smash.json",
+      "markers": 35
+    },
+    {
+      "title": "Map:GTA VI: Store Robberies",
+      "path": "maps/store.json",
+      "markers": 87
+    },
+    {
+      "title": "Map:GTA VI: Fences and Pay 'n' Spray",
+      "path": "maps/fence.json",
+      "markers": 33
+    },
+    {
+      "title": "Map:GTA VI: Hidden Packages",
+      "path": "maps/package.json",
+      "markers": 270
+    },
+    {
+      "title": "Map:GTA VI: Meteorites",
+      "path": "maps/meteorite.json",
+      "markers": 153
+    },
+    {
+      "title": "Map:GTA VI: Treasures",
+      "path": "maps/treasure.json",
+      "markers": 58
+    },
+    {
+      "title": "Map:GTA VI: Messages in a Bottle",
+      "path": "maps/bottle.json",
+      "markers": 6
+    },
+    {
+      "title": "Map:GTA VI: Book Swaps",
+      "path": "maps/bookswap.json",
+      "markers": 8
+    },
+    {
+      "title": "Map:GTA VI: 1010 Murals",
+      "path": "maps/mural.json",
+      "markers": 5
+    },
+    {
+      "title": "Map:GTA VI: Standout Vehicles",
+      "path": "maps/vehicle.json",
+      "markers": 550
+    },
+    {
+      "title": "Map:GTA VI: Under the Bridge Flights",
+      "path": "maps/bridge.json",
+      "markers": 202
+    },
+    {
+      "title": "Map:GTA VI: Knife Flights",
+      "path": "maps/knife.json",
+      "markers": 40
+    },
+    {
+      "title": "Map:GTA VI: BASE Jumps",
+      "path": "maps/basejump.json",
+      "markers": 46
+    },
+    {
+      "title": "Map:GTA VI: Fishing Spots",
+      "path": "maps/fishing.json",
+      "markers": 36
+    },
+    {
+      "title": "Map:GTA VI: Hunting Locations",
+      "path": "maps/hunting.json",
+      "markers": 32
+    },
+    {
+      "title": "Map:GTA VI: Random Events",
+      "path": "maps/event.json",
+      "markers": 632
+    },
+    {
+      "title": "Map:GTA VI: Safes",
+      "path": "maps/safe.json",
+      "markers": 311
+    },
+    {
+      "title": "Map:GTA VI: Towable ATMs",
+      "path": "maps/towatm.json",
+      "markers": 121
+    },
+    {
+      "title": "Map:GTA VI: Payday Loans",
+      "path": "maps/payday.json",
+      "markers": 7
+    },
+    {
+      "title": "Map:GTA VI: Weapon Pickups",
+      "path": "maps/weapon.json",
+      "markers": 270
+    },
+    {
+      "title": "Map:GTA VI: 100% Completion",
+      "path": "maps/completion.json",
+      "markers": 2105
+    }
+  ],
+  "articles": [
+    {
+      "title": "Payday Loans",
+      "path": "articles/1.wiki"
+    },
+    {
+      "title": "Bank Jobs",
+      "path": "articles/2.wiki"
+    },
+    {
+      "title": "Gang Operations",
+      "path": "articles/3.wiki"
+    },
+    {
+      "title": "Stick Ups",
+      "path": "articles/4.wiki"
+    },
+    {
+      "title": "Underwater Discoveries",
+      "path": "articles/5.wiki"
+    },
+    {
+      "title": "Unique Races",
+      "path": "articles/6.wiki"
+    }
+  ]
+}
