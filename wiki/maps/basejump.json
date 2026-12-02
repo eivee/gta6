@@ -1,19 +1,20 @@
 {
-	"mapTiles": "leonida-day",
-	"mapTilesVersion": "1795106372277",
-	"mapBounds": [
-		[
-			-12000,
-			-10000
-		],
-		[
-			5000,
-			12000
-		]
-	],
+	"mapImage": "Leonida-GTAVI-Map.jpg",
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"coordinateOrder": "xy",
+	"mapBounds": [
+		[
+			0,
+			0
+		],
+		[
+			3520,
+			3520
+		]
+	],
+	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -30,8 +31,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				-3059,
-				7142
+				1442,
+				2716
 			],
 			"popup": {
 				"title": "Kalaga Outcrop Base Jump",
@@ -46,8 +47,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				-3459,
-				6483
+				1379.5,
+				2613
 			],
 			"popup": {
 				"title": "Mount Kalaga Base Jump",
@@ -62,8 +63,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				-5238,
-				5568
+				1101.5,
+				2470
 			],
 			"popup": {
 				"title": "Providence Canyon Antenna Mast Base Jump",
@@ -78,8 +79,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				1638,
-				2518
+				2176,
+				1993.5
 			],
 			"popup": {
 				"title": "Crimson Palms Base Jump",
@@ -94,8 +95,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				1866,
-				1946
+				2211.5,
+				1904
 			],
 			"popup": {
 				"title": "La Villette Base Jump",
@@ -110,8 +111,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				-477,
-				1130
+				1845.5,
+				1776.5
 			],
 			"popup": {
 				"title": "Archipelago Apartments North Base Jump",
@@ -126,8 +127,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				-403,
-				1101
+				1857,
+				1772
 			],
 			"popup": {
 				"title": "One Stracathro Tower Base Jump",
@@ -142,8 +143,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				-285,
-				854
+				1875.5,
+				1733.5
 			],
 			"popup": {
 				"title": "The Sumerian Base Jump",
@@ -158,8 +159,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				-512,
-				557
+				1840,
+				1687
 			],
 			"popup": {
 				"title": "Maven Residences Base Jump",
@@ -174,8 +175,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				-550,
-				115
+				1834,
+				1618
 			],
 			"popup": {
 				"title": "Arcadia Towers East Base Jump",
@@ -190,8 +191,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				-637,
-				80
+				1820.5,
+				1612.5
 			],
 			"popup": {
 				"title": "Arcadia Towers South Base Jump",
@@ -206,8 +207,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				-912,
-				58
+				1777.5,
+				1609
 			],
 			"popup": {
 				"title": "Vice Civic Center Base Jump",
@@ -222,8 +223,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				-1107,
-				-288
+				1747,
+				1555
 			],
 			"popup": {
 				"title": "Valdemar on the River Base Jump",
@@ -238,8 +239,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				1994,
-				-339
+				2231.5,
+				1547
 			],
 			"popup": {
 				"title": "High Life Hotel Base Jump",
@@ -254,8 +255,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				-790,
-				-426
+				1796.5,
+				1533.5
 			],
 			"popup": {
 				"title": "Heath Bank Base Jump",
@@ -270,8 +271,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				-490,
-				-477
+				1843.5,
+				1525.5
 			],
 			"popup": {
 				"title": "Pike Financial Center Base Jump",
@@ -286,8 +287,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				-573,
-				-550
+				1830.5,
+				1514
 			],
 			"popup": {
 				"title": "Rico Huxley Hotels Base Jump",
@@ -302,8 +303,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				-426,
-				-787
+				1853.5,
+				1477
 			],
 			"popup": {
 				"title": "Tequesta Tides Hotel & Spa North Base Jump",
@@ -318,8 +319,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				-493,
-				-800
+				1843,
+				1475
 			],
 			"popup": {
 				"title": "Tequesta Tides Hotel & Spa West Base Jump",
@@ -334,8 +335,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				-483,
-				-864
+				1844.5,
+				1465
 			],
 			"popup": {
 				"title": "Tequesta Tides Hotel & Spa South Base Jump",
@@ -350,8 +351,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				-646,
-				-934
+				1819,
+				1454
 			],
 			"popup": {
 				"title": "Fenestra Plaza Base Jump",
@@ -366,8 +367,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				-790,
-				-1114
+				1796.5,
+				1426
 			],
 			"popup": {
 				"title": "Sahara Tower Base Jump",
@@ -382,8 +383,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				-1190,
-				-1405
+				1734,
+				1380.5
 			],
 			"popup": {
 				"title": "Eternity Apartments Base Jump",
@@ -398,8 +399,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				-838,
-				-1533
+				1789,
+				1360.5
 			],
 			"popup": {
 				"title": "The Borough Condominiums Base Jump",
@@ -414,8 +415,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				-2547,
-				-2333
+				1522,
+				1235.5
 			],
 			"popup": {
 				"title": "Bluegrass Antenna Mast Base Jump",
@@ -430,8 +431,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				-2662,
-				-6045
+				1504,
+				655.5
 			],
 			"popup": {
 				"title": "Parachute (Badger R&D Tower)",
@@ -446,8 +447,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				-3280,
-				-6730
+				1407.5,
+				548.5
 			],
 			"popup": {
 				"title": "Parachute (radio tower)",
@@ -462,8 +463,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				1493,
-				1335
+				2153.28,
+				1808.59
 			],
 			"popup": {
 				"title": "Parachute (Effluvia roof)",
@@ -478,8 +479,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				-1933,
-				-5217
+				1617.97,
+				784.84
 			],
 			"popup": {
 				"title": "Parachute",
@@ -494,8 +495,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				1721,
-				2385
+				2188.91,
+				1972.66
 			],
 			"popup": {
 				"title": "Parachute",
@@ -510,8 +511,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				1649,
-				2451
+				2177.66,
+				1982.97
 			],
 			"popup": {
 				"title": "Parachute",
@@ -526,8 +527,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				-181,
-				2423
+				1891.72,
+				1978.59
 			],
 			"popup": {
 				"title": "Parachute (Flash FM transmitter)",
@@ -542,8 +543,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				-6304,
-				-706
+				935,
+				1489.69
 			],
 			"popup": {
 				"title": "Parachute (tower)",
@@ -558,8 +559,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				-4457,
-				-3751
+				1223.59,
+				1013.91
 			],
 			"popup": {
 				"title": "Parachute (climb to the top)",
@@ -574,8 +575,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				-493,
-				1250
+				1842.97,
+				1795.31
 			],
 			"popup": {
 				"title": "Parachute (crane)",
@@ -590,8 +591,8 @@
 			"categoryId": "1",
 			"id": "36",
 			"position": [
-				-1367,
-				-1163
+				1706.41,
+				1418.28
 			],
 			"popup": {
 				"title": "Parachute (roof)",
@@ -606,8 +607,8 @@
 			"categoryId": "1",
 			"id": "37",
 			"position": [
-				-1862,
-				746
+				1629.06,
+				1716.56
 			],
 			"popup": {
 				"title": "Parachute (silver silo)",
@@ -622,8 +623,8 @@
 			"categoryId": "1",
 			"id": "38",
 			"position": [
-				1371,
-				1263
+				2134.22,
+				1797.34
 			],
 			"popup": {
 				"title": "Parachute (rooftop box)",
@@ -638,8 +639,8 @@
 			"categoryId": "1",
 			"id": "39",
 			"position": [
-				-7493,
-				3224
+				749.22,
+				2103.75
 			],
 			"popup": {
 				"title": "Parachute (heliport)",
@@ -654,8 +655,8 @@
 			"categoryId": "1",
 			"id": "40",
 			"position": [
-				-1376,
-				-497
+				1705,
+				1522.34
 			],
 			"popup": {
 				"title": "Parachutes (parking garage roof)",
@@ -670,8 +671,8 @@
 			"categoryId": "1",
 			"id": "41",
 			"position": [
-				-6292,
-				-6801
+				936.88,
+				537.34
 			],
 			"popup": {
 				"title": "Parachute (radio tower)",
@@ -686,8 +687,8 @@
 			"categoryId": "1",
 			"id": "42",
 			"position": [
-				-7653,
-				1983
+				724.22,
+				1909.84
 			],
 			"popup": {
 				"title": "Parachute (Coast Guard radio tower)",
@@ -702,8 +703,8 @@
 			"categoryId": "1",
 			"id": "43",
 			"position": [
-				-5207,
-				302
+				1106.41,
+				1647.19
 			],
 			"popup": {
 				"title": "Parachute (South Kelly County radio tower)",
@@ -718,8 +719,8 @@
 			"categoryId": "1",
 			"id": "44",
 			"position": [
-				-2085,
-				-5645
+				1594.22,
+				717.97
 			],
 			"popup": {
 				"title": "Parachute (tower)",
@@ -734,8 +735,8 @@
 			"categoryId": "1",
 			"id": "45",
 			"position": [
-				-381,
-				1337
+				1860.47,
+				1808.91
 			],
 			"popup": {
 				"title": "Parachutes (Bayside Lofts roof)",
@@ -750,8 +751,8 @@
 			"categoryId": "1",
 			"id": "46",
 			"position": [
-				1319,
-				1242
+				2126.09,
+				1794.06
 			],
 			"popup": {
 				"title": "Parachutes (rooftop)",

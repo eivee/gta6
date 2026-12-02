@@ -1,19 +1,20 @@
 {
-	"mapTiles": "leonida-day",
-	"mapTilesVersion": "1795106372277",
-	"mapBounds": [
-		[
-			-12000,
-			-10000
-		],
-		[
-			5000,
-			12000
-		]
-	],
+	"mapImage": "Leonida-GTAVI-Map.jpg",
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"coordinateOrder": "xy",
+	"mapBounds": [
+		[
+			0,
+			0
+		],
+		[
+			3520,
+			3520
+		]
+	],
+	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -30,8 +31,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				1658,
-				387
+				2179,
+				1660.5
 			],
 			"popup": {
 				"title": "Safe - Ocean Beach Liquor Store",
@@ -46,8 +47,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				-3882,
-				8582
+				1313.5,
+				2941
 			],
 			"popup": {
 				"title": "Locked Safe - Carter Mining Boathouse",
@@ -62,8 +63,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				-1418,
-				7149
+				1698.5,
+				2717
 			],
 			"popup": {
 				"title": "RV Safe - Weed Grow",
@@ -78,8 +79,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				-1360,
-				7120
+				1707.5,
+				2712.5
 			],
 			"popup": {
 				"title": "Safe - Weed Grow",
@@ -94,8 +95,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				-6560,
-				4320
+				895,
+				2275
 			],
 			"popup": {
 				"title": "Warehouse Safe - Brooks Boatworks",
@@ -110,8 +111,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				-6358,
-				4320
+				926.5,
+				2275
 			],
 			"popup": {
 				"title": "Safe - Stash House",
@@ -126,8 +127,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				-6582,
-				4298
+				891.5,
+				2271.5
 			],
 			"popup": {
 				"title": "Office Safe - Brooks Boatworks",
@@ -142,8 +143,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				-4714,
-				4160
+				1183.5,
+				2250
 			],
 			"popup": {
 				"title": "Locked Safe - Walker Farm",
@@ -158,8 +159,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				-2771,
-				4054
+				1487,
+				2233.5
 			],
 			"popup": {
 				"title": "Office Safe - Hog Stars Garage",
@@ -174,8 +175,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				-6858,
-				3978
+				848.5,
+				2221.5
 			],
 			"popup": {
 				"title": "Lieutenant Room Safe - La Cascara Motel",
@@ -190,8 +191,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				-3027,
-				3962
+				1447,
+				2219
 			],
 			"popup": {
 				"title": "Safe - Irons Building Supply",
@@ -206,8 +207,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				-2019,
-				3917
+				1604.5,
+				2212
 			],
 			"popup": {
 				"title": "Safe - Biker Hideout",
@@ -222,8 +223,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				-1168,
-				3741
+				1737.5,
+				2184.5
 			],
 			"popup": {
 				"title": "Safe - Farm Fix Meth Lab",
@@ -238,8 +239,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				-6506,
-				3552
+				903.5,
+				2155
 			],
 			"popup": {
 				"title": "Safe - June Warehouse",
@@ -254,8 +255,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				-6339,
-				3280
+				929.5,
+				2112.5
 			],
 			"popup": {
 				"title": "Locked Safe - Backroom Weed Front",
@@ -270,8 +271,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				-6368,
-				3226
+				925,
+				2104
 			],
 			"popup": {
 				"title": "Office Safe - Kingpin Bowling",
@@ -286,8 +287,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				-3379,
-				2816
+				1392,
+				2040
 			],
 			"popup": {
 				"title": "Safe",
@@ -302,8 +303,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				-390,
-				1907
+				1859,
+				1898
 			],
 			"popup": {
 				"title": "Safe - Sound4Sound Studio",
@@ -318,8 +319,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				-995,
-				1485
+				1764.5,
+				1832
 			],
 			"popup": {
 				"title": "Safe - Illegal Sneaker Trade",
@@ -334,8 +335,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				-1075,
-				1261
+				1752,
+				1797
 			],
 			"popup": {
 				"title": "Safe - Cigar Import Front",
@@ -350,8 +351,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				490,
-				1216
+				1996.5,
+				1790
 			],
 			"popup": {
 				"title": "Armory Safe - Vespucci Mansion",
@@ -366,8 +367,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				483,
-				1216
+				1995.5,
+				1790
 			],
 			"popup": {
 				"title": "Armory Safe 2 - Vespucci Mansion",
@@ -382,8 +383,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				-1258,
-				1200
+				1723.5,
+				1787.5
 			],
 			"popup": {
 				"title": "Safe -Janjak's Garage",
@@ -398,8 +399,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				-2304,
-				704
+				1560,
+				1710
 			],
 			"popup": {
 				"title": "Safe - Leonida Carrier Warehouse",
@@ -414,8 +415,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				-1334,
-				698
+				1711.5,
+				1709
 			],
 			"popup": {
 				"title": "Safe - Parlor Apartments",
@@ -430,8 +431,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				1814,
-				598
+				2203.5,
+				1693.5
 			],
 			"popup": {
 				"title": "Safe - Ocean Beach Lab",
@@ -446,8 +447,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				-1558,
-				595
+				1676.5,
+				1693
 			],
 			"popup": {
 				"title": "Safe - Saber Shipping Facility",
@@ -462,8 +463,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				-1133,
-				378
+				1743,
+				1659
 			],
 			"popup": {
 				"title": "Safe - Casa Guardia",
@@ -478,8 +479,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				125,
-				362
+				1939.5,
+				1656.5
 			],
 			"popup": {
 				"title": "Office Safe - Chatfield Storage & Logistics",
@@ -494,8 +495,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				-1430,
-				179
+				1696.5,
+				1628
 			],
 			"popup": {
 				"title": "Office Safe - Saber Shipping Facility",
@@ -510,8 +511,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				-5424,
-				-1104
+				1072.5,
+				1427.5
 			],
 			"popup": {
 				"title": "Safe - Industrial Weed Grow",
@@ -526,8 +527,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				-1430,
-				-1338
+				1696.5,
+				1391
 			],
 			"popup": {
 				"title": "Safe - Slator Towing Inc",
@@ -542,8 +543,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				-1690,
-				-1824
+				1656,
+				1315
 			],
 			"popup": {
 				"title": "Safe - Illegal Goods Store",
@@ -558,8 +559,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				-4960,
-				-2550
+				1145,
+				1201.5
 			],
 			"popup": {
 				"title": "Locked Safe - Mill Station Radar Base",
@@ -574,8 +575,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				-4573,
-				-2931
+				1205.5,
+				1142
 			],
 			"popup": {
 				"title": "Safe - Watson Bay Safe House",
@@ -590,8 +591,8 @@
 			"categoryId": "1",
 			"id": "36",
 			"position": [
-				-5389,
-				-3120
+				1078,
+				1112.5
 			],
 			"popup": {
 				"title": "Safe - Palmer Fishing Warehouse",
@@ -606,8 +607,8 @@
 			"categoryId": "1",
 			"id": "37",
 			"position": [
-				-2483,
-				-3405
+				1532,
+				1068
 			],
 			"popup": {
 				"title": "Garage Safe - Nova Auto Junkyard",
@@ -622,8 +623,8 @@
 			"categoryId": "1",
 			"id": "38",
 			"position": [
-				-3008,
-				-4115
+				1450,
+				957
 			],
 			"popup": {
 				"title": "Safe - Manatee Motel",
@@ -638,8 +639,8 @@
 			"categoryId": "1",
 			"id": "39",
 			"position": [
-				-3462,
-				-4474
+				1379,
+				901
 			],
 			"popup": {
 				"title": "Office Safe - Sunrise RV Park",
@@ -654,8 +655,8 @@
 			"categoryId": "1",
 			"id": "40",
 			"position": [
-				-3475,
-				-4566
+				1377,
+				886.5
 			],
 			"popup": {
 				"title": "Dock Warehouse Safe - Sunset RV Park",
@@ -670,8 +671,8 @@
 			"categoryId": "1",
 			"id": "41",
 			"position": [
-				-2461,
-				-5987
+				1535.5,
+				664.5
 			],
 			"popup": {
 				"title": "Safe - Exotic Animal Front",
@@ -686,8 +687,8 @@
 			"categoryId": "1",
 			"id": "42",
 			"position": [
-				-3859,
-				-4957
+				1317,
+				825.5
 			],
 			"popup": {
 				"title": "Safe (code 44017)",
@@ -702,8 +703,8 @@
 			"categoryId": "1",
 			"id": "43",
 			"position": [
-				-2237,
-				-5389
+				1570.5,
+				758
 			],
 			"popup": {
 				"title": "Safe (bedroom)",
@@ -718,8 +719,8 @@
 			"categoryId": "1",
 			"id": "44",
 			"position": [
-				-8362,
-				-310
+				613.5,
+				1551.5
 			],
 			"popup": {
 				"title": "Safe - Belpoint Shipwreck",
@@ -734,8 +735,8 @@
 			"categoryId": "1",
 			"id": "45",
 			"position": [
-				-6378,
-				-6394
+				923.5,
+				601
 			],
 			"popup": {
 				"title": "Safe - Southwind Gas Station ($458)",
@@ -750,8 +751,8 @@
 			"categoryId": "1",
 			"id": "46",
 			"position": [
-				-2326,
-				-5734
+				1556.5,
+				704
 			],
 			"popup": {
 				"title": "Safe - Canoes and Kayaks",
@@ -766,8 +767,8 @@
 			"categoryId": "1",
 			"id": "47",
 			"position": [
-				-2774,
-				-6496
+				1486.5,
+				585
 			],
 			"popup": {
 				"title": "Safe - Gun Nut House",
@@ -782,8 +783,8 @@
 			"categoryId": "1",
 			"id": "48",
 			"position": [
-				-2237,
-				-5654
+				1570.5,
+				716.5
 			],
 			"popup": {
 				"title": "Safe - Keyline Paint Shop",
@@ -798,8 +799,8 @@
 			"categoryId": "1",
 			"id": "49",
 			"position": [
-				-2707,
-				-6144
+				1497,
+				640
 			],
 			"popup": {
 				"title": "Safe - Fleeca Bank (Key Lento)",
@@ -814,8 +815,8 @@
 			"categoryId": "1",
 			"id": "50",
 			"position": [
-				-980,
-				1381
+				1766.88,
+				1815.78
 			],
 			"popup": {
 				"title": "Safe - Vanessa",
@@ -830,8 +831,8 @@
 			"categoryId": "1",
 			"id": "51",
 			"position": [
-				-1934,
-				-5440
+				1617.81,
+				750
 			],
 			"popup": {
 				"title": "Safe - VR Gamer House",
@@ -846,8 +847,8 @@
 			"categoryId": "1",
 			"id": "52",
 			"position": [
-				-2050,
-				3790
+				1599.69,
+				2192.19
 			],
 			"popup": {
 				"title": "Safe - Wash House",
@@ -862,8 +863,8 @@
 			"categoryId": "1",
 			"id": "53",
 			"position": [
-				-400,
-				1263
+				1857.5,
+				1797.34
 			],
 			"popup": {
 				"title": "Safe - Stormy",
@@ -878,8 +879,8 @@
 			"categoryId": "1",
 			"id": "54",
 			"position": [
-				-1837,
-				-2888
+				1632.97,
+				1148.75
 			],
 			"popup": {
 				"title": "Safe - Drug Warehouse",
@@ -894,8 +895,8 @@
 			"categoryId": "1",
 			"id": "55",
 			"position": [
-				-2803,
-				4512
+				1482.03,
+				2305
 			],
 			"popup": {
 				"title": "Safe - Room 115",
@@ -910,8 +911,8 @@
 			"categoryId": "1",
 			"id": "56",
 			"position": [
-				-4083,
-				2037
+				1282.03,
+				1918.28
 			],
 			"popup": {
 				"title": "Safe (abandoned house)",
@@ -926,8 +927,8 @@
 			"categoryId": "1",
 			"id": "57",
 			"position": [
-				-6527,
-				-4410
+				900.16,
+				910.94
 			],
 			"popup": {
 				"title": "Safe (shipwreck)",
@@ -942,8 +943,8 @@
 			"categoryId": "1",
 			"id": "58",
 			"position": [
-				-676,
-				1575
+				1814.38,
+				1846.09
 			],
 			"popup": {
 				"title": "Safe (slum house)",
@@ -958,8 +959,8 @@
 			"categoryId": "1",
 			"id": "59",
 			"position": [
-				-2196,
-				7983
+				1576.88,
+				2847.34
 			],
 			"popup": {
 				"title": "Safe (caravan)",
@@ -974,8 +975,8 @@
 			"categoryId": "1",
 			"id": "60",
 			"position": [
-				-866,
-				1583
+				1784.69,
+				1847.34
 			],
 			"popup": {
 				"title": "Safe (gaming room)",
@@ -990,8 +991,8 @@
 			"categoryId": "1",
 			"id": "61",
 			"position": [
-				-2461,
-				-5982
+				1535.47,
+				665.31
 			],
 			"popup": {
 				"title": "Exotic Animals Front: Hidden Stash",
@@ -1006,8 +1007,8 @@
 			"categoryId": "1",
 			"id": "62",
 			"position": [
-				-6495,
-				3787
+				905.16,
+				2191.72
 			],
 			"popup": {
 				"title": "Safe (Prairie Court)",
@@ -1022,8 +1023,8 @@
 			"categoryId": "1",
 			"id": "63",
 			"position": [
-				835,
-				1275
+				2050.47,
+				1799.22
 			],
 			"popup": {
 				"title": "Safe (garage)",
@@ -1038,8 +1039,8 @@
 			"categoryId": "1",
 			"id": "64",
 			"position": [
-				-66,
-				1918
+				1909.69,
+				1899.69
 			],
 			"popup": {
 				"title": "Safe (gas station staff room)",
@@ -1054,8 +1055,8 @@
 			"categoryId": "1",
 			"id": "65",
 			"position": [
-				928,
-				1311
+				2065,
+				1804.84
 			],
 			"popup": {
 				"title": "Safe (garage)",
@@ -1070,8 +1071,8 @@
 			"categoryId": "1",
 			"id": "66",
 			"position": [
-				431,
-				1418
+				1987.34,
+				1821.56
 			],
 			"popup": {
 				"title": "Safe",
@@ -1086,8 +1087,8 @@
 			"categoryId": "1",
 			"id": "67",
 			"position": [
-				1140,
-				2305
+				2098.13,
+				1960.16
 			],
 			"popup": {
 				"title": "Safe",
@@ -1102,8 +1103,8 @@
 			"categoryId": "1",
 			"id": "68",
 			"position": [
-				-772,
-				887
+				1799.38,
+				1738.59
 			],
 			"popup": {
 				"title": "Safe",
@@ -1118,8 +1119,8 @@
 			"categoryId": "1",
 			"id": "69",
 			"position": [
-				-366,
-				-2630
+				1862.81,
+				1189.06
 			],
 			"popup": {
 				"title": "Safe",
@@ -1134,8 +1135,8 @@
 			"categoryId": "1",
 			"id": "70",
 			"position": [
-				-3954,
-				-4094
+				1302.19,
+				960.31
 			],
 			"popup": {
 				"title": "Safe - Abandoned Research Lab",
@@ -1150,8 +1151,8 @@
 			"categoryId": "1",
 			"id": "71",
 			"position": [
-				-6641,
-				-4612
+				882.34,
+				879.38
 			],
 			"popup": {
 				"title": "Reinforced Safe (boat)",
@@ -1166,8 +1167,8 @@
 			"categoryId": "1",
 			"id": "72",
 			"position": [
-				-5851,
-				6557
+				1005.78,
+				2624.53
 			],
 			"popup": {
 				"title": "Safe - Oceanside Trap House",
@@ -1182,8 +1183,8 @@
 			"categoryId": "1",
 			"id": "73",
 			"position": [
-				-6534,
-				3
+				899.06,
+				1600.47
 			],
 			"popup": {
 				"title": "Safe (luxury watch inside)",
@@ -1198,8 +1199,8 @@
 			"categoryId": "1",
 			"id": "74",
 			"position": [
-				-4403,
-				-259
+				1232.03,
+				1559.53
 			],
 			"popup": {
 				"title": "Safe (garage)",
@@ -1214,8 +1215,8 @@
 			"categoryId": "1",
 			"id": "75",
 			"position": [
-				-5751,
-				6625
+				1021.41,
+				2635.16
 			],
 			"popup": {
 				"title": "Safe - Huck's Pump N Go",
@@ -1230,8 +1231,8 @@
 			"categoryId": "1",
 			"id": "76",
 			"position": [
-				-1102,
-				6483
+				1747.81,
+				2612.97
 			],
 			"popup": {
 				"title": "Safe (no keypad)",
@@ -1246,8 +1247,8 @@
 			"categoryId": "1",
 			"id": "77",
 			"position": [
-				-1953,
-				7045
+				1614.84,
+				2700.78
 			],
 			"popup": {
 				"title": "Safe - Angler's Retreat",
@@ -1262,8 +1263,8 @@
 			"categoryId": "1",
 			"id": "78",
 			"position": [
-				-1899,
-				7062
+				1623.28,
+				2703.44
 			],
 			"popup": {
 				"title": "Safe - Woodland Whisper",
@@ -1278,8 +1279,8 @@
 			"categoryId": "1",
 			"id": "79",
 			"position": [
-				-671,
-				1549
+				1815.16,
+				1842.03
 			],
 			"popup": {
 				"title": "Safe",
@@ -1294,8 +1295,8 @@
 			"categoryId": "1",
 			"id": "80",
 			"position": [
-				-1918,
-				6997
+				1620.31,
+				2693.28
 			],
 			"popup": {
 				"title": "Safe (Lake Tallaloko cabin)",
@@ -1310,8 +1311,8 @@
 			"categoryId": "1",
 			"id": "81",
 			"position": [
-				-579,
-				1106
+				1829.53,
+				1772.81
 			],
 			"popup": {
 				"title": "Safe",
@@ -1326,8 +1327,8 @@
 			"categoryId": "1",
 			"id": "82",
 			"position": [
-				-2914,
-				-6591
+				1464.69,
+				570.16
 			],
 			"popup": {
 				"title": "Safe",
@@ -1342,8 +1343,8 @@
 			"categoryId": "1",
 			"id": "83",
 			"position": [
-				-6230,
-				3463
+				946.56,
+				2141.09
 			],
 			"popup": {
 				"title": "Safe (top of the ladder)",
@@ -1358,8 +1359,8 @@
 			"categoryId": "1",
 			"id": "84",
 			"position": [
-				-2635,
-				4353
+				1508.28,
+				2280.16
 			],
 			"popup": {
 				"title": "Safe",
@@ -1374,8 +1375,8 @@
 			"categoryId": "1",
 			"id": "85",
 			"position": [
-				-4004,
-				6854
+				1294.38,
+				2670.94
 			],
 			"popup": {
 				"title": "Safe - Wood Mill",
@@ -1390,8 +1391,8 @@
 			"categoryId": "1",
 			"id": "86",
 			"position": [
-				-2209,
-				-3195
+				1574.84,
+				1100.78
 			],
 			"popup": {
 				"title": "Safe Deposit Box (warehouse)",
@@ -1406,8 +1407,8 @@
 			"categoryId": "1",
 			"id": "87",
 			"position": [
-				-2103,
-				318
+				1591.41,
+				1649.69
 			],
 			"popup": {
 				"title": "Safe",
@@ -1422,8 +1423,8 @@
 			"categoryId": "1",
 			"id": "88",
 			"position": [
-				-1514,
-				4491
+				1683.44,
+				2301.72
 			],
 			"popup": {
 				"title": "Safe",
@@ -1438,8 +1439,8 @@
 			"categoryId": "1",
 			"id": "89",
 			"position": [
-				-6750,
-				-199
+				865.31,
+				1568.91
 			],
 			"popup": {
 				"title": "Safe",
@@ -1454,8 +1455,8 @@
 			"categoryId": "1",
 			"id": "90",
 			"position": [
-				-7659,
-				4685
+				723.28,
+				2332.03
 			],
 			"popup": {
 				"title": "Office Safe",
@@ -1470,8 +1471,8 @@
 			"categoryId": "1",
 			"id": "91",
 			"position": [
-				-1245,
-				71
+				1725.47,
+				1611.09
 			],
 			"popup": {
 				"title": "Office Safe",
@@ -1486,8 +1487,8 @@
 			"categoryId": "1",
 			"id": "92",
 			"position": [
-				-4107,
-				-2366
+				1278.28,
+				1230.31
 			],
 			"popup": {
 				"title": "Safe (gas station)",
@@ -1502,8 +1503,8 @@
 			"categoryId": "1",
 			"id": "93",
 			"position": [
-				-5405,
-				3675
+				1075.47,
+				2174.22
 			],
 			"popup": {
 				"title": "Safe",
@@ -1518,8 +1519,8 @@
 			"categoryId": "1",
 			"id": "94",
 			"position": [
-				-6108,
-				4366
+				965.63,
+				2282.19
 			],
 			"popup": {
 				"title": "Safe (destroyed room)",
@@ -1534,8 +1535,8 @@
 			"categoryId": "1",
 			"id": "95",
 			"position": [
-				-7079,
-				456
+				813.91,
+				1671.25
 			],
 			"popup": {
 				"title": "Safe (bedroom closet)",
@@ -1550,8 +1551,8 @@
 			"categoryId": "1",
 			"id": "96",
 			"position": [
-				-2583,
-				-3041
+				1516.41,
+				1124.84
 			],
 			"popup": {
 				"title": "Safe (back office)",
@@ -1566,8 +1567,8 @@
 			"categoryId": "1",
 			"id": "97",
 			"position": [
-				-6468,
-				3106
+				909.38,
+				2085.31
 			],
 			"popup": {
 				"title": "Strongbox (pills)",
@@ -1582,8 +1583,8 @@
 			"categoryId": "1",
 			"id": "98",
 			"position": [
-				-3759,
-				2956
+				1332.66,
+				2061.88
 			],
 			"popup": {
 				"title": "Deposit Box (Tucker's stand)",
@@ -1598,8 +1599,8 @@
 			"categoryId": "1",
 			"id": "99",
 			"position": [
-				-2734,
-				-3167
+				1492.81,
+				1105.16
 			],
 			"popup": {
 				"title": "Safe (2nd-floor apartment)",
@@ -1614,8 +1615,8 @@
 			"categoryId": "1",
 			"id": "100",
 			"position": [
-				1103,
-				-36
+				2092.34,
+				1594.38
 			],
 			"popup": {
 				"title": "Safe (coast guard building)",
@@ -1630,8 +1631,8 @@
 			"categoryId": "1",
 			"id": "101",
 			"position": [
-				-2379,
-				-5869
+				1548.28,
+				682.97
 			],
 			"popup": {
 				"title": "Cash Box (clothing store)",
@@ -1646,8 +1647,8 @@
 			"categoryId": "1",
 			"id": "102",
 			"position": [
-				-651,
-				672
+				1818.28,
+				1705
 			],
 			"popup": {
 				"title": "Safe - Haunted House",
@@ -1662,8 +1663,8 @@
 			"categoryId": "1",
 			"id": "103",
 			"position": [
-				-1980,
-				6991
+				1610.63,
+				2692.34
 			],
 			"popup": {
 				"title": "Safe: Lummox County",
@@ -1678,8 +1679,8 @@
 			"categoryId": "1",
 			"id": "104",
 			"position": [
-				-3494,
-				-4514
+				1374.06,
+				894.69
 			],
 			"popup": {
 				"title": "Safe (Kingfishers camp)",
@@ -1694,8 +1695,8 @@
 			"categoryId": "1",
 			"id": "105",
 			"position": [
-				-461,
-				1835
+				1847.97,
+				1886.72
 			],
 			"popup": {
 				"title": "Safe (top-floor office)",
@@ -1710,8 +1711,8 @@
 			"categoryId": "1",
 			"id": "106",
 			"position": [
-				-1269,
-				208
+				1721.72,
+				1632.5
 			],
 			"popup": {
 				"title": "Safe (Fast Cash pawn shop)",
@@ -1726,8 +1727,8 @@
 			"categoryId": "1",
 			"id": "107",
 			"position": [
-				-6845,
-				539
+				850.47,
+				1684.22
 			],
 			"popup": {
 				"title": "Safe (LTD office)",
@@ -1742,8 +1743,8 @@
 			"categoryId": "1",
 			"id": "108",
 			"position": [
-				-6391,
-				3854
+				921.41,
+				2202.19
 			],
 			"popup": {
 				"title": "Safe (Avery Pawn)",
@@ -1758,8 +1759,8 @@
 			"categoryId": "1",
 			"id": "109",
 			"position": [
-				2023,
-				-493
+				2236.09,
+				1522.97
 			],
 			"popup": {
 				"title": "Safe (garage)",
@@ -1774,8 +1775,8 @@
 			"categoryId": "1",
 			"id": "110",
 			"position": [
-				-2673,
-				593
+				1502.34,
+				1692.66
 			],
 			"popup": {
 				"title": "Safe (house)",
@@ -1790,8 +1791,8 @@
 			"categoryId": "1",
 			"id": "111",
 			"position": [
-				-704,
-				-100
+				1810,
+				1584.38
 			],
 			"popup": {
 				"title": "Safe (Richardson Jewelry)",
@@ -1806,8 +1807,8 @@
 			"categoryId": "1",
 			"id": "112",
 			"position": [
-				-1150,
-				5341
+				1740.31,
+				2434.53
 			],
 			"popup": {
 				"title": "Safe ($9,000)",
@@ -1822,8 +1823,8 @@
 			"categoryId": "1",
 			"id": "113",
 			"position": [
-				-1001,
-				2943
+				1763.59,
+				2059.84
 			],
 			"popup": {
 				"title": "Safe ($1,000)",
@@ -1838,8 +1839,8 @@
 			"categoryId": "1",
 			"id": "114",
 			"position": [
-				-1412,
-				-1288
+				1699.38,
+				1398.75
 			],
 			"popup": {
 				"title": "Safe (back office)",
@@ -1854,8 +1855,8 @@
 			"categoryId": "1",
 			"id": "115",
 			"position": [
-				-6860,
-				223
+				848.13,
+				1634.84
 			],
 			"popup": {
 				"title": "Security Box (jeweler)",
@@ -1870,8 +1871,8 @@
 			"categoryId": "1",
 			"id": "116",
 			"position": [
-				-212,
-				4079
+				1886.88,
+				2237.34
 			],
 			"popup": {
 				"title": "Safe (Kowalski)",
@@ -1886,8 +1887,8 @@
 			"categoryId": "1",
 			"id": "117",
 			"position": [
-				-4575,
-				-3223
+				1205.16,
+				1096.41
 			],
 			"popup": {
 				"title": "Marina Warehouse Safe",
@@ -1902,8 +1903,8 @@
 			"categoryId": "1",
 			"id": "118",
 			"position": [
-				-2691,
-				4300
+				1499.53,
+				2271.88
 			],
 			"popup": {
 				"title": "Bedroom Safe",
@@ -1918,8 +1919,8 @@
 			"categoryId": "1",
 			"id": "119",
 			"position": [
-				-2654,
-				4160
+				1505.31,
+				2250
 			],
 			"popup": {
 				"title": "Safe (gas station)",
@@ -1934,8 +1935,8 @@
 			"categoryId": "1",
 			"id": "120",
 			"position": [
-				-2016,
-				7045
+				1605,
+				2700.78
 			],
 			"popup": {
 				"title": "Safe (no code)",
@@ -1950,8 +1951,8 @@
 			"categoryId": "1",
 			"id": "121",
 			"position": [
-				-1453,
-				-597
+				1692.97,
+				1506.72
 			],
 			"popup": {
 				"title": "Safe (Pawn City)",
@@ -1966,8 +1967,8 @@
 			"categoryId": "1",
 			"id": "122",
 			"position": [
-				-6345,
-				3361
+				928.59,
+				2125.16
 			],
 			"popup": {
 				"title": "Safe (Pawn & Gun - Port Gellhorn)",
@@ -1982,8 +1983,8 @@
 			"categoryId": "1",
 			"id": "123",
 			"position": [
-				-2949,
-				-2657
+				1459.22,
+				1184.84
 			],
 			"popup": {
 				"title": "Safe",
@@ -1998,8 +1999,8 @@
 			"categoryId": "1",
 			"id": "124",
 			"position": [
-				168,
-				1228
+				1946.25,
+				1791.88
 			],
 			"popup": {
 				"title": "Safe (garage)",
@@ -2014,8 +2015,8 @@
 			"categoryId": "1",
 			"id": "125",
 			"position": [
-				369,
-				1265
+				1977.66,
+				1797.66
 			],
 			"popup": {
 				"title": "Safe (first floor)",
@@ -2030,8 +2031,8 @@
 			"categoryId": "1",
 			"id": "126",
 			"position": [
-				-664,
-				1179
+				1816.25,
+				1784.22
 			],
 			"popup": {
 				"title": "Safe (second floor)",
@@ -2046,8 +2047,8 @@
 			"categoryId": "1",
 			"id": "127",
 			"position": [
-				-3630,
-				732
+				1352.81,
+				1714.38
 			],
 			"popup": {
 				"title": "Safe (gas station office)",
@@ -2062,8 +2063,8 @@
 			"categoryId": "1",
 			"id": "128",
 			"position": [
-				294,
-				4671
+				1965.94,
+				2329.84
 			],
 			"popup": {
 				"title": "Safe (garage)",
@@ -2078,8 +2079,8 @@
 			"categoryId": "1",
 			"id": "129",
 			"position": [
-				-2229,
-				-3270
+				1571.72,
+				1089.06
 			],
 			"popup": {
 				"title": "Safe (Payline Loans)",
@@ -2094,8 +2095,8 @@
 			"categoryId": "1",
 			"id": "130",
 			"position": [
-				-1049,
-				757
+				1756.09,
+				1718.28
 			],
 			"popup": {
 				"title": "Safe (second safe in the building)",
@@ -2110,8 +2111,8 @@
 			"categoryId": "1",
 			"id": "131",
 			"position": [
-				-5111,
-				-1796
+				1121.41,
+				1319.38
 			],
 			"popup": {
 				"title": "Safe",
@@ -2126,8 +2127,8 @@
 			"categoryId": "1",
 			"id": "132",
 			"position": [
-				-625,
-				1658
+				1822.34,
+				1859.06
 			],
 			"popup": {
 				"title": "Safe (pawn shop back room)",
@@ -2142,8 +2143,8 @@
 			"categoryId": "1",
 			"id": "133",
 			"position": [
-				-2776,
-				4546
+				1486.25,
+				2310.31
 			],
 			"popup": {
 				"title": "Safe - Room 103",
@@ -2158,8 +2159,8 @@
 			"categoryId": "1",
 			"id": "134",
 			"position": [
-				-6741,
-				20
+				866.72,
+				1603.13
 			],
 			"popup": {
 				"title": "Safe (man tied to the bed)",
@@ -2174,8 +2175,8 @@
 			"categoryId": "1",
 			"id": "135",
 			"position": [
-				-6856,
-				115
+				848.75,
+				1617.97
 			],
 			"popup": {
 				"title": "Safe (studio garage secret room)",
@@ -2190,8 +2191,8 @@
 			"categoryId": "1",
 			"id": "136",
 			"position": [
-				-309,
-				454
+				1871.72,
+				1670.94
 			],
 			"popup": {
 				"title": "Safe (Vice City Narcos office)",
@@ -2206,8 +2207,8 @@
 			"categoryId": "1",
 			"id": "137",
 			"position": [
-				-1177,
-				1108
+				1736.09,
+				1773.13
 			],
 			"popup": {
 				"title": "Safe (White Sand Jewelry Pawn)",
@@ -2222,8 +2223,8 @@
 			"categoryId": "1",
 			"id": "138",
 			"position": [
-				-7810,
-				4259
+				699.69,
+				2265.47
 			],
 			"popup": {
 				"title": "Safe (ship, top deck)",
@@ -2238,8 +2239,8 @@
 			"categoryId": "1",
 			"id": "139",
 			"position": [
-				-2546,
-				-3634
+				1522.19,
+				1032.19
 			],
 			"popup": {
 				"title": "Safe (Quick Buck Loan)",
@@ -2254,8 +2255,8 @@
 			"categoryId": "1",
 			"id": "140",
 			"position": [
-				-287,
-				2211
+				1875.16,
+				1945.47
 			],
 			"popup": {
 				"title": "Safe (Decor Plaza)",
@@ -2270,8 +2271,8 @@
 			"categoryId": "1",
 			"id": "141",
 			"position": [
-				-2586,
-				-3283
+				1515.94,
+				1087.03
 			],
 			"popup": {
 				"title": "Safe (Ramon's Groceries)",
@@ -2286,8 +2287,8 @@
 			"categoryId": "1",
 			"id": "142",
 			"position": [
-				-2826,
-				-3415
+				1478.44,
+				1066.41
 			],
 			"popup": {
 				"title": "Safe (Globe Oil Food Center, Hamlet)",
@@ -2302,8 +2303,8 @@
 			"categoryId": "1",
 			"id": "143",
 			"position": [
-				-2756,
-				-3375
+				1489.38,
+				1072.66
 			],
 			"popup": {
 				"title": "Safe (Righto Cash & Carry, Hamlet)",
@@ -2318,8 +2319,8 @@
 			"categoryId": "1",
 			"id": "144",
 			"position": [
-				-1038,
-				81
+				1757.81,
+				1612.66
 			],
 			"popup": {
 				"title": "Safe (apartment across from the Kitty Litter apartment)",
@@ -2334,8 +2335,8 @@
 			"categoryId": "1",
 			"id": "145",
 			"position": [
-				-1809,
-				-1063
+				1637.34,
+				1433.91
 			],
 			"popup": {
 				"title": "Safe: Salton",
@@ -2350,8 +2351,8 @@
 			"categoryId": "1",
 			"id": "146",
 			"position": [
-				-593,
-				-291
+				1827.34,
+				1554.53
 			],
 			"popup": {
 				"title": "Safe: Downtown",
@@ -2366,8 +2367,8 @@
 			"categoryId": "1",
 			"id": "147",
 			"position": [
-				-720,
-				-154
+				1807.5,
+				1575.94
 			],
 			"popup": {
 				"title": "Safe: Downtown #2",
@@ -2382,8 +2383,8 @@
 			"categoryId": "1",
 			"id": "148",
 			"position": [
-				-774,
-				-228
+				1799.06,
+				1564.38
 			],
 			"popup": {
 				"title": "Safe: Little Cuba",
@@ -2398,8 +2399,8 @@
 			"categoryId": "1",
 			"id": "149",
 			"position": [
-				-614,
-				-157
+				1824.06,
+				1575.47
 			],
 			"popup": {
 				"title": "Safe: Downtown #3",
@@ -2414,8 +2415,8 @@
 			"categoryId": "1",
 			"id": "150",
 			"position": [
-				-1283,
-				-1688
+				1719.53,
+				1336.25
 			],
 			"popup": {
 				"title": "Safe: Peacock Bay",
@@ -2430,8 +2431,8 @@
 			"categoryId": "1",
 			"id": "151",
 			"position": [
-				-1204,
-				-1708
+				1731.88,
+				1333.13
 			],
 			"popup": {
 				"title": "Safe: Peacock Bay #2",
@@ -2446,8 +2447,8 @@
 			"categoryId": "1",
 			"id": "152",
 			"position": [
-				-935,
-				-1089
+				1773.91,
+				1429.84
 			],
 			"popup": {
 				"title": "Safe: Tequesta",
@@ -2462,8 +2463,8 @@
 			"categoryId": "1",
 			"id": "153",
 			"position": [
-				-7551,
-				1951
+				740.16,
+				1904.84
 			],
 			"popup": {
 				"title": "Safe: Kelly County #3",
@@ -2478,8 +2479,8 @@
 			"categoryId": "1",
 			"id": "154",
 			"position": [
-				-126,
-				3980
+				1900.31,
+				2221.88
 			],
 			"popup": {
 				"title": "Safe: Waning Sands",
@@ -2494,8 +2495,8 @@
 			"categoryId": "1",
 			"id": "155",
 			"position": [
-				-362,
-				1613
+				1863.44,
+				1852.03
 			],
 			"popup": {
 				"title": "Safe: Stockyard",
@@ -2510,8 +2511,8 @@
 			"categoryId": "1",
 			"id": "156",
 			"position": [
-				-318,
-				2307
+				1870.31,
+				1960.47
 			],
 			"popup": {
 				"title": "Safe: Decor District",
@@ -2526,8 +2527,8 @@
 			"categoryId": "1",
 			"id": "157",
 			"position": [
-				-333,
-				2278
+				1867.97,
+				1955.94
 			],
 			"popup": {
 				"title": "Safe: Decor District #2",
@@ -2542,8 +2543,8 @@
 			"categoryId": "1",
 			"id": "158",
 			"position": [
-				-734,
-				1224
+				1805.31,
+				1791.25
 			],
 			"popup": {
 				"title": "Safe: Crosstown #3",
@@ -2558,8 +2559,8 @@
 			"categoryId": "1",
 			"id": "159",
 			"position": [
-				1958,
-				1352
+				2225.94,
+				1811.25
 			],
 			"popup": {
 				"title": "Safe: Vice Beach",
@@ -2574,8 +2575,8 @@
 			"categoryId": "1",
 			"id": "160",
 			"position": [
-				1506,
-				1834
+				2155.31,
+				1886.56
 			],
 			"popup": {
 				"title": "Safe: Washington Beach",
@@ -2590,8 +2591,8 @@
 			"categoryId": "1",
 			"id": "161",
 			"position": [
-				1777,
-				1166
+				2197.66,
+				1782.19
 			],
 			"popup": {
 				"title": "Safe: Vice Beach #2",
@@ -2606,8 +2607,8 @@
 			"categoryId": "1",
 			"id": "162",
 			"position": [
-				1401,
-				367
+				2138.91,
+				1657.34
 			],
 			"popup": {
 				"title": "Safe: Vice Beach #3",
@@ -2622,8 +2623,8 @@
 			"categoryId": "1",
 			"id": "163",
 			"position": [
-				1783,
-				1016
+				2198.59,
+				1758.75
 			],
 			"popup": {
 				"title": "Safe: Vice Beach #4",
@@ -2638,8 +2639,8 @@
 			"categoryId": "1",
 			"id": "164",
 			"position": [
-				1760,
-				1296
+				2195,
+				1802.5
 			],
 			"popup": {
 				"title": "Safe: Vice Beach #5",
@@ -2654,8 +2655,8 @@
 			"categoryId": "1",
 			"id": "165",
 			"position": [
-				1657,
-				1362
+				2178.91,
+				1812.81
 			],
 			"popup": {
 				"title": "Safe: Vice Beach #6",
@@ -2670,8 +2671,8 @@
 			"categoryId": "1",
 			"id": "166",
 			"position": [
-				1770,
-				677
+				2196.56,
+				1705.78
 			],
 			"popup": {
 				"title": "Safe: Vice Beach #7",
@@ -2686,8 +2687,8 @@
 			"categoryId": "1",
 			"id": "167",
 			"position": [
-				1805,
-				20
+				2202.03,
+				1603.13
 			],
 			"popup": {
 				"title": "Safe: Ocean Beach",
@@ -2702,8 +2703,8 @@
 			"categoryId": "1",
 			"id": "168",
 			"position": [
-				1558,
-				230
+				2163.44,
+				1635.94
 			],
 			"popup": {
 				"title": "Safe: Vice Beach #8",
@@ -2718,8 +2719,8 @@
 			"categoryId": "1",
 			"id": "169",
 			"position": [
-				1792,
-				314
+				2200,
+				1649.06
 			],
 			"popup": {
 				"title": "Safe: Ocean Beach #2",
@@ -2734,8 +2735,8 @@
 			"categoryId": "1",
 			"id": "170",
 			"position": [
-				1710,
-				55
+				2187.19,
+				1608.59
 			],
 			"popup": {
 				"title": "Safe: Ocean Beach #3",
@@ -2750,8 +2751,8 @@
 			"categoryId": "1",
 			"id": "171",
 			"position": [
-				1622,
-				244
+				2173.44,
+				1638.13
 			],
 			"popup": {
 				"title": "Safe: Vice Beach #9",
@@ -2766,8 +2767,8 @@
 			"categoryId": "1",
 			"id": "172",
 			"position": [
-				1628,
-				33
+				2174.38,
+				1605.16
 			],
 			"popup": {
 				"title": "Safe: Ocean Beach #4",
@@ -2782,8 +2783,8 @@
 			"categoryId": "1",
 			"id": "173",
 			"position": [
-				-1354,
-				623
+				1708.44,
+				1697.34
 			],
 			"popup": {
 				"title": "Safe: Rockridge",
@@ -2798,8 +2799,8 @@
 			"categoryId": "1",
 			"id": "174",
 			"position": [
-				-1354,
-				814
+				1708.44,
+				1727.19
 			],
 			"popup": {
 				"title": "Safe: Rockridge #2",
@@ -2814,8 +2815,8 @@
 			"categoryId": "1",
 			"id": "175",
 			"position": [
-				-1044,
-				1611
+				1756.88,
+				1851.72
 			],
 			"popup": {
 				"title": "Safe: La Perle #2",
@@ -2830,8 +2831,8 @@
 			"categoryId": "1",
 			"id": "176",
 			"position": [
-				-1449,
-				796
+				1693.59,
+				1724.38
 			],
 			"popup": {
 				"title": "Safe: Rockridge #3",
@@ -2846,8 +2847,8 @@
 			"categoryId": "1",
 			"id": "177",
 			"position": [
-				-1671,
-				-557
+				1658.91,
+				1512.97
 			],
 			"popup": {
 				"title": "Safe: Salton #2",
@@ -2862,8 +2863,8 @@
 			"categoryId": "1",
 			"id": "178",
 			"position": [
-				-1161,
-				-203
+				1738.59,
+				1568.28
 			],
 			"popup": {
 				"title": "Safe: Little Cuba #2",
@@ -2878,8 +2879,8 @@
 			"categoryId": "1",
 			"id": "179",
 			"position": [
-				-1663,
-				-2073
+				1660.16,
+				1276.09
 			],
 			"popup": {
 				"title": "Safe: Southside",
@@ -2894,8 +2895,8 @@
 			"categoryId": "1",
 			"id": "180",
 			"position": [
-				-1171,
-				233
+				1737.03,
+				1636.41
 			],
 			"popup": {
 				"title": "Safe: Little Cuba #3",
@@ -2910,8 +2911,8 @@
 			"categoryId": "1",
 			"id": "181",
 			"position": [
-				-1734,
-				-498
+				1649.06,
+				1522.19
 			],
 			"popup": {
 				"title": "Safe: Salton #3",
@@ -2926,8 +2927,8 @@
 			"categoryId": "1",
 			"id": "182",
 			"position": [
-				-1636,
-				-562
+				1664.38,
+				1512.19
 			],
 			"popup": {
 				"title": "Safe: Salton #4",
@@ -2942,8 +2943,8 @@
 			"categoryId": "1",
 			"id": "183",
 			"position": [
-				-6413,
-				-6350
+				917.97,
+				607.81
 			],
 			"popup": {
 				"title": "Safe: Mariana County",
@@ -2958,8 +2959,8 @@
 			"categoryId": "1",
 			"id": "184",
 			"position": [
-				-2651,
-				-3174
+				1505.78,
+				1104.06
 			],
 			"popup": {
 				"title": "Safe: Hamlet",
@@ -2974,8 +2975,8 @@
 			"categoryId": "1",
 			"id": "185",
 			"position": [
-				-2770,
-				4383
+				1487.19,
+				2284.84
 			],
 			"popup": {
 				"title": "Safe: Ambrosia #2",
@@ -2990,8 +2991,8 @@
 			"categoryId": "1",
 			"id": "186",
 			"position": [
-				-6940,
-				287
+				835.63,
+				1644.84
 			],
 			"popup": {
 				"title": "Safe: Capri #2",
@@ -3006,8 +3007,8 @@
 			"categoryId": "1",
 			"id": "187",
 			"position": [
-				-1406,
-				2801
+				1700.31,
+				2037.66
 			],
 			"popup": {
 				"title": "Safe: Belville",
@@ -3022,8 +3023,8 @@
 			"categoryId": "1",
 			"id": "188",
 			"position": [
-				-5063,
-				-3284
+				1128.91,
+				1086.88
 			],
 			"popup": {
 				"title": "Safe: Watson Bay",
@@ -3038,8 +3039,8 @@
 			"categoryId": "1",
 			"id": "189",
 			"position": [
-				-4868,
-				-3417
+				1159.38,
+				1066.09
 			],
 			"popup": {
 				"title": "Safe: Watson Bay #2",
@@ -3054,8 +3055,8 @@
 			"categoryId": "1",
 			"id": "190",
 			"position": [
-				1797,
-				521
+				2200.78,
+				1681.41
 			],
 			"popup": {
 				"title": "Safe: Ocean Beach #5",
@@ -3070,8 +3071,8 @@
 			"categoryId": "1",
 			"id": "191",
 			"position": [
-				-2650,
-				-3519
+				1505.94,
+				1050.16
 			],
 			"popup": {
 				"title": "Safe: Hamlet #2",
@@ -3086,8 +3087,8 @@
 			"categoryId": "1",
 			"id": "192",
 			"position": [
-				-712,
-				-168
+				1808.75,
+				1573.75
 			],
 			"popup": {
 				"title": "Safe: Downtown #4",
@@ -3102,8 +3103,8 @@
 			"categoryId": "1",
 			"id": "193",
 			"position": [
-				-296,
-				94
+				1873.75,
+				1614.69
 			],
 			"popup": {
 				"title": "Safe: Downtown #5",
@@ -3118,8 +3119,8 @@
 			"categoryId": "1",
 			"id": "194",
 			"position": [
-				-294,
-				174
+				1874.06,
+				1627.19
 			],
 			"popup": {
 				"title": "Safe: Downtown #6",
@@ -3134,8 +3135,8 @@
 			"categoryId": "1",
 			"id": "195",
 			"position": [
-				-883,
-				-136
+				1782.03,
+				1578.75
 			],
 			"popup": {
 				"title": "Safe: Little Cuba #4",
@@ -3150,8 +3151,8 @@
 			"categoryId": "1",
 			"id": "196",
 			"position": [
-				-900,
-				112
+				1779.38,
+				1617.5
 			],
 			"popup": {
 				"title": "Safe: Little Cuba #5",
@@ -3166,8 +3167,8 @@
 			"categoryId": "1",
 			"id": "197",
 			"position": [
-				-1055,
-				-1294
+				1755.16,
+				1397.81
 			],
 			"popup": {
 				"title": "Safe: Tequesta #2",
@@ -3182,8 +3183,8 @@
 			"categoryId": "1",
 			"id": "198",
 			"position": [
-				-1037,
-				-1031
+				1757.97,
+				1438.91
 			],
 			"popup": {
 				"title": "Safe: Tequesta #3",
@@ -3198,8 +3199,8 @@
 			"categoryId": "1",
 			"id": "199",
 			"position": [
-				-1046,
-				-2670
+				1756.56,
+				1182.81
 			],
 			"popup": {
 				"title": "Safe: Peacock Bay #3",
@@ -3214,8 +3215,8 @@
 			"categoryId": "1",
 			"id": "200",
 			"position": [
-				-1264,
-				-1689
+				1722.5,
+				1336.09
 			],
 			"popup": {
 				"title": "Safe: Peacock Bay #4",
@@ -3230,8 +3231,8 @@
 			"categoryId": "1",
 			"id": "201",
 			"position": [
-				-952,
-				-1241
+				1771.25,
+				1406.09
 			],
 			"popup": {
 				"title": "Safe: Tequesta #4",
@@ -3246,8 +3247,8 @@
 			"categoryId": "1",
 			"id": "202",
 			"position": [
-				-975,
-				-1255
+				1767.66,
+				1403.91
 			],
 			"popup": {
 				"title": "Safe: Tequesta #5",
@@ -3262,8 +3263,8 @@
 			"categoryId": "1",
 			"id": "203",
 			"position": [
-				-977,
-				-1231
+				1767.34,
+				1407.66
 			],
 			"popup": {
 				"title": "Safe: Tequesta #6",
@@ -3278,8 +3279,8 @@
 			"categoryId": "1",
 			"id": "204",
 			"position": [
-				-950,
-				-941
+				1771.56,
+				1452.97
 			],
 			"popup": {
 				"title": "Safe: Tequesta #7",
@@ -3294,8 +3295,8 @@
 			"categoryId": "1",
 			"id": "205",
 			"position": [
-				-1329,
-				-1788
+				1712.34,
+				1320.63
 			],
 			"popup": {
 				"title": "Safe: Peacock Bay #5",
@@ -3310,8 +3311,8 @@
 			"categoryId": "1",
 			"id": "206",
 			"position": [
-				-4047,
-				7172
+				1287.66,
+				2720.63
 			],
 			"popup": {
 				"title": "Safe: Lummox County #2",
@@ -3326,8 +3327,8 @@
 			"categoryId": "1",
 			"id": "207",
 			"position": [
-				-3164,
-				6978
+				1425.63,
+				2690.31
 			],
 			"popup": {
 				"title": "Safe: Mount Kalaga",
@@ -3342,8 +3343,8 @@
 			"categoryId": "1",
 			"id": "208",
 			"position": [
-				-2500,
-				7941
+				1529.38,
+				2840.78
 			],
 			"popup": {
 				"title": "Safe: Lummox County #3",
@@ -3358,8 +3359,8 @@
 			"categoryId": "1",
 			"id": "209",
 			"position": [
-				-2543,
-				622
+				1522.66,
+				1697.19
 			],
 			"popup": {
 				"title": "Safe: Balsero #2",
@@ -3374,8 +3375,8 @@
 			"categoryId": "1",
 			"id": "210",
 			"position": [
-				-1571,
-				645
+				1674.53,
+				1700.78
 			],
 			"popup": {
 				"title": "Safe: Rockridge #4",
@@ -3390,8 +3391,8 @@
 			"categoryId": "1",
 			"id": "211",
 			"position": [
-				-1718,
-				763
+				1651.56,
+				1719.22
 			],
 			"popup": {
 				"title": "Safe: Rockridge #5",
@@ -3406,8 +3407,8 @@
 			"categoryId": "1",
 			"id": "212",
 			"position": [
-				-2063,
-				1152
+				1597.66,
+				1780
 			],
 			"popup": {
 				"title": "Safe: Balsero #3",
@@ -3422,8 +3423,8 @@
 			"categoryId": "1",
 			"id": "213",
 			"position": [
-				-2370,
-				495
+				1549.69,
+				1677.34
 			],
 			"popup": {
 				"title": "Safe: Balsero #4",
@@ -3438,8 +3439,8 @@
 			"categoryId": "1",
 			"id": "214",
 			"position": [
-				-2016,
-				448
+				1605,
+				1670
 			],
 			"popup": {
 				"title": "Safe: Balsero #5",
@@ -3454,8 +3455,8 @@
 			"categoryId": "1",
 			"id": "215",
 			"position": [
-				-1923,
-				410
+				1619.53,
+				1664.06
 			],
 			"popup": {
 				"title": "Safe: Balsero #6",
@@ -3470,8 +3471,8 @@
 			"categoryId": "1",
 			"id": "216",
 			"position": [
-				-7670,
-				4554
+				721.56,
+				2311.56
 			],
 			"popup": {
 				"title": "Safe: Port Gellhorn",
@@ -3486,8 +3487,8 @@
 			"categoryId": "1",
 			"id": "217",
 			"position": [
-				-7057,
-				4645
+				817.34,
+				2325.78
 			],
 			"popup": {
 				"title": "Safe: Port Gellhorn #2",
@@ -3502,8 +3503,8 @@
 			"categoryId": "1",
 			"id": "218",
 			"position": [
-				-7921,
-				4655
+				682.34,
+				2327.34
 			],
 			"popup": {
 				"title": "Safe: Port Gellhorn #3",
@@ -3518,8 +3519,8 @@
 			"categoryId": "1",
 			"id": "219",
 			"position": [
-				-7564,
-				1959
+				738.13,
+				1906.09
 			],
 			"popup": {
 				"title": "Safe: Kelly County #4",
@@ -3534,8 +3535,8 @@
 			"categoryId": "1",
 			"id": "220",
 			"position": [
-				-6770,
-				2355
+				862.19,
+				1967.97
 			],
 			"popup": {
 				"title": "Safe: Gellhorn International Raceway",
@@ -3550,8 +3551,8 @@
 			"categoryId": "1",
 			"id": "221",
 			"position": [
-				-6229,
-				-792
+				946.72,
+				1476.25
 			],
 			"popup": {
 				"title": "Safe: Mariana County #2",
@@ -3566,8 +3567,8 @@
 			"categoryId": "1",
 			"id": "222",
 			"position": [
-				-1919,
-				-3423
+				1620.16,
+				1065.16
 			],
 			"popup": {
 				"title": "Safe: Hamlet #3",
@@ -3582,8 +3583,8 @@
 			"categoryId": "1",
 			"id": "223",
 			"position": [
-				-3522,
-				-2019
+				1369.69,
+				1284.53
 			],
 			"popup": {
 				"title": "Safe: Mariana County #3",
@@ -3598,8 +3599,8 @@
 			"categoryId": "1",
 			"id": "224",
 			"position": [
-				-3561,
-				844
+				1363.59,
+				1731.88
 			],
 			"popup": {
 				"title": "Safe: Kelly County #5",
@@ -3614,8 +3615,8 @@
 			"categoryId": "1",
 			"id": "225",
 			"position": [
-				-484,
-				4470
+				1844.38,
+				2298.44
 			],
 			"popup": {
 				"title": "Safe: Waning Sands #2",
@@ -3630,8 +3631,8 @@
 			"categoryId": "1",
 			"id": "226",
 			"position": [
-				-311,
-				4247
+				1871.41,
+				2263.59
 			],
 			"popup": {
 				"title": "Safe: Waning Sands #3",
@@ -3646,8 +3647,8 @@
 			"categoryId": "1",
 			"id": "227",
 			"position": [
-				-53,
-				3678
+				1911.72,
+				2174.69
 			],
 			"popup": {
 				"title": "Safe: Waning Sands #4",
@@ -3662,8 +3663,8 @@
 			"categoryId": "1",
 			"id": "228",
 			"position": [
-				-346,
-				4502
+				1865.94,
+				2303.44
 			],
 			"popup": {
 				"title": "Safe: Waning Sands #5",
@@ -3678,8 +3679,8 @@
 			"categoryId": "1",
 			"id": "229",
 			"position": [
-				-82,
-				3295
+				1907.19,
+				2114.84
 			],
 			"popup": {
 				"title": "Safe: Waning Sands #6",
@@ -3694,8 +3695,8 @@
 			"categoryId": "1",
 			"id": "230",
 			"position": [
-				89,
-				3344
+				1933.91,
+				2122.5
 			],
 			"popup": {
 				"title": "Safe: Waning Sands #7",
@@ -3710,8 +3711,8 @@
 			"categoryId": "1",
 			"id": "231",
 			"position": [
-				-14,
-				3534
+				1917.81,
+				2152.19
 			],
 			"popup": {
 				"title": "Safe: Waning Sands #8",
@@ -3726,8 +3727,8 @@
 			"categoryId": "1",
 			"id": "232",
 			"position": [
-				-1262,
-				6352
+				1722.81,
+				2592.5
 			],
 			"popup": {
 				"title": "Safe: Millport",
@@ -3742,8 +3743,8 @@
 			"categoryId": "1",
 			"id": "233",
 			"position": [
-				-719,
-				6924
+				1807.66,
+				2681.88
 			],
 			"popup": {
 				"title": "Safe: Millport #2",
@@ -3758,8 +3759,8 @@
 			"categoryId": "1",
 			"id": "234",
 			"position": [
-				-1405,
-				6444
+				1700.47,
+				2606.88
 			],
 			"popup": {
 				"title": "Safe: Millport #3",
@@ -3774,8 +3775,8 @@
 			"categoryId": "1",
 			"id": "235",
 			"position": [
-				-1433,
-				6366
+				1696.09,
+				2594.69
 			],
 			"popup": {
 				"title": "Safe: Lummox County #4",
@@ -3790,8 +3791,8 @@
 			"categoryId": "1",
 			"id": "236",
 			"position": [
-				-409,
-				1616
+				1856.09,
+				1852.5
 			],
 			"popup": {
 				"title": "Safe: Stockyard #2",
@@ -3806,8 +3807,8 @@
 			"categoryId": "1",
 			"id": "237",
 			"position": [
-				-490,
-				1522
+				1843.44,
+				1837.81
 			],
 			"popup": {
 				"title": "Safe: Bayside",
@@ -3822,8 +3823,8 @@
 			"categoryId": "1",
 			"id": "238",
 			"position": [
-				54,
-				2094
+				1928.44,
+				1927.19
 			],
 			"popup": {
 				"title": "Safe: Decor District #3",
@@ -3838,8 +3839,8 @@
 			"categoryId": "1",
 			"id": "239",
 			"position": [
-				-320,
-				969
+				1870,
+				1751.41
 			],
 			"popup": {
 				"title": "Safe: Bayside #2",
@@ -3854,8 +3855,8 @@
 			"categoryId": "1",
 			"id": "240",
 			"position": [
-				-314,
-				943
+				1870.94,
+				1747.34
 			],
 			"popup": {
 				"title": "Safe: Bayside #3",
@@ -3870,8 +3871,8 @@
 			"categoryId": "1",
 			"id": "241",
 			"position": [
-				1939,
-				1709
+				2222.97,
+				1867.03
 			],
 			"popup": {
 				"title": "Safe: Washington Beach #2",
@@ -3886,8 +3887,8 @@
 			"categoryId": "1",
 			"id": "242",
 			"position": [
-				1472,
-				2164
+				2150,
+				1938.13
 			],
 			"popup": {
 				"title": "Safe: Washington Beach #3",
@@ -3902,8 +3903,8 @@
 			"categoryId": "1",
 			"id": "243",
 			"position": [
-				185,
-				2367
+				1948.91,
+				1969.84
 			],
 			"popup": {
 				"title": "Safe: Decor District #4",
@@ -3918,8 +3919,8 @@
 			"categoryId": "1",
 			"id": "244",
 			"position": [
-				710,
-				3691
+				2030.94,
+				2176.72
 			],
 			"popup": {
 				"title": "Safe: Waning Sands #9",
@@ -3934,8 +3935,8 @@
 			"categoryId": "1",
 			"id": "245",
 			"position": [
-				858,
-				3407
+				2054.06,
+				2132.34
 			],
 			"popup": {
 				"title": "Safe: Leonard County",
@@ -3950,8 +3951,8 @@
 			"categoryId": "1",
 			"id": "246",
 			"position": [
-				421,
-				2233
+				1985.78,
+				1948.91
 			],
 			"popup": {
 				"title": "Safe: Decor District #5",
@@ -3966,8 +3967,8 @@
 			"categoryId": "1",
 			"id": "247",
 			"position": [
-				1514,
-				1811
+				2156.56,
+				1882.97
 			],
 			"popup": {
 				"title": "Safe: Washington Beach #4",
@@ -3982,8 +3983,8 @@
 			"categoryId": "1",
 			"id": "248",
 			"position": [
-				614,
-				-861
+				2015.94,
+				1465.47
 			],
 			"popup": {
 				"title": "Safe: Port Vice City",
@@ -3998,8 +3999,8 @@
 			"categoryId": "1",
 			"id": "249",
 			"position": [
-				1125,
-				-807
+				2095.78,
+				1473.91
 			],
 			"popup": {
 				"title": "Safe: Port Vice City #2",
@@ -4014,8 +4015,8 @@
 			"categoryId": "1",
 			"id": "250",
 			"position": [
-				1477,
-				-539
+				2150.78,
+				1515.78
 			],
 			"popup": {
 				"title": "Safe: Port Vice City #3",
@@ -4030,8 +4031,8 @@
 			"categoryId": "1",
 			"id": "251",
 			"position": [
-				1678,
-				1133
+				2182.19,
+				1777.03
 			],
 			"popup": {
 				"title": "Safe: Vice Beach #10",
@@ -4046,8 +4047,8 @@
 			"categoryId": "1",
 			"id": "252",
 			"position": [
-				1722,
-				197
+				2189.06,
+				1630.78
 			],
 			"popup": {
 				"title": "Safe: Ocean Beach #6",
@@ -4062,8 +4063,8 @@
 			"categoryId": "1",
 			"id": "253",
 			"position": [
-				-384,
-				2134
+				1860,
+				1933.44
 			],
 			"popup": {
 				"title": "Safe: Decor District #6",
@@ -4078,8 +4079,8 @@
 			"categoryId": "1",
 			"id": "254",
 			"position": [
-				-1281,
-				1009
+				1719.84,
+				1757.66
 			],
 			"popup": {
 				"title": "Safe: Rockridge #6",
@@ -4094,8 +4095,8 @@
 			"categoryId": "1",
 			"id": "255",
 			"position": [
-				-1158,
-				1007
+				1739.06,
+				1757.34
 			],
 			"popup": {
 				"title": "Safe: Rockridge #7",
@@ -4110,8 +4111,8 @@
 			"categoryId": "1",
 			"id": "256",
 			"position": [
-				-1293,
-				1307
+				1717.97,
+				1804.22
 			],
 			"popup": {
 				"title": "Safe: Rockridge #8",
@@ -4126,8 +4127,8 @@
 			"categoryId": "1",
 			"id": "257",
 			"position": [
-				-1187,
-				703
+				1734.53,
+				1709.84
 			],
 			"popup": {
 				"title": "Safe: Rockridge #9",
@@ -4142,8 +4143,8 @@
 			"categoryId": "1",
 			"id": "258",
 			"position": [
-				-995,
-				1046
+				1764.53,
+				1763.44
 			],
 			"popup": {
 				"title": "Safe: Rockridge #10",
@@ -4158,8 +4159,8 @@
 			"categoryId": "1",
 			"id": "259",
 			"position": [
-				-1010,
-				1266
+				1762.19,
+				1797.81
 			],
 			"popup": {
 				"title": "Safe: La Perle #3",
@@ -4174,8 +4175,8 @@
 			"categoryId": "1",
 			"id": "260",
 			"position": [
-				-1208,
-				-40
+				1731.25,
+				1593.75
 			],
 			"popup": {
 				"title": "Safe: Little Cuba #6",
@@ -4190,8 +4191,8 @@
 			"categoryId": "1",
 			"id": "261",
 			"position": [
-				-2026,
-				-2041
+				1603.44,
+				1281.09
 			],
 			"popup": {
 				"title": "Safe: Southside #2",
@@ -4206,8 +4207,8 @@
 			"categoryId": "1",
 			"id": "262",
 			"position": [
-				-1654,
-				-2035
+				1661.56,
+				1282.03
 			],
 			"popup": {
 				"title": "Safe: Southside #3",
@@ -4222,8 +4223,8 @@
 			"categoryId": "1",
 			"id": "263",
 			"position": [
-				-1246,
-				-3
+				1725.31,
+				1599.53
 			],
 			"popup": {
 				"title": "Safe: Little Cuba #7",
@@ -4238,8 +4239,8 @@
 			"categoryId": "1",
 			"id": "264",
 			"position": [
-				-1156,
-				-589
+				1739.38,
+				1507.97
 			],
 			"popup": {
 				"title": "Safe: Salton #5",
@@ -4254,8 +4255,8 @@
 			"categoryId": "1",
 			"id": "265",
 			"position": [
-				-1769,
-				-2222
+				1643.59,
+				1252.81
 			],
 			"popup": {
 				"title": "Safe: Southside #4",
@@ -4270,8 +4271,8 @@
 			"categoryId": "1",
 			"id": "266",
 			"position": [
-				-1042,
-				158
+				1757.19,
+				1624.69
 			],
 			"popup": {
 				"title": "Safe: Little Cuba #8",
@@ -4286,8 +4287,8 @@
 			"categoryId": "1",
 			"id": "267",
 			"position": [
-				-1970,
-				174
+				1612.19,
+				1627.19
 			],
 			"popup": {
 				"title": "Safe: Balsero #7",
@@ -4302,8 +4303,8 @@
 			"categoryId": "1",
 			"id": "268",
 			"position": [
-				-7408,
-				-6258
+				762.5,
+				622.19
 			],
 			"popup": {
 				"title": "Safe: Mariana County #4",
@@ -4318,8 +4319,8 @@
 			"categoryId": "1",
 			"id": "269",
 			"position": [
-				-2950,
-				-6368
+				1459.06,
+				605
 			],
 			"popup": {
 				"title": "Safe: Key Lento #2",
@@ -4334,8 +4335,8 @@
 			"categoryId": "1",
 			"id": "270",
 			"position": [
-				-6423,
-				3053
+				916.41,
+				2077.03
 			],
 			"popup": {
 				"title": "Safe: Kelly County #6",
@@ -4350,8 +4351,8 @@
 			"categoryId": "1",
 			"id": "271",
 			"position": [
-				-6534,
-				3974
+				899.06,
+				2220.94
 			],
 			"popup": {
 				"title": "Safe: Port Gellhorn #4",
@@ -4366,8 +4367,8 @@
 			"categoryId": "1",
 			"id": "272",
 			"position": [
-				-6411,
-				3909
+				918.28,
+				2210.78
 			],
 			"popup": {
 				"title": "Safe: Port Gellhorn #5",
@@ -4382,8 +4383,8 @@
 			"categoryId": "1",
 			"id": "273",
 			"position": [
-				-2674,
-				-3532
+				1502.19,
+				1048.13
 			],
 			"popup": {
 				"title": "Safe: Hamlet #4",
@@ -4398,8 +4399,8 @@
 			"categoryId": "1",
 			"id": "274",
 			"position": [
-				-3008,
-				-3241
+				1450,
+				1093.59
 			],
 			"popup": {
 				"title": "Safe: Hamlet #5",
@@ -4414,8 +4415,8 @@
 			"categoryId": "1",
 			"id": "275",
 			"position": [
-				-3288,
-				-2966
+				1406.25,
+				1136.56
 			],
 			"popup": {
 				"title": "Safe: Vice-Dale County #2",
@@ -4430,8 +4431,8 @@
 			"categoryId": "1",
 			"id": "276",
 			"position": [
-				-3164,
-				4055
+				1425.63,
+				2233.59
 			],
 			"popup": {
 				"title": "Safe: Ambrosia #3",
@@ -4446,8 +4447,8 @@
 			"categoryId": "1",
 			"id": "277",
 			"position": [
-				-2579,
-				4099
+				1517.03,
+				2240.47
 			],
 			"popup": {
 				"title": "Safe: Ambrosia #4",
@@ -4462,8 +4463,8 @@
 			"categoryId": "1",
 			"id": "278",
 			"position": [
-				-2790,
-				4378
+				1484.06,
+				2284.06
 			],
 			"popup": {
 				"title": "Safe: Ambrosia #5",
@@ -4478,8 +4479,8 @@
 			"categoryId": "1",
 			"id": "279",
 			"position": [
-				-3255,
-				4088
+				1411.41,
+				2238.75
 			],
 			"popup": {
 				"title": "Safe: Ambrosia #6",
@@ -4494,8 +4495,8 @@
 			"categoryId": "1",
 			"id": "280",
 			"position": [
-				-6637,
-				71
+				882.97,
+				1611.09
 			],
 			"popup": {
 				"title": "Safe: Capri #3",
@@ -4510,8 +4511,8 @@
 			"categoryId": "1",
 			"id": "281",
 			"position": [
-				-6676,
-				-363
+				876.88,
+				1543.28
 			],
 			"popup": {
 				"title": "Safe: Capri #4",
@@ -4526,8 +4527,8 @@
 			"categoryId": "1",
 			"id": "282",
 			"position": [
-				-6794,
-				142
+				858.44,
+				1622.19
 			],
 			"popup": {
 				"title": "Safe: Capri #5",
@@ -4542,8 +4543,8 @@
 			"categoryId": "1",
 			"id": "283",
 			"position": [
-				-6813,
-				-261
+				855.47,
+				1559.22
 			],
 			"popup": {
 				"title": "Safe: Capri #6",
@@ -4558,8 +4559,8 @@
 			"categoryId": "1",
 			"id": "284",
 			"position": [
-				-7340,
-				691
+				773.13,
+				1707.97
 			],
 			"popup": {
 				"title": "Safe: Capri #7",
@@ -4574,8 +4575,8 @@
 			"categoryId": "1",
 			"id": "285",
 			"position": [
-				-6825,
-				161
+				853.59,
+				1625.16
 			],
 			"popup": {
 				"title": "Safe: Capri #8",
@@ -4590,8 +4591,8 @@
 			"categoryId": "1",
 			"id": "286",
 			"position": [
-				-6808,
-				-209
+				856.25,
+				1567.34
 			],
 			"popup": {
 				"title": "Safe: Capri #9",
@@ -4606,8 +4607,8 @@
 			"categoryId": "1",
 			"id": "287",
 			"position": [
-				-7306,
-				260
+				778.44,
+				1640.63
 			],
 			"popup": {
 				"title": "Safe: Capri #10",
@@ -4622,8 +4623,8 @@
 			"categoryId": "1",
 			"id": "288",
 			"position": [
-				-1182,
-				2642
+				1735.31,
+				2012.81
 			],
 			"popup": {
 				"title": "Safe: Belville #2",
@@ -4638,8 +4639,8 @@
 			"categoryId": "1",
 			"id": "289",
 			"position": [
-				-1398,
-				3042
+				1701.56,
+				2075.31
 			],
 			"popup": {
 				"title": "Safe: Belville #3",
@@ -4654,8 +4655,8 @@
 			"categoryId": "1",
 			"id": "290",
 			"position": [
-				-4758,
-				-3143
+				1176.56,
+				1108.91
 			],
 			"popup": {
 				"title": "Safe: Mariana County #5",
@@ -4670,8 +4671,8 @@
 			"categoryId": "1",
 			"id": "291",
 			"position": [
-				-4942,
-				-3181
+				1147.81,
+				1102.97
 			],
 			"popup": {
 				"title": "Safe: Watson Bay #3",
@@ -4686,8 +4687,8 @@
 			"categoryId": "1",
 			"id": "292",
 			"position": [
-				295,
-				1261
+				1966.09,
+				1797.03
 			],
 			"popup": {
 				"title": "Safe: Vice City #2",
@@ -4702,8 +4703,8 @@
 			"categoryId": "1",
 			"id": "293",
 			"position": [
-				533,
-				1284
+				2003.28,
+				1800.63
 			],
 			"popup": {
 				"title": "Safe: Vice City #3",
@@ -4718,8 +4719,8 @@
 			"categoryId": "1",
 			"id": "294",
 			"position": [
-				592,
-				465
+				2012.5,
+				1672.66
 			],
 			"popup": {
 				"title": "Safe: Vice City #4",
@@ -4734,8 +4735,8 @@
 			"categoryId": "1",
 			"id": "295",
 			"position": [
-				927,
-				627
+				2064.84,
+				1697.97
 			],
 			"popup": {
 				"title": "Safe: Vice Beach #11",
@@ -4750,8 +4751,8 @@
 			"categoryId": "1",
 			"id": "296",
 			"position": [
-				630,
-				1115
+				2018.44,
+				1774.22
 			],
 			"popup": {
 				"title": "Safe: Vice City #5",
@@ -4766,8 +4767,8 @@
 			"categoryId": "1",
 			"id": "297",
 			"position": [
-				529,
-				1132
+				2002.66,
+				1776.88
 			],
 			"popup": {
 				"title": "Safe: Vice City #6",
@@ -4782,8 +4783,8 @@
 			"categoryId": "1",
 			"id": "298",
 			"position": [
-				757,
-				1381
+				2038.28,
+				1815.78
 			],
 			"popup": {
 				"title": "Safe: Vice City #7",
@@ -4798,8 +4799,8 @@
 			"categoryId": "1",
 			"id": "299",
 			"position": [
-				1084,
-				10
+				2089.38,
+				1601.56
 			],
 			"popup": {
 				"title": "Safe: Port Vice City #4",
@@ -4814,8 +4815,8 @@
 			"categoryId": "1",
 			"id": "300",
 			"position": [
-				-250,
-				-2548
+				1880.94,
+				1201.88
 			],
 			"popup": {
 				"title": "Safe: Catalan Key #2",
@@ -4830,8 +4831,8 @@
 			"categoryId": "1",
 			"id": "301",
 			"position": [
-				-1292,
-				450
+				1718.13,
+				1670.31
 			],
 			"popup": {
 				"title": "Safe: Little Cuba #9",
@@ -4846,8 +4847,8 @@
 			"categoryId": "1",
 			"id": "302",
 			"position": [
-				-6362,
-				3594
+				925.94,
+				2161.56
 			],
 			"popup": {
 				"title": "Safe: Kelly County #7",
@@ -4862,8 +4863,8 @@
 			"categoryId": "1",
 			"id": "303",
 			"position": [
-				-6383,
-				3591
+				922.66,
+				2161.09
 			],
 			"popup": {
 				"title": "Safe: Kelly County #8",
@@ -4878,8 +4879,8 @@
 			"categoryId": "1",
 			"id": "304",
 			"position": [
-				-4746,
-				2469
+				1178.44,
+				1985.78
 			],
 			"popup": {
 				"title": "Safe: Kelly County #9",
@@ -4894,8 +4895,8 @@
 			"categoryId": "1",
 			"id": "305",
 			"position": [
-				-2610,
-				1391
+				1512.19,
+				1817.34
 			],
 			"popup": {
 				"title": "Safe: Leonard County #2",
@@ -4910,8 +4911,8 @@
 			"categoryId": "1",
 			"id": "306",
 			"position": [
-				148,
-				5275
+				1943.13,
+				2424.22
 			],
 			"popup": {
 				"title": "Safe: Leonard County #3",
@@ -4926,8 +4927,8 @@
 			"categoryId": "1",
 			"id": "307",
 			"position": [
-				-763,
-				4373
+				1800.78,
+				2283.28
 			],
 			"popup": {
 				"title": "Safe: Leonard County #4",
@@ -4942,8 +4943,8 @@
 			"categoryId": "1",
 			"id": "308",
 			"position": [
-				-616,
-				1278
+				1823.75,
+				1799.69
 			],
 			"popup": {
 				"title": "Cash Box (behind a locked door)",
@@ -4958,8 +4959,8 @@
 			"categoryId": "1",
 			"id": "309",
 			"position": [
-				-968,
-				1150
+				1768.75,
+				1779.69
 			],
 			"popup": {
 				"title": "Safe (no code)",
@@ -4974,8 +4975,8 @@
 			"categoryId": "1",
 			"id": "310",
 			"position": [
-				-2405,
-				1181
+				1544.22,
+				1784.53
 			],
 			"popup": {
 				"title": "Safe (underground bunker)",
@@ -4990,8 +4991,8 @@
 			"categoryId": "1",
 			"id": "311",
 			"position": [
-				-1126,
-				1362
+				1744.06,
+				1812.81
 			],
 			"popup": {
 				"title": "Safe (house)",

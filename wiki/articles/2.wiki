@@ -1,6 +1,31 @@
 <!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
 ==Interactive Map==
-{{Map|data=Map:GTA VI: Banks and Vaults}}
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:1510, y:1814, title:Fleeca - Washington Beach, description:Vice Beach
+|x:1696, y:51, title:Fleeca - Ocean Beach, description:Vice Beach
+|x:-2685, y:-6154, title:Fleeca - Key Lento, description:Key Lento
+|x:-5059, y:-3274, title:Shorefront - Watson Bay, description:Watson Bay
+|x:-6934, y:272, title:Gibson Brothers Bank, description:Capri
+|x:-1312, y:-1802, title:Lombank - Peacock Bay, description:Vice City
+|x:-1261, y:-1699, title:Fleeca - Peacock Bay, description:Vice City
+|x:-755, y:-227, title:Shorefront - Downtown, description:Vice City
+|x:-1350, y:803, title:Shorefront - Rockridge, description:Vice City
+|x:-346, y:1616, title:Lombank - Bayside, description:Vice City
+|x:1760, y:1318, title:Lombank - Ocean Beach, description:Vice Beach
+|x:1808, y:509, title:Fleeca - Ocean Beach, description:Vice Beach
+|x:1626, y:234, title:Shorefront - Ocean Beach, description:Vice Beach
+|x:-1389, y:2806, title:Druthers State Bank, description:Leonida
+|x:-2758, y:4378, title:Shorefront - Ambrosia, description:Ambrosia
+|x:-1722, y:-490, title:Fleeca - VCIA, description:Vice City
+|x:-938, y:-1101, title:Fleeca - Tequesta, description:Vice City
+|x:-579, y:-314, title:Lombank - Downtown, description:Vice City
+|x:-717, y:-176, title:Fleeca - Downtown, description:Vice City
+|x:1661, y:32, title:Lombank - Ocean Beach, description:Vice Beach
+|x:1418, y:355, title:Lombank - Ocean Beach, description:Vice Beach
+|x:1776, y:1146, title:Shorefront - Ocean Beach, description:Vice Beach
+}}
 
 ==Locations==
 22 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>

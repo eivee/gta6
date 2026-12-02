@@ -1,19 +1,20 @@
 {
-	"mapTiles": "leonida-day",
-	"mapTilesVersion": "1795106372277",
-	"mapBounds": [
-		[
-			-12000,
-			-10000
-		],
-		[
-			5000,
-			12000
-		]
-	],
+	"mapImage": "Leonida-GTAVI-Map.jpg",
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"coordinateOrder": "xy",
+	"mapBounds": [
+		[
+			0,
+			0
+		],
+		[
+			3520,
+			3520
+		]
+	],
+	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -30,8 +31,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				-3520,
-				7562
+				1370,
+				2781.5
 			],
 			"popup": {
 				"title": "Top Fun Drones - Abandoned Mining Pit",
@@ -46,8 +47,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				-3517,
-				7562
+				1370.5,
+				2781.5
 			],
 			"popup": {
 				"title": "Top Fun Drones - Adler Creek",
@@ -62,8 +63,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				-3514,
-				7558
+				1371,
+				2781
 			],
 			"popup": {
 				"title": "Top Fun Drones - MacAlister Gold Mine",
@@ -78,8 +79,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				-736,
-				6170
+				1805,
+				2564
 			],
 			"popup": {
 				"title": "Top Fun Drones - Tallaloko Lakeside Resort",
@@ -94,8 +95,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				-733,
-				6166
+				1805.5,
+				2563.5
 			],
 			"popup": {
 				"title": "Top Fun Drones - Rushwood Logging",
@@ -110,8 +111,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				-730,
-				6163
+				1806,
+				2563
 			],
 			"popup": {
 				"title": "Top Fun Drones - Millport",
@@ -126,8 +127,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				-7405,
-				5075
+				763,
+				2393
 			],
 			"popup": {
 				"title": "Top Fun Drones - Draper Refinery West",
@@ -142,8 +143,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				-7411,
-				5072
+				762,
+				2392.5
 			],
 			"popup": {
 				"title": "Top Fun Drones - Draper Refinery East",
@@ -158,8 +159,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				-7418,
-				5069
+				761,
+				2392
 			],
 			"popup": {
 				"title": "Top Fun Drones - Draper Island Terminal",
@@ -174,8 +175,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				-5606,
-				5046
+				1044,
+				2388.5
 			],
 			"popup": {
 				"title": "Top Fun Drones - Port Gellhorn",
@@ -190,8 +191,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				-5610,
-				5046
+				1043.5,
+				2388.5
 			],
 			"popup": {
 				"title": "Top Fun Drones - Red Apple Orchard",
@@ -206,8 +207,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				-5613,
-				5043
+				1043,
+				2388
 			],
 			"popup": {
 				"title": "Top Fun Drones - Manifest Canyon",
@@ -222,8 +223,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				-278,
-				3654
+				1876.5,
+				2171
 			],
 			"popup": {
 				"title": "Top Fun Drones - Evergreen Mall",
@@ -238,8 +239,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				-282,
-				3654
+				1876,
+				2171
 			],
 			"popup": {
 				"title": "Top Fun Drones - Thundergolf",
@@ -254,8 +255,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				-288,
-				3654
+				1875,
+				2171
 			],
 			"popup": {
 				"title": "Top Fun Drones - Hot Skidz",
@@ -270,8 +271,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				-2669,
-				3251
+				1503,
+				2108
 			],
 			"popup": {
 				"title": "Top Fun Drones - Waste Transfer Services",
@@ -286,8 +287,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				-2669,
-				3251
+				1503,
+				2108
 			],
 			"popup": {
 				"title": "Top Fun Drones - Allied Crystal",
@@ -302,8 +303,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				-2672,
-				3251
+				1502.5,
+				2108
 			],
 			"popup": {
 				"title": "Top Fun Drones - Captain O'Malley Marina",
@@ -318,8 +319,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				1366,
-				2246
+				2133.5,
+				1951
 			],
 			"popup": {
 				"title": "Top Fun Drones - St. Vitus Medical Center",
@@ -334,8 +335,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				1363,
-				2246
+				2133,
+				1951
 			],
 			"popup": {
 				"title": "Top Fun Drones - Vice Regal Hotel",
@@ -350,8 +351,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				1360,
-				2246
+				2132.5,
+				1951
 			],
 			"popup": {
 				"title": "Top Fun Drones - Leaf Links",
@@ -366,8 +367,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				-4211,
-				922
+				1262,
+				1744
 			],
 			"popup": {
 				"title": "Top Fun Drones - Camp Moonflower",
@@ -382,8 +383,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				-4218,
-				922
+				1261,
+				1744
 			],
 			"popup": {
 				"title": "Top Fun Drones - Swampy Sal's Safari Park",
@@ -398,8 +399,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				-4224,
-				922
+				1260,
+				1744
 			],
 			"popup": {
 				"title": "Top Fun Drones - Kowaachobee Village",
@@ -414,8 +415,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				-2854,
-				784
+				1474,
+				1722.5
 			],
 			"popup": {
 				"title": "Top Fun Drones - Tisha-Wocka Flea Market",
@@ -430,8 +431,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				-2858,
-				781
+				1473.5,
+				1722
 			],
 			"popup": {
 				"title": "Top Fun Drones - Apollo Aggregates",
@@ -446,8 +447,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				-2861,
-				781
+				1473,
+				1722
 			],
 			"popup": {
 				"title": "Top Fun Drones - Navitrak",
@@ -462,8 +463,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				-6467,
-				490
+				909.5,
+				1676.5
 			],
 			"popup": {
 				"title": "Top Fun Drones - Capri Lake",
@@ -478,8 +479,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				-6470,
-				490
+				909,
+				1676.5
 			],
 			"popup": {
 				"title": "Top Fun Drones - Ravella Drive",
@@ -494,8 +495,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				-6477,
-				490
+				908,
+				1676.5
 			],
 			"popup": {
 				"title": "Top Fun Drones - Capri Train Station",
@@ -510,8 +511,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				54,
-				144
+				1928.5,
+				1622.5
 			],
 			"popup": {
 				"title": "Top Fun Drones - Wildland Zoo",
@@ -526,8 +527,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				48,
-				141
+				1927.5,
+				1622
 			],
 			"popup": {
 				"title": "Top Fun Drones - Shoreline Market",
@@ -542,8 +543,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				45,
-				134
+				1927,
+				1621
 			],
 			"popup": {
 				"title": "Top Fun Drones - Future Leonida Art Museum",
@@ -558,8 +559,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				1789,
-				-886
+				2199.5,
+				1461.5
 			],
 			"popup": {
 				"title": "Top Fun Drones - Ivory Tower",
@@ -574,8 +575,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				1782,
-				-890
+				2198.5,
+				1461
 			],
 			"popup": {
 				"title": "Top Fun Drones - The Jamaica",
@@ -590,8 +591,8 @@
 			"categoryId": "1",
 			"id": "36",
 			"position": [
-				1779,
-				-890
+				2198,
+				1461
 			],
 			"popup": {
 				"title": "Top Fun Drones - Avarice Petroleum",
@@ -606,8 +607,8 @@
 			"categoryId": "1",
 			"id": "37",
 			"position": [
-				-4035,
-				-2922
+				1289.5,
+				1143.5
 			],
 			"popup": {
 				"title": "Top Fun Drones - Marshland Animal Park",
@@ -622,8 +623,8 @@
 			"categoryId": "1",
 			"id": "38",
 			"position": [
-				-4038,
-				-2925
+				1289,
+				1143
 			],
 			"popup": {
 				"title": "Top Fun Drones - Watson Bay",
@@ -638,8 +639,8 @@
 			"categoryId": "1",
 			"id": "39",
 			"position": [
-				-4042,
-				-2925
+				1288.5,
+				1143
 			],
 			"popup": {
 				"title": "Top Fun Drones - Leonida RC Raceway",
@@ -654,8 +655,8 @@
 			"categoryId": "1",
 			"id": "40",
 			"position": [
-				-2234,
-				-3334
+				1571,
+				1079
 			],
 			"popup": {
 				"title": "Top Fun Drones - Deep Roots",
@@ -670,8 +671,8 @@
 			"categoryId": "1",
 			"id": "41",
 			"position": [
-				-2230,
-				-3334
+				1571.5,
+				1079
 			],
 			"popup": {
 				"title": "Top Fun Drones - Power Station South",
@@ -686,8 +687,8 @@
 			"categoryId": "1",
 			"id": "42",
 			"position": [
-				-2224,
-				-3334
+				1572.5,
+				1079
 			],
 			"popup": {
 				"title": "Top Fun Drones - Power Station North",

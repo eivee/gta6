@@ -1,19 +1,20 @@
 {
-	"mapTiles": "leonida-day",
-	"mapTilesVersion": "1795106372277",
-	"mapBounds": [
-		[
-			-12000,
-			-10000
-		],
-		[
-			5000,
-			12000
-		]
-	],
+	"mapImage": "Leonida-GTAVI-Map.jpg",
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"coordinateOrder": "xy",
+	"mapBounds": [
+		[
+			0,
+			0
+		],
+		[
+			3520,
+			3520
+		]
+	],
+	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -30,8 +31,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				1510,
-				1814
+				2156,
+				1883.5
 			],
 			"popup": {
 				"title": "Fleeca - Washington Beach",
@@ -46,8 +47,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				1696,
-				51
+				2185,
+				1608
 			],
 			"popup": {
 				"title": "Fleeca - Ocean Beach",
@@ -62,8 +63,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				-2685,
-				-6154
+				1500.5,
+				638.5
 			],
 			"popup": {
 				"title": "Fleeca - Key Lento",
@@ -78,8 +79,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				-5059,
-				-3274
+				1129.5,
+				1088.5
 			],
 			"popup": {
 				"title": "Shorefront - Watson Bay",
@@ -94,8 +95,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				-6934,
-				272
+				836.5,
+				1642.5
 			],
 			"popup": {
 				"title": "Gibson Brothers Bank",
@@ -110,8 +111,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				-1312,
-				-1802
+				1715,
+				1318.5
 			],
 			"popup": {
 				"title": "Lombank - Peacock Bay",
@@ -126,8 +127,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				-1261,
-				-1699
+				1723,
+				1334.5
 			],
 			"popup": {
 				"title": "Fleeca - Peacock Bay",
@@ -142,8 +143,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				-755,
-				-227
+				1802,
+				1564.5
 			],
 			"popup": {
 				"title": "Shorefront - Downtown",
@@ -158,8 +159,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				-1350,
-				803
+				1709,
+				1725.5
 			],
 			"popup": {
 				"title": "Shorefront - Rockridge",
@@ -174,8 +175,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				-346,
-				1616
+				1866,
+				1852.5
 			],
 			"popup": {
 				"title": "Lombank - Bayside",
@@ -190,8 +191,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				1760,
-				1318
+				2195,
+				1806
 			],
 			"popup": {
 				"title": "Lombank - Ocean Beach",
@@ -206,8 +207,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				1808,
-				509
+				2202.5,
+				1679.5
 			],
 			"popup": {
 				"title": "Fleeca - Ocean Beach",
@@ -222,8 +223,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				1626,
-				234
+				2174,
+				1636.5
 			],
 			"popup": {
 				"title": "Shorefront - Ocean Beach",
@@ -238,8 +239,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				-1389,
-				2806
+				1703,
+				2038.5
 			],
 			"popup": {
 				"title": "Druthers State Bank",
@@ -254,8 +255,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				-2758,
-				4378
+				1489,
+				2284
 			],
 			"popup": {
 				"title": "Shorefront - Ambrosia",
@@ -270,8 +271,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				-1722,
-				-490
+				1651,
+				1523.5
 			],
 			"popup": {
 				"title": "Fleeca - VCIA",
@@ -286,8 +287,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				-938,
-				-1101
+				1773.5,
+				1428
 			],
 			"popup": {
 				"title": "Fleeca - Tequesta",
@@ -302,8 +303,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				-579,
-				-314
+				1829.5,
+				1551
 			],
 			"popup": {
 				"title": "Lombank - Downtown",
@@ -318,8 +319,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				-717,
-				-176
+				1808,
+				1572.5
 			],
 			"popup": {
 				"title": "Fleeca - Downtown",
@@ -334,8 +335,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				1661,
-				32
+				2179.5,
+				1605
 			],
 			"popup": {
 				"title": "Lombank - Ocean Beach",
@@ -350,8 +351,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				1418,
-				355
+				2141.5,
+				1655.5
 			],
 			"popup": {
 				"title": "Lombank - Ocean Beach",
@@ -366,8 +367,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				1776,
-				1146
+				2197.5,
+				1779
 			],
 			"popup": {
 				"title": "Shorefront - Ocean Beach",
@@ -382,8 +383,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				-6522,
-				507
+				900.94,
+				1679.22
 			],
 			"popup": {
 				"title": "ATM",
@@ -398,8 +399,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				-7086,
-				317
+				812.81,
+				1649.53
 			],
 			"popup": {
 				"title": "ATM (Bank of Liberty)",
@@ -414,8 +415,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				-1274,
-				6329
+				1720.94,
+				2588.91
 			],
 			"popup": {
 				"title": "ATM: Xero Gas Station - Millport",
@@ -430,8 +431,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				-3157,
-				6977
+				1426.72,
+				2690.16
 			],
 			"popup": {
 				"title": "ATM: Lummox County",
@@ -446,8 +447,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				-4490,
-				224
+				1218.44,
+				1635
 			],
 			"popup": {
 				"title": "ATM: Vice-Dale County #8",
@@ -462,8 +463,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				-1411,
-				2522
+				1699.53,
+				1994.06
 			],
 			"popup": {
 				"title": "ATM: Belville #2",
@@ -478,8 +479,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				-1425,
-				6369
+				1697.34,
+				2595.16
 			],
 			"popup": {
 				"title": "ATM: Millport",
@@ -494,8 +495,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				-4927,
-				-3427
+				1150.16,
+				1064.53
 			],
 			"popup": {
 				"title": "ATM: Watson Bay",
@@ -510,8 +511,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				-1118,
-				6483
+				1745.31,
+				2612.97
 			],
 			"popup": {
 				"title": "ATM: Millport #2",
@@ -526,8 +527,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				-6846,
-				535
+				850.31,
+				1683.59
 			],
 			"popup": {
 				"title": "ATM: Capri #3",
@@ -542,8 +543,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				-2652,
-				4152
+				1505.63,
+				2248.75
 			],
 			"popup": {
 				"title": "ATM: Ambrosia",
@@ -558,8 +559,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				-5143,
-				-3194
+				1116.41,
+				1100.94
 			],
 			"popup": {
 				"title": "ATM: Watson Bay #2",
@@ -574,8 +575,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				2021,
-				1186
+				2235.78,
+				1785.31
 			],
 			"popup": {
 				"title": "ATM: Ocean Beach #8",
@@ -590,8 +591,8 @@
 			"categoryId": "1",
 			"id": "36",
 			"position": [
-				-4046,
-				7175
+				1287.81,
+				2721.09
 			],
 			"popup": {
 				"title": "ATM: Lummox County #2",
@@ -606,8 +607,8 @@
 			"categoryId": "1",
 			"id": "37",
 			"position": [
-				-5759,
-				6616
+				1020.16,
+				2633.75
 			],
 			"popup": {
 				"title": "ATM: Lummox County #3",
@@ -622,8 +623,8 @@
 			"categoryId": "1",
 			"id": "38",
 			"position": [
-				-1551,
-				2851
+				1677.66,
+				2045.47
 			],
 			"popup": {
 				"title": "ATM: Belville #3",
@@ -638,8 +639,8 @@
 			"categoryId": "1",
 			"id": "39",
 			"position": [
-				-5051,
-				-3280
+				1130.78,
+				1087.5
 			],
 			"popup": {
 				"title": "ATM: Watson Bay #3",
@@ -654,8 +655,8 @@
 			"categoryId": "1",
 			"id": "40",
 			"position": [
-				-6922,
-				38
+				838.44,
+				1605.94
 			],
 			"popup": {
 				"title": "ATM: Capri #4",
@@ -670,8 +671,8 @@
 			"categoryId": "1",
 			"id": "41",
 			"position": [
-				-343,
-				3937
+				1866.41,
+				2215.16
 			],
 			"popup": {
 				"title": "ATM: Waning Sands #8",
@@ -686,8 +687,8 @@
 			"categoryId": "1",
 			"id": "42",
 			"position": [
-				2028,
-				1158
+				2236.88,
+				1780.94
 			],
 			"popup": {
 				"title": "ATM: Ocean Beach #9",
@@ -702,8 +703,8 @@
 			"categoryId": "1",
 			"id": "43",
 			"position": [
-				1992,
-				1168
+				2231.25,
+				1782.5
 			],
 			"popup": {
 				"title": "ATM: Ocean Beach #10",
@@ -718,8 +719,8 @@
 			"categoryId": "1",
 			"id": "44",
 			"position": [
-				-1103,
-				6490
+				1747.66,
+				2614.06
 			],
 			"popup": {
 				"title": "ATM: Millport #3",
@@ -734,8 +735,8 @@
 			"categoryId": "1",
 			"id": "45",
 			"position": [
-				-2768,
-				4334
+				1487.5,
+				2277.19
 			],
 			"popup": {
 				"title": "ATM: Ambrosia #2",
@@ -750,8 +751,8 @@
 			"categoryId": "1",
 			"id": "46",
 			"position": [
-				170,
-				4038
+				1946.56,
+				2230.94
 			],
 			"popup": {
 				"title": "ATM: Waning Sands #9",
@@ -766,8 +767,8 @@
 			"categoryId": "1",
 			"id": "47",
 			"position": [
-				-5345,
-				3509
+				1084.84,
+				2148.28
 			],
 			"popup": {
 				"title": "ATM: Kelly County #6",
@@ -782,8 +783,8 @@
 			"categoryId": "1",
 			"id": "48",
 			"position": [
-				-2762,
-				4377
+				1488.44,
+				2283.91
 			],
 			"popup": {
 				"title": "ATM: Ambrosia #3",
@@ -798,8 +799,8 @@
 			"categoryId": "1",
 			"id": "49",
 			"position": [
-				-4846,
-				-3377
+				1162.81,
+				1072.34
 			],
 			"popup": {
 				"title": "ATM: Watson Bay #4",
@@ -814,8 +815,8 @@
 			"categoryId": "1",
 			"id": "50",
 			"position": [
-				-1390,
-				2803
+				1702.81,
+				2037.97
 			],
 			"popup": {
 				"title": "ATM: Belville #4",
@@ -830,8 +831,8 @@
 			"categoryId": "1",
 			"id": "51",
 			"position": [
-				-6532,
-				-182
+				899.38,
+				1571.56
 			],
 			"popup": {
 				"title": "ATM: Capri #5",
@@ -846,8 +847,8 @@
 			"categoryId": "1",
 			"id": "52",
 			"position": [
-				-196,
-				4020
+				1889.38,
+				2228.13
 			],
 			"popup": {
 				"title": "ATM: Waning Sands #10",
@@ -862,8 +863,8 @@
 			"categoryId": "1",
 			"id": "53",
 			"position": [
-				-191,
-				3974
+				1890.16,
+				2220.94
 			],
 			"popup": {
 				"title": "ATM: Waning Sands #11",
@@ -878,8 +879,8 @@
 			"categoryId": "1",
 			"id": "54",
 			"position": [
-				-310,
-				-1862
+				1871.56,
+				1309.06
 			],
 			"popup": {
 				"title": "ATM: Catalan Key #3",
@@ -894,8 +895,8 @@
 			"categoryId": "1",
 			"id": "55",
 			"position": [
-				-1518,
-				224
+				1682.81,
+				1635
 			],
 			"popup": {
 				"title": "ATM: Little Cuba #10",
@@ -910,8 +911,8 @@
 			"categoryId": "1",
 			"id": "56",
 			"position": [
-				-1656,
-				-2053
+				1661.25,
+				1279.22
 			],
 			"popup": {
 				"title": "ATM: Southside #6",

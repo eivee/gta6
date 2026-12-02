@@ -1,19 +1,20 @@
 {
-	"mapTiles": "leonida-day",
-	"mapTilesVersion": "1795106372277",
-	"mapBounds": [
-		[
-			-12000,
-			-10000
-		],
-		[
-			5000,
-			12000
-		]
-	],
+	"mapImage": "Leonida-GTAVI-Map.jpg",
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"coordinateOrder": "xy",
+	"mapBounds": [
+		[
+			0,
+			0
+		],
+		[
+			3520,
+			3520
+		]
+	],
+	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -30,8 +31,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				-1715,
-				-1830
+				1652,
+				1314
 			],
 			"popup": {
 				"title": "PTT Youngin$ Compound",
@@ -46,8 +47,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				-4502,
-				-4435
+				1216.5,
+				907
 			],
 			"popup": {
 				"title": "Fishing Shacks",
@@ -62,8 +63,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				-3478,
-				-4490
+				1376.5,
+				898.5
 			],
 			"popup": {
 				"title": "Sunrise RV Park",
@@ -78,8 +79,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				-3011,
-				-4118
+				1449.5,
+				956.5
 			],
 			"popup": {
 				"title": "Manatee Motel",
@@ -94,8 +95,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				-6387,
-				3216
+				922,
+				2102.5
 			],
 			"popup": {
 				"title": "Kingpin Bowling",
@@ -110,8 +111,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				-6499,
-				3558
+				904.5,
+				2156
 			],
 			"popup": {
 				"title": "June Warehouse",
@@ -126,8 +127,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				-6861,
-				3958
+				848,
+				2218.5
 			],
 			"popup": {
 				"title": "La Cascara Motel",
@@ -142,8 +143,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				-6557,
-				4339
+				895.5,
+				2278
 			],
 			"popup": {
 				"title": "Brooks Boatworks",
@@ -158,8 +159,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				-6362,
-				4323
+				926,
+				2275.5
 			],
 			"popup": {
 				"title": "Robbery Opportunity - Kolts & Associates",
@@ -174,8 +175,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				-2477,
-				-3408
+				1533,
+				1067.5
 			],
 			"popup": {
 				"title": "M7: Nova Auto Junkyard",
@@ -190,8 +191,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				-1357,
-				7114
+				1708,
+				2711.5
 			],
 			"popup": {
 				"title": "Robbery Opportunity - M7",
@@ -206,8 +207,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				-5357,
-				-3136
+				1083,
+				1110
 			],
 			"popup": {
 				"title": "Palmer Fishing Warehouse",
@@ -222,8 +223,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				-1197,
-				3722
+				1733,
+				2181.5
 			],
 			"popup": {
 				"title": "Farm Fix Meth Lab",
@@ -238,8 +239,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				-2013,
-				3917
+				1605.5,
+				2212
 			],
 			"popup": {
 				"title": "Robbery Opportunity",
@@ -254,8 +255,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				-3021,
-				3965
+				1448,
+				2219.5
 			],
 			"popup": {
 				"title": "Irons Building Supply",
@@ -270,8 +271,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				-390,
-				1920
+				1859,
+				1900
 			],
 			"popup": {
 				"title": "Sound4Sound Studio",
@@ -286,8 +287,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				-784,
-				1706
+				1797.5,
+				1866.5
 			],
 			"popup": {
 				"title": "San4San: La Perle Trap House",
@@ -302,8 +303,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				-995,
-				1491
+				1764.5,
+				1833
 			],
 			"popup": {
 				"title": "Robbery Opportunity - San4San",
@@ -318,8 +319,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				-1264,
-				1203
+				1722.5,
+				1788
 			],
 			"popup": {
 				"title": "JanJak’s Garage",
@@ -334,8 +335,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				-1334,
-				701
+				1711.5,
+				1709.5
 			],
 			"popup": {
 				"title": "Robbery Opportunity - San4San",
@@ -350,8 +351,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				-1683,
-				-1971
+				1657,
+				1292
 			],
 			"popup": {
 				"title": "PTT Youngin$: Kamar Devon Community Center",
@@ -366,8 +367,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				-1715,
-				-2160
+				1652,
+				1262.5
 			],
 			"popup": {
 				"title": "PTT Youngin$: Southside Trap House",
@@ -382,8 +383,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				-1418,
-				179
+				1698.5,
+				1628
 			],
 			"popup": {
 				"title": "Robbery Opportunity - The Guardia Brothers",
@@ -398,8 +399,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				-1130,
-				387
+				1743.5,
+				1660.5
 			],
 			"popup": {
 				"title": "Casa Guardia",
@@ -414,8 +415,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				-1539,
-				579
+				1679.5,
+				1690.5
 			],
 			"popup": {
 				"title": "Robbery Opportunity - The Guardia Brothers",
@@ -430,8 +431,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				-2454,
-				-5984
+				1536.5,
+				665
 			],
 			"popup": {
 				"title": "Exotic Animals Front",
@@ -446,8 +447,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				-1427,
-				-1344
+				1697,
+				1390
 			],
 			"popup": {
 				"title": "Slator Towing Inc",
@@ -462,8 +463,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				125,
-				358
+				1939.5,
+				1656
 			],
 			"popup": {
 				"title": "Chatfield Storage & Logistics",
@@ -478,8 +479,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				-2342,
-				691
+				1554,
+				1708
 			],
 			"popup": {
 				"title": "Leonida Carrier Warehouse",
@@ -494,8 +495,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				-1062,
-				1261
+				1754,
+				1797
 			],
 			"popup": {
 				"title": "Cigar Import Front",
@@ -510,8 +511,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				-3379,
-				2822
+				1392,
+				2041
 			],
 			"popup": {
 				"title": "Gas Station Meth Front",
@@ -526,8 +527,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				-6336,
-				3283
+				930,
+				2113
 			],
 			"popup": {
 				"title": "Backroom Weed Front",
@@ -542,8 +543,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				-3891,
-				8595
+				1312,
+				2943
 			],
 			"popup": {
 				"title": "Carter Mining Boathouse",
@@ -558,8 +559,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				-835,
-				2778
+				1789.5,
+				2034
 			],
 			"popup": {
 				"title": "Drumboyz",
@@ -574,8 +575,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				-4714,
-				4150
+				1183.5,
+				2248.5
 			],
 			"popup": {
 				"title": "Criminals: Walker Farm",
@@ -590,8 +591,8 @@
 			"categoryId": "1",
 			"id": "36",
 			"position": [
-				-2765,
-				4064
+				1488,
+				2235
 			],
 			"popup": {
 				"title": "Final Chapter: Hog Stars Garage",
@@ -606,8 +607,8 @@
 			"categoryId": "1",
 			"id": "37",
 			"position": [
-				496,
-				1213
+				1997.5,
+				1789.5
 			],
 			"popup": {
 				"title": "Criminals: Vespucci Mansion",
@@ -622,8 +623,8 @@
 			"categoryId": "1",
 			"id": "38",
 			"position": [
-				1818,
-				602
+				2204,
+				1694
 			],
 			"popup": {
 				"title": "Criminals: Ocean Beach Lab",
@@ -638,8 +639,8 @@
 			"categoryId": "1",
 			"id": "39",
 			"position": [
-				-5341,
-				-1168
+				1085.5,
+				1417.5
 			],
 			"popup": {
 				"title": "Criminals: Industrial Weed Grow",
@@ -654,8 +655,8 @@
 			"categoryId": "1",
 			"id": "40",
 			"position": [
-				-1706,
-				-1818
+				1653.5,
+				1316
 			],
 			"popup": {
 				"title": "PTT Youngin$: Illegal Goods Store",
@@ -670,8 +671,8 @@
 			"categoryId": "1",
 			"id": "41",
 			"position": [
-				-4947,
-				-2547
+				1147,
+				1202
 			],
 			"popup": {
 				"title": "Criminals: Mill Station Radar Base",
@@ -686,8 +687,8 @@
 			"categoryId": "1",
 			"id": "42",
 			"position": [
-				-4576,
-				-2938
+				1205,
+				1141
 			],
 			"popup": {
 				"title": "La Polilla Negra: Watson Bay Safehouse",
@@ -702,8 +703,8 @@
 			"categoryId": "1",
 			"id": "43",
 			"position": [
-				-4204,
-				1924
+				1263.13,
+				1900.63
 			],
 			"popup": {
 				"title": "Small Weed Farm",
@@ -718,8 +719,8 @@
 			"categoryId": "1",
 			"id": "44",
 			"position": [
-				-4573,
-				-2933
+				1205.47,
+				1141.72
 			],
 			"popup": {
 				"title": "Gang Compound",

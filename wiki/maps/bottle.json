@@ -1,19 +1,20 @@
 {
-	"mapTiles": "leonida-day",
-	"mapTilesVersion": "1795106372277",
-	"mapBounds": [
-		[
-			-12000,
-			-10000
-		],
-		[
-			5000,
-			12000
-		]
-	],
+	"mapImage": "Leonida-GTAVI-Map.jpg",
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"coordinateOrder": "xy",
+	"mapBounds": [
+		[
+			0,
+			0
+		],
+		[
+			3520,
+			3520
+		]
+	],
+	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -30,8 +31,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				-3747,
-				-5866
+				1334.5,
+				683.5
 			],
 			"popup": {
 				"title": "Message in a Bottle 6",
@@ -46,8 +47,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				-3142,
-				-5962
+				1429,
+				668.5
 			],
 			"popup": {
 				"title": "Message in a Bottle 1",
@@ -62,8 +63,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				-2867,
-				-5635
+				1472,
+				719.5
 			],
 			"popup": {
 				"title": "Message in a Bottle 2",
@@ -78,8 +79,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				-2835,
-				-5472
+				1477,
+				745
 			],
 			"popup": {
 				"title": "Message in a Bottle 3",
@@ -94,8 +95,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				-2538,
-				-5101
+				1523.5,
+				803
 			],
 			"popup": {
 				"title": "Message in a Bottle 4",
@@ -110,8 +111,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				-1974,
-				-4659
+				1611.5,
+				872
 			],
 			"popup": {
 				"title": "Message in a Bottle 5",

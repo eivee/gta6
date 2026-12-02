@@ -1,19 +1,20 @@
 {
-	"mapTiles": "leonida-day",
-	"mapTilesVersion": "1795106372277",
-	"mapBounds": [
-		[
-			-12000,
-			-10000
-		],
-		[
-			5000,
-			12000
-		]
-	],
+	"mapImage": "Leonida-GTAVI-Map.jpg",
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"coordinateOrder": "xy",
+	"mapBounds": [
+		[
+			0,
+			0
+		],
+		[
+			3520,
+			3520
+		]
+	],
+	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -30,8 +31,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				-2541,
-				-3645
+				1523,
+				1030.5
 			],
 			"popup": {
 				"title": "Quick Buck - Hamlet",
@@ -46,8 +47,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				-2234,
-				-3261
+				1571,
+				1090.5
 			],
 			"popup": {
 				"title": "Payline Loans 247",
@@ -62,8 +63,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				-1654,
-				-2048
+				1661.5,
+				1280
 			],
 			"popup": {
 				"title": "Payday Loans Store - Southside",
@@ -78,8 +79,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				-1293,
-				442
+				1718,
+				1669
 			],
 			"popup": {
 				"title": "Payday Loans Store - Little Cuba",
@@ -94,8 +95,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				-1152,
-				1011
+				1740,
+				1758
 			],
 			"popup": {
 				"title": "Payday Loans Store - Rockridge",
@@ -110,8 +111,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				-611,
-				1648
+				1824.5,
+				1857.5
 			],
 			"popup": {
 				"title": "Quick Buck - La Perle",
@@ -126,8 +127,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				-6413,
-				3914
+				918,
+				2211.5
 			],
 			"popup": {
 				"title": "Cash Flow",

@@ -1,19 +1,20 @@
 {
-	"mapTiles": "leonida-day",
-	"mapTilesVersion": "1795106372277",
-	"mapBounds": [
-		[
-			-12000,
-			-10000
-		],
-		[
-			5000,
-			12000
-		]
-	],
+	"mapImage": "Leonida-GTAVI-Map.jpg",
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"coordinateOrder": "xy",
+	"mapBounds": [
+		[
+			0,
+			0
+		],
+		[
+			3520,
+			3520
+		]
+	],
+	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -30,8 +31,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				1546,
-				2563
+				2161.5,
+				2000.5
 			],
 			"popup": {
 				"title": "Brandy Carmine Knife Flight",
@@ -46,8 +47,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				1661,
-				2467
+				2179.5,
+				1985.5
 			],
 			"popup": {
 				"title": "Maison Estaque Knife Flight",
@@ -62,8 +63,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				1693,
-				2339
+				2184.5,
+				1965.5
 			],
 			"popup": {
 				"title": "The Wash Haus Knife Flight",
@@ -78,8 +79,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				1798,
-				2147
+				2201,
+				1935.5
 			],
 			"popup": {
 				"title": "Jia Luxury Condos Knife Flight",
@@ -94,8 +95,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				1834,
-				2086
+				2206.5,
+				1926
 			],
 			"popup": {
 				"title": "The Zaffre Knife Flight",
@@ -110,8 +111,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				1936,
-				1946
+				2222.5,
+				1904
 			],
 			"popup": {
 				"title": "Lampedusa Knife Flight",
@@ -126,8 +127,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				-362,
-				1402
+				1863.5,
+				1819
 			],
 			"popup": {
 				"title": "Tidemark Knife Flight",
@@ -142,8 +143,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				-451,
-				1136
+				1849.5,
+				1777.5
 			],
 			"popup": {
 				"title": "Archipelago Apartments Knife Flight",
@@ -158,8 +159,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				2032,
-				1030
+				2237.5,
+				1761
 			],
 			"popup": {
 				"title": "The Amalfi Knife Flight",
@@ -174,8 +175,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				-442,
-				899
+				1851,
+				1740.5
 			],
 			"popup": {
 				"title": "Aida Towers Knife Flight",
@@ -190,8 +191,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				-480,
-				541
+				1845,
+				1684.5
 			],
 			"popup": {
 				"title": "Flora Hotel Knife Flight",
@@ -206,8 +207,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				-490,
-				515
+				1843.5,
+				1680.5
 			],
 			"popup": {
 				"title": "Derwent Towers Knife Flight",
@@ -222,8 +223,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				-490,
-				454
+				1843.5,
+				1671
 			],
 			"popup": {
 				"title": "Nauticus Condominiums Knife Flight",
@@ -238,8 +239,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				1338,
-				288
+				2129,
+				1645
 			],
 			"popup": {
 				"title": "Harrison Harbor Knife Flight",
@@ -254,8 +255,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				-586,
-				99
+				1828.5,
+				1615.5
 			],
 			"popup": {
 				"title": "Arcadia Towers Apartments Knife Flight",
@@ -270,8 +271,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				-467,
-				-192
+				1847,
+				1570
 			],
 			"popup": {
 				"title": "Leonida Point Apartments Knife Flight",
@@ -286,8 +287,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				1792,
-				-234
+				2200,
+				1563.5
 			],
 			"popup": {
 				"title": "Positano Towers Knife Flight",
@@ -302,8 +303,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				-496,
-				-294
+				1842.5,
+				1554
 			],
 			"popup": {
 				"title": "LNB HQ Knife Flight",
@@ -318,8 +319,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				-634,
-				-454
+				1821,
+				1529
 			],
 			"popup": {
 				"title": "PJ Butlin Baron Knife Flight",
@@ -334,8 +335,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				-819,
-				-486
+				1792,
+				1524
 			],
 			"popup": {
 				"title": "Moon Knife Flight",
@@ -350,8 +351,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				-448,
-				-493
+				1850,
+				1523
 			],
 			"popup": {
 				"title": "Shorefront HQ Knife Flight",
@@ -366,8 +367,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				-243,
-				-522
+				1882,
+				1518.5
 			],
 			"popup": {
 				"title": "The Clarissa Hotel North Knife Flight",
@@ -382,8 +383,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				-515,
-				-522
+				1839.5,
+				1518.5
 			],
 			"popup": {
 				"title": "Rico Huxley Hotels Knife Flight",
@@ -398,8 +399,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				-384,
-				-566
+				1860,
+				1511.5
 			],
 			"popup": {
 				"title": "The Clarissa Hotel East Knife Flight",
@@ -414,8 +415,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				-310,
-				-579
+				1871.5,
+				1509.5
 			],
 			"popup": {
 				"title": "The Clarissa Hotel South Knife Flight",
@@ -430,8 +431,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				-618,
-				-579
+				1823.5,
+				1509.5
 			],
 			"popup": {
 				"title": "Knife Flight: BAM1 Condominiums",
@@ -446,8 +447,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				-698,
-				-790
+				1811,
+				1476.5
 			],
 			"popup": {
 				"title": "Tequesta on the Water Apartments Knife Flight",
@@ -462,8 +463,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				-480,
-				-794
+				1845,
+				1476
 			],
 			"popup": {
 				"title": "Tequesta Tides Hotel & Spa North Knife Flight",
@@ -478,8 +479,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				-912,
-				-794
+				1777.5,
+				1476
 			],
 			"popup": {
 				"title": "Neo Paloma Apartments Knife Flight",
@@ -494,8 +495,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				-646,
-				-803
+				1819,
+				1474.5
 			],
 			"popup": {
 				"title": "Knife Flight: Aurum Condominums",
@@ -510,8 +511,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				-490,
-				-826
+				1843.5,
+				1471
 			],
 			"popup": {
 				"title": "Tequesta Tides Hotel & Spa South Knife Flight",
@@ -526,8 +527,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				-794,
-				-1274
+				1796,
+				1401
 			],
 			"popup": {
 				"title": "One Stracathro Tower Knife Flight",
@@ -542,8 +543,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				-637,
-				-1331
+				1820.5,
+				1392
 			],
 			"popup": {
 				"title": "Dock of the Bay Condominiums Knife Flights",
@@ -558,8 +559,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				-1027,
-				-1347
+				1759.5,
+				1389.5
 			],
 			"popup": {
 				"title": "Grand Majestic Aparthotel Knife Flight",
@@ -574,8 +575,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				-1197,
-				-1974
+				1733,
+				1291.5
 			],
 			"popup": {
 				"title": "The Fitz-Gerald North Knife Flight",
@@ -590,8 +591,8 @@
 			"categoryId": "1",
 			"id": "36",
 			"position": [
-				-1139,
-				-2019
+				1742,
+				1284.5
 			],
 			"popup": {
 				"title": "Peacock Bay Luxury Condominiums East Knife Flight",
@@ -606,8 +607,8 @@
 			"categoryId": "1",
 			"id": "37",
 			"position": [
-				-1248,
-				-2019
+				1725,
+				1284.5
 			],
 			"popup": {
 				"title": "The Fitz-Gerald Knife Flight",
@@ -622,8 +623,8 @@
 			"categoryId": "1",
 			"id": "38",
 			"position": [
-				-1347,
-				-2058
+				1709.5,
+				1278.5
 			],
 			"popup": {
 				"title": "Peacock Bay Luxury Condominiums North Knife Flight",
@@ -638,8 +639,8 @@
 			"categoryId": "1",
 			"id": "39",
 			"position": [
-				-1293,
-				-2074
+				1718,
+				1276
 			],
 			"popup": {
 				"title": "The Fitz-Gerald South Knife Flight",
@@ -654,8 +655,8 @@
 			"categoryId": "1",
 			"id": "40",
 			"position": [
-				-1344,
-				-2131
+				1710,
+				1267
 			],
 			"popup": {
 				"title": "Peacock Bay Luxury Condominiums South Knife Flight",

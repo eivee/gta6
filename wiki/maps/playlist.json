@@ -1,19 +1,20 @@
 {
-	"mapTiles": "leonida-day",
-	"mapTilesVersion": "1795106372277",
-	"mapBounds": [
-		[
-			-12000,
-			-10000
-		],
-		[
-			5000,
-			12000
-		]
-	],
+	"mapImage": "Leonida-GTAVI-Map.jpg",
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"coordinateOrder": "xy",
+	"mapBounds": [
+		[
+			0,
+			0
+		],
+		[
+			3520,
+			3520
+		]
+	],
+	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -30,8 +31,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				-1005,
-				1494
+				1763,
+				1833.5
 			],
 			"popup": {
 				"title": "The Sniper of La Perle 4",
@@ -46,8 +47,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				-1050,
-				1392
+				1756,
+				1817.5
 			],
 			"popup": {
 				"title": "The Sniper of La Perle 3",
@@ -62,8 +63,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				-934,
-				1309
+				1774,
+				1804.5
 			],
 			"popup": {
 				"title": "The Sniper of La Perle 2",
@@ -78,8 +79,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				-678,
-				1200
+				1814,
+				1787.5
 			],
 			"popup": {
 				"title": "The Sniper of La Perle 1",
@@ -94,8 +95,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				-790,
-				483
+				1796.5,
+				1675.5
 			],
 			"popup": {
 				"title": "The Vault Radio 2",
@@ -110,8 +111,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				-749,
-				483
+				1803,
+				1675.5
 			],
 			"popup": {
 				"title": "The Vault Radio 3",
@@ -126,8 +127,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				-784,
-				474
+				1797.5,
+				1674
 			],
 			"popup": {
 				"title": "The Vault Radio 1",

@@ -1,6 +1,50 @@
 <!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
 ==Interactive Map==
-{{Map|data=Map:GTA VI: Gang Operations}}
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-4502, y:-4435, title:Fishing Shacks, description:Leonida
+|x:-3478, y:-4490, title:Sunrise RV Park, description:Leonida
+|x:-3011, y:-4118, title:Manatee Motel, description:Leonida
+|x:-6387, y:3216, title:Kingpin Bowling, description:Port Gellhorn
+|x:-6499, y:3558, title:June Warehouse, description:Port Gellhorn
+|x:-6861, y:3958, title:La Cascara Motel, description:Port Gellhorn
+|x:-6557, y:4339, title:Brooks Boatworks, description:Port Gellhorn
+|x:-6362, y:4323, title:Robbery Opportunity - Kolts & Associates, description:Port Gellhorn
+|x:-2477, y:-3408, title:M7 Nova Auto Junkyard, description:Hamlet
+|x:-1357, y:7114, title:Robbery Opportunity - M7, description:Leonida
+|x:-5357, y:-3136, title:Palmer Fishing Warehouse, description:Watson Bay
+|x:-1197, y:3722, title:Farm Fix Meth Lab, description:Leonida
+|x:-2013, y:3917, title:Robbery Opportunity, description:Ambrosia
+|x:-3021, y:3965, title:Irons Building Supply, description:Ambrosia
+|x:-390, y:1920, title:Sound4Sound Studio, description:Vice City
+|x:-784, y:1706, title:San4San La Perle Trap House, description:Vice City
+|x:-995, y:1491, title:Robbery Opportunity - San4San, description:Vice City
+|x:-1264, y:1203, title:JanJak’s Garage, description:Vice City
+|x:-1334, y:701, title:Robbery Opportunity - San4San, description:Vice City
+|x:-1683, y:-1971, title:PTT Youngin$ Kamar Devon Community Center, description:Vice City
+|x:-1715, y:-2160, title:PTT Youngin$ Southside Trap House, description:Vice City
+|x:-1418, y:179, title:Robbery Opportunity - The Guardia Brothers, description:Vice City
+|x:-1130, y:387, title:Casa Guardia, description:Vice City
+|x:-1539, y:579, title:Robbery Opportunity - The Guardia Brothers, description:Vice City
+|x:-2454, y:-5984, title:Exotic Animals Front, description:Key Lento
+|x:-1427, y:-1344, title:Slator Towing Inc, description:Vice City
+|x:125, y:358, title:Chatfield Storage & Logistics, description:Vice City
+|x:-2342, y:691, title:Leonida Carrier Warehouse, description:Vice City
+|x:-1062, y:1261, title:Cigar Import Front, description:Vice City
+|x:-3379, y:2822, title:Gas Station Meth Front, description:Leonida
+|x:-6336, y:3283, title:Backroom Weed Front, description:Port Gellhorn
+|x:-3891, y:8595, title:Carter Mining Boathouse, description:Leonida
+|x:-4714, y:4150, title:Criminals Walker Farm, description:Ambrosia
+|x:-2765, y:4064, title:Final Chapter Hog Stars Garage, description:Ambrosia
+|x:496, y:1213, title:Criminals Vespucci Mansion, description:Leonida
+|x:1818, y:602, title:Criminals Ocean Beach Lab, description:Vice Beach
+|x:-5341, y:-1168, title:Criminals Industrial Weed Grow, description:Leonida
+|x:-1706, y:-1818, title:PTT Youngin$ Illegal Goods Store, description:Vice City
+|x:-4947, y:-2547, title:Criminals Mill Station Radar Base, description:Leonida
+|x:-4576, y:-2938, title:La Polilla Negra Watson Bay Safehouse, description:Watson Bay
+|x:-4204, y:1924, title:Small Weed Farm, description:Leonida
+}}
 
 ==Locations==
 41 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>

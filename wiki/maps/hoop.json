@@ -1,19 +1,20 @@
 {
-	"mapTiles": "leonida-day",
-	"mapTilesVersion": "1795106372277",
-	"mapBounds": [
-		[
-			-12000,
-			-10000
-		],
-		[
-			5000,
-			12000
-		]
-	],
+	"mapImage": "Leonida-GTAVI-Map.jpg",
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"coordinateOrder": "xy",
+	"mapBounds": [
+		[
+			0,
+			0
+		],
+		[
+			3520,
+			3520
+		]
+	],
+	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -30,8 +31,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				-1242,
-				7622
+				1726,
+				2791
 			],
 			"popup": {
 				"title": "Hoop 98 - Lummox County",
@@ -46,8 +47,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				-1178,
-				7136
+				1736,
+				2715
 			],
 			"popup": {
 				"title": "Hoop 99 - Lummox County",
@@ -62,8 +63,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				-3747,
-				7075
+				1334.5,
+				2705.5
 			],
 			"popup": {
 				"title": "Hoop 97 - Lummox County",
@@ -78,8 +79,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				-4061,
-				6909
+				1285.5,
+				2679.5
 			],
 			"popup": {
 				"title": "Hoop 96 - Lummox County",
@@ -94,8 +95,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				-960,
-				6237
+				1770,
+				2574.5
 			],
 			"popup": {
 				"title": "Hoop 100 - Lummox County",
@@ -110,8 +111,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				-4339,
-				5597
+				1242,
+				2474.5
 			],
 			"popup": {
 				"title": "Hoop 95 - Kelly County",
@@ -126,8 +127,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				-333,
-				4442
+				1868,
+				2294
 			],
 			"popup": {
 				"title": "Hoop 74 - Leonard County",
@@ -142,8 +143,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				-2941,
-				4365
+				1460.5,
+				2282
 			],
 			"popup": {
 				"title": "Hoop 85 - Kelly County",
@@ -158,8 +159,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				-2966,
-				4352
+				1456.5,
+				2280
 			],
 			"popup": {
 				"title": "Hoop 86 - Kelly County",
@@ -174,8 +175,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				-6422,
-				4246
+				916.5,
+				2263.5
 			],
 			"popup": {
 				"title": "Hoop 92 - Kelly County",
@@ -190,8 +191,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				-435,
-				4234
+				1852,
+				2261.5
 			],
 			"popup": {
 				"title": "Hoop 73 - Leonard County",
@@ -206,8 +207,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				-2579,
-				4230
+				1517,
+				2261
 			],
 			"popup": {
 				"title": "Hoop 84 - Kelly County",
@@ -222,8 +223,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				-6403,
-				4230
+				919.5,
+				2261
 			],
 			"popup": {
 				"title": "Hoop 89 - Kelly County",
@@ -238,8 +239,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				-6435,
-				4227
+				914.5,
+				2260.5
 			],
 			"popup": {
 				"title": "Hoop 91 - Kelly County",
@@ -254,8 +255,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				-6413,
-				4214
+				918,
+				2258.5
 			],
 			"popup": {
 				"title": "Hoop 90 - Kelly County",
@@ -270,8 +271,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				-3414,
-				4182
+				1386.5,
+				2253.5
 			],
 			"popup": {
 				"title": "Hoop 88 - Kelly County",
@@ -286,8 +287,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				-2589,
-				4125
+				1515.5,
+				2244.5
 			],
 			"popup": {
 				"title": "Hoop 83 - Kelly County",
@@ -302,8 +303,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				-3203,
-				4061
+				1419.5,
+				2234.5
 			],
 			"popup": {
 				"title": "Hoop 87 - Kelly County",
@@ -318,8 +319,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				-38,
-				4013
+				1914,
+				2227
 			],
 			"popup": {
 				"title": "Hoop 72 - Leonard County",
@@ -334,8 +335,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				262,
-				3923
+				1961,
+				2213
 			],
 			"popup": {
 				"title": "Hoop 71 - Leonard County",
@@ -350,8 +351,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				-6554,
-				3718
+				896,
+				2181
 			],
 			"popup": {
 				"title": "Hoop 93 - Kelly County",
@@ -366,8 +367,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				38,
-				3706
+				1926,
+				2179
 			],
 			"popup": {
 				"title": "Hoop 70 - Leonard County",
@@ -382,8 +383,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				-1642,
-				3517
+				1663.5,
+				2149.5
 			],
 			"popup": {
 				"title": "Hoop 82 - Leonard County",
@@ -398,8 +399,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				816,
-				3498
+				2047.5,
+				2146.5
 			],
 			"popup": {
 				"title": "Hoop 75 - Leonard County",
@@ -414,8 +415,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				115,
-				3462
+				1938,
+				2141
 			],
 			"popup": {
 				"title": "Hoop 69 - Leonard County",
@@ -430,8 +431,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				-1280,
-				3184
+				1720,
+				2097.5
 			],
 			"popup": {
 				"title": "Hoop 77 - Leonard County",
@@ -446,8 +447,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				-1261,
-				3184
+				1723,
+				2097.5
 			],
 			"popup": {
 				"title": "Hoop 76 - Leonard County",
@@ -462,8 +463,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				-1280,
-				3155
+				1720,
+				2093
 			],
 			"popup": {
 				"title": "Hoop 78 - Leonard County",
@@ -478,8 +479,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				-1261,
-				3155
+				1723,
+				2093
 			],
 			"popup": {
 				"title": "Hoop 79 - Leonard County",
@@ -494,8 +495,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				-1318,
-				2950
+				1714,
+				2061
 			],
 			"popup": {
 				"title": "Hoop 80 - Leonard County",
@@ -510,8 +511,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				-6518,
-				2925
+				901.5,
+				2057
 			],
 			"popup": {
 				"title": "Hoop 94 - Kelly County",
@@ -526,8 +527,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				-1501,
-				2762
+				1685.5,
+				2031.5
 			],
 			"popup": {
 				"title": "Hoop 81 - Leonard County",
@@ -542,8 +543,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				342,
-				2672
+				1973.5,
+				2017.5
 			],
 			"popup": {
 				"title": "Hoop 68 - Vice-Dale County",
@@ -558,8 +559,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				861,
-				2400
+				2054.5,
+				1975
 			],
 			"popup": {
 				"title": "Hoop 67 - Vice-Dale County",
@@ -574,8 +575,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				877,
-				2394
+				2057,
+				1974
 			],
 			"popup": {
 				"title": "Hoop 66 - Vice-Dale County",
@@ -590,8 +591,8 @@
 			"categoryId": "1",
 			"id": "36",
 			"position": [
-				2064,
-				1878
+				2242.5,
+				1893.5
 			],
 			"popup": {
 				"title": "Hoop 65 - Vice-Dale County",
@@ -606,8 +607,8 @@
 			"categoryId": "1",
 			"id": "37",
 			"position": [
-				-5190,
-				1715
+				1109,
+				1868
 			],
 			"popup": {
 				"title": "Hoop 48 - Kelly County",
@@ -622,8 +623,8 @@
 			"categoryId": "1",
 			"id": "38",
 			"position": [
-				1930,
-				1619
+				2221.5,
+				1853
 			],
 			"popup": {
 				"title": "Hoop 63 - Vice-Dale County",
@@ -638,8 +639,8 @@
 			"categoryId": "1",
 			"id": "39",
 			"position": [
-				1952,
-				1616
+				2225,
+				1852.5
 			],
 			"popup": {
 				"title": "Hoop 64 - Vice-Dale County",
@@ -654,8 +655,8 @@
 			"categoryId": "1",
 			"id": "40",
 			"position": [
-				566,
-				1405
+				2008.5,
+				1819.5
 			],
 			"popup": {
 				"title": "Hoop 55 - Vice-Dale County",
@@ -670,8 +671,8 @@
 			"categoryId": "1",
 			"id": "41",
 			"position": [
-				518,
-				1347
+				2001,
+				1810.5
 			],
 			"popup": {
 				"title": "Hoop 54 - Vice-Dale County",
@@ -686,8 +687,8 @@
 			"categoryId": "1",
 			"id": "42",
 			"position": [
-				112,
-				1213
+				1937.5,
+				1789.5
 			],
 			"popup": {
 				"title": "Hoop 53 - Vice-Dale County",
@@ -702,8 +703,8 @@
 			"categoryId": "1",
 			"id": "43",
 			"position": [
-				1258,
-				1062
+				2116.5,
+				1766
 			],
 			"popup": {
 				"title": "Hoop 56 - Vice-Dale County",
@@ -718,8 +719,8 @@
 			"categoryId": "1",
 			"id": "44",
 			"position": [
-				1283,
-				1062
+				2120.5,
+				1766
 			],
 			"popup": {
 				"title": "Hoop 57 - Vice-Dale County",
@@ -734,8 +735,8 @@
 			"categoryId": "1",
 			"id": "45",
 			"position": [
-				1299,
-				1062
+				2123,
+				1766
 			],
 			"popup": {
 				"title": "Hoop 58 - Vice-Dale County",
@@ -750,8 +751,8 @@
 			"categoryId": "1",
 			"id": "46",
 			"position": [
-				1491,
-				835
+				2153,
+				1730.5
 			],
 			"popup": {
 				"title": "Hoop 59 - Vice-Dale County",
@@ -766,8 +767,8 @@
 			"categoryId": "1",
 			"id": "47",
 			"position": [
-				-2000,
-				800
+				1607.5,
+				1725
 			],
 			"popup": {
 				"title": "Hoop 46 - Vice-Dale County",
@@ -782,8 +783,8 @@
 			"categoryId": "1",
 			"id": "48",
 			"position": [
-				-1162,
-				704
+				1738.5,
+				1710
 			],
 			"popup": {
 				"title": "Hoop 45 - Vice-Dale County",
@@ -798,8 +799,8 @@
 			"categoryId": "1",
 			"id": "49",
 			"position": [
-				784,
-				557
+				2042.5,
+				1687
 			],
 			"popup": {
 				"title": "Hoop 60 - Vice-Dale County",
@@ -814,8 +815,8 @@
 			"categoryId": "1",
 			"id": "50",
 			"position": [
-				-7341,
-				525
+				773,
+				1682
 			],
 			"popup": {
 				"title": "Hoop 51 - Mariana County",
@@ -830,8 +831,8 @@
 			"categoryId": "1",
 			"id": "51",
 			"position": [
-				672,
-				502
+				2025,
+				1678.5
 			],
 			"popup": {
 				"title": "Hoop 61 - Vice-Dale County",
@@ -846,8 +847,8 @@
 			"categoryId": "1",
 			"id": "52",
 			"position": [
-				-1296,
-				493
+				1717.5,
+				1677
 			],
 			"popup": {
 				"title": "Hoop 42 - Vice-Dale County",
@@ -862,8 +863,8 @@
 			"categoryId": "1",
 			"id": "53",
 			"position": [
-				-7075,
-				486
+				814.5,
+				1676
 			],
 			"popup": {
 				"title": "Hoop 50 - Mariana County",
@@ -878,8 +879,8 @@
 			"categoryId": "1",
 			"id": "54",
 			"position": [
-				-1325,
-				483
+				1713,
+				1675.5
 			],
 			"popup": {
 				"title": "Hoop 43 - Vice-Dale County",
@@ -894,8 +895,8 @@
 			"categoryId": "1",
 			"id": "55",
 			"position": [
-				-1286,
-				474
+				1719,
+				1674
 			],
 			"popup": {
 				"title": "Hoop 41 - Vice-Dale County",
@@ -910,8 +911,8 @@
 			"categoryId": "1",
 			"id": "56",
 			"position": [
-				-1318,
-				464
+				1714,
+				1672.5
 			],
 			"popup": {
 				"title": "Hoop 44 - Vice-Dale County",
@@ -926,8 +927,8 @@
 			"categoryId": "1",
 			"id": "57",
 			"position": [
-				-2720,
-				429
+				1495,
+				1667
 			],
 			"popup": {
 				"title": "Hoop 47 - Vice-Dale County",
@@ -942,8 +943,8 @@
 			"categoryId": "1",
 			"id": "58",
 			"position": [
-				-214,
-				410
+				1886.5,
+				1664
 			],
 			"popup": {
 				"title": "Hoop 39 - Vice-Dale County",
@@ -958,8 +959,8 @@
 			"categoryId": "1",
 			"id": "59",
 			"position": [
-				-854,
-				384
+				1786.5,
+				1660
 			],
 			"popup": {
 				"title": "Hoop 40 - Vice-Dale County",
@@ -974,8 +975,8 @@
 			"categoryId": "1",
 			"id": "60",
 			"position": [
-				643,
-				333
+				2020.5,
+				1652
 			],
 			"popup": {
 				"title": "Hoop 62 - Vice-Dale County",
@@ -990,8 +991,8 @@
 			"categoryId": "1",
 			"id": "61",
 			"position": [
-				-7290,
-				243
+				781,
+				1638
 			],
 			"popup": {
 				"title": "Hoop 52 - Mariana County",
@@ -1006,8 +1007,8 @@
 			"categoryId": "1",
 			"id": "62",
 			"position": [
-				-1299,
-				125
+				1717,
+				1619.5
 			],
 			"popup": {
 				"title": "Hoop 33 - Vice-Dale County",
@@ -1022,8 +1023,8 @@
 			"categoryId": "1",
 			"id": "63",
 			"position": [
-				-1280,
-				-54
+				1720,
+				1591.5
 			],
 			"popup": {
 				"title": "Hoop 32 - Vice-Dale County",
@@ -1038,8 +1039,8 @@
 			"categoryId": "1",
 			"id": "64",
 			"position": [
-				-6451,
-				-138
+				912,
+				1578.5
 			],
 			"popup": {
 				"title": "Hoop 49 - Mariana County",
@@ -1054,8 +1055,8 @@
 			"categoryId": "1",
 			"id": "65",
 			"position": [
-				-1277,
-				-483
+				1720.5,
+				1524.5
 			],
 			"popup": {
 				"title": "Hoop 31 - Vice-Dale County",
@@ -1070,8 +1071,8 @@
 			"categoryId": "1",
 			"id": "66",
 			"position": [
-				496,
-				-550
+				1997.5,
+				1514
 			],
 			"popup": {
 				"title": "Hoop 35 - Vice-Dale County",
@@ -1086,8 +1087,8 @@
 			"categoryId": "1",
 			"id": "67",
 			"position": [
-				470,
-				-557
+				1993.5,
+				1513
 			],
 			"popup": {
 				"title": "Hoop 34 - Vice-Dale County",
@@ -1102,8 +1103,8 @@
 			"categoryId": "1",
 			"id": "68",
 			"position": [
-				566,
-				-560
+				2008.5,
+				1512.5
 			],
 			"popup": {
 				"title": "Hoop 36 - Vice-Dale County",
@@ -1118,8 +1119,8 @@
 			"categoryId": "1",
 			"id": "69",
 			"position": [
-				-1344,
-				-726
+				1710,
+				1486.5
 			],
 			"popup": {
 				"title": "Hoop 26 - Vice-Dale County",
@@ -1134,8 +1135,8 @@
 			"categoryId": "1",
 			"id": "70",
 			"position": [
-				-1139,
-				-755
+				1742,
+				1482
 			],
 			"popup": {
 				"title": "Hoop 28 - Vice-Dale County",
@@ -1150,8 +1151,8 @@
 			"categoryId": "1",
 			"id": "71",
 			"position": [
-				-1117,
-				-765
+				1745.5,
+				1480.5
 			],
 			"popup": {
 				"title": "Hoop 29 - Vice-Dale County",
@@ -1166,8 +1167,8 @@
 			"categoryId": "1",
 			"id": "72",
 			"position": [
-				-1146,
-				-774
+				1741,
+				1479
 			],
 			"popup": {
 				"title": "Hoop 27 - Vice-Dale County",
@@ -1182,8 +1183,8 @@
 			"categoryId": "1",
 			"id": "73",
 			"position": [
-				-1126,
-				-784
+				1744,
+				1477.5
 			],
 			"popup": {
 				"title": "Hoop 30 - Vice-Dale County",
@@ -1198,8 +1199,8 @@
 			"categoryId": "1",
 			"id": "74",
 			"position": [
-				-1424,
-				-1344
+				1697.5,
+				1390
 			],
 			"popup": {
 				"title": "Hoop 25 - Vice-Dale County",
@@ -1214,8 +1215,8 @@
 			"categoryId": "1",
 			"id": "75",
 			"position": [
-				-1251,
-				-1546
+				1724.5,
+				1358.5
 			],
 			"popup": {
 				"title": "Hoop 24 - Vice-Dale County",
@@ -1230,8 +1231,8 @@
 			"categoryId": "1",
 			"id": "76",
 			"position": [
-				-16,
-				-1754
+				1917.5,
+				1326
 			],
 			"popup": {
 				"title": "Hoop 38 - Vice-Dale County",
@@ -1246,8 +1247,8 @@
 			"categoryId": "1",
 			"id": "77",
 			"position": [
-				714,
-				-1827
+				2031.5,
+				1314.5
 			],
 			"popup": {
 				"title": "Hoop 37 - Vice-Dale County",
@@ -1262,8 +1263,8 @@
 			"categoryId": "1",
 			"id": "78",
 			"position": [
-				-1706,
-				-1955
+				1653.5,
+				1294.5
 			],
 			"popup": {
 				"title": "Hoop 23 - Vice-Dale County",
@@ -1278,8 +1279,8 @@
 			"categoryId": "1",
 			"id": "79",
 			"position": [
-				-1373,
-				-2480
+				1705.5,
+				1212.5
 			],
 			"popup": {
 				"title": "Hoop 20 - Vice-Dale County",
@@ -1294,8 +1295,8 @@
 			"categoryId": "1",
 			"id": "80",
 			"position": [
-				-1187,
-				-2653
+				1734.5,
+				1185.5
 			],
 			"popup": {
 				"title": "Hoop 21 - Vice-Dale County",
@@ -1310,8 +1311,8 @@
 			"categoryId": "1",
 			"id": "81",
 			"position": [
-				-1098,
-				-2826
+				1748.5,
+				1158.5
 			],
 			"popup": {
 				"title": "Hoop 22 - Vice-Dale County",
@@ -1326,8 +1327,8 @@
 			"categoryId": "1",
 			"id": "82",
 			"position": [
-				-3002,
-				-2826
+				1451,
+				1158.5
 			],
 			"popup": {
 				"title": "Hoop 16 - Vice-Dale County",
@@ -1342,8 +1343,8 @@
 			"categoryId": "1",
 			"id": "83",
 			"position": [
-				-3014,
-				-2854
+				1449,
+				1154
 			],
 			"popup": {
 				"title": "Hoop 15 - Vice-Dale County",
@@ -1358,8 +1359,8 @@
 			"categoryId": "1",
 			"id": "84",
 			"position": [
-				-2774,
-				-2883
+				1486.5,
+				1149.5
 			],
 			"popup": {
 				"title": "Hoop 17 - Vice-Dale County",
@@ -1374,8 +1375,8 @@
 			"categoryId": "1",
 			"id": "85",
 			"position": [
-				-2752,
-				-2886
+				1490,
+				1149
 			],
 			"popup": {
 				"title": "Hoop 18 - Vice-Dale County",
@@ -1390,8 +1391,8 @@
 			"categoryId": "1",
 			"id": "86",
 			"position": [
-				-3910,
-				-3040
+				1309,
+				1125
 			],
 			"popup": {
 				"title": "Hoop 14 - Mariana County",
@@ -1406,8 +1407,8 @@
 			"categoryId": "1",
 			"id": "87",
 			"position": [
-				-4794,
-				-3158
+				1171,
+				1106.5
 			],
 			"popup": {
 				"title": "Hoop 12 - Mariana County",
@@ -1422,8 +1423,8 @@
 			"categoryId": "1",
 			"id": "88",
 			"position": [
-				-4496,
-				-3283
+				1217.5,
+				1087
 			],
 			"popup": {
 				"title": "Hoop 13 - Mariana County",
@@ -1438,8 +1439,8 @@
 			"categoryId": "1",
 			"id": "89",
 			"position": [
-				-2691,
-				-3443
+				1499.5,
+				1062
 			],
 			"popup": {
 				"title": "Hoop 19 - Vice-Dale County",
@@ -1454,8 +1455,8 @@
 			"categoryId": "1",
 			"id": "90",
 			"position": [
-				-1878,
-				-5280
+				1626.5,
+				775
 			],
 			"popup": {
 				"title": "Hoop 9 - Mariana County",
@@ -1470,8 +1471,8 @@
 			"categoryId": "1",
 			"id": "91",
 			"position": [
-				-1926,
-				-5456
+				1619,
+				747.5
 			],
 			"popup": {
 				"title": "Hoop 8 - Mariana County",
@@ -1486,8 +1487,8 @@
 			"categoryId": "1",
 			"id": "92",
 			"position": [
-				-2342,
-				-5530
+				1554,
+				736
 			],
 			"popup": {
 				"title": "Hoop 6 - Mariana County",
@@ -1502,8 +1503,8 @@
 			"categoryId": "1",
 			"id": "93",
 			"position": [
-				-1971,
-				-5597
+				1612,
+				725.5
 			],
 			"popup": {
 				"title": "Hoop 7 - Mariana County",
@@ -1518,8 +1519,8 @@
 			"categoryId": "1",
 			"id": "94",
 			"position": [
-				-2384,
-				-5635
+				1547.5,
+				719.5
 			],
 			"popup": {
 				"title": "Hoop 5 - Mariana County",
@@ -1534,8 +1535,8 @@
 			"categoryId": "1",
 			"id": "95",
 			"position": [
-				-2643,
-				-5904
+				1507,
+				677.5
 			],
 			"popup": {
 				"title": "Hoop 3 - Mariana County",
@@ -1550,8 +1551,8 @@
 			"categoryId": "1",
 			"id": "96",
 			"position": [
-				-2323,
-				-5933
+				1557,
+				673
 			],
 			"popup": {
 				"title": "Hoop 4 - Mariana County",
@@ -1566,8 +1567,8 @@
 			"categoryId": "1",
 			"id": "97",
 			"position": [
-				-6355,
-				-6346
+				927,
+				608.5
 			],
 			"popup": {
 				"title": "Hoop 11 - Mariana County",
@@ -1582,8 +1583,8 @@
 			"categoryId": "1",
 			"id": "98",
 			"position": [
-				-6298,
-				-6413
+				936,
+				598
 			],
 			"popup": {
 				"title": "Hoop 10 - Mariana County",
@@ -1598,8 +1599,8 @@
 			"categoryId": "1",
 			"id": "99",
 			"position": [
-				-2768,
-				-6451
+				1487.5,
+				592
 			],
 			"popup": {
 				"title": "Hoop 2 - Mariana County",
@@ -1614,8 +1615,8 @@
 			"categoryId": "1",
 			"id": "100",
 			"position": [
-				-3222,
-				-6739
+				1416.5,
+				547
 			],
 			"popup": {
 				"title": "Hoop 1 - Mariana County",

@@ -1,19 +1,20 @@
 {
-	"mapTiles": "leonida-day",
-	"mapTilesVersion": "1795106372277",
-	"mapBounds": [
-		[
-			-12000,
-			-10000
-		],
-		[
-			5000,
-			12000
-		]
-	],
+	"mapImage": "Leonida-GTAVI-Map.jpg",
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"coordinateOrder": "xy",
+	"mapBounds": [
+		[
+			0,
+			0
+		],
+		[
+			3520,
+			3520
+		]
+	],
+	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -30,8 +31,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				-585,
-				-5453
+				1828.59,
+				747.97
 			],
 			"popup": {
 				"title": "Sailboat Wreck",
@@ -46,8 +47,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				-2583,
-				-6812
+				1516.41,
+				535.63
 			],
 			"popup": {
 				"title": "Urca de Cinco Torres",
@@ -62,8 +63,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				-4371,
-				-8117
+				1237.03,
+				331.72
 			],
 			"popup": {
 				"title": "Wrecked Galleon",
@@ -78,8 +79,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				-488,
-				-5302
+				1843.75,
+				771.56
 			],
 			"popup": {
 				"title": "Nuestra Señora del Ocio",
@@ -94,8 +95,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				-902,
-				-6230
+				1779.06,
+				626.56
 			],
 			"popup": {
 				"title": "Submerged Fishing Boat",
@@ -110,8 +111,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				-3307,
-				-7978
+				1403.28,
+				353.44
 			],
 			"popup": {
 				"title": "Downed Private Jet",
@@ -126,8 +127,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				-5739,
-				-2972
+				1023.28,
+				1135.63
 			],
 			"popup": {
 				"title": "Bobcat Key Carcass",
@@ -142,8 +143,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				-1873,
-				-7047
+				1627.34,
+				498.91
 			],
 			"popup": {
 				"title": "Urca de Santa Sierra",
@@ -158,8 +159,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				-5874,
-				-3758
+				1002.19,
+				1012.81
 			],
 			"popup": {
 				"title": "Leonida Bay Carcass",
@@ -174,8 +175,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				-2996,
-				-6292
+				1451.88,
+				616.88
 			],
 			"popup": {
 				"title": "Underwater Hotel",
@@ -190,8 +191,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				-2626,
-				-7159
+				1509.69,
+				481.41
 			],
 			"popup": {
 				"title": "Nuestra Señora de la Noche",
@@ -206,8 +207,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				2443,
-				-1750
+				2301.72,
+				1326.56
 			],
 			"popup": {
 				"title": "Kraken Sculpture",
@@ -222,8 +223,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				-4290,
-				-5833
+				1249.69,
+				688.59
 			],
 			"popup": {
 				"title": "Trolley Car Reefs",
@@ -238,8 +239,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				-1009,
-				-5738
+				1762.34,
+				703.44
 			],
 			"popup": {
 				"title": "Wrecked Sailing Ship",
@@ -254,8 +255,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				-2793,
-				-6914
+				1483.59,
+				519.69
 			],
 			"popup": {
 				"title": "Nuestra Señora Lujuriosa",
@@ -270,8 +271,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				-7772,
-				-520
+				705.63,
+				1518.75
 			],
 			"popup": {
 				"title": "Capri Sound Carcass",
@@ -286,8 +287,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				-1463,
-				-5986
+				1691.41,
+				664.69
 			],
 			"popup": {
 				"title": "Sunken Helicopter",
@@ -302,8 +303,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				-2425,
-				-7042
+				1541.09,
+				499.69
 			],
 			"popup": {
 				"title": "Sunken Fishing Vessel",
@@ -318,8 +319,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				-8003,
-				1944
+				669.53,
+				1903.75
 			],
 			"popup": {
 				"title": "Selfie Circle",
@@ -334,8 +335,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				-1097,
-				-5471
+				1748.59,
+				745.16
 			],
 			"popup": {
 				"title": "Sunken Fighter Plane",
@@ -350,8 +351,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				-800,
-				-6351
+				1795,
+				607.66
 			],
 			"popup": {
 				"title": "Old Shipwreck",
@@ -366,8 +367,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				-3881,
-				-7581
+				1313.59,
+				415.47
 			],
 			"popup": {
 				"title": "Coral Farm",
@@ -382,8 +383,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				-3230,
-				-7506
+				1415.31,
+				427.19
 			],
 			"popup": {
 				"title": "Nuestra Señora de la Ética Laxa",
@@ -398,8 +399,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				-1401,
-				-5669
+				1701.09,
+				714.22
 			],
 			"popup": {
 				"title": "Sunken Yacht",
@@ -414,8 +415,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				-760,
-				-6601
+				1801.25,
+				568.59
 			],
 			"popup": {
 				"title": "Sunken Passenger Jet",

@@ -1,6 +1,34 @@
 <!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->
 ==Interactive Map==
-{{Map|data=Map:GTA VI: Underwater Discoveries}}
+{{LeonidaDayMap
+|width=100%
+|height=600
+|x:-585, y:-5453, title:Sailboat Wreck, description:Leonida
+|x:-2583, y:-6812, title:Urca de Cinco Torres, description:Leonida
+|x:-4371, y:-8117, title:Wrecked Galleon, description:Leonida
+|x:-488, y:-5302, title:Nuestra Señora del Ocio, description:Leonida
+|x:-902, y:-6230, title:Submerged Fishing Boat, description:Leonida
+|x:-3307, y:-7978, title:Downed Private Jet, description:Leonida
+|x:-5739, y:-2972, title:Bobcat Key Carcass, description:Leonida
+|x:-1873, y:-7047, title:Urca de Santa Sierra, description:Leonida
+|x:-5874, y:-3758, title:Leonida Bay Carcass, description:Leonida
+|x:-2996, y:-6292, title:Underwater Hotel, description:Leonida
+|x:-2626, y:-7159, title:Nuestra Señora de la Noche, description:Leonida
+|x:2443, y:-1750, title:Kraken Sculpture, description:Leonida
+|x:-4290, y:-5833, title:Trolley Car Reefs, description:Leonida
+|x:-1009, y:-5738, title:Wrecked Sailing Ship, description:Leonida
+|x:-2793, y:-6914, title:Nuestra Señora Lujuriosa, description:Leonida
+|x:-7772, y:-520, title:Capri Sound Carcass, description:Leonida
+|x:-1463, y:-5986, title:Sunken Helicopter, description:Leonida
+|x:-2425, y:-7042, title:Sunken Fishing Vessel, description:Leonida
+|x:-8003, y:1944, title:Selfie Circle, description:Leonida
+|x:-1097, y:-5471, title:Sunken Fighter Plane, description:Leonida
+|x:-800, y:-6351, title:Old Shipwreck, description:Leonida
+|x:-3881, y:-7581, title:Coral Farm, description:Leonida
+|x:-3230, y:-7506, title:Nuestra Señora de la Ética Laxa, description:Leonida
+|x:-1401, y:-5669, title:Sunken Yacht, description:Leonida
+|x:-760, y:-6601, title:Sunken Passenger Jet, description:Leonida
+}}
 
 ==Locations==
 25 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>

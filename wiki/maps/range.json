@@ -1,19 +1,20 @@
 {
-	"mapTiles": "leonida-day",
-	"mapTilesVersion": "1795106372277",
-	"mapBounds": [
-		[
-			-12000,
-			-10000
-		],
-		[
-			5000,
-			12000
-		]
-	],
+	"mapImage": "Leonida-GTAVI-Map.jpg",
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"coordinateOrder": "xy",
+	"mapBounds": [
+		[
+			0,
+			0
+		],
+		[
+			3520,
+			3520
+		]
+	],
+	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -30,8 +31,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				-5942,
-				4611
+				991.5,
+				2320.5
 			],
 			"popup": {
 				"title": "Rodgers Ranch Alien Range",
@@ -46,8 +47,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				-5997,
-				4560
+				983,
+				2312.5
 			],
 			"popup": {
 				"title": "Rodgers Ranch Market Range",
@@ -62,8 +63,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				-5933,
-				4557
+				993,
+				2312
 			],
 			"popup": {
 				"title": "Rodgers Ranch Cops & Robbers Range",
@@ -78,8 +79,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				-5965,
-				4550
+				988,
+				2311
 			],
 			"popup": {
 				"title": "Rodgers Ranch & Shooting Range",
@@ -94,8 +95,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				-5949,
-				4531
+				990.5,
+				2308
 			],
 			"popup": {
 				"title": "Rodgers Ranch Zombie Range",
@@ -110,8 +111,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				-5962,
-				4509
+				988.5,
+				2304.5
 			],
 			"popup": {
 				"title": "Rodgers Ranch Hunting Range",
@@ -126,8 +127,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				-5984,
-				4483
+				985,
+				2300.5
 			],
 			"popup": {
 				"title": "Rodgers Ranch Saloon Range",
@@ -142,8 +143,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				-2506,
-				1459
+				1528.5,
+				1828
 			],
 			"popup": {
 				"title": "Griffin Villa Range",
@@ -158,8 +159,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				-2429,
-				1408
+				1540.5,
+				1820
 			],
 			"popup": {
 				"title": "Griffin Compound Range",
@@ -174,8 +175,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				-2384,
-				1366
+				1547.5,
+				1813.5
 			],
 			"popup": {
 				"title": "Griffin Maze Range",
@@ -190,8 +191,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				-2352,
-				1344
+				1552.5,
+				1810
 			],
 			"popup": {
 				"title": "Griffin Loop Range",
@@ -206,8 +207,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				-2330,
-				1331
+				1556,
+				1808
 			],
 			"popup": {
 				"title": "Griffin Hook Range",
@@ -222,8 +223,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				-2333,
-				1286
+				1555.5,
+				1801
 			],
 			"popup": {
 				"title": "Griffin 3-Point Range",
@@ -238,8 +239,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				-2317,
-				1248
+				1558,
+				1795
 			],
 			"popup": {
 				"title": "Griffin Shooting Range",
@@ -254,8 +255,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				-2298,
-				1242
+				1561,
+				1794
 			],
 			"popup": {
 				"title": "Griffin Free Fire Range",

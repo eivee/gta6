@@ -1,19 +1,20 @@
 {
-	"mapTiles": "leonida-day",
-	"mapTilesVersion": "1795106372277",
-	"mapBounds": [
-		[
-			-12000,
-			-10000
-		],
-		[
-			5000,
-			12000
-		]
-	],
+	"mapImage": "Leonida-GTAVI-Map.jpg",
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"coordinateOrder": "xy",
+	"mapBounds": [
+		[
+			0,
+			0
+		],
+		[
+			3520,
+			3520
+		]
+	],
+	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -30,8 +31,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				-3290,
-				6432
+				1406,
+				2605
 			],
 			"popup": {
 				"title": "Mount Kalaga - Cycling Trial",
@@ -46,8 +47,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				-3126,
-				7002
+				1431.5,
+				2694
 			],
 			"popup": {
 				"title": "Animal Crackers - Mountainside",
@@ -62,8 +63,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				-3133,
-				6995
+				1430.5,
+				2693
 			],
 			"popup": {
 				"title": "Animal Crackers - Strip Mine",
@@ -78,8 +79,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				-5766,
-				6602
+				1019,
+				2631.5
 			],
 			"popup": {
 				"title": "Animal Crackers - Red Canyon Run",
@@ -94,8 +95,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				-5763,
-				6602
+				1019.5,
+				2631.5
 			],
 			"popup": {
 				"title": "Animal Crackers - Farm Tour",
@@ -110,8 +111,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				-1437,
-				6528
+				1695.5,
+				2620
 			],
 			"popup": {
 				"title": "Animal Crackers - Log Jam",
@@ -126,8 +127,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				-1443,
-				6528
+				1694.5,
+				2620
 			],
 			"popup": {
 				"title": "Animal Crackers - Golf Tour",
@@ -142,8 +143,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				-426,
-				5037
+				1853.5,
+				2387
 			],
 			"popup": {
 				"title": "Waning Sands - Motocross Stunt Run",
@@ -158,8 +159,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				-3882,
-				5008
+				1313.5,
+				2382.5
 			],
 			"popup": {
 				"title": "Thrillbilly Mud Club - Oval Trial",
@@ -174,8 +175,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				-3702,
-				5002
+				1341.5,
+				2381.5
 			],
 			"popup": {
 				"title": "Thrillbilly Mud Club - Drag Trial",
@@ -190,8 +191,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				-3926,
-				4995
+				1306.5,
+				2380.5
 			],
 			"popup": {
 				"title": "Thrillbilly Mud Club - Skid Loop",
@@ -206,8 +207,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				-3923,
-				4995
+				1307,
+				2380.5
 			],
 			"popup": {
 				"title": "Thrillbilly Mud Club - Figure 8 Blitz",
@@ -222,8 +223,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				-3725,
-				4966
+				1338,
+				2376
 			],
 			"popup": {
 				"title": "Thrillbilly Mud Club - Swamp Run Trial",
@@ -238,8 +239,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				-4003,
-				4912
+				1294.5,
+				2367.5
 			],
 			"popup": {
 				"title": "Thrillbilly Mud Club - Air Time Stunt Run",
@@ -254,8 +255,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				-3747,
-				4877
+				1334.5,
+				2362
 			],
 			"popup": {
 				"title": "Thrillbilly Mud Club - Hill Climb Trial",
@@ -270,8 +271,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				-2896,
-				4829
+				1467.5,
+				2354.5
 			],
 			"popup": {
 				"title": "Ambrosia Raceway - Oval",
@@ -286,8 +287,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				-2890,
-				4826
+				1468.5,
+				2354
 			],
 			"popup": {
 				"title": "Ambrosia Raceway - Figure 8",
@@ -302,8 +303,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				-4035,
-				4704
+				1289.5,
+				2335
 			],
 			"popup": {
 				"title": "Thrillbilly Mud Club - Big Mud",
@@ -318,8 +319,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				-4038,
-				4701
+				1289,
+				2334.5
 			],
 			"popup": {
 				"title": "Thrillbilly Mud Club - Hog Hustle",
@@ -334,8 +335,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				-4038,
-				4698
+				1289,
+				2334
 			],
 			"popup": {
 				"title": "Thrillbilly Mud Club - Muck Scramble",
@@ -350,8 +351,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				-4038,
-				4694
+				1289,
+				2333.5
 			],
 			"popup": {
 				"title": "Thrillbilly Mud Club - Dirt Slam",
@@ -366,8 +367,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				-4042,
-				4694
+				1288.5,
+				2333.5
 			],
 			"popup": {
 				"title": "Thrillbilly Mud Club - Sludge Rush",
@@ -382,8 +383,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				-4042,
-				4691
+				1288.5,
+				2333
 			],
 			"popup": {
 				"title": "Thrillbilly Mud Club - Trash Dash",
@@ -398,8 +399,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				-2973,
-				4672
+				1455.5,
+				2330
 			],
 			"popup": {
 				"title": "Ambrosia Raceway - Raceway Trial",
@@ -414,8 +415,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				-4243,
-				4355
+				1257,
+				2280.5
 			],
 			"popup": {
 				"title": "Thrillbilly Mud Club - Dirt Track Trial",
@@ -430,8 +431,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				-6698,
-				2774
+				873.5,
+				2033.5
 			],
 			"popup": {
 				"title": "Gellhorn Raceway - Dragway Trial",
@@ -446,8 +447,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				-6726,
-				2349
+				869,
+				1967
 			],
 			"popup": {
 				"title": "Gellhorn Raceway - Long Loop",
@@ -462,8 +463,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				-6730,
-				2349
+				868.5,
+				1967
 			],
 			"popup": {
 				"title": "Gellhorn Raceway - Intermediate Loop CCW",
@@ -478,8 +479,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				-6730,
-				2346
+				868.5,
+				1966.5
 			],
 			"popup": {
 				"title": "Gellhorn Raceway - Short Loop",
@@ -494,8 +495,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				-6733,
-				2342
+				868,
+				1966
 			],
 			"popup": {
 				"title": "Gellhorn Raceway - Basic Loop",
@@ -510,8 +511,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				-6698,
-				2336
+				873.5,
+				1965
 			],
 			"popup": {
 				"title": "Gellhorn Raceway - Introduction",
@@ -526,8 +527,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				-6816,
-				2246
+				855,
+				1951
 			],
 			"popup": {
 				"title": "Gellhorn Raceway - Full Loop CCW",
@@ -542,8 +543,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				-6819,
-				2240
+				854.5,
+				1950
 			],
 			"popup": {
 				"title": "Gellhorn Raceway - Long Loop CCW",
@@ -558,8 +559,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				-6822,
-				2237
+				854,
+				1949.5
 			],
 			"popup": {
 				"title": "Gellhorn Raceway - Short Loop CCW",
@@ -574,8 +575,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				-6845,
-				2214
+				850.5,
+				1946
 			],
 			"popup": {
 				"title": "Gellhorn Raceway - Full Loop",
@@ -590,8 +591,8 @@
 			"categoryId": "1",
 			"id": "36",
 			"position": [
-				-6726,
-				2211
+				869,
+				1945.5
 			],
 			"popup": {
 				"title": "Gellhorn Raceway - Raceway Trial",
@@ -606,8 +607,8 @@
 			"categoryId": "1",
 			"id": "37",
 			"position": [
-				-6848,
-				2211
+				850,
+				1945.5
 			],
 			"popup": {
 				"title": "Gellhorn Raceway - Intermediate Loop",
@@ -622,8 +623,8 @@
 			"categoryId": "1",
 			"id": "38",
 			"position": [
-				-6851,
-				2205
+				849.5,
+				1944.5
 			],
 			"popup": {
 				"title": "Gellhorn Raceway - Basic Loop CCW",
@@ -638,8 +639,8 @@
 			"categoryId": "1",
 			"id": "39",
 			"position": [
-				-634,
-				1946
+				1821,
+				1904
 			],
 			"popup": {
 				"title": "Hit 'N' Run VC - Little Cuba Run",
@@ -654,8 +655,8 @@
 			"categoryId": "1",
 			"id": "40",
 			"position": [
-				-627,
-				1942
+				1822,
+				1903.5
 			],
 			"popup": {
 				"title": "Hit 'N' Run VC - Mural Tour",
@@ -670,8 +671,8 @@
 			"categoryId": "1",
 			"id": "41",
 			"position": [
-				1430,
-				1325
+				2143.5,
+				1807
 			],
 			"popup": {
 				"title": "Hit 'N' Run VC - Beach Blast",
@@ -686,8 +687,8 @@
 			"categoryId": "1",
 			"id": "42",
 			"position": [
-				1427,
-				1325
+				2143,
+				1807
 			],
 			"popup": {
 				"title": "Hit 'N' Run VC - Rialto Run",
@@ -702,8 +703,8 @@
 			"categoryId": "1",
 			"id": "43",
 			"position": [
-				-1315,
-				-422
+				1714.5,
+				1534
 			],
 			"popup": {
 				"title": "Hit 'N' Run VC - Airport Run",
@@ -718,8 +719,8 @@
 			"categoryId": "1",
 			"id": "44",
 			"position": [
-				-1318,
-				-422
+				1714,
+				1534
 			],
 			"popup": {
 				"title": "Hit 'N' Run VC - Freeway Run",
@@ -734,8 +735,8 @@
 			"categoryId": "1",
 			"id": "45",
 			"position": [
-				-1322,
-				-426
+				1713.5,
+				1533.5
 			],
 			"popup": {
 				"title": "Hit 'N' Run VC - Shoreline",
@@ -750,8 +751,8 @@
 			"categoryId": "1",
 			"id": "46",
 			"position": [
-				682,
-				-1837
+				2026.5,
+				1313
 			],
 			"popup": {
 				"title": "Hit 'N' Run VC - The Tunnel",
@@ -766,8 +767,8 @@
 			"categoryId": "1",
 			"id": "47",
 			"position": [
-				682,
-				-1840
+				2026.5,
+				1312.5
 			],
 			"popup": {
 				"title": "Hit 'N' Run VC - Port Cruise",
@@ -782,8 +783,8 @@
 			"categoryId": "1",
 			"id": "48",
 			"position": [
-				-4701,
-				-2461
+				1185.5,
+				1215.5
 			],
 			"popup": {
 				"title": "Animal Crackers - Wetlands Circuit",
@@ -798,8 +799,8 @@
 			"categoryId": "1",
 			"id": "49",
 			"position": [
-				-4694,
-				-2464
+				1186.5,
+				1215
 			],
 			"popup": {
 				"title": "Animal Crackers - Landfill",
@@ -814,8 +815,8 @@
 			"categoryId": "1",
 			"id": "50",
 			"position": [
-				-2579,
-				-3098
+				1517,
+				1116
 			],
 			"popup": {
 				"title": "Hamlet - BMX Stunt Run",
@@ -830,8 +831,8 @@
 			"categoryId": "1",
 			"id": "51",
 			"position": [
-				-3085,
-				-3363
+				1438,
+				1074.5
 			],
 			"popup": {
 				"title": "Boone Speedway - Speedway Trial",
@@ -846,8 +847,8 @@
 			"categoryId": "1",
 			"id": "52",
 			"position": [
-				-3194,
-				-3482
+				1421,
+				1056
 			],
 			"popup": {
 				"title": "Boone Speedway - Oval",
@@ -862,8 +863,8 @@
 			"categoryId": "1",
 			"id": "53",
 			"position": [
-				-3187,
-				-3485
+				1422,
+				1055.5
 			],
 			"popup": {
 				"title": "Boone Speedway - Figure 8",
@@ -878,8 +879,8 @@
 			"categoryId": "1",
 			"id": "54",
 			"position": [
-				-5762,
-				6598
+				1019.69,
+				2630.94
 			],
 			"popup": {
 				"title": "Animal Crackers - Grayson",
