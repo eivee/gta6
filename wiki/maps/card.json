@@ -9641,6 +9641,54 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "602",
+			"position": [
+				-467,
+				1241
+			],
+			"popup": {
+				"title": "Right Wing (Red) · Right Wing: America's Hero card",
+				"description": "Location: [[Vice City]]<br/>On the ground floor of the apartment building, next to the door to the pool.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "603",
+			"position": [
+				-390,
+				2278
+			],
+			"popup": {
+				"title": "Danny McLean (Standard) · Backyard Wrestling card",
+				"description": "Location: [[Vice City]]<br/>In a Scoop cargo container",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "604",
+			"position": [
+				-2485,
+				-6016
+			],
+			"popup": {
+				"title": "Jacob Schneeman (Standard) · Vice City Manatees card",
+				"description": "Location: [[Key Lento]]<br/>In the same room as the Nine1Nine card. The back door of the building is open.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

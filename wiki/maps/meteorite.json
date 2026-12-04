@@ -2473,6 +2473,70 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "154",
+			"position": [
+				312,
+				4457
+			],
+			"popup": {
+				"title": "Meteorite Fragment (roof)",
+				"description": "Location: [[Waning Sands]]<br/>On the roof of the Sands of Time, next to the crater.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "155",
+			"position": [
+				-4840,
+				6421
+			],
+			"popup": {
+				"title": "Meteorite Fragment (near the truck crash)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Another meteorite fragment near the fallen truck.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "156",
+			"position": [
+				-4937,
+				8486
+			],
+			"popup": {
+				"title": "Meteorite Fragment (underwater, Lummox County)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "157",
+			"position": [
+				-2657,
+				6579
+			],
+			"popup": {
+				"title": "Meteorite Fragment (Mount Kalaga)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

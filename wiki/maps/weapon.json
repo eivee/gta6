@@ -4345,6 +4345,294 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "271",
+			"position": [
+				-3324,
+				5349
+			],
+			"popup": {
+				"title": "Fortune & Son Laird 350",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Attached to the UTV.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "272",
+			"position": [
+				-3905,
+				8464
+			],
+			"popup": {
+				"title": "Fortune & Son Moreland 850",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "273",
+			"position": [
+				-6342,
+				3217
+			],
+			"popup": {
+				"title": "BZI Vatra",
+				"description": "Location: [[Port Gellhorn]]<br/>In the back yard, by the popcorn machines.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "274",
+			"position": [
+				-6373,
+				3221
+			],
+			"popup": {
+				"title": "Kozlov KZ-59",
+				"description": "Location: [[Port Gellhorn]]<br/>Behind the counter of the cafeteria.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "275",
+			"position": [
+				-6389,
+				3237
+			],
+			"popup": {
+				"title": "Hammer",
+				"description": "Location: [[Port Gellhorn]]<br/>On the shelves in the back alley of the bowling lanes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "276",
+			"position": [
+				-6399,
+				3239
+			],
+			"popup": {
+				"title": "Schlamm DW-9",
+				"description": "Location: [[Port Gellhorn]]<br/>On a workshop table at the back of the bowling lanes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "277",
+			"position": [
+				-6404,
+				3242
+			],
+			"popup": {
+				"title": "Pipe Wrench",
+				"description": "Location: [[Port Gellhorn]]<br/>On a toolbox at the back of the bowling lanes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "278",
+			"position": [
+				-6410,
+				3209
+			],
+			"popup": {
+				"title": "Fortune & Son Gorse 425",
+				"description": "Location: [[Port Gellhorn]]<br/>To the right of the main entrance, on a counter.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "279",
+			"position": [
+				-6375,
+				3227
+			],
+			"popup": {
+				"title": "Molotov",
+				"description": "Location: [[Port Gellhorn]]<br/>In a box inside the kitchen.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "280",
+			"position": [
+				-6379,
+				3220
+			],
+			"popup": {
+				"title": "Jerry Can",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the kitchen, next to the Molotovs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "281",
+			"position": [
+				-6375,
+				3233
+			],
+			"popup": {
+				"title": "Sticky Bomb",
+				"description": "Location: [[Port Gellhorn]]<br/>In the cafeteria, in a box on a table next to the pool table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "282",
+			"position": [
+				-6369,
+				3233
+			],
+			"popup": {
+				"title": "Pool Cue",
+				"description": "Location: [[Port Gellhorn]]<br/>In the cafeteria with the pool table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "283",
+			"position": [
+				-6408,
+				3227
+			],
+			"popup": {
+				"title": "Crowbar",
+				"description": "Location: [[Port Gellhorn]]<br/>In a box in the back of a pickup truck by the main entrance. There is a pack of cocaine too.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "284",
+			"position": [
+				-6357,
+				4309
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>At the back of the house, leaning against the wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "285",
+			"position": [
+				-1995,
+				-5328
+			],
+			"popup": {
+				"title": "Jerry Can",
+				"description": "Location: [[Key Lento]]<br/>Near Marbles restaurant, beside the \"Maid in America\" mural.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "286",
+			"position": [
+				-2698,
+				-5986
+			],
+			"popup": {
+				"title": "Wortham W-22",
+				"description": "Location: [[Key Lento]]<br/>Behind the house, in the back garden, on a table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "287",
+			"position": [
+				-1232,
+				1667
+			],
+			"popup": {
+				"title": "Francisco's LMG 6",
+				"description": "Location: [[Vice City]]<br/>Unique machine gun, missable: pick it up from the ground next to the crashed truck during the Chapter 4 mission VCIA Takedown, after the truck crashes and Francisco is taken care of. Grab it before you finish Jason's part of the mission.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "288",
+			"position": [
+				-818,
+				1431
+			],
+			"popup": {
+				"title": "Tyrone's W-10",
+				"description": "Location: [[Vice City]]<br/>Unique weapon, a gift from Tyrone for clearing out the Kitty Litter operation. After Spin On This, Jason collects it at Tyrone's apartment in La Perle (side mission Collect Tyrone's Gift).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

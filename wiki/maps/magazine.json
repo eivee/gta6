@@ -2537,6 +2537,54 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "158",
+			"position": [
+				506,
+				-501
+			],
+			"popup": {
+				"title": "Book: The Cowboy's Prayer",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On one of the seats next to the table closest to the vending machine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "159",
+			"position": [
+				-1250,
+				-1608
+			],
+			"popup": {
+				"title": "Lights, Camera, Affirmative Action",
+				"description": "Location: [[Vice City]]<br/>Book in the Blend Coffee House.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "160",
+			"position": [
+				-384,
+				1836
+			],
+			"popup": {
+				"title": "Tattoo Magazine (Electric Fang Tattoo)",
+				"description": "Location: [[Vice City]]<br/>Tattoo book inside Electric Fang Tattoo.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

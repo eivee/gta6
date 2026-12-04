@@ -8825,6 +8825,326 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "551",
+			"position": [
+				-4362,
+				-4276
+			],
+			"popup": {
+				"title": "Nagasaki Sea Sparrow",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A Sea Sparrow helicopter parked on the water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "552",
+			"position": [
+				-2602,
+				-3848
+			],
+			"popup": {
+				"title": "Western Zombie Bobber",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "553",
+			"position": [
+				-2385,
+				508
+			],
+			"popup": {
+				"title": "Taxis (Stanier G2 & Karin Vivanite)",
+				"description": "Location: [[Vice City]]<br/>A fenced lot with 5 Stanier G2 taxis and 4 Karin Vivanite taxis.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "554",
+			"position": [
+				-4512,
+				-4412
+			],
+			"popup": {
+				"title": "Mammoth Dodo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A Dodo seaplane is available here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "555",
+			"position": [
+				-4960,
+				-344
+			],
+			"popup": {
+				"title": "Declasse Tulip '72",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A '72 Tulip muscle car. A '78 Tulip M-100 was also found on this strip.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "556",
+			"position": [
+				-1403,
+				-2320
+			],
+			"popup": {
+				"title": "'90 Willard Lasso",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "557",
+			"position": [
+				-3908,
+				8065
+			],
+			"popup": {
+				"title": "Maibatsu Sanchez",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "558",
+			"position": [
+				-382,
+				1916
+			],
+			"popup": {
+				"title": "Declasse Tulip '72",
+				"description": "Location: [[Vice City]]<br/>A '72 Tulip is parked here most days.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "559",
+			"position": [
+				37,
+				3174
+			],
+			"popup": {
+				"title": "Pfister Astron",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "560",
+			"position": [
+				640,
+				1115
+			],
+			"popup": {
+				"title": "Pfister Comet S2",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "561",
+			"position": [
+				585,
+				6505
+			],
+			"popup": {
+				"title": "Lure Predator L35P",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A uniquely wrapped L35P boat on the northernmost tip of Little Hardin Island.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "562",
+			"position": [
+				-2680,
+				-5947
+			],
+			"popup": {
+				"title": "Emperor Sultan",
+				"description": "Location: [[Key Lento]]<br/>A sports car parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "563",
+			"position": [
+				-6728,
+				-209
+			],
+			"popup": {
+				"title": "Pegassi Vitello",
+				"description": "Location: [[Capri]]<br/>Parked in a driveway, left of The House in Gold.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "564",
+			"position": [
+				-1436,
+				2684
+			],
+			"popup": {
+				"title": "Ocelot Jugular",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Parked on the driveway in front of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "565",
+			"position": [
+				-967,
+				-2777
+			],
+			"popup": {
+				"title": "Dundreary Chino '65",
+				"description": "Location: [[Vice City]]<br/>A black and gold lowrider parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "566",
+			"position": [
+				-5986,
+				3348
+			],
+			"popup": {
+				"title": "Bravado Bison 900 '95",
+				"description": "Location: [[Port Gellhorn]]<br/>At the entrance of the camp.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "567",
+			"position": [
+				-4537,
+				-6803
+			],
+			"popup": {
+				"title": "Vapid Reclaimer",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A Vapid '70 Reclaimer spawns here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "568",
+			"position": [
+				-5446,
+				-7305
+			],
+			"popup": {
+				"title": "Western Cliffhanger '72",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "569",
+			"position": [
+				-6218,
+				-6932
+			],
+			"popup": {
+				"title": "Classique Stallion '68",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "570",
+			"position": [
+				-7302,
+				255
+			],
+			"popup": {
+				"title": "Grotti Itali RSX",
+				"description": "Location: [[Capri]]<br/>Parked in the driveway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

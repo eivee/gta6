@@ -761,6 +761,38 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "47",
+			"position": [
+				-3157,
+				1794
+			],
+			"popup": {
+				"title": "Parachute (top of the tower)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "48",
+			"position": [
+				-1036,
+				982
+			],
+			"popup": {
+				"title": "Parachute (Rockridge Hospital)",
+				"description": "Location: [[Vice City]]<br/>On the hospital helipad.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

@@ -5001,6 +5001,54 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "312",
+			"position": [
+				-2810,
+				-6287
+			],
+			"popup": {
+				"title": "Safe (security room)",
+				"description": "Location: [[Key Lento]]<br/>In the recording and alarm room. Holds about $700.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "313",
+			"position": [
+				-3221,
+				4235
+			],
+			"popup": {
+				"title": "Safe (Ambrosia Liquors)",
+				"description": "Location: [[Ambrosia]]<br/>No code needed. Holds about $1,200.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "314",
+			"position": [
+				-463,
+				1811
+			],
+			"popup": {
+				"title": "Safe (first-floor office)",
+				"description": "Location: [[Vice City]]<br/>In the first-floor office. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

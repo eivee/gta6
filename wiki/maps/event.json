@@ -10137,6 +10137,550 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "633",
+			"position": [
+				-6987,
+				3711
+			],
+			"popup": {
+				"title": "Stash bag robber",
+				"description": "Location: [[Port Gellhorn]]<br/>A man wants to steal your stash bag. If you refuse, he leaves.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "634",
+			"position": [
+				1960,
+				363
+			],
+			"popup": {
+				"title": "Good And Bad Advice",
+				"description": "Location: [[Vice Beach]]<br/>A druggie comes up to you to offer good and bad advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "635",
+			"position": [
+				-609,
+				1555
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>A member got the Dumpster K17 MCD as a reward.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "636",
+			"position": [
+				1683,
+				1225
+			],
+			"popup": {
+				"title": "Robbed Naked Man",
+				"description": "Location: [[Vice Beach]]<br/>A naked man was robbed by prostitutes and asks you to take him home.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "637",
+			"position": [
+				1677,
+				1391
+			],
+			"popup": {
+				"title": "Thief in the Night",
+				"description": "Location: [[Vice Beach]]<br/>At night a man tries to steal your car, then gives up a robbery opportunity.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "638",
+			"position": [
+				-6260,
+				2945
+			],
+			"popup": {
+				"title": "Pill Dealers Van Pursuit",
+				"description": "Location: [[Port Gellhorn]]<br/>In Chapter 2, when you look for places to rob for the first time, you may spot a van rushing past here. Follow it closely: it leads you to the La Cascara Motel illegal operation.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "639",
+			"position": [
+				-776,
+				2694
+			],
+			"popup": {
+				"title": "Self-Driving Car Security System",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Steal the car: after a few meters it drives itself and its security system goes off.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "640",
+			"position": [
+				-3188,
+				5119
+			],
+			"popup": {
+				"title": "Two Guys Shooting Targets",
+				"description": "Location: [[Ambrosia]]<br/>Off the side of the road. Go up and talk to them.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "641",
+			"position": [
+				-1938,
+				-5436
+			],
+			"popup": {
+				"title": "Handcuffed Man in a Bedroom",
+				"description": "Location: [[Key Lento]]<br/>Inside the house with the basketball court in Key Lento, there’s a man handcuffed to the bed, wearing a blindfold and a gag. Approach the bed and press Triangle on PS5 when the “Uncuff” prompt appears to free him.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "642",
+			"position": [
+				-1450,
+				819
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "643",
+			"position": [
+				-3809,
+				7925
+			],
+			"popup": {
+				"title": "UFO Believer (satellite crash)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A man waits for aliens, then a satellite crashes nearby: get in the car with him to investigate.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "644",
+			"position": [
+				-2146,
+				-5816
+			],
+			"popup": {
+				"title": "Cigarette Man by the Shore",
+				"description": "Location: [[Key Lento]]<br/>Look for a man wearing a red cap and sunglasses on the sandy shore. He’s standing beside a cooler near the rocks, with a houseboat behind him.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "645",
+			"position": [
+				-4263,
+				7167
+			],
+			"popup": {
+				"title": "Lady Asks for Cheese",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A woman pounds on the drive-thru window, crying that she wants cheese.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "646",
+			"position": [
+				-570,
+				-63
+			],
+			"popup": {
+				"title": "Drag Queen Sobriety Test",
+				"description": "Location: [[Vice City]]<br/>Police give a drag queen a sobriety test.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "647",
+			"position": [
+				-6759,
+				840
+			],
+			"popup": {
+				"title": "Nude Party",
+				"description": "Location: [[Capri]]<br/>Naked people partying at night.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "648",
+			"position": [
+				-6424,
+				3634
+			],
+			"popup": {
+				"title": "Saving the Wounded",
+				"description": "Location: [[Port Gellhorn]]<br/>A man asks for help after being shot by a robber.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "649",
+			"position": [
+				-2070,
+				1138
+			],
+			"popup": {
+				"title": "Banana Robbery",
+				"description": "Location: [[Vice City]]<br/>A guy tries to rob the gas station with a banana, robbing the place after he fails to do so yields some unique dialogue.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "650",
+			"position": [
+				-2572,
+				-3406
+			],
+			"popup": {
+				"title": "Woman Asks for a Cigarette",
+				"description": "Location: [[Hamlet]]<br/>A woman asks you for a cigarette, talks about the M7 gang members and tells you to be careful.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "651",
+			"position": [
+				-2276,
+				329
+			],
+			"popup": {
+				"title": "Carjacking by Two Women",
+				"description": "Location: [[Vice City]]<br/>Two women get out of their car and threaten you with a weapon to steal yours. Threaten them back or try to calm things down; threatening them makes things worse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "652",
+			"position": [
+				-2493,
+				-3321
+			],
+			"popup": {
+				"title": "Bikers Drug Deal",
+				"description": "Location: [[Hamlet]]<br/>A group of bikers comes to buy or sell drugs with the gang.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "653",
+			"position": [
+				-6587,
+				4135
+			],
+			"popup": {
+				"title": "Carjacking at Gunpoint",
+				"description": "Location: [[Port Gellhorn]]<br/>A woman holds you up at gunpoint to take your vehicle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "654",
+			"position": [
+				-1584,
+				3564
+			],
+			"popup": {
+				"title": "Plane Crash",
+				"description": "Location: [[Ambrosia]]<br/>A plane crashes and explodes here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "655",
+			"position": [
+				-700,
+				1171
+			],
+			"popup": {
+				"title": "ATM Robbery (two brothers)",
+				"description": "Location: [[Vice City]]<br/>Two brothers rip an ATM out of the wall with a truck and start fighting over the cash. If you ask, they claim they work for the ATM repair company.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "656",
+			"position": [
+				-4621,
+				-7362
+			],
+			"popup": {
+				"title": "Kingfishers Ambush on the Road",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A dead deer lies on the road with two Kingfishers waiting nearby. Move the deer to trigger the ambush. Their truck holds cocaine, cash and a shotgun.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "657",
+			"position": [
+				1826,
+				1560
+			],
+			"popup": {
+				"title": "Arrested Woman",
+				"description": "Location: [[Vice Beach]]<br/>Two cops arrest a woman and put her in their car. Steal the car, lose the cops, then free her.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "658",
+			"position": [
+				2041,
+				1863
+			],
+			"popup": {
+				"title": "Paranoid Beggar",
+				"description": "Location: [[Vice Beach]]<br/>A beggar asks for money and says he is being followed. He gets shot and drops a ticket with a diagram on the back.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "659",
+			"position": [
+				-6416,
+				4038
+			],
+			"popup": {
+				"title": "Homeless Stick-Up",
+				"description": "Location: [[Port Gellhorn]]<br/>A homeless man tries to rob you at gunpoint. Refuse and he runs off, saying he picked the wrong person again.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "660",
+			"position": [
+				-1143,
+				1133
+			],
+			"popup": {
+				"title": "Shootout Aftermath (crashed car)",
+				"description": "Location: [[Vice City]]<br/>You hear gunshots: three men run through the alley, two flee in cars, then the police arrive. A Benefactor has crashed into a light pole with two dead men inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "661",
+			"position": [
+				-6313,
+				3348
+			],
+			"popup": {
+				"title": "Woman Locked Out of Her Car",
+				"description": "Location: [[Port Gellhorn]]<br/>In the Pawn & Gun parking lot, a woman is locked out of her car. Use the slim jim to help her, or do as you please.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "662",
+			"position": [
+				-1819,
+				430
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>A man climbs out of a dumpster and tells you he is a lawyer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "663",
+			"position": [
+				-1135,
+				1307
+			],
+			"popup": {
+				"title": "Abandoned Car with Cocaine",
+				"description": "Location: [[Vice City]]<br/>A few men hang out by their car in front of the gun shop. When the police show up everyone runs: open the abandoned car's trunk for three cocaine bricks.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "664",
+			"position": [
+				-6345,
+				3525
+			],
+			"popup": {
+				"title": "Man Filling a Bathtub with Gasoline",
+				"description": "Location: [[Port Gellhorn]]<br/>A man fills a bathtub with gasoline in the back of his pickup. You can throw a cigarette in to light it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "665",
+			"position": [
+				-6468,
+				3301
+			],
+			"popup": {
+				"title": "Old Lady Mugger",
+				"description": "Location: [[Port Gellhorn]]<br/>An old lady on an electric scooter robs a tourist at gunpoint.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "666",
+			"position": [
+				-5088,
+				-7168
+			],
+			"popup": {
+				"title": "Carjacking Gone Wrong",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A man shoots a driver to take his car. The trunk holds a load of cocaine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

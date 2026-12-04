@@ -4345,6 +4345,134 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "271",
+			"position": [
+				-2739,
+				-6103
+			],
+			"popup": {
+				"title": "Dolphin Mailbox",
+				"description": "Location: [[Key Lento]]<br/>Kick it for cash, drugs or a random card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "272",
+			"position": [
+				-1428,
+				6811
+			],
+			"popup": {
+				"title": "Black Loot Box (cash)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A member found cash in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "273",
+			"position": [
+				-4404,
+				5578
+			],
+			"popup": {
+				"title": "Purple Drank (warehouse table)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the table at the back of the warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "274",
+			"position": [
+				-4801,
+				4916
+			],
+			"popup": {
+				"title": "EJ's Loot Bag",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A loot bag with marked bills, near EJ's K17.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "275",
+			"position": [
+				-2555,
+				-2341
+			],
+			"popup": {
+				"title": "Wallet (antenna mast)",
+				"description": "Location: [[Hamlet]]<br/>Almost at the top of the antenna mast. Holds about $200.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "276",
+			"position": [
+				-1578,
+				2944
+			],
+			"popup": {
+				"title": "Drugs (Mannequin House)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Enter through the back door (the front is locked). Pills in a bedroom and on the living room coffee table, weed in another room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "277",
+			"position": [
+				-1624,
+				2903
+			],
+			"popup": {
+				"title": "Acid and Shrooms",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Acid and shrooms inside the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "278",
+			"position": [
+				-1679,
+				2873
+			],
+			"popup": {
+				"title": "Weed (garage shelf)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Open the garage door: a bag of weed is on the shelf with the tyres.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
