@@ -1,0 +1,543 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Hunting Location",
+			"color": "#6a994e",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-3306,
+				-5046
+			],
+			"popup": {
+				"title": "Pelican Valley Hunting Spot",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A hunting magazine said this is a good place to find American alligators and black foxes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-4192,
+				-2656
+			],
+			"popup": {
+				"title": "Grassrivers Hunting Spot",
+				"description": "Location: [[Watson Bay]]<br/>A hunting magazine said this is a good place to find Leonida panthers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-5008,
+				-1760
+			],
+			"popup": {
+				"title": "Big Pine Hunting Spot",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A hunting magazine said this is a good place to find black bears.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-6205,
+				-2154
+			],
+			"popup": {
+				"title": "Bobcat Key Hunting Spot",
+				"description": "Location: [[Watson Bay]]<br/>A hunting magazine said this is a good place to find Leonida bobcats.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-5720,
+				1628
+			],
+			"popup": {
+				"title": "Gellhorn Hunting Spot",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A hunting magazine marks this as a good spot for wild boars, wild white turkeys, Leonida panthers and black foxes. Recommended weapon: Shrewsbury SM-69 rifle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-5335,
+				6371
+			],
+			"popup": {
+				"title": "Grayson Hunting Spot",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A good place to find black bears and wild boars.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-3831,
+				7867
+			],
+			"popup": {
+				"title": "Moreau Hunting Spot",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A good place to find black bears and black foxes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-4772,
+				7452
+			],
+			"popup": {
+				"title": "Legendary Deer",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-8486,
+				4787
+			],
+			"popup": {
+				"title": "Unique Rabbit (soot-spotted cottontail)",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-4146,
+				-610
+			],
+			"popup": {
+				"title": "Albino Alligator",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-1930,
+				-3789
+			],
+			"popup": {
+				"title": "Mutant American Crocodile",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Lives in the power plant cooling basin.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-2925,
+				-3687
+			],
+			"popup": {
+				"title": "Unique Bear (tranquilized)",
+				"description": "Location: [[Hamlet]]<br/>A unique bear with a rope around its neck and a tranq dart in its back roams this area. Hunt it and sell it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-5136,
+				-1933
+			],
+			"popup": {
+				"title": "Albino Gators",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Good for deer, wild boar and albino gators (worth up to $3,650).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-5023,
+				3881
+			],
+			"popup": {
+				"title": "Albino Alligator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A spawn point of the albino alligator.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-278,
+				-2579
+			],
+			"popup": {
+				"title": "Tiger in a Cage",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Shoot the caged tiger in the head and text Bret Vogel to pick it up.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-3920,
+				-4848
+			],
+			"popup": {
+				"title": "Unique Crocodile",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A huge unique croc roams here: selling it to Bret Vogel gives an achievement (worth ~$30,000).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-3508,
+				-3861
+			],
+			"popup": {
+				"title": "Mutated American Crocodiles",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Several mutated American crocodiles can be found in this area (members report).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-5091,
+				3882
+			],
+			"popup": {
+				"title": "Northern Albino Raccoon",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-1939,
+				-3998
+			],
+			"popup": {
+				"title": "Mutated American Herring Gull",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Found swimming in the water of the plant cooling basin.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-4454,
+				-4567
+			],
+			"popup": {
+				"title": "Karkinos (Giant Crab)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Once you’ve completed the Crab Lab puzzle and have been attacked by the Giant Crab (Karkinos.) Come to this island to kill it. Landing a perfect shot will get you $20,250 from Brett.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-3279,
+				-5072
+			],
+			"popup": {
+				"title": "Mutated American Crocodile",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A grotesquely mutated crocodile with an extra appendage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-7526,
+				3268
+			],
+			"popup": {
+				"title": "Unique wild hog",
+				"description": "Location: [[Port Gellhorn]]<br/>Sanglier unique",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-3174,
+				-4454
+			],
+			"popup": {
+				"title": "Albino American Alligator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The albino American Alligator can be found in the swamps around this area, you can't miss it because it's albino and stands out like s sore thumb in the murky swamp water",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-3002,
+				-4099
+			],
+			"popup": {
+				"title": "Pristine Northern Albino Raccoon",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Runs along the grass here and is easy to spot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-4947,
+				3884
+			],
+			"popup": {
+				"title": "Piebald Whitetail Buck",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can be spotted around here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-5715,
+				4718
+			],
+			"popup": {
+				"title": "North American White River Otter",
+				"description": "Location: [[Port Gellhorn]]<br/>In the water or along the shore.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-4436,
+				1954
+			],
+			"popup": {
+				"title": "Albino Alligator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the water, across the river from the meditation camp.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-9002,
+				-1427
+			],
+			"popup": {
+				"title": "Humpback Whale",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Swims in the open sea here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-5777,
+				3518
+			],
+			"popup": {
+				"title": "Leonida Black Panther",
+				"description": "Location: [[Port Gellhorn]]<br/>Roams the forest north of the street.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-2644,
+				-4680
+			],
+			"popup": {
+				"title": "Blue Peacocks",
+				"description": "Location: [[Key Lento]]<br/>Two blue peacocks.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-3974,
+				1471
+			],
+			"popup": {
+				"title": "Unique Swamp Alligator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can spawn here in the morning, to the left of the circle.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-2654,
+				-3839
+			],
+			"popup": {
+				"title": "Mutant Pelican",
+				"description": "Location: [[Hamlet]]<br/>A mutant creature in the water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}
