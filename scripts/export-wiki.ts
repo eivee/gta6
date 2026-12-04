@@ -190,6 +190,7 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp }[] = [
   { title: "Stick Ups", kind: "store" },
   { title: "Underwater Discoveries", kind: "underwater" },
   { title: "Unique Races", kind: "race" },
+  { title: "Meditation Spots", kind: "meditation" },
 ];
 
 export const SECTION_START =
