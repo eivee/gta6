@@ -1,20 +1,19 @@
 {
-	"mapImage": "Leonida-GTAVI-Map.jpg",
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
-	"coordinateOrder": "xy",
-	"mapBounds": [
-		[
-			0,
-			0
-		],
-		[
-			3520,
-			3520
-		]
-	],
-	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -31,8 +30,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				1096,
-				2871.5
+				-5274,
+				8138
 			],
 			"popup": {
 				"title": "Wreck of the Meerwunder",
@@ -47,8 +46,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				1074.5,
-				2832.5
+				-5411,
+				7888
 			],
 			"popup": {
 				"title": "C0-B8 Fairing",
@@ -63,8 +62,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				1260,
-				2821
+				-4224,
+				7814
 			],
 			"popup": {
 				"title": "C0-B8 Engine",
@@ -79,8 +78,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				993.5,
-				2796.5
+				-5930,
+				7658
 			],
 			"popup": {
 				"title": "C0-B8 Debris",
@@ -95,8 +94,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				1234,
-				2753
+				-4390,
+				7379
 			],
 			"popup": {
 				"title": "Fossilized Prints",
@@ -111,8 +110,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				1717.5,
-				2682.5
+				-1296,
+				6928
 			],
 			"popup": {
 				"title": "Intriguing Substance",
@@ -127,8 +126,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				1060,
-				2674.5
+				-5504,
+				6877
 			],
 			"popup": {
 				"title": "Grayson Assembly",
@@ -143,8 +142,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				1043,
-				2635
+				-5613,
+				6624
 			],
 			"popup": {
 				"title": "Pet Cemetery",
@@ -159,8 +158,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				1069.5,
-				2629.5
+				-5443,
+				6589
 			],
 			"popup": {
 				"title": "Fairy Lane",
@@ -175,8 +174,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				1203,
-				2568.5
+				-4589,
+				6198
 			],
 			"popup": {
 				"title": "Imperial Spanish Ruins",
@@ -191,8 +190,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				1139.5,
-				2532
+				-4995,
+				5965
 			],
 			"popup": {
 				"title": "Lovers Lookout",
@@ -207,8 +206,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				1421,
-				2236.5
+				-3194,
+				4074
 			],
 			"popup": {
 				"title": "Spaceship House",
@@ -223,8 +222,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				1215,
-				2198.5
+				-4512,
+				3830
 			],
 			"popup": {
 				"title": "Dino Golf",
@@ -239,8 +238,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				1421.5,
-				2185.5
+				-3190,
+				3747
 			],
 			"popup": {
 				"title": "Anti Sugar Residence",
@@ -255,8 +254,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				1212.5,
-				2020.5
+				-4528,
+				2691
 			],
 			"popup": {
 				"title": "Selkie Hole",
@@ -271,8 +270,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				1747.5,
-				2011.5
+				-1104,
+				2634
 			],
 			"popup": {
 				"title": "Belville Topiary",
@@ -287,8 +286,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				1283,
-				1918
+				-4077,
+				2035
 			],
 			"popup": {
 				"title": "Deserted Home",
@@ -303,8 +302,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				1277.5,
-				1893.5
+				-4112,
+				1878
 			],
 			"popup": {
 				"title": "Camp Moonflower",
@@ -319,8 +318,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				495,
-				1880.5
+				-9120,
+				1795
 			],
 			"popup": {
 				"title": "Hovercraft Crash",
@@ -335,8 +334,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				2237.5,
-				1651
+				2032,
+				326
 			],
 			"popup": {
 				"title": "Promotional Sand Vehicles",
@@ -351,8 +350,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				881.5,
-				1607
+				-6646,
+				45
 			],
 			"popup": {
 				"title": "Halloween House",
@@ -367,8 +366,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				2212,
-				1388.5
+				1869,
+				-1354
 			],
 			"popup": {
 				"title": "Big Entrance",
@@ -383,8 +382,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				1950,
-				1343.5
+				192,
+				-1642
 			],
 			"popup": {
 				"title": "Mermaid Display",
@@ -399,8 +398,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				1154,
-				1149.5
+				-4902,
+				-2883
 			],
 			"popup": {
 				"title": "Unidentified Animal Pen (UAP)",
@@ -415,8 +414,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				1167.5,
-				936.5
+				-4816,
+				-4246
 			],
 			"popup": {
 				"title": "NoFlusher Homestead",
@@ -431,8 +430,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				1210,
-				880
+				-4544,
+				-4608
 			],
 			"popup": {
 				"title": "Wetman Bay Carcass",
@@ -447,8 +446,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				1275,
-				842.5
+				-4128,
+				-4848
 			],
 			"popup": {
 				"title": "Dead Sharks",
@@ -463,8 +462,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				1390,
-				789.5
+				-3392,
+				-5187
 			],
 			"popup": {
 				"title": "Vibrant Pond",
@@ -479,8 +478,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				1316,
-				736.5
+				-3866,
+				-5526
 			],
 			"popup": {
 				"title": "Desert Island Piano",
@@ -495,8 +494,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				886,
-				693
+				-6618,
+				-5805
 			],
 			"popup": {
 				"title": "Goose Key Carcass",
@@ -511,8 +510,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				1486.5,
-				639.5
+				-2774,
+				-6147
 			],
 			"popup": {
 				"title": "Christmas House",
@@ -527,8 +526,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				999,
-				635.5
+				-5894,
+				-6173
 			],
 			"popup": {
 				"title": "Beach Party Site",
@@ -543,8 +542,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				988,
-				624
+				-5965,
+				-6246
 			],
 			"popup": {
 				"title": "Fingerpost",
@@ -559,8 +558,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				1464,
-				615
+				-2918,
+				-6304
 			],
 			"popup": {
 				"title": "Plunge Masters Deep Sea Chalet",
@@ -575,8 +574,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				1221.5,
-				437.5
+				-4470,
+				-7440
 			],
 			"popup": {
 				"title": "Abismo Key Carcass",
@@ -591,8 +590,8 @@
 			"categoryId": "1",
 			"id": "36",
 			"position": [
-				1365,
-				2874
+				-3552,
+				8154
 			],
 			"popup": {
 				"title": "Outlaw's Cabin",
@@ -607,8 +606,8 @@
 			"categoryId": "1",
 			"id": "37",
 			"position": [
-				1274.5,
-				2872
+				-4131,
+				8141
 			],
 			"popup": {
 				"title": "Bonanza Giant",
@@ -623,8 +622,8 @@
 			"categoryId": "1",
 			"id": "38",
 			"position": [
-				1283.5,
-				2755
+				-4074,
+				7392
 			],
 			"popup": {
 				"title": "Lawton Co. Paper Mill",
@@ -639,8 +638,8 @@
 			"categoryId": "1",
 			"id": "39",
 			"position": [
-				1532.5,
-				2702
+				-2480,
+				7053
 			],
 			"popup": {
 				"title": "Tallaloko Amphitheater",
@@ -655,8 +654,8 @@
 			"categoryId": "1",
 			"id": "40",
 			"position": [
-				1279,
-				2604
+				-4102,
+				6426
 			],
 			"popup": {
 				"title": "Kalaga Lookout",
@@ -671,8 +670,8 @@
 			"categoryId": "1",
 			"id": "41",
 			"position": [
-				1255,
-				2591.5
+				-4256,
+				6346
 			],
 			"popup": {
 				"title": "Grayson Cairns",
@@ -687,8 +686,8 @@
 			"categoryId": "1",
 			"id": "42",
 			"position": [
-				2025,
-				2589.5
+				672,
+				6333
 			],
 			"popup": {
 				"title": "St. Lucia Lighthouse",
@@ -703,8 +702,8 @@
 			"categoryId": "1",
 			"id": "43",
 			"position": [
-				1228.5,
-				2437.5
+				-4426,
+				5360
 			],
 			"popup": {
 				"title": "Hoffman Observatory",
@@ -719,8 +718,8 @@
 			"categoryId": "1",
 			"id": "44",
 			"position": [
-				1941,
-				2428
+				134,
+				5299
 			],
 			"popup": {
 				"title": "Unidentified Building",
@@ -735,8 +734,8 @@
 			"categoryId": "1",
 			"id": "45",
 			"position": [
-				1009,
-				2423.5
+				-5830,
+				5270
 			],
 			"popup": {
 				"title": "Farmer Scrumpy's Apple Orchard",
@@ -751,8 +750,8 @@
 			"categoryId": "1",
 			"id": "46",
 			"position": [
-				1395,
-				2263
+				-3360,
+				4243
 			],
 			"popup": {
 				"title": "Old Goliath",
@@ -767,8 +766,8 @@
 			"categoryId": "1",
 			"id": "47",
 			"position": [
-				1131.5,
-				2129
+				-5046,
+				3386
 			],
 			"popup": {
 				"title": "Howe Dairy Farm's Big Udder",
@@ -783,8 +782,8 @@
 			"categoryId": "1",
 			"id": "48",
 			"position": [
-				745.5,
-				2106.5
+				-7517,
+				3242
 			],
 			"popup": {
 				"title": "Wild Hog Point Radar Base",
@@ -799,8 +798,8 @@
 			"categoryId": "1",
 			"id": "49",
 			"position": [
-				899.5,
-				2105.5
+				-6531,
+				3235
 			],
 			"popup": {
 				"title": "Gellhorn Fun Fair",
@@ -815,8 +814,8 @@
 			"categoryId": "1",
 			"id": "50",
 			"position": [
-				1309,
-				2063.5
+				-3910,
+				2966
 			],
 			"popup": {
 				"title": "Tucker's Citrus Farms Water Tower",
@@ -831,8 +830,8 @@
 			"categoryId": "1",
 			"id": "51",
 			"position": [
-				1266.5,
-				2011
+				-4182,
+				2630
 			],
 			"popup": {
 				"title": "Sky Ride",
@@ -847,8 +846,8 @@
 			"categoryId": "1",
 			"id": "52",
 			"position": [
-				1669.5,
-				1763.5
+				-1603,
+				1046
 			],
 			"popup": {
 				"title": "Fleeca Field",
@@ -863,8 +862,8 @@
 			"categoryId": "1",
 			"id": "53",
 			"position": [
-				1863.5,
-				1674.5
+				-362,
+				477
 			],
 			"popup": {
 				"title": "Sahara Arena",
@@ -879,8 +878,8 @@
 			"categoryId": "1",
 			"id": "54",
 			"position": [
-				1924.5,
-				1620
+				29,
+				128
 			],
 			"popup": {
 				"title": "Dock Ring",
@@ -895,8 +894,8 @@
 			"categoryId": "1",
 			"id": "55",
 			"position": [
-				1864.5,
-				1588
+				-355,
+				-77
 			],
 			"popup": {
 				"title": "IAA's Friends of Freedom",
@@ -911,8 +910,8 @@
 			"categoryId": "1",
 			"id": "56",
 			"position": [
-				1869,
-				1549
+				-326,
+				-326
 			],
 			"popup": {
 				"title": "Downtown Periscope",
@@ -927,8 +926,8 @@
 			"categoryId": "1",
 			"id": "57",
 			"position": [
-				1332,
-				1528
+				-3763,
+				-461
 			],
 			"popup": {
 				"title": "Vice City Sign",
@@ -943,8 +942,8 @@
 			"categoryId": "1",
 			"id": "58",
 			"position": [
-				673,
-				1522
+				-7981,
+				-499
 			],
 			"popup": {
 				"title": "Belpoint Lighthouse",
@@ -959,8 +958,8 @@
 			"categoryId": "1",
 			"id": "59",
 			"position": [
-				2014,
-				1311.5
+				602,
+				-1846
 			],
 			"popup": {
 				"title": "Aqua Stadium",
@@ -975,8 +974,8 @@
 			"categoryId": "1",
 			"id": "60",
 			"position": [
-				1880,
-				1300.5
+				-256,
+				-1917
 			],
 			"popup": {
 				"title": "Courtland Park Stadium",
@@ -991,8 +990,8 @@
 			"categoryId": "1",
 			"id": "61",
 			"position": [
-				897,
-				1225
+				-6547,
+				-2400
 			],
 			"popup": {
 				"title": "Bobcat Key Experimental Home",
@@ -1007,8 +1006,8 @@
 			"categoryId": "1",
 			"id": "62",
 			"position": [
-				1334.5,
-				1176
+				-3747,
+				-2714
 			],
 			"popup": {
 				"title": "Pelican valley Observation Tower",
@@ -1023,8 +1022,8 @@
 			"categoryId": "1",
 			"id": "63",
 			"position": [
-				1506.5,
-				657
+				-2646,
+				-6035
 			],
 			"popup": {
 				"title": "Badger R&D Tower",
@@ -1039,8 +1038,8 @@
 			"categoryId": "1",
 			"id": "64",
 			"position": [
-				1052,
-				550
+				-5555,
+				-6720
 			],
 			"popup": {
 				"title": "Derelict Spy Vessel",
@@ -1055,8 +1054,8 @@
 			"categoryId": "1",
 			"id": "65",
 			"position": [
-				656.5,
-				536.5
+				-8086,
+				-6806
 			],
 			"popup": {
 				"title": "Riquezas Keys Radome",
@@ -1071,8 +1070,8 @@
 			"categoryId": "1",
 			"id": "66",
 			"position": [
-				1152,
-				479.5
+				-4915,
+				-7171
 			],
 			"popup": {
 				"title": "Thicc Herbie",
@@ -1087,8 +1086,8 @@
 			"categoryId": "1",
 			"id": "67",
 			"position": [
-				1505.5,
-				2778.5
+				-2653,
+				7542
 			],
 			"popup": {
 				"title": "Junkyard T-Rex",
@@ -1103,8 +1102,8 @@
 			"categoryId": "1",
 			"id": "68",
 			"position": [
-				1163,
-				2703.5
+				-4845,
+				7062
 			],
 			"popup": {
 				"title": "Chariot to Valhalla",
@@ -1119,8 +1118,8 @@
 			"categoryId": "1",
 			"id": "69",
 			"position": [
-				1772.5,
-				2670.5
+				-944,
+				6851
 			],
 			"popup": {
 				"title": "Mother Rushwood",
@@ -1135,8 +1134,8 @@
 			"categoryId": "1",
 			"id": "70",
 			"position": [
-				1002.5,
-				2467.5
+				-5872,
+				5552
 			],
 			"popup": {
 				"title": "Monument of Leonidan Supremacy",
@@ -1151,8 +1150,8 @@
 			"categoryId": "1",
 			"id": "71",
 			"position": [
-				1164,
-				2280
+				-4838,
+				4352
 			],
 			"popup": {
 				"title": "Thrillbilly Mascot",
@@ -1167,8 +1166,8 @@
 			"categoryId": "1",
 			"id": "72",
 			"position": [
-				994,
-				2161
+				-5926,
+				3590
 			],
 			"popup": {
 				"title": "Monument of Leonida",
@@ -1183,8 +1182,8 @@
 			"categoryId": "1",
 			"id": "73",
 			"position": [
-				2122,
-				2029.5
+				1293,
+				2749
 			],
 			"popup": {
 				"title": "Neptune Rises",
@@ -1199,8 +1198,8 @@
 			"categoryId": "1",
 			"id": "74",
 			"position": [
-				1903.5,
-				1916
+				-106,
+				2022
 			],
 			"popup": {
 				"title": "Gimme All Your Oil",
@@ -1215,8 +1214,8 @@
 			"categoryId": "1",
 			"id": "75",
 			"position": [
-				2231,
-				1844
+				1990,
+				1562
 			],
 			"popup": {
 				"title": "Princess Robot Bubblegum Statue",
@@ -1231,8 +1230,8 @@
 			"categoryId": "1",
 			"id": "76",
 			"position": [
-				1880.5,
-				1828.5
+				-253,
+				1462
 			],
 			"popup": {
 				"title": "Catalan Blvd Garden",
@@ -1247,8 +1246,8 @@
 			"categoryId": "1",
 			"id": "77",
 			"position": [
-				2207.5,
-				1826
+				1840,
+				1446
 			],
 			"popup": {
 				"title": "Vice Museum of Art Sculpture",
@@ -1263,8 +1262,8 @@
 			"categoryId": "1",
 			"id": "78",
 			"position": [
-				1273,
-				1781.5
+				-4141,
+				1162
 			],
 			"popup": {
 				"title": "Buckskin Swamp Totem",
@@ -1279,8 +1278,8 @@
 			"categoryId": "1",
 			"id": "79",
 			"position": [
-				2045.5,
-				1745.5
+				803,
+				931
 			],
 			"popup": {
 				"title": "Blanco Memorial",
@@ -1295,8 +1294,8 @@
 			"categoryId": "1",
 			"id": "80",
 			"position": [
-				1906,
-				1707.5
+				-90,
+				688
 			],
 			"popup": {
 				"title": "Flam Gummies",
@@ -1311,8 +1310,8 @@
 			"categoryId": "1",
 			"id": "81",
 			"position": [
-				883.5,
-				1661.5
+				-6634,
+				394
 			],
 			"popup": {
 				"title": "The Grand Turkey of Capri",
@@ -1327,8 +1326,8 @@
 			"categoryId": "1",
 			"id": "82",
 			"position": [
-				2166,
-				1550
+				1574,
+				-320
 			],
 			"popup": {
 				"title": "Large Lure",
@@ -1343,8 +1342,8 @@
 			"categoryId": "1",
 			"id": "83",
 			"position": [
-				1861.5,
-				1539.5
+				-374,
+				-387
 			],
 			"popup": {
 				"title": "Leonida Snow",
@@ -1359,8 +1358,8 @@
 			"categoryId": "1",
 			"id": "84",
 			"position": [
-				1803,
-				1464
+				-749,
+				-870
 			],
 			"popup": {
 				"title": "Pixel Fountain",
@@ -1375,8 +1374,8 @@
 			"categoryId": "1",
 			"id": "85",
 			"position": [
-				1739,
-				1300
+				-1158,
+				-1920
 			],
 			"popup": {
 				"title": "Colossus",
@@ -1391,8 +1390,8 @@
 			"categoryId": "1",
 			"id": "86",
 			"position": [
-				1692,
-				867
+				-1459,
+				-4691
 			],
 			"popup": {
 				"title": "Triangler Sculpture",
@@ -1407,8 +1406,8 @@
 			"categoryId": "1",
 			"id": "87",
 			"position": [
-				1498,
-				862
+				-2701,
+				-4723
 			],
 			"popup": {
 				"title": "Grassrivers Visitor Center Status",
@@ -1423,8 +1422,8 @@
 			"categoryId": "1",
 			"id": "88",
 			"position": [
-				1461,
-				595
+				-2938,
+				-6432
 			],
 			"popup": {
 				"title": "The Wonder Whale",
@@ -1439,8 +1438,8 @@
 			"categoryId": "1",
 			"id": "89",
 			"position": [
-				1390,
-				529
+				-3392,
+				-6854
 			],
 			"popup": {
 				"title": "Fatal Incursion Plaque",
@@ -1455,8 +1454,8 @@
 			"categoryId": "1",
 			"id": "90",
 			"position": [
-				1086,
-				2147
+				-5338,
+				3501
 			],
 			"popup": {
 				"title": "\"Help me, help you, help me\"",
@@ -1471,8 +1470,8 @@
 			"categoryId": "1",
 			"id": "91",
 			"position": [
-				1526.41,
-				881.09
+				-2519,
+				-4601
 			],
 			"popup": {
 				"title": "QR Code",
@@ -1487,8 +1486,8 @@
 			"categoryId": "1",
 			"id": "92",
 			"position": [
-				1551.72,
-				737.5
+				-2357,
+				-5520
 			],
 			"popup": {
 				"title": "Dolores the Snake",
@@ -1503,8 +1502,8 @@
 			"categoryId": "1",
 			"id": "93",
 			"position": [
-				1604.22,
-				2211.09
+				-2021,
+				3911
 			],
 			"popup": {
 				"title": "QR Code (The Thirsty Wolf)",
@@ -1519,8 +1518,8 @@
 			"categoryId": "1",
 			"id": "94",
 			"position": [
-				1220.31,
-				1999.84
+				-4478,
+				2559
 			],
 			"popup": {
 				"title": "QR Code (Stop! Don't Flush)",
@@ -1535,8 +1534,8 @@
 			"categoryId": "1",
 			"id": "95",
 			"position": [
-				2153.28,
-				1611.56
+				1493,
+				74
 			],
 			"popup": {
 				"title": "Pout Magazine",
@@ -1551,8 +1550,8 @@
 			"categoryId": "1",
 			"id": "96",
 			"position": [
-				1281.72,
-				1127.66
+				-4085,
+				-3023
 			],
 			"popup": {
 				"title": "QR Code: Truth Seeker",
@@ -1567,8 +1566,8 @@
 			"categoryId": "1",
 			"id": "97",
 			"position": [
-				1078.91,
-				1640.31
+				-5383,
+				258
 			],
 			"popup": {
 				"title": "#NoFlushers QR Code",
@@ -1583,8 +1582,8 @@
 			"categoryId": "1",
 			"id": "98",
 			"position": [
-				961.88,
-				2424.06
+				-6132,
+				5274
 			],
 			"popup": {
 				"title": "QR Code: Stop! Don't Flush",
@@ -1599,8 +1598,8 @@
 			"categoryId": "1",
 			"id": "99",
 			"position": [
-				2196.56,
-				1702.19
+				1770,
+				654
 			],
 			"popup": {
 				"title": "#NoFlushers Tag: Utility Markings",
@@ -1615,8 +1614,8 @@
 			"categoryId": "1",
 			"id": "100",
 			"position": [
-				1027.66,
-				2660.47
+				-5711,
+				6787
 			],
 			"popup": {
 				"title": "Zombie Deer Tattoo (WAiNK)",
@@ -1631,8 +1630,8 @@
 			"categoryId": "1",
 			"id": "101",
 			"position": [
-				932.66,
-				2238.13
+				-6319,
+				4084
 			],
 			"popup": {
 				"title": "#NoFlushers Poster (church)",
@@ -1647,8 +1646,8 @@
 			"categoryId": "1",
 			"id": "102",
 			"position": [
-				2215.63,
-				1622.66
+				1892,
+				145
 			],
 			"popup": {
 				"title": "Manhole Tag 2/10",
@@ -1663,8 +1662,8 @@
 			"categoryId": "1",
 			"id": "103",
 			"position": [
-				2155.94,
-				1623.28
+				1510,
+				149
 			],
 			"popup": {
 				"title": "Manhole Tag 3/10",
@@ -1679,8 +1678,8 @@
 			"categoryId": "1",
 			"id": "104",
 			"position": [
-				2224.38,
-				1674.06
+				1948,
+				474
 			],
 			"popup": {
 				"title": "Manhole Tag 4/10",
@@ -1695,8 +1694,8 @@
 			"categoryId": "1",
 			"id": "105",
 			"position": [
-				2175.63,
-				1677.5
+				1636,
+				496
 			],
 			"popup": {
 				"title": "Manhole Tag 5/10",
@@ -1711,8 +1710,8 @@
 			"categoryId": "1",
 			"id": "106",
 			"position": [
-				2123.44,
-				1701.25
+				1302,
+				648
 			],
 			"popup": {
 				"title": "Manhole Tag 6/10",
@@ -1727,8 +1726,8 @@
 			"categoryId": "1",
 			"id": "107",
 			"position": [
-				2128.28,
-				1799.69
+				1333,
+				1278
 			],
 			"popup": {
 				"title": "Manhole Tag 7/10",
@@ -1743,8 +1742,8 @@
 			"categoryId": "1",
 			"id": "108",
 			"position": [
-				2211.41,
-				1774.53
+				1865,
+				1117
 			],
 			"popup": {
 				"title": "Manhole Tag 8/10",
@@ -1759,8 +1758,8 @@
 			"categoryId": "1",
 			"id": "109",
 			"position": [
-				2235.78,
-				1822.66
+				2021,
+				1425
 			],
 			"popup": {
 				"title": "Manhole Tag 9/10",
@@ -1775,8 +1774,8 @@
 			"categoryId": "1",
 			"id": "110",
 			"position": [
-				2174.22,
-				1879.38
+				1627,
+				1788
 			],
 			"popup": {
 				"title": "Manhole Tag 10/10",
@@ -1791,8 +1790,8 @@
 			"categoryId": "1",
 			"id": "111",
 			"position": [
-				2217.5,
-				1554.38
+				1904,
+				-292
 			],
 			"popup": {
 				"title": "Manhole Tag 1/10",
@@ -1807,8 +1806,8 @@
 			"categoryId": "1",
 			"id": "112",
 			"position": [
-				2129.69,
-				1679.38
+				1342,
+				508
 			],
 			"popup": {
 				"title": "Manhole Tags: HQ",
@@ -1823,8 +1822,8 @@
 			"categoryId": "1",
 			"id": "113",
 			"position": [
-				2180.94,
-				1956.09
+				1670,
+				2279
 			],
 			"popup": {
 				"title": "#NoFlushers Tag: Utility Markings",
@@ -1839,8 +1838,8 @@
 			"categoryId": "1",
 			"id": "114",
 			"position": [
-				1177.19,
-				2454.22
+				-4754,
+				5467
 			],
 			"popup": {
 				"title": "Frank's Waffies",
@@ -1855,8 +1854,8 @@
 			"categoryId": "1",
 			"id": "115",
 			"position": [
-				1473.75,
-				1743.13
+				-2856,
+				916
 			],
 			"popup": {
 				"title": "Pee Wee's Billboard (Vice-Dale)",
@@ -1871,8 +1870,8 @@
 			"categoryId": "1",
 			"id": "116",
 			"position": [
-				1194.84,
-				1352.66
+				-4641,
+				-1583
 			],
 			"popup": {
 				"title": "Pee Wee's Billboard (Mariana County)",
@@ -1887,8 +1886,8 @@
 			"categoryId": "1",
 			"id": "117",
 			"position": [
-				1134.38,
-				2616.72
+				-5028,
+				6507
 			],
 			"popup": {
 				"title": "Pee Wee's Billboard (Lummox County)",
@@ -1903,8 +1902,8 @@
 			"categoryId": "1",
 			"id": "118",
 			"position": [
-				1675.16,
-				2456.56
+				-1567,
+				5482
 			],
 			"popup": {
 				"title": "Pee Wee's Billboard (Leonard County)",
@@ -1919,8 +1918,8 @@
 			"categoryId": "1",
 			"id": "119",
 			"position": [
-				2235.63,
-				1889.06
+				2020,
+				1850
 			],
 			"popup": {
 				"title": "#NoFlushers Tag: Utility Markings",
@@ -1935,8 +1934,8 @@
 			"categoryId": "1",
 			"id": "120",
 			"position": [
-				1733.44,
-				2719.22
+				-1194,
+				7163
 			],
 			"popup": {
 				"title": "Painted Cat",
@@ -1951,8 +1950,8 @@
 			"categoryId": "1",
 			"id": "121",
 			"position": [
-				895.47,
-				2099.69
+				-6557,
+				3198
 			],
 			"popup": {
 				"title": "Ferris Wheel",
@@ -1967,8 +1966,8 @@
 			"categoryId": "1",
 			"id": "122",
 			"position": [
-				1427.5,
-				2529.38
+				-3152,
+				5948
 			],
 			"popup": {
 				"title": "#NoFlushers QR Code",
@@ -1983,8 +1982,8 @@
 			"categoryId": "1",
 			"id": "123",
 			"position": [
-				1226.72,
-				527.34
+				-4437,
+				-6865
 			],
 			"popup": {
 				"title": "Thicc Herbie",
@@ -1999,8 +1998,8 @@
 			"categoryId": "1",
 			"id": "124",
 			"position": [
-				1627.97,
-				765.31
+				-1869,
+				-5342
 			],
 			"popup": {
 				"title": "Cartoon Labrador",
@@ -2015,8 +2014,8 @@
 			"categoryId": "1",
 			"id": "125",
 			"position": [
-				859.38,
-				1437.19
+				-6788,
+				-1042
 			],
 			"popup": {
 				"title": "#NoFlushers Flyer (toilet)",
@@ -2031,12 +2030,28 @@
 			"categoryId": "1",
 			"id": "126",
 			"position": [
-				1324.06,
-				1184.38
+				-3814,
+				-2660
 			],
 			"popup": {
 				"title": "#NoFlushers",
 				"description": "Location: [[Watson Bay]]<br/>Scan it to get a small odd quest line.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "127",
+			"position": [
+				-777,
+				481
+			],
+			"popup": {
+				"title": "The Vault Poster",
+				"description": "Location: [[Vice City]]<br/>Scan “THE VAULT” poster with WAiNK at the entrance of the club.",
 				"link": {
 					"url": "",
 					"label": ""

@@ -1,20 +1,19 @@
 {
-	"mapImage": "Leonida-GTAVI-Map.jpg",
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
-	"coordinateOrder": "xy",
-	"mapBounds": [
-		[
-			0,
-			0
-		],
-		[
-			3520,
-			3520
-		]
-	],
-	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -31,8 +30,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				1424,
-				558.5
+				-3174,
+				-6666
 			],
 			"popup": {
 				"title": "The Siren’s Chest",
@@ -47,8 +46,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				1157.5,
-				1064.5
+				-4880,
+				-3427
 			],
 			"popup": {
 				"title": "Timeless Peculiars",
@@ -63,8 +62,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				848.5,
-				1636
+				-6858,
+				230
 			],
 			"popup": {
 				"title": "Victoria Lee Jeweler",
@@ -79,8 +78,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				1522,
-				1034
+				-2547,
+				-3622
 			],
 			"popup": {
 				"title": "Hamlet Pawn",
@@ -95,8 +94,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				1645.5,
-				1254.5
+				-1757,
+				-2211
 			],
 			"popup": {
 				"title": "Joyeria Empenos",
@@ -111,8 +110,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				1661,
-				1274.5
+				-1658,
+				-2083
 			],
 			"popup": {
 				"title": "Ernesto’s Pawn",
@@ -127,8 +126,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				1731,
-				1331.5
+				-1210,
+				-1718
 			],
 			"popup": {
 				"title": "Donovan Banks & Co.",
@@ -143,8 +142,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				1777.5,
-				1437.5
+				-912,
+				-1040
 			],
 			"popup": {
 				"title": "Plush",
@@ -159,8 +158,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				1694,
-				1506.5
+				-1446,
+				-598
 			],
 			"popup": {
 				"title": "Pawn City",
@@ -175,8 +174,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				1824,
-				1572
+				-614,
+				-179
 			],
 			"popup": {
 				"title": "Icegem Diamonds & Watches",
@@ -191,8 +190,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				1814.5,
-				1584.5
+				-675,
+				-99
 			],
 			"popup": {
 				"title": "Richardson Jewelry & Diamonds",
@@ -207,8 +206,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				1873.5,
-				1614.5
+				-298,
+				93
 			],
 			"popup": {
 				"title": "All That Glitters",
@@ -223,8 +222,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				1873.5,
-				1627
+				-298,
+				173
 			],
 			"popup": {
 				"title": "Peacock",
@@ -239,8 +238,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				1735,
-				1635
+				-1184,
+				224
 			],
 			"popup": {
 				"title": "Fast Cash",
@@ -255,8 +254,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				1485,
-				1718.5
+				-2784,
+				758
 			],
 			"popup": {
 				"title": "The Jewelry Place",
@@ -271,8 +270,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				1480,
-				1712.5
+				-2816,
+				720
 			],
 			"popup": {
 				"title": "Crown Jewels",
@@ -287,8 +286,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				1734.5,
-				1710.5
+				-1187,
+				707
 			],
 			"popup": {
 				"title": "Dorado Pawn Shop",
@@ -303,8 +302,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				1739,
-				1773
+				-1158,
+				1107
 			],
 			"popup": {
 				"title": "White Sand Jewelry Pawn",
@@ -319,8 +318,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				1800.5,
-				1741
+				-765,
+				902
 			],
 			"popup": {
 				"title": "Down Town Pawn",
@@ -335,8 +334,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				1816.5,
-				1782.5
+				-662,
+				1168
 			],
 			"popup": {
 				"title": "Vice City Pawn",
@@ -351,8 +350,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				1823,
-				1859
+				-621,
+				1658
 			],
 			"popup": {
 				"title": "Pawn Stash",
@@ -367,8 +366,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				1876,
-				1949
+				-282,
+				2234
 			],
 			"popup": {
 				"title": "Blanc & Giroux",
@@ -383,8 +382,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				1869,
-				1952.5
+				-326,
+				2256
 			],
 			"popup": {
 				"title": "Roval Jewelry",
@@ -399,8 +398,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				1873,
-				1961
+				-301,
+				2310
 			],
 			"popup": {
 				"title": "Covgari",
@@ -415,8 +414,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				2181,
-				1810
+				1670,
+				1344
 			],
 			"popup": {
 				"title": "Ayoka Jewelers",
@@ -431,8 +430,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				2227.5,
-				1809.5
+				1968,
+				1341
 			],
 			"popup": {
 				"title": "Marshal's",
@@ -447,8 +446,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				2199,
-				1759.5
+				1786,
+				1021
 			],
 			"popup": {
 				"title": "Casa De Empeno",
@@ -463,8 +462,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				2198,
-				1703
+				1779,
+				659
 			],
 			"popup": {
 				"title": "Rococo Rich",
@@ -479,8 +478,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				2166.5,
-				1636
+				1578,
+				230
 			],
 			"popup": {
 				"title": "Legendary Custom Jewelry",
@@ -495,8 +494,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				1729.5,
-				2053
+				-1219,
+				2899
 			],
 			"popup": {
 				"title": "Brilliant Cuts",
@@ -511,8 +510,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				1900.5,
-				2220
+				-125,
+				3968
 			],
 			"popup": {
 				"title": "Skala",
@@ -527,8 +526,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				1889.5,
-				2235
+				-195,
+				4064
 			],
 			"popup": {
 				"title": "Kowalski",
@@ -543,8 +542,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				916.5,
-				2079
+				-6422,
+				3066
 			],
 			"popup": {
 				"title": "Buck’s Jewelry & Pawn",
@@ -559,8 +558,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				924.5,
-				2201
+				-6371,
+				3846
 			],
 			"popup": {
 				"title": "Avery Pawn",
@@ -575,8 +574,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				1484,
-				2314.5
+				-2790,
+				4573
 			],
 			"popup": {
 				"title": "Florence & Co.",

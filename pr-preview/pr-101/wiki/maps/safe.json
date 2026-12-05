@@ -1,20 +1,19 @@
 {
-	"mapImage": "Leonida-GTAVI-Map.jpg",
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
-	"coordinateOrder": "xy",
-	"mapBounds": [
-		[
-			0,
-			0
-		],
-		[
-			3520,
-			3520
-		]
-	],
-	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -31,8 +30,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				2179,
-				1660.5
+				1658,
+				387
 			],
 			"popup": {
 				"title": "Safe - Ocean Beach Liquor Store",
@@ -47,8 +46,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				1313.5,
-				2941
+				-3882,
+				8582
 			],
 			"popup": {
 				"title": "Locked Safe - Carter Mining Boathouse",
@@ -63,8 +62,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				1698.5,
-				2717
+				-1418,
+				7149
 			],
 			"popup": {
 				"title": "RV Safe - Weed Grow",
@@ -79,8 +78,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				1707.5,
-				2712.5
+				-1360,
+				7120
 			],
 			"popup": {
 				"title": "Safe - Weed Grow",
@@ -95,8 +94,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				895,
-				2275
+				-6560,
+				4320
 			],
 			"popup": {
 				"title": "Warehouse Safe - Brooks Boatworks",
@@ -111,8 +110,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				926.5,
-				2275
+				-6358,
+				4320
 			],
 			"popup": {
 				"title": "Safe - Stash House",
@@ -127,8 +126,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				891.5,
-				2271.5
+				-6582,
+				4298
 			],
 			"popup": {
 				"title": "Office Safe - Brooks Boatworks",
@@ -143,8 +142,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				1183.5,
-				2250
+				-4714,
+				4160
 			],
 			"popup": {
 				"title": "Locked Safe - Walker Farm",
@@ -159,8 +158,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				1487,
-				2233.5
+				-2771,
+				4054
 			],
 			"popup": {
 				"title": "Office Safe - Hog Stars Garage",
@@ -175,8 +174,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				848.5,
-				2221.5
+				-6858,
+				3978
 			],
 			"popup": {
 				"title": "Lieutenant Room Safe - La Cascara Motel",
@@ -191,8 +190,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				1447,
-				2219
+				-3027,
+				3962
 			],
 			"popup": {
 				"title": "Safe - Irons Building Supply",
@@ -207,8 +206,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				1604.5,
-				2212
+				-2019,
+				3917
 			],
 			"popup": {
 				"title": "Safe - Biker Hideout",
@@ -223,8 +222,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				1737.5,
-				2184.5
+				-1168,
+				3741
 			],
 			"popup": {
 				"title": "Safe - Farm Fix Meth Lab",
@@ -239,8 +238,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				903.5,
-				2155
+				-6506,
+				3552
 			],
 			"popup": {
 				"title": "Safe - June Warehouse",
@@ -255,8 +254,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				929.5,
-				2112.5
+				-6339,
+				3280
 			],
 			"popup": {
 				"title": "Locked Safe - Backroom Weed Front",
@@ -271,8 +270,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				925,
-				2104
+				-6368,
+				3226
 			],
 			"popup": {
 				"title": "Office Safe - Kingpin Bowling",
@@ -287,8 +286,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				1392,
-				2040
+				-3379,
+				2816
 			],
 			"popup": {
 				"title": "Safe",
@@ -303,8 +302,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				1859,
-				1898
+				-390,
+				1907
 			],
 			"popup": {
 				"title": "Safe - Sound4Sound Studio",
@@ -319,8 +318,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				1764.5,
-				1832
+				-995,
+				1485
 			],
 			"popup": {
 				"title": "Safe - Illegal Sneaker Trade",
@@ -335,8 +334,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				1752,
-				1797
+				-1075,
+				1261
 			],
 			"popup": {
 				"title": "Safe - Cigar Import Front",
@@ -351,8 +350,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				1996.5,
-				1790
+				490,
+				1216
 			],
 			"popup": {
 				"title": "Armory Safe - Vespucci Mansion",
@@ -367,8 +366,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				1995.5,
-				1790
+				483,
+				1216
 			],
 			"popup": {
 				"title": "Armory Safe 2 - Vespucci Mansion",
@@ -383,8 +382,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				1723.5,
-				1787.5
+				-1258,
+				1200
 			],
 			"popup": {
 				"title": "Safe -Janjak's Garage",
@@ -399,8 +398,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				1560,
-				1710
+				-2304,
+				704
 			],
 			"popup": {
 				"title": "Safe - Leonida Carrier Warehouse",
@@ -415,8 +414,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				1711.5,
-				1709
+				-1334,
+				698
 			],
 			"popup": {
 				"title": "Safe - Parlor Apartments",
@@ -431,8 +430,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				2203.5,
-				1693.5
+				1814,
+				598
 			],
 			"popup": {
 				"title": "Safe - Ocean Beach Lab",
@@ -447,8 +446,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				1676.5,
-				1693
+				-1558,
+				595
 			],
 			"popup": {
 				"title": "Safe - Saber Shipping Facility",
@@ -463,8 +462,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				1743,
-				1659
+				-1133,
+				378
 			],
 			"popup": {
 				"title": "Safe - Casa Guardia",
@@ -479,8 +478,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				1939.5,
-				1656.5
+				125,
+				362
 			],
 			"popup": {
 				"title": "Office Safe - Chatfield Storage & Logistics",
@@ -495,8 +494,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				1696.5,
-				1628
+				-1430,
+				179
 			],
 			"popup": {
 				"title": "Office Safe - Saber Shipping Facility",
@@ -511,8 +510,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				1072.5,
-				1427.5
+				-5424,
+				-1104
 			],
 			"popup": {
 				"title": "Safe - Industrial Weed Grow",
@@ -527,8 +526,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				1696.5,
-				1391
+				-1430,
+				-1338
 			],
 			"popup": {
 				"title": "Safe - Slator Towing Inc",
@@ -543,8 +542,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				1656,
-				1315
+				-1690,
+				-1824
 			],
 			"popup": {
 				"title": "Safe - Illegal Goods Store",
@@ -559,8 +558,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				1145,
-				1201.5
+				-4960,
+				-2550
 			],
 			"popup": {
 				"title": "Locked Safe - Mill Station Radar Base",
@@ -575,8 +574,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				1205.5,
-				1142
+				-4573,
+				-2931
 			],
 			"popup": {
 				"title": "Safe - Watson Bay Safe House",
@@ -591,8 +590,8 @@
 			"categoryId": "1",
 			"id": "36",
 			"position": [
-				1078,
-				1112.5
+				-5389,
+				-3120
 			],
 			"popup": {
 				"title": "Safe - Palmer Fishing Warehouse",
@@ -607,8 +606,8 @@
 			"categoryId": "1",
 			"id": "37",
 			"position": [
-				1532,
-				1068
+				-2483,
+				-3405
 			],
 			"popup": {
 				"title": "Garage Safe - Nova Auto Junkyard",
@@ -623,8 +622,8 @@
 			"categoryId": "1",
 			"id": "38",
 			"position": [
-				1450,
-				957
+				-3008,
+				-4115
 			],
 			"popup": {
 				"title": "Safe - Manatee Motel",
@@ -639,8 +638,8 @@
 			"categoryId": "1",
 			"id": "39",
 			"position": [
-				1379,
-				901
+				-3462,
+				-4474
 			],
 			"popup": {
 				"title": "Office Safe - Sunrise RV Park",
@@ -655,8 +654,8 @@
 			"categoryId": "1",
 			"id": "40",
 			"position": [
-				1377,
-				886.5
+				-3475,
+				-4566
 			],
 			"popup": {
 				"title": "Dock Warehouse Safe - Sunset RV Park",
@@ -671,8 +670,8 @@
 			"categoryId": "1",
 			"id": "41",
 			"position": [
-				1535.5,
-				664.5
+				-2461,
+				-5987
 			],
 			"popup": {
 				"title": "Safe - Exotic Animal Front",
@@ -687,8 +686,8 @@
 			"categoryId": "1",
 			"id": "42",
 			"position": [
-				1317,
-				825.5
+				-3859,
+				-4957
 			],
 			"popup": {
 				"title": "Safe (code 44017)",
@@ -703,8 +702,8 @@
 			"categoryId": "1",
 			"id": "43",
 			"position": [
-				1570.5,
-				758
+				-2237,
+				-5389
 			],
 			"popup": {
 				"title": "Safe (bedroom)",
@@ -719,8 +718,8 @@
 			"categoryId": "1",
 			"id": "44",
 			"position": [
-				613.5,
-				1551.5
+				-8362,
+				-310
 			],
 			"popup": {
 				"title": "Safe - Belpoint Shipwreck",
@@ -735,8 +734,8 @@
 			"categoryId": "1",
 			"id": "45",
 			"position": [
-				923.5,
-				601
+				-6378,
+				-6394
 			],
 			"popup": {
 				"title": "Safe - Southwind Gas Station ($458)",
@@ -751,8 +750,8 @@
 			"categoryId": "1",
 			"id": "46",
 			"position": [
-				1556.5,
-				704
+				-2326,
+				-5734
 			],
 			"popup": {
 				"title": "Safe - Canoes and Kayaks",
@@ -767,8 +766,8 @@
 			"categoryId": "1",
 			"id": "47",
 			"position": [
-				1486.5,
-				585
+				-2774,
+				-6496
 			],
 			"popup": {
 				"title": "Safe - Gun Nut House",
@@ -783,8 +782,8 @@
 			"categoryId": "1",
 			"id": "48",
 			"position": [
-				1570.5,
-				716.5
+				-2237,
+				-5654
 			],
 			"popup": {
 				"title": "Safe - Keyline Paint Shop",
@@ -799,8 +798,8 @@
 			"categoryId": "1",
 			"id": "49",
 			"position": [
-				1497,
-				640
+				-2707,
+				-6144
 			],
 			"popup": {
 				"title": "Safe - Fleeca Bank (Key Lento)",
@@ -815,8 +814,8 @@
 			"categoryId": "1",
 			"id": "50",
 			"position": [
-				1766.88,
-				1815.78
+				-980,
+				1381
 			],
 			"popup": {
 				"title": "Safe - Vanessa",
@@ -831,8 +830,8 @@
 			"categoryId": "1",
 			"id": "51",
 			"position": [
-				1617.81,
-				750
+				-1934,
+				-5440
 			],
 			"popup": {
 				"title": "Safe - VR Gamer House",
@@ -847,8 +846,8 @@
 			"categoryId": "1",
 			"id": "52",
 			"position": [
-				1599.69,
-				2192.19
+				-2050,
+				3790
 			],
 			"popup": {
 				"title": "Safe - Wash House",
@@ -863,8 +862,8 @@
 			"categoryId": "1",
 			"id": "53",
 			"position": [
-				1857.5,
-				1797.34
+				-400,
+				1263
 			],
 			"popup": {
 				"title": "Safe - Stormy",
@@ -879,8 +878,8 @@
 			"categoryId": "1",
 			"id": "54",
 			"position": [
-				1632.97,
-				1148.75
+				-1837,
+				-2888
 			],
 			"popup": {
 				"title": "Safe - Drug Warehouse",
@@ -895,8 +894,8 @@
 			"categoryId": "1",
 			"id": "55",
 			"position": [
-				1482.03,
-				2305
+				-2803,
+				4512
 			],
 			"popup": {
 				"title": "Safe - Room 115",
@@ -911,8 +910,8 @@
 			"categoryId": "1",
 			"id": "56",
 			"position": [
-				1282.03,
-				1918.28
+				-4083,
+				2037
 			],
 			"popup": {
 				"title": "Safe (abandoned house)",
@@ -927,8 +926,8 @@
 			"categoryId": "1",
 			"id": "57",
 			"position": [
-				900.16,
-				910.94
+				-6527,
+				-4410
 			],
 			"popup": {
 				"title": "Safe (shipwreck)",
@@ -943,8 +942,8 @@
 			"categoryId": "1",
 			"id": "58",
 			"position": [
-				1814.38,
-				1846.09
+				-676,
+				1575
 			],
 			"popup": {
 				"title": "Safe (slum house)",
@@ -959,8 +958,8 @@
 			"categoryId": "1",
 			"id": "59",
 			"position": [
-				1576.88,
-				2847.34
+				-2196,
+				7983
 			],
 			"popup": {
 				"title": "Safe (caravan)",
@@ -975,8 +974,8 @@
 			"categoryId": "1",
 			"id": "60",
 			"position": [
-				1784.69,
-				1847.34
+				-866,
+				1583
 			],
 			"popup": {
 				"title": "Safe (gaming room)",
@@ -991,8 +990,8 @@
 			"categoryId": "1",
 			"id": "61",
 			"position": [
-				1535.47,
-				665.31
+				-2461,
+				-5982
 			],
 			"popup": {
 				"title": "Exotic Animals Front: Hidden Stash",
@@ -1007,8 +1006,8 @@
 			"categoryId": "1",
 			"id": "62",
 			"position": [
-				905.16,
-				2191.72
+				-6495,
+				3787
 			],
 			"popup": {
 				"title": "Safe (Prairie Court)",
@@ -1023,8 +1022,8 @@
 			"categoryId": "1",
 			"id": "63",
 			"position": [
-				2050.47,
-				1799.22
+				835,
+				1275
 			],
 			"popup": {
 				"title": "Safe (garage)",
@@ -1039,8 +1038,8 @@
 			"categoryId": "1",
 			"id": "64",
 			"position": [
-				1909.69,
-				1899.69
+				-66,
+				1918
 			],
 			"popup": {
 				"title": "Safe (gas station staff room)",
@@ -1055,8 +1054,8 @@
 			"categoryId": "1",
 			"id": "65",
 			"position": [
-				2065,
-				1804.84
+				928,
+				1311
 			],
 			"popup": {
 				"title": "Safe (garage)",
@@ -1071,8 +1070,8 @@
 			"categoryId": "1",
 			"id": "66",
 			"position": [
-				1987.34,
-				1821.56
+				431,
+				1418
 			],
 			"popup": {
 				"title": "Safe",
@@ -1087,8 +1086,8 @@
 			"categoryId": "1",
 			"id": "67",
 			"position": [
-				2098.13,
-				1960.16
+				1140,
+				2305
 			],
 			"popup": {
 				"title": "Safe",
@@ -1103,8 +1102,8 @@
 			"categoryId": "1",
 			"id": "68",
 			"position": [
-				1799.38,
-				1738.59
+				-772,
+				887
 			],
 			"popup": {
 				"title": "Safe",
@@ -1119,8 +1118,8 @@
 			"categoryId": "1",
 			"id": "69",
 			"position": [
-				1862.81,
-				1189.06
+				-366,
+				-2630
 			],
 			"popup": {
 				"title": "Safe",
@@ -1135,8 +1134,8 @@
 			"categoryId": "1",
 			"id": "70",
 			"position": [
-				1302.19,
-				960.31
+				-3954,
+				-4094
 			],
 			"popup": {
 				"title": "Safe - Abandoned Research Lab",
@@ -1151,8 +1150,8 @@
 			"categoryId": "1",
 			"id": "71",
 			"position": [
-				882.34,
-				879.38
+				-6641,
+				-4612
 			],
 			"popup": {
 				"title": "Reinforced Safe (boat)",
@@ -1167,8 +1166,8 @@
 			"categoryId": "1",
 			"id": "72",
 			"position": [
-				1005.78,
-				2624.53
+				-5851,
+				6557
 			],
 			"popup": {
 				"title": "Safe - Oceanside Trap House",
@@ -1183,8 +1182,8 @@
 			"categoryId": "1",
 			"id": "73",
 			"position": [
-				899.06,
-				1600.47
+				-6534,
+				3
 			],
 			"popup": {
 				"title": "Safe (luxury watch inside)",
@@ -1199,8 +1198,8 @@
 			"categoryId": "1",
 			"id": "74",
 			"position": [
-				1232.03,
-				1559.53
+				-4403,
+				-259
 			],
 			"popup": {
 				"title": "Safe (garage)",
@@ -1215,8 +1214,8 @@
 			"categoryId": "1",
 			"id": "75",
 			"position": [
-				1021.41,
-				2635.16
+				-5751,
+				6625
 			],
 			"popup": {
 				"title": "Safe - Huck's Pump N Go",
@@ -1231,8 +1230,8 @@
 			"categoryId": "1",
 			"id": "76",
 			"position": [
-				1747.81,
-				2612.97
+				-1102,
+				6483
 			],
 			"popup": {
 				"title": "Safe (no keypad)",
@@ -1247,8 +1246,8 @@
 			"categoryId": "1",
 			"id": "77",
 			"position": [
-				1614.84,
-				2700.78
+				-1953,
+				7045
 			],
 			"popup": {
 				"title": "Safe - Angler's Retreat",
@@ -1263,8 +1262,8 @@
 			"categoryId": "1",
 			"id": "78",
 			"position": [
-				1623.28,
-				2703.44
+				-1899,
+				7062
 			],
 			"popup": {
 				"title": "Safe - Woodland Whisper",
@@ -1279,8 +1278,8 @@
 			"categoryId": "1",
 			"id": "79",
 			"position": [
-				1815.16,
-				1842.03
+				-671,
+				1549
 			],
 			"popup": {
 				"title": "Safe",
@@ -1295,8 +1294,8 @@
 			"categoryId": "1",
 			"id": "80",
 			"position": [
-				1620.31,
-				2693.28
+				-1918,
+				6997
 			],
 			"popup": {
 				"title": "Safe (Lake Tallaloko cabin)",
@@ -1311,8 +1310,8 @@
 			"categoryId": "1",
 			"id": "81",
 			"position": [
-				1829.53,
-				1772.81
+				-579,
+				1106
 			],
 			"popup": {
 				"title": "Safe",
@@ -1327,8 +1326,8 @@
 			"categoryId": "1",
 			"id": "82",
 			"position": [
-				1464.69,
-				570.16
+				-2914,
+				-6591
 			],
 			"popup": {
 				"title": "Safe",
@@ -1343,8 +1342,8 @@
 			"categoryId": "1",
 			"id": "83",
 			"position": [
-				946.56,
-				2141.09
+				-6230,
+				3463
 			],
 			"popup": {
 				"title": "Safe (top of the ladder)",
@@ -1359,8 +1358,8 @@
 			"categoryId": "1",
 			"id": "84",
 			"position": [
-				1508.28,
-				2280.16
+				-2635,
+				4353
 			],
 			"popup": {
 				"title": "Safe",
@@ -1375,8 +1374,8 @@
 			"categoryId": "1",
 			"id": "85",
 			"position": [
-				1294.38,
-				2670.94
+				-4004,
+				6854
 			],
 			"popup": {
 				"title": "Safe - Wood Mill",
@@ -1391,8 +1390,8 @@
 			"categoryId": "1",
 			"id": "86",
 			"position": [
-				1574.84,
-				1100.78
+				-2209,
+				-3195
 			],
 			"popup": {
 				"title": "Safe Deposit Box (warehouse)",
@@ -1407,8 +1406,8 @@
 			"categoryId": "1",
 			"id": "87",
 			"position": [
-				1591.41,
-				1649.69
+				-2103,
+				318
 			],
 			"popup": {
 				"title": "Safe",
@@ -1423,8 +1422,8 @@
 			"categoryId": "1",
 			"id": "88",
 			"position": [
-				1683.44,
-				2301.72
+				-1514,
+				4491
 			],
 			"popup": {
 				"title": "Safe",
@@ -1439,8 +1438,8 @@
 			"categoryId": "1",
 			"id": "89",
 			"position": [
-				865.31,
-				1568.91
+				-6750,
+				-199
 			],
 			"popup": {
 				"title": "Safe",
@@ -1455,8 +1454,8 @@
 			"categoryId": "1",
 			"id": "90",
 			"position": [
-				723.28,
-				2332.03
+				-7659,
+				4685
 			],
 			"popup": {
 				"title": "Office Safe",
@@ -1471,8 +1470,8 @@
 			"categoryId": "1",
 			"id": "91",
 			"position": [
-				1725.47,
-				1611.09
+				-1245,
+				71
 			],
 			"popup": {
 				"title": "Office Safe",
@@ -1487,8 +1486,8 @@
 			"categoryId": "1",
 			"id": "92",
 			"position": [
-				1278.28,
-				1230.31
+				-4107,
+				-2366
 			],
 			"popup": {
 				"title": "Safe (gas station)",
@@ -1503,8 +1502,8 @@
 			"categoryId": "1",
 			"id": "93",
 			"position": [
-				1075.47,
-				2174.22
+				-5405,
+				3675
 			],
 			"popup": {
 				"title": "Safe",
@@ -1519,8 +1518,8 @@
 			"categoryId": "1",
 			"id": "94",
 			"position": [
-				965.63,
-				2282.19
+				-6108,
+				4366
 			],
 			"popup": {
 				"title": "Safe (destroyed room)",
@@ -1535,8 +1534,8 @@
 			"categoryId": "1",
 			"id": "95",
 			"position": [
-				813.91,
-				1671.25
+				-7079,
+				456
 			],
 			"popup": {
 				"title": "Safe (bedroom closet)",
@@ -1551,8 +1550,8 @@
 			"categoryId": "1",
 			"id": "96",
 			"position": [
-				1516.41,
-				1124.84
+				-2583,
+				-3041
 			],
 			"popup": {
 				"title": "Safe (back office)",
@@ -1567,8 +1566,8 @@
 			"categoryId": "1",
 			"id": "97",
 			"position": [
-				909.38,
-				2085.31
+				-6468,
+				3106
 			],
 			"popup": {
 				"title": "Strongbox (pills)",
@@ -1583,8 +1582,8 @@
 			"categoryId": "1",
 			"id": "98",
 			"position": [
-				1332.66,
-				2061.88
+				-3759,
+				2956
 			],
 			"popup": {
 				"title": "Deposit Box (Tucker's stand)",
@@ -1599,8 +1598,8 @@
 			"categoryId": "1",
 			"id": "99",
 			"position": [
-				1492.81,
-				1105.16
+				-2734,
+				-3167
 			],
 			"popup": {
 				"title": "Safe (2nd-floor apartment)",
@@ -1615,8 +1614,8 @@
 			"categoryId": "1",
 			"id": "100",
 			"position": [
-				2092.34,
-				1594.38
+				1103,
+				-36
 			],
 			"popup": {
 				"title": "Safe (coast guard building)",
@@ -1631,8 +1630,8 @@
 			"categoryId": "1",
 			"id": "101",
 			"position": [
-				1548.28,
-				682.97
+				-2379,
+				-5869
 			],
 			"popup": {
 				"title": "Cash Box (clothing store)",
@@ -1647,8 +1646,8 @@
 			"categoryId": "1",
 			"id": "102",
 			"position": [
-				1818.28,
-				1705
+				-651,
+				672
 			],
 			"popup": {
 				"title": "Safe - Haunted House",
@@ -1663,8 +1662,8 @@
 			"categoryId": "1",
 			"id": "103",
 			"position": [
-				1610.63,
-				2692.34
+				-1980,
+				6991
 			],
 			"popup": {
 				"title": "Safe: Lummox County",
@@ -1679,8 +1678,8 @@
 			"categoryId": "1",
 			"id": "104",
 			"position": [
-				1374.06,
-				894.69
+				-3494,
+				-4514
 			],
 			"popup": {
 				"title": "Safe (Kingfishers camp)",
@@ -1695,8 +1694,8 @@
 			"categoryId": "1",
 			"id": "105",
 			"position": [
-				1847.97,
-				1886.72
+				-461,
+				1835
 			],
 			"popup": {
 				"title": "Safe (top-floor office)",
@@ -1711,8 +1710,8 @@
 			"categoryId": "1",
 			"id": "106",
 			"position": [
-				1721.72,
-				1632.5
+				-1269,
+				208
 			],
 			"popup": {
 				"title": "Safe (Fast Cash pawn shop)",
@@ -1727,8 +1726,8 @@
 			"categoryId": "1",
 			"id": "107",
 			"position": [
-				850.47,
-				1684.22
+				-6845,
+				539
 			],
 			"popup": {
 				"title": "Safe (LTD office)",
@@ -1743,8 +1742,8 @@
 			"categoryId": "1",
 			"id": "108",
 			"position": [
-				921.41,
-				2202.19
+				-6391,
+				3854
 			],
 			"popup": {
 				"title": "Safe (Avery Pawn)",
@@ -1759,8 +1758,8 @@
 			"categoryId": "1",
 			"id": "109",
 			"position": [
-				2236.09,
-				1522.97
+				2023,
+				-493
 			],
 			"popup": {
 				"title": "Safe (garage)",
@@ -1775,8 +1774,8 @@
 			"categoryId": "1",
 			"id": "110",
 			"position": [
-				1502.34,
-				1692.66
+				-2673,
+				593
 			],
 			"popup": {
 				"title": "Safe (house)",
@@ -1791,8 +1790,8 @@
 			"categoryId": "1",
 			"id": "111",
 			"position": [
-				1810,
-				1584.38
+				-704,
+				-100
 			],
 			"popup": {
 				"title": "Safe (Richardson Jewelry)",
@@ -1807,8 +1806,8 @@
 			"categoryId": "1",
 			"id": "112",
 			"position": [
-				1740.31,
-				2434.53
+				-1150,
+				5341
 			],
 			"popup": {
 				"title": "Safe ($9,000)",
@@ -1823,8 +1822,8 @@
 			"categoryId": "1",
 			"id": "113",
 			"position": [
-				1763.59,
-				2059.84
+				-1001,
+				2943
 			],
 			"popup": {
 				"title": "Safe ($1,000)",
@@ -1839,8 +1838,8 @@
 			"categoryId": "1",
 			"id": "114",
 			"position": [
-				1699.38,
-				1398.75
+				-1412,
+				-1288
 			],
 			"popup": {
 				"title": "Safe (back office)",
@@ -1855,8 +1854,8 @@
 			"categoryId": "1",
 			"id": "115",
 			"position": [
-				848.13,
-				1634.84
+				-6860,
+				223
 			],
 			"popup": {
 				"title": "Security Box (jeweler)",
@@ -1871,8 +1870,8 @@
 			"categoryId": "1",
 			"id": "116",
 			"position": [
-				1886.88,
-				2237.34
+				-212,
+				4079
 			],
 			"popup": {
 				"title": "Safe (Kowalski)",
@@ -1887,8 +1886,8 @@
 			"categoryId": "1",
 			"id": "117",
 			"position": [
-				1205.16,
-				1096.41
+				-4575,
+				-3223
 			],
 			"popup": {
 				"title": "Marina Warehouse Safe",
@@ -1903,8 +1902,8 @@
 			"categoryId": "1",
 			"id": "118",
 			"position": [
-				1499.53,
-				2271.88
+				-2691,
+				4300
 			],
 			"popup": {
 				"title": "Bedroom Safe",
@@ -1919,8 +1918,8 @@
 			"categoryId": "1",
 			"id": "119",
 			"position": [
-				1505.31,
-				2250
+				-2654,
+				4160
 			],
 			"popup": {
 				"title": "Safe (gas station)",
@@ -1935,8 +1934,8 @@
 			"categoryId": "1",
 			"id": "120",
 			"position": [
-				1605,
-				2700.78
+				-2016,
+				7045
 			],
 			"popup": {
 				"title": "Safe (no code)",
@@ -1951,8 +1950,8 @@
 			"categoryId": "1",
 			"id": "121",
 			"position": [
-				1692.97,
-				1506.72
+				-1453,
+				-597
 			],
 			"popup": {
 				"title": "Safe (Pawn City)",
@@ -1967,8 +1966,8 @@
 			"categoryId": "1",
 			"id": "122",
 			"position": [
-				928.59,
-				2125.16
+				-6345,
+				3361
 			],
 			"popup": {
 				"title": "Safe (Pawn & Gun - Port Gellhorn)",
@@ -1983,8 +1982,8 @@
 			"categoryId": "1",
 			"id": "123",
 			"position": [
-				1459.22,
-				1184.84
+				-2949,
+				-2657
 			],
 			"popup": {
 				"title": "Safe",
@@ -1999,8 +1998,8 @@
 			"categoryId": "1",
 			"id": "124",
 			"position": [
-				1946.25,
-				1791.88
+				168,
+				1228
 			],
 			"popup": {
 				"title": "Safe (garage)",
@@ -2015,8 +2014,8 @@
 			"categoryId": "1",
 			"id": "125",
 			"position": [
-				1977.66,
-				1797.66
+				369,
+				1265
 			],
 			"popup": {
 				"title": "Safe (first floor)",
@@ -2031,12 +2030,3020 @@
 			"categoryId": "1",
 			"id": "126",
 			"position": [
-				1816.25,
-				1784.22
+				-664,
+				1179
 			],
 			"popup": {
 				"title": "Safe (second floor)",
 				"description": "Location: [[Vice City]]<br/>In the room on the second floor of the building, on the shelf.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "127",
+			"position": [
+				-3630,
+				732
+			],
+			"popup": {
+				"title": "Safe (gas station office)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the gas station office, no code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "128",
+			"position": [
+				294,
+				4671
+			],
+			"popup": {
+				"title": "Safe (garage)",
+				"description": "Location: [[Waning Sands]]<br/>In the garage, there's a small safe in the back, and a pack of drugs on the shelf on the west wall",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "129",
+			"position": [
+				-2229,
+				-3270
+			],
+			"popup": {
+				"title": "Safe (Payline Loans)",
+				"description": "Location: [[Hamlet]]<br/>The safe code is in the highlighted numbers over the computers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "130",
+			"position": [
+				-1049,
+				757
+			],
+			"popup": {
+				"title": "Safe (second safe in the building)",
+				"description": "Location: [[Vice City]]<br/>There are two safes inside the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "131",
+			"position": [
+				-5111,
+				-1796
+			],
+			"popup": {
+				"title": "Safe",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Cash inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "132",
+			"position": [
+				-625,
+				1658
+			],
+			"popup": {
+				"title": "Safe (pawn shop back room)",
+				"description": "Location: [[Vice City]]<br/>Code is next to the register. Safe is in backroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "133",
+			"position": [
+				-2776,
+				4546
+			],
+			"popup": {
+				"title": "Safe - Room 103",
+				"description": "Location: [[Ambrosia]]<br/>Motel room 103 safe ($93).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "134",
+			"position": [
+				-6741,
+				20
+			],
+			"popup": {
+				"title": "Safe (man tied to the bed)",
+				"description": "Location: [[Capri]]<br/>A man is tied to the bed. You can free him or rob the safe. The safe is in the drawer to the left of the bed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "135",
+			"position": [
+				-6856,
+				115
+			],
+			"popup": {
+				"title": "Safe (studio garage secret room)",
+				"description": "Location: [[Capri]]<br/>A code and a safe inside a secret room. Also a playable keyboard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "136",
+			"position": [
+				-309,
+				454
+			],
+			"popup": {
+				"title": "Safe (Vice City Narcos office)",
+				"description": "Location: [[Vice City]]<br/>Safe in the office of the Vice City Narcos. Entrance through the loading bay (~$2000)",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "137",
+			"position": [
+				-1177,
+				1108
+			],
+			"popup": {
+				"title": "Safe (White Sand Jewelry Pawn)",
+				"description": "Location: [[Vice City]]<br/>In the back room. The code is on a paper in the desk, also in the back room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "138",
+			"position": [
+				-7810,
+				4259
+			],
+			"popup": {
+				"title": "Safe (ship, top deck)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Safe inside the top of the ship, climb the ladder on the side, then jump the railings and you’ll see a red door",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "139",
+			"position": [
+				-2546,
+				-3634
+			],
+			"popup": {
+				"title": "Safe (Quick Buck Loan)",
+				"description": "Location: [[Hamlet]]<br/>Safe in back room of Quick Buck Loan, next to the Hamlet Pawn shop",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "140",
+			"position": [
+				-287,
+				2211
+			],
+			"popup": {
+				"title": "Safe (Decor Plaza)",
+				"description": "Location: [[Vice City]]<br/>The code (9010) is on the guard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "141",
+			"position": [
+				-2586,
+				-3283
+			],
+			"popup": {
+				"title": "Safe (Ramon's Groceries)",
+				"description": "Location: [[Hamlet]]<br/>Located in the back office of Ramon's Groceries, to the left of the computer desk, beneath a bookshelf. Found $427 during free roam.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "142",
+			"position": [
+				-2826,
+				-3415
+			],
+			"popup": {
+				"title": "Safe (Globe Oil Food Center, Hamlet)",
+				"description": "Location: [[Hamlet]]<br/>Located in the back office at the back of the convenience store. The safe is on top of a black filing cabinet beside the computer desk, underneath the Dad Mom poster. Contains $529 in cash. A security system and CCTV recording equipment are also located inside the office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "143",
+			"position": [
+				-2756,
+				-3375
+			],
+			"popup": {
+				"title": "Safe (Righto Cash & Carry, Hamlet)",
+				"description": "Location: [[Hamlet]]<br/>Located in the back office, on the desk beside the computer monitor. The office is accessible through the double doors marked “Staff Only” beneath the Mexican flag. Found $472 during free roam, although the amount may be randomized. No key or code was required to open it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "144",
+			"position": [
+				-1038,
+				81
+			],
+			"popup": {
+				"title": "Safe (apartment across from the Kitty Litter apartment)",
+				"description": "Location: [[Vice City]]<br/>No code.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "145",
+			"position": [
+				-1809,
+				-1063
+			],
+			"popup": {
+				"title": "Safe: Salton",
+				"description": "Location: [[Vice City]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "146",
+			"position": [
+				-593,
+				-291
+			],
+			"popup": {
+				"title": "Safe: Downtown",
+				"description": "Location: [[Vice City]]<br/>The code is one of: 6749, 8256, 1561, 1264, 2935.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "147",
+			"position": [
+				-720,
+				-154
+			],
+			"popup": {
+				"title": "Safe: Downtown #2",
+				"description": "Location: [[Vice City]]<br/>The code is one of: 2155, 0541, 8794, 1641, 3652.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "148",
+			"position": [
+				-774,
+				-228
+			],
+			"popup": {
+				"title": "Safe: Little Cuba",
+				"description": "Location: [[Vice City]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "149",
+			"position": [
+				-614,
+				-157
+			],
+			"popup": {
+				"title": "Safe: Downtown #3",
+				"description": "Location: [[Vice City]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "150",
+			"position": [
+				-1283,
+				-1688
+			],
+			"popup": {
+				"title": "Safe: Peacock Bay",
+				"description": "Location: [[Vice City]]<br/>The code is one of: 2155, 0541, 8794, 1641, 3652.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "151",
+			"position": [
+				-1204,
+				-1708
+			],
+			"popup": {
+				"title": "Safe: Peacock Bay #2",
+				"description": "Location: [[Vice City]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "152",
+			"position": [
+				-935,
+				-1089
+			],
+			"popup": {
+				"title": "Safe: Tequesta",
+				"description": "Location: [[Vice City]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "153",
+			"position": [
+				-7551,
+				1951
+			],
+			"popup": {
+				"title": "Safe: Kelly County #3",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "154",
+			"position": [
+				-126,
+				3980
+			],
+			"popup": {
+				"title": "Safe: Waning Sands",
+				"description": "Location: [[Waning Sands]]<br/>Two safes here, in different rooms or on different floors. One needs a code that is set in the game: look for it nearby, on a note, a computer or a person. The other needs no code.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "155",
+			"position": [
+				-362,
+				1613
+			],
+			"popup": {
+				"title": "Safe: Stockyard",
+				"description": "Location: [[Vice City]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "156",
+			"position": [
+				-318,
+				2307
+			],
+			"popup": {
+				"title": "Safe: Decor District",
+				"description": "Location: [[Vice City]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "157",
+			"position": [
+				-333,
+				2278
+			],
+			"popup": {
+				"title": "Safe: Decor District #2",
+				"description": "Location: [[Vice City]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "158",
+			"position": [
+				-734,
+				1224
+			],
+			"popup": {
+				"title": "Safe: Crosstown #3",
+				"description": "Location: [[Vice City]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "159",
+			"position": [
+				1958,
+				1352
+			],
+			"popup": {
+				"title": "Safe: Vice Beach",
+				"description": "Location: [[Vice Beach]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "160",
+			"position": [
+				1506,
+				1834
+			],
+			"popup": {
+				"title": "Safe: Washington Beach",
+				"description": "Location: [[Vice Beach]]<br/>Two safes here, in different rooms or on different floors. The code is one of: 2155, 0541, 8794, 1641, 3652. The other needs no code.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "161",
+			"position": [
+				1777,
+				1166
+			],
+			"popup": {
+				"title": "Safe: Vice Beach #2",
+				"description": "Location: [[Vice Beach]]<br/>Two safes here, in different rooms or on different floors. The code is one of: 4265, 7148, 4300, 0285, 9640. The other needs no code.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "162",
+			"position": [
+				1401,
+				367
+			],
+			"popup": {
+				"title": "Safe: Vice Beach #3",
+				"description": "Location: [[Vice Beach]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "163",
+			"position": [
+				1783,
+				1016
+			],
+			"popup": {
+				"title": "Safe: Vice Beach #4",
+				"description": "Location: [[Vice Beach]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "164",
+			"position": [
+				1760,
+				1296
+			],
+			"popup": {
+				"title": "Safe: Vice Beach #5",
+				"description": "Location: [[Vice Beach]]<br/>The code is one of: 6749, 8256, 1561, 1264, 2935.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "165",
+			"position": [
+				1657,
+				1362
+			],
+			"popup": {
+				"title": "Safe: Vice Beach #6",
+				"description": "Location: [[Vice Beach]]<br/>Two safes here, in different rooms or on different floors. One needs a code that is set in the game: look for it nearby, on a note, a computer or a person. The other needs no code.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "166",
+			"position": [
+				1770,
+				677
+			],
+			"popup": {
+				"title": "Safe: Vice Beach #7",
+				"description": "Location: [[Vice Beach]]<br/>Two safes here, in different rooms or on different floors. One needs a code that is set in the game: look for it nearby, on a note, a computer or a person. The other needs no code.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "167",
+			"position": [
+				1805,
+				20
+			],
+			"popup": {
+				"title": "Safe: Ocean Beach",
+				"description": "Location: [[Vice Beach]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "168",
+			"position": [
+				1558,
+				230
+			],
+			"popup": {
+				"title": "Safe: Vice Beach #8",
+				"description": "Location: [[Vice Beach]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "169",
+			"position": [
+				1792,
+				314
+			],
+			"popup": {
+				"title": "Safe: Ocean Beach #2",
+				"description": "Location: [[Vice Beach]]<br/>Two safes here, in different rooms or on different floors. Code: 1739. One needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "170",
+			"position": [
+				1710,
+				55
+			],
+			"popup": {
+				"title": "Safe: Ocean Beach #3",
+				"description": "Location: [[Vice Beach]]<br/>The code is one of: 4519, 9142, 6267, 8140, 2892, 7244, 5228, 1747.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "171",
+			"position": [
+				1622,
+				244
+			],
+			"popup": {
+				"title": "Safe: Vice Beach #9",
+				"description": "Location: [[Vice Beach]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "172",
+			"position": [
+				1628,
+				33
+			],
+			"popup": {
+				"title": "Safe: Ocean Beach #4",
+				"description": "Location: [[Vice Beach]]<br/>The code is one of: 6749, 8256, 1561, 1264, 2935.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "173",
+			"position": [
+				-1354,
+				623
+			],
+			"popup": {
+				"title": "Safe: Rockridge",
+				"description": "Location: [[Vice City]]<br/>Code: 5454.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "174",
+			"position": [
+				-1354,
+				814
+			],
+			"popup": {
+				"title": "Safe: Rockridge #2",
+				"description": "Location: [[Vice City]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "175",
+			"position": [
+				-1044,
+				1611
+			],
+			"popup": {
+				"title": "Safe: La Perle #2",
+				"description": "Location: [[Vice City]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "176",
+			"position": [
+				-1449,
+				796
+			],
+			"popup": {
+				"title": "Safe: Rockridge #3",
+				"description": "Location: [[Vice City]]<br/>Four safes here, in different rooms or on different floors. They need a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "177",
+			"position": [
+				-1671,
+				-557
+			],
+			"popup": {
+				"title": "Safe: Salton #2",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "178",
+			"position": [
+				-1161,
+				-203
+			],
+			"popup": {
+				"title": "Safe: Little Cuba #2",
+				"description": "Location: [[Vice City]]<br/>Two safes here, in different rooms or on different floors. One needs a code that is set in the game: look for it nearby, on a note, a computer or a person. The other needs no code.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "179",
+			"position": [
+				-1663,
+				-2073
+			],
+			"popup": {
+				"title": "Safe: Southside",
+				"description": "Location: [[Vice City]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "180",
+			"position": [
+				-1171,
+				233
+			],
+			"popup": {
+				"title": "Safe: Little Cuba #3",
+				"description": "Location: [[Vice City]]<br/>Two safes here, in different rooms or on different floors. One needs a code that is set in the game: look for it nearby, on a note, a computer or a person. The other needs no code.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "181",
+			"position": [
+				-1734,
+				-498
+			],
+			"popup": {
+				"title": "Safe: Salton #3",
+				"description": "Location: [[Vice City]]<br/>Two safes here, in different rooms or on different floors. The code is one of: 2155, 0541, 8794, 1641, 3652. The other needs no code.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "182",
+			"position": [
+				-1636,
+				-562
+			],
+			"popup": {
+				"title": "Safe: Salton #4",
+				"description": "Location: [[Vice City]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "183",
+			"position": [
+				-6413,
+				-6350
+			],
+			"popup": {
+				"title": "Safe: Mariana County",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "184",
+			"position": [
+				-2651,
+				-3174
+			],
+			"popup": {
+				"title": "Safe: Hamlet",
+				"description": "Location: [[Hamlet]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "185",
+			"position": [
+				-2770,
+				4383
+			],
+			"popup": {
+				"title": "Safe: Ambrosia #2",
+				"description": "Location: [[Ambrosia]]<br/>Two safes here, in different rooms or on different floors. One needs a code that is set in the game: look for it nearby, on a note, a computer or a person. The other needs no code.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "186",
+			"position": [
+				-6940,
+				287
+			],
+			"popup": {
+				"title": "Safe: Capri #2",
+				"description": "Location: [[Capri]]<br/>The code is one of: 2526, 4654, 7432, 0660, 5287.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "187",
+			"position": [
+				-1406,
+				2801
+			],
+			"popup": {
+				"title": "Safe: Belville",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "188",
+			"position": [
+				-5063,
+				-3284
+			],
+			"popup": {
+				"title": "Safe: Watson Bay",
+				"description": "Location: [[Watson Bay]]<br/>Two safes here, in different rooms or on different floors. One needs a code that is set in the game: look for it nearby, on a note, a computer or a person. The other needs no code.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "189",
+			"position": [
+				-4868,
+				-3417
+			],
+			"popup": {
+				"title": "Safe: Watson Bay #2",
+				"description": "Location: [[Watson Bay]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "190",
+			"position": [
+				1797,
+				521
+			],
+			"popup": {
+				"title": "Safe: Ocean Beach #5",
+				"description": "Location: [[Vice Beach]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "191",
+			"position": [
+				-2650,
+				-3519
+			],
+			"popup": {
+				"title": "Safe: Hamlet #2",
+				"description": "Location: [[Hamlet]]<br/>It needs a code that is set in the game: look for it nearby, on a note, a computer or a person.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "192",
+			"position": [
+				-712,
+				-168
+			],
+			"popup": {
+				"title": "Safe: Downtown #4",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "193",
+			"position": [
+				-296,
+				94
+			],
+			"popup": {
+				"title": "Safe: Downtown #5",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "194",
+			"position": [
+				-294,
+				174
+			],
+			"popup": {
+				"title": "Safe: Downtown #6",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "195",
+			"position": [
+				-883,
+				-136
+			],
+			"popup": {
+				"title": "Safe: Little Cuba #4",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "196",
+			"position": [
+				-900,
+				112
+			],
+			"popup": {
+				"title": "Safe: Little Cuba #5",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "197",
+			"position": [
+				-1055,
+				-1294
+			],
+			"popup": {
+				"title": "Safe: Tequesta #2",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "198",
+			"position": [
+				-1037,
+				-1031
+			],
+			"popup": {
+				"title": "Safe: Tequesta #3",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "199",
+			"position": [
+				-1046,
+				-2670
+			],
+			"popup": {
+				"title": "Safe: Peacock Bay #3",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "200",
+			"position": [
+				-1264,
+				-1689
+			],
+			"popup": {
+				"title": "Safe: Peacock Bay #4",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "201",
+			"position": [
+				-952,
+				-1241
+			],
+			"popup": {
+				"title": "Safe: Tequesta #4",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "202",
+			"position": [
+				-975,
+				-1255
+			],
+			"popup": {
+				"title": "Safe: Tequesta #5",
+				"description": "Location: [[Vice City]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "203",
+			"position": [
+				-977,
+				-1231
+			],
+			"popup": {
+				"title": "Safe: Tequesta #6",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "204",
+			"position": [
+				-950,
+				-941
+			],
+			"popup": {
+				"title": "Safe: Tequesta #7",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "205",
+			"position": [
+				-1329,
+				-1788
+			],
+			"popup": {
+				"title": "Safe: Peacock Bay #5",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "206",
+			"position": [
+				-4047,
+				7172
+			],
+			"popup": {
+				"title": "Safe: Lummox County #2",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "207",
+			"position": [
+				-3164,
+				6978
+			],
+			"popup": {
+				"title": "Safe: Mount Kalaga",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "208",
+			"position": [
+				-2500,
+				7941
+			],
+			"popup": {
+				"title": "Safe: Lummox County #3",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "209",
+			"position": [
+				-2543,
+				622
+			],
+			"popup": {
+				"title": "Safe: Balsero #2",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "210",
+			"position": [
+				-1571,
+				645
+			],
+			"popup": {
+				"title": "Safe: Rockridge #4",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "211",
+			"position": [
+				-1718,
+				763
+			],
+			"popup": {
+				"title": "Safe: Rockridge #5",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "212",
+			"position": [
+				-2063,
+				1152
+			],
+			"popup": {
+				"title": "Safe: Balsero #3",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "213",
+			"position": [
+				-2370,
+				495
+			],
+			"popup": {
+				"title": "Safe: Balsero #4",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "214",
+			"position": [
+				-2016,
+				448
+			],
+			"popup": {
+				"title": "Safe: Balsero #5",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "215",
+			"position": [
+				-1923,
+				410
+			],
+			"popup": {
+				"title": "Safe: Balsero #6",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "216",
+			"position": [
+				-7670,
+				4554
+			],
+			"popup": {
+				"title": "Safe: Port Gellhorn",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "217",
+			"position": [
+				-7057,
+				4645
+			],
+			"popup": {
+				"title": "Safe: Port Gellhorn #2",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "218",
+			"position": [
+				-7921,
+				4655
+			],
+			"popup": {
+				"title": "Safe: Port Gellhorn #3",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "219",
+			"position": [
+				-7564,
+				1959
+			],
+			"popup": {
+				"title": "Safe: Kelly County #4",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "220",
+			"position": [
+				-6770,
+				2355
+			],
+			"popup": {
+				"title": "Safe: Gellhorn International Raceway",
+				"description": "Location: [[Port Gellhorn]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "221",
+			"position": [
+				-6229,
+				-792
+			],
+			"popup": {
+				"title": "Safe: Mariana County #2",
+				"description": "Location: [[Capri]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "222",
+			"position": [
+				-1919,
+				-3423
+			],
+			"popup": {
+				"title": "Safe: Hamlet #3",
+				"description": "Location: [[Hamlet]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "223",
+			"position": [
+				-3522,
+				-2019
+			],
+			"popup": {
+				"title": "Safe: Mariana County #3",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "224",
+			"position": [
+				-3561,
+				844
+			],
+			"popup": {
+				"title": "Safe: Kelly County #5",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "225",
+			"position": [
+				-484,
+				4470
+			],
+			"popup": {
+				"title": "Safe: Waning Sands #2",
+				"description": "Location: [[Waning Sands]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "226",
+			"position": [
+				-311,
+				4247
+			],
+			"popup": {
+				"title": "Safe: Waning Sands #3",
+				"description": "Location: [[Waning Sands]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "227",
+			"position": [
+				-53,
+				3678
+			],
+			"popup": {
+				"title": "Safe: Waning Sands #4",
+				"description": "Location: [[Waning Sands]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "228",
+			"position": [
+				-346,
+				4502
+			],
+			"popup": {
+				"title": "Safe: Waning Sands #5",
+				"description": "Location: [[Waning Sands]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "229",
+			"position": [
+				-82,
+				3295
+			],
+			"popup": {
+				"title": "Safe: Waning Sands #6",
+				"description": "Location: [[Waning Sands]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "230",
+			"position": [
+				89,
+				3344
+			],
+			"popup": {
+				"title": "Safe: Waning Sands #7",
+				"description": "Location: [[Waning Sands]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "231",
+			"position": [
+				-14,
+				3534
+			],
+			"popup": {
+				"title": "Safe: Waning Sands #8",
+				"description": "Location: [[Waning Sands]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "232",
+			"position": [
+				-1262,
+				6352
+			],
+			"popup": {
+				"title": "Safe: Millport",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "233",
+			"position": [
+				-719,
+				6924
+			],
+			"popup": {
+				"title": "Safe: Millport #2",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "234",
+			"position": [
+				-1405,
+				6444
+			],
+			"popup": {
+				"title": "Safe: Millport #3",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "235",
+			"position": [
+				-1433,
+				6366
+			],
+			"popup": {
+				"title": "Safe: Lummox County #4",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "236",
+			"position": [
+				-409,
+				1616
+			],
+			"popup": {
+				"title": "Safe: Stockyard #2",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "237",
+			"position": [
+				-490,
+				1522
+			],
+			"popup": {
+				"title": "Safe: Bayside",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "238",
+			"position": [
+				54,
+				2094
+			],
+			"popup": {
+				"title": "Safe: Decor District #3",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "239",
+			"position": [
+				-320,
+				969
+			],
+			"popup": {
+				"title": "Safe: Bayside #2",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "240",
+			"position": [
+				-314,
+				943
+			],
+			"popup": {
+				"title": "Safe: Bayside #3",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "241",
+			"position": [
+				1939,
+				1709
+			],
+			"popup": {
+				"title": "Safe: Washington Beach #2",
+				"description": "Location: [[Vice Beach]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "242",
+			"position": [
+				1472,
+				2164
+			],
+			"popup": {
+				"title": "Safe: Washington Beach #3",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "243",
+			"position": [
+				185,
+				2367
+			],
+			"popup": {
+				"title": "Safe: Decor District #4",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "244",
+			"position": [
+				710,
+				3691
+			],
+			"popup": {
+				"title": "Safe: Waning Sands #9",
+				"description": "Location: [[Waning Sands]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "245",
+			"position": [
+				858,
+				3407
+			],
+			"popup": {
+				"title": "Safe: Leonard County",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "246",
+			"position": [
+				421,
+				2233
+			],
+			"popup": {
+				"title": "Safe: Decor District #5",
+				"description": "Location: [[Vice Beach]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "247",
+			"position": [
+				1514,
+				1811
+			],
+			"popup": {
+				"title": "Safe: Washington Beach #4",
+				"description": "Location: [[Vice Beach]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "248",
+			"position": [
+				614,
+				-861
+			],
+			"popup": {
+				"title": "Safe: Port Vice City",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "249",
+			"position": [
+				1125,
+				-807
+			],
+			"popup": {
+				"title": "Safe: Port Vice City #2",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "250",
+			"position": [
+				1477,
+				-539
+			],
+			"popup": {
+				"title": "Safe: Port Vice City #3",
+				"description": "Location: [[Vice Beach]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "251",
+			"position": [
+				1678,
+				1133
+			],
+			"popup": {
+				"title": "Safe: Vice Beach #10",
+				"description": "Location: [[Vice Beach]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "252",
+			"position": [
+				1722,
+				197
+			],
+			"popup": {
+				"title": "Safe: Ocean Beach #6",
+				"description": "Location: [[Vice Beach]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "253",
+			"position": [
+				-384,
+				2134
+			],
+			"popup": {
+				"title": "Safe: Decor District #6",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "254",
+			"position": [
+				-1281,
+				1009
+			],
+			"popup": {
+				"title": "Safe: Rockridge #6",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "255",
+			"position": [
+				-1158,
+				1007
+			],
+			"popup": {
+				"title": "Safe: Rockridge #7",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "256",
+			"position": [
+				-1293,
+				1307
+			],
+			"popup": {
+				"title": "Safe: Rockridge #8",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "257",
+			"position": [
+				-1187,
+				703
+			],
+			"popup": {
+				"title": "Safe: Rockridge #9",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "258",
+			"position": [
+				-995,
+				1046
+			],
+			"popup": {
+				"title": "Safe: Rockridge #10",
+				"description": "Location: [[Vice City]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "259",
+			"position": [
+				-1010,
+				1266
+			],
+			"popup": {
+				"title": "Safe: La Perle #3",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "260",
+			"position": [
+				-1208,
+				-40
+			],
+			"popup": {
+				"title": "Safe: Little Cuba #6",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "261",
+			"position": [
+				-2026,
+				-2041
+			],
+			"popup": {
+				"title": "Safe: Southside #2",
+				"description": "Location: [[Vice City]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "262",
+			"position": [
+				-1654,
+				-2035
+			],
+			"popup": {
+				"title": "Safe: Southside #3",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "263",
+			"position": [
+				-1246,
+				-3
+			],
+			"popup": {
+				"title": "Safe: Little Cuba #7",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "264",
+			"position": [
+				-1156,
+				-589
+			],
+			"popup": {
+				"title": "Safe: Salton #5",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "265",
+			"position": [
+				-1769,
+				-2222
+			],
+			"popup": {
+				"title": "Safe: Southside #4",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "266",
+			"position": [
+				-1042,
+				158
+			],
+			"popup": {
+				"title": "Safe: Little Cuba #8",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "267",
+			"position": [
+				-1970,
+				174
+			],
+			"popup": {
+				"title": "Safe: Balsero #7",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "268",
+			"position": [
+				-7408,
+				-6258
+			],
+			"popup": {
+				"title": "Safe: Mariana County #4",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "269",
+			"position": [
+				-2950,
+				-6368
+			],
+			"popup": {
+				"title": "Safe: Key Lento #2",
+				"description": "Location: [[Key Lento]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "270",
+			"position": [
+				-6423,
+				3053
+			],
+			"popup": {
+				"title": "Safe: Kelly County #6",
+				"description": "Location: [[Port Gellhorn]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "271",
+			"position": [
+				-6534,
+				3974
+			],
+			"popup": {
+				"title": "Safe: Port Gellhorn #4",
+				"description": "Location: [[Port Gellhorn]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "272",
+			"position": [
+				-6411,
+				3909
+			],
+			"popup": {
+				"title": "Safe: Port Gellhorn #5",
+				"description": "Location: [[Port Gellhorn]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "273",
+			"position": [
+				-2674,
+				-3532
+			],
+			"popup": {
+				"title": "Safe: Hamlet #4",
+				"description": "Location: [[Hamlet]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "274",
+			"position": [
+				-3008,
+				-3241
+			],
+			"popup": {
+				"title": "Safe: Hamlet #5",
+				"description": "Location: [[Hamlet]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "275",
+			"position": [
+				-3288,
+				-2966
+			],
+			"popup": {
+				"title": "Safe: Vice-Dale County #2",
+				"description": "Location: [[Hamlet]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "276",
+			"position": [
+				-3164,
+				4055
+			],
+			"popup": {
+				"title": "Safe: Ambrosia #3",
+				"description": "Location: [[Ambrosia]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "277",
+			"position": [
+				-2579,
+				4099
+			],
+			"popup": {
+				"title": "Safe: Ambrosia #4",
+				"description": "Location: [[Ambrosia]]<br/>Three safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "278",
+			"position": [
+				-2790,
+				4378
+			],
+			"popup": {
+				"title": "Safe: Ambrosia #5",
+				"description": "Location: [[Ambrosia]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "279",
+			"position": [
+				-3255,
+				4088
+			],
+			"popup": {
+				"title": "Safe: Ambrosia #6",
+				"description": "Location: [[Ambrosia]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "280",
+			"position": [
+				-6637,
+				71
+			],
+			"popup": {
+				"title": "Safe: Capri #3",
+				"description": "Location: [[Capri]]<br/>Three safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "281",
+			"position": [
+				-6676,
+				-363
+			],
+			"popup": {
+				"title": "Safe: Capri #4",
+				"description": "Location: [[Capri]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "282",
+			"position": [
+				-6794,
+				142
+			],
+			"popup": {
+				"title": "Safe: Capri #5",
+				"description": "Location: [[Capri]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "283",
+			"position": [
+				-6813,
+				-261
+			],
+			"popup": {
+				"title": "Safe: Capri #6",
+				"description": "Location: [[Capri]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "284",
+			"position": [
+				-7340,
+				691
+			],
+			"popup": {
+				"title": "Safe: Capri #7",
+				"description": "Location: [[Capri]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "285",
+			"position": [
+				-6825,
+				161
+			],
+			"popup": {
+				"title": "Safe: Capri #8",
+				"description": "Location: [[Capri]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "286",
+			"position": [
+				-6808,
+				-209
+			],
+			"popup": {
+				"title": "Safe: Capri #9",
+				"description": "Location: [[Capri]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "287",
+			"position": [
+				-7306,
+				260
+			],
+			"popup": {
+				"title": "Safe: Capri #10",
+				"description": "Location: [[Capri]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "288",
+			"position": [
+				-1182,
+				2642
+			],
+			"popup": {
+				"title": "Safe: Belville #2",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "289",
+			"position": [
+				-1398,
+				3042
+			],
+			"popup": {
+				"title": "Safe: Belville #3",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two safes here, in different rooms or on different floors. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "290",
+			"position": [
+				-4758,
+				-3143
+			],
+			"popup": {
+				"title": "Safe: Mariana County #5",
+				"description": "Location: [[Watson Bay]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "291",
+			"position": [
+				-4942,
+				-3181
+			],
+			"popup": {
+				"title": "Safe: Watson Bay #3",
+				"description": "Location: [[Watson Bay]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "292",
+			"position": [
+				295,
+				1261
+			],
+			"popup": {
+				"title": "Safe: Vice City #2",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "293",
+			"position": [
+				533,
+				1284
+			],
+			"popup": {
+				"title": "Safe: Vice City #3",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "294",
+			"position": [
+				592,
+				465
+			],
+			"popup": {
+				"title": "Safe: Vice City #4",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "295",
+			"position": [
+				927,
+				627
+			],
+			"popup": {
+				"title": "Safe: Vice Beach #11",
+				"description": "Location: [[Vice Beach]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "296",
+			"position": [
+				630,
+				1115
+			],
+			"popup": {
+				"title": "Safe: Vice City #5",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "297",
+			"position": [
+				529,
+				1132
+			],
+			"popup": {
+				"title": "Safe: Vice City #6",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "298",
+			"position": [
+				757,
+				1381
+			],
+			"popup": {
+				"title": "Safe: Vice City #7",
+				"description": "Location: [[Vice Beach]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "299",
+			"position": [
+				1084,
+				10
+			],
+			"popup": {
+				"title": "Safe: Port Vice City #4",
+				"description": "Location: [[Vice Beach]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "300",
+			"position": [
+				-250,
+				-2548
+			],
+			"popup": {
+				"title": "Safe: Catalan Key #2",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "301",
+			"position": [
+				-1292,
+				450
+			],
+			"popup": {
+				"title": "Safe: Little Cuba #9",
+				"description": "Location: [[Vice City]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "302",
+			"position": [
+				-6362,
+				3594
+			],
+			"popup": {
+				"title": "Safe: Kelly County #7",
+				"description": "Location: [[Port Gellhorn]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "303",
+			"position": [
+				-6383,
+				3591
+			],
+			"popup": {
+				"title": "Safe: Kelly County #8",
+				"description": "Location: [[Port Gellhorn]]<br/>Code: 2008.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "304",
+			"position": [
+				-4746,
+				2469
+			],
+			"popup": {
+				"title": "Safe: Kelly County #9",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "305",
+			"position": [
+				-2610,
+				1391
+			],
+			"popup": {
+				"title": "Safe: Leonard County #2",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Code: 031462.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "306",
+			"position": [
+				148,
+				5275
+			],
+			"popup": {
+				"title": "Safe: Leonard County #3",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Code: 2975.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "307",
+			"position": [
+				-763,
+				4373
+			],
+			"popup": {
+				"title": "Safe: Leonard County #4",
+				"description": "Location: [[Waning Sands]]<br/>Code: 3718.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "308",
+			"position": [
+				-616,
+				1278
+			],
+			"popup": {
+				"title": "Cash Box (behind a locked door)",
+				"description": "Location: [[Vice City]]<br/>An unlocked cash box behind the locked door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "309",
+			"position": [
+				-968,
+				1150
+			],
+			"popup": {
+				"title": "Safe (no code)",
+				"description": "Location: [[Vice City]]<br/>Break open the door to get in. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "310",
+			"position": [
+				-2405,
+				1181
+			],
+			"popup": {
+				"title": "Safe (underground bunker)",
+				"description": "Location: [[Vice City]]<br/>In the underground bunker under the trailer: a safe with weapons, and a headless body with a video.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "311",
+			"position": [
+				-1126,
+				1362
+			],
+			"popup": {
+				"title": "Safe (house)",
+				"description": "Location: [[Vice City]]<br/>Inside the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "312",
+			"position": [
+				-2810,
+				-6287
+			],
+			"popup": {
+				"title": "Safe (security room)",
+				"description": "Location: [[Key Lento]]<br/>In the recording and alarm room. Holds about $700.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "313",
+			"position": [
+				-3221,
+				4235
+			],
+			"popup": {
+				"title": "Safe (Ambrosia Liquors)",
+				"description": "Location: [[Ambrosia]]<br/>No code needed. Holds about $1,200.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "314",
+			"position": [
+				-463,
+				1811
+			],
+			"popup": {
+				"title": "Safe (first-floor office)",
+				"description": "Location: [[Vice City]]<br/>In the first-floor office. No code needed.",
 				"link": {
 					"url": "",
 					"label": ""

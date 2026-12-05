@@ -1,20 +1,19 @@
 {
-	"mapImage": "Leonida-GTAVI-Map.jpg",
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
-	"coordinateOrder": "xy",
-	"mapBounds": [
-		[
-			0,
-			0
-		],
-		[
-			3520,
-			3520
-		]
-	],
-	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -31,8 +30,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				2138,
-				1813.5
+				1395,
+				1366
 			],
 			"popup": {
 				"title": "1010 Mural: Privatized Pains Socialized Gains",
@@ -47,8 +46,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				1817.5,
-				1751.5
+				-656,
+				970
 			],
 			"popup": {
 				"title": "1010 Mural: You Signed the Terms & Conditions",
@@ -63,8 +62,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				1713,
-				1715.5
+				-1325,
+				739
 			],
 			"popup": {
 				"title": "1010 Mural: Loophole Architecture",
@@ -79,8 +78,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				1845.5,
-				1580.5
+				-477,
+				-125
 			],
 			"popup": {
 				"title": "1010 Mural: Extraction Service",
@@ -95,8 +94,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				1843.5,
-				1525.5
+				-490,
+				-477
 			],
 			"popup": {
 				"title": "1010 Mural: Compliance Theater",

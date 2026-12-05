@@ -1,20 +1,19 @@
 {
-	"mapImage": "Leonida-GTAVI-Map.jpg",
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
-	"coordinateOrder": "xy",
-	"mapBounds": [
-		[
-			0,
-			0
-		],
-		[
-			3520,
-			3520
-		]
-	],
-	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -31,8 +30,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				2156,
-				1883.5
+				1510,
+				1814
 			],
 			"popup": {
 				"title": "Fleeca - Washington Beach",
@@ -47,8 +46,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				2185,
-				1608
+				1696,
+				51
 			],
 			"popup": {
 				"title": "Fleeca - Ocean Beach",
@@ -63,8 +62,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				1500.5,
-				638.5
+				-2685,
+				-6154
 			],
 			"popup": {
 				"title": "Fleeca - Key Lento",
@@ -79,8 +78,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				1129.5,
-				1088.5
+				-5059,
+				-3274
 			],
 			"popup": {
 				"title": "Shorefront - Watson Bay",
@@ -95,8 +94,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				836.5,
-				1642.5
+				-6934,
+				272
 			],
 			"popup": {
 				"title": "Gibson Brothers Bank",
@@ -111,8 +110,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				1715,
-				1318.5
+				-1312,
+				-1802
 			],
 			"popup": {
 				"title": "Lombank - Peacock Bay",
@@ -127,8 +126,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				1723,
-				1334.5
+				-1261,
+				-1699
 			],
 			"popup": {
 				"title": "Fleeca - Peacock Bay",
@@ -143,8 +142,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				1802,
-				1564.5
+				-755,
+				-227
 			],
 			"popup": {
 				"title": "Shorefront - Downtown",
@@ -159,8 +158,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				1709,
-				1725.5
+				-1350,
+				803
 			],
 			"popup": {
 				"title": "Shorefront - Rockridge",
@@ -175,8 +174,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				1866,
-				1852.5
+				-346,
+				1616
 			],
 			"popup": {
 				"title": "Lombank - Bayside",
@@ -191,8 +190,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				2195,
-				1806
+				1760,
+				1318
 			],
 			"popup": {
 				"title": "Lombank - Ocean Beach",
@@ -207,8 +206,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				2202.5,
-				1679.5
+				1808,
+				509
 			],
 			"popup": {
 				"title": "Fleeca - Ocean Beach",
@@ -223,8 +222,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				2174,
-				1636.5
+				1626,
+				234
 			],
 			"popup": {
 				"title": "Shorefront - Ocean Beach",
@@ -239,8 +238,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				1703,
-				2038.5
+				-1389,
+				2806
 			],
 			"popup": {
 				"title": "Druthers State Bank",
@@ -255,8 +254,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				1489,
-				2284
+				-2758,
+				4378
 			],
 			"popup": {
 				"title": "Shorefront - Ambrosia",
@@ -271,8 +270,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				1651,
-				1523.5
+				-1722,
+				-490
 			],
 			"popup": {
 				"title": "Fleeca - VCIA",
@@ -287,8 +286,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				1773.5,
-				1428
+				-938,
+				-1101
 			],
 			"popup": {
 				"title": "Fleeca - Tequesta",
@@ -303,8 +302,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				1829.5,
-				1551
+				-579,
+				-314
 			],
 			"popup": {
 				"title": "Lombank - Downtown",
@@ -319,8 +318,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				1808,
-				1572.5
+				-717,
+				-176
 			],
 			"popup": {
 				"title": "Fleeca - Downtown",
@@ -335,8 +334,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				2179.5,
-				1605
+				1661,
+				32
 			],
 			"popup": {
 				"title": "Lombank - Ocean Beach",
@@ -351,8 +350,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				2141.5,
-				1655.5
+				1418,
+				355
 			],
 			"popup": {
 				"title": "Lombank - Ocean Beach",
@@ -367,8 +366,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				2197.5,
-				1779
+				1776,
+				1146
 			],
 			"popup": {
 				"title": "Shorefront - Ocean Beach",
@@ -383,8 +382,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				900.94,
-				1679.22
+				-6522,
+				507
 			],
 			"popup": {
 				"title": "ATM",
@@ -399,8 +398,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				812.81,
-				1649.53
+				-7086,
+				317
 			],
 			"popup": {
 				"title": "ATM (Bank of Liberty)",
@@ -415,12 +414,508 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				1720.94,
-				2588.91
+				-1274,
+				6329
 			],
 			"popup": {
 				"title": "ATM: Xero Gas Station - Millport",
 				"description": "Location: [[State of Leonida|Leonida]]<br/>At the Xero gas station.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-3157,
+				6977
+			],
+			"popup": {
+				"title": "ATM: Lummox County",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-4490,
+				224
+			],
+			"popup": {
+				"title": "ATM: Vice-Dale County #8",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-1411,
+				2522
+			],
+			"popup": {
+				"title": "ATM: Belville #2",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-1425,
+				6369
+			],
+			"popup": {
+				"title": "ATM: Millport",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-4927,
+				-3427
+			],
+			"popup": {
+				"title": "ATM: Watson Bay",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-1118,
+				6483
+			],
+			"popup": {
+				"title": "ATM: Millport #2",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-6846,
+				535
+			],
+			"popup": {
+				"title": "ATM: Capri #3",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-2652,
+				4152
+			],
+			"popup": {
+				"title": "ATM: Ambrosia",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-5143,
+				-3194
+			],
+			"popup": {
+				"title": "ATM: Watson Bay #2",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				2021,
+				1186
+			],
+			"popup": {
+				"title": "ATM: Ocean Beach #8",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "36",
+			"position": [
+				-4046,
+				7175
+			],
+			"popup": {
+				"title": "ATM: Lummox County #2",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				-5759,
+				6616
+			],
+			"popup": {
+				"title": "ATM: Lummox County #3",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "38",
+			"position": [
+				-1551,
+				2851
+			],
+			"popup": {
+				"title": "ATM: Belville #3",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "39",
+			"position": [
+				-5051,
+				-3280
+			],
+			"popup": {
+				"title": "ATM: Watson Bay #3",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "40",
+			"position": [
+				-6922,
+				38
+			],
+			"popup": {
+				"title": "ATM: Capri #4",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "41",
+			"position": [
+				-343,
+				3937
+			],
+			"popup": {
+				"title": "ATM: Waning Sands #8",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "42",
+			"position": [
+				2028,
+				1158
+			],
+			"popup": {
+				"title": "ATM: Ocean Beach #9",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "43",
+			"position": [
+				1992,
+				1168
+			],
+			"popup": {
+				"title": "ATM: Ocean Beach #10",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "44",
+			"position": [
+				-1103,
+				6490
+			],
+			"popup": {
+				"title": "ATM: Millport #3",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "45",
+			"position": [
+				-2768,
+				4334
+			],
+			"popup": {
+				"title": "ATM: Ambrosia #2",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "46",
+			"position": [
+				170,
+				4038
+			],
+			"popup": {
+				"title": "ATM: Waning Sands #9",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "47",
+			"position": [
+				-5345,
+				3509
+			],
+			"popup": {
+				"title": "ATM: Kelly County #6",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "48",
+			"position": [
+				-2762,
+				4377
+			],
+			"popup": {
+				"title": "ATM: Ambrosia #3",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "49",
+			"position": [
+				-4846,
+				-3377
+			],
+			"popup": {
+				"title": "ATM: Watson Bay #4",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "50",
+			"position": [
+				-1390,
+				2803
+			],
+			"popup": {
+				"title": "ATM: Belville #4",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "51",
+			"position": [
+				-6532,
+				-182
+			],
+			"popup": {
+				"title": "ATM: Capri #5",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "52",
+			"position": [
+				-196,
+				4020
+			],
+			"popup": {
+				"title": "ATM: Waning Sands #10",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "53",
+			"position": [
+				-191,
+				3974
+			],
+			"popup": {
+				"title": "ATM: Waning Sands #11",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "54",
+			"position": [
+				-310,
+				-1862
+			],
+			"popup": {
+				"title": "ATM: Catalan Key #3",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "55",
+			"position": [
+				-1518,
+				224
+			],
+			"popup": {
+				"title": "ATM: Little Cuba #10",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "56",
+			"position": [
+				-1656,
+				-2053
+			],
+			"popup": {
+				"title": "ATM: Southside #6",
+				"description": "Location: [[Vice City]]<br/>Next to ATM: Southside #2.",
 				"link": {
 					"url": "",
 					"label": ""

@@ -1,20 +1,19 @@
 {
-	"mapImage": "Leonida-GTAVI-Map.jpg",
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
 	"pageCategories": [],
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
-	"coordinateOrder": "xy",
-	"mapBounds": [
-		[
-			0,
-			0
-		],
-		[
-			3520,
-			3520
-		]
-	],
-	"origin": "bottom-left",
 	"useMarkerClustering": true,
 	"categories": [
 		{
@@ -31,8 +30,8 @@
 			"categoryId": "1",
 			"id": "1",
 			"position": [
-				1605,
-				2983.5
+				-2016,
+				8854
 			],
 			"popup": {
 				"title": "Hotspot - Tiger Grouper",
@@ -47,8 +46,8 @@
 			"categoryId": "1",
 			"id": "2",
 			"position": [
-				1149,
-				2886
+				-4934,
+				8230
 			],
 			"popup": {
 				"title": "Hotspot - Black Grouper",
@@ -63,8 +62,8 @@
 			"categoryId": "1",
 			"id": "3",
 			"position": [
-				1864.5,
-				2745.5
+				-355,
+				7331
 			],
 			"popup": {
 				"title": "Hotspot - Hogfish",
@@ -79,8 +78,8 @@
 			"categoryId": "1",
 			"id": "4",
 			"position": [
-				1657.5,
-				2706
+				-1680,
+				7078
 			],
 			"popup": {
 				"title": "Hotspot - Largemouth Bass",
@@ -95,8 +94,8 @@
 			"categoryId": "1",
 			"id": "5",
 			"position": [
-				2093.5,
-				2467.5
+				1110,
+				5552
 			],
 			"popup": {
 				"title": "Hotspot - Stoplight Parrotfish",
@@ -111,8 +110,8 @@
 			"categoryId": "1",
 			"id": "6",
 			"position": [
-				885.5,
-				2322.5
+				-6621,
+				4624
 			],
 			"popup": {
 				"title": "Hotspot - Black Drum",
@@ -127,8 +126,8 @@
 			"categoryId": "1",
 			"id": "7",
 			"position": [
-				1571,
-				2319.5
+				-2234,
+				4605
 			],
 			"popup": {
 				"title": "Hotspot - Sea Rock Bass",
@@ -143,8 +142,8 @@
 			"categoryId": "1",
 			"id": "8",
 			"position": [
-				1594,
-				2305.5
+				-2086,
+				4515
 			],
 			"popup": {
 				"title": "Hotspot - Channel Catfish",
@@ -159,8 +158,8 @@
 			"categoryId": "1",
 			"id": "9",
 			"position": [
-				504.5,
-				2289
+				-9059,
+				4410
 			],
 			"popup": {
 				"title": "Hotspot - Yellowfin Tuna",
@@ -175,8 +174,8 @@
 			"categoryId": "1",
 			"id": "10",
 			"position": [
-				2302,
-				2040.5
+				2445,
+				2819
 			],
 			"popup": {
 				"title": "Hotspot - Atlantic Spadefish",
@@ -191,8 +190,8 @@
 			"categoryId": "1",
 			"id": "11",
 			"position": [
-				1236.5,
-				1988.5
+				-4374,
+				2486
 			],
 			"popup": {
 				"title": "Hotspot - Redfin Pickerel",
@@ -207,8 +206,8 @@
 			"categoryId": "1",
 			"id": "12",
 			"position": [
-				1299.5,
-				1841
+				-3971,
+				1542
 			],
 			"popup": {
 				"title": "Hotspot - Cobia",
@@ -223,8 +222,8 @@
 			"categoryId": "1",
 			"id": "13",
 			"position": [
-				593,
-				1831
+				-8493,
+				1478
 			],
 			"popup": {
 				"title": "Hotspot - Mahi-Mahi",
@@ -239,8 +238,8 @@
 			"categoryId": "1",
 			"id": "14",
 			"position": [
-				2356,
-				1811.5
+				2790,
+				1354
 			],
 			"popup": {
 				"title": "Hotspot - Common Snook",
@@ -255,8 +254,8 @@
 			"categoryId": "1",
 			"id": "15",
 			"position": [
-				1991.5,
-				1692.5
+				458,
+				592
 			],
 			"popup": {
 				"title": "Hotspot - Florida Gar",
@@ -271,8 +270,8 @@
 			"categoryId": "1",
 			"id": "16",
 			"position": [
-				1395.5,
-				1672.5
+				-3357,
+				464
 			],
 			"popup": {
 				"title": "Hotspot - Salt Fish",
@@ -287,8 +286,8 @@
 			"categoryId": "1",
 			"id": "17",
 			"position": [
-				1152,
-				1515
+				-4915,
+				-544
 			],
 			"popup": {
 				"title": "Hotspot - Candy Fish",
@@ -303,8 +302,8 @@
 			"categoryId": "1",
 			"id": "18",
 			"position": [
-				587.5,
-				1384
+				-8528,
+				-1382
 			],
 			"popup": {
 				"title": "Hotspot - Yellowtail Snapper",
@@ -319,8 +318,8 @@
 			"categoryId": "1",
 			"id": "19",
 			"position": [
-				792,
-				1329
+				-7219,
+				-1734
 			],
 			"popup": {
 				"title": "Hotspot - Red Northern Snapper",
@@ -335,8 +334,8 @@
 			"categoryId": "1",
 			"id": "20",
 			"position": [
-				2324.5,
-				1240
+				2589,
+				-2304
 			],
 			"popup": {
 				"title": "Hotspot - Green Moray Eel",
@@ -351,8 +350,8 @@
 			"categoryId": "1",
 			"id": "21",
 			"position": [
-				2004.5,
-				1217.5
+				541,
+				-2448
 			],
 			"popup": {
 				"title": "Hotspot - Red Lionfish",
@@ -367,8 +366,8 @@
 			"categoryId": "1",
 			"id": "22",
 			"position": [
-				1377,
-				1149
+				-3475,
+				-2886
 			],
 			"popup": {
 				"title": "Hotspot - Great Barracuda",
@@ -383,8 +382,8 @@
 			"categoryId": "1",
 			"id": "23",
 			"position": [
-				975.5,
-				1104
+				-6045,
+				-3174
 			],
 			"popup": {
 				"title": "Hotspot - Spanish Mackerel",
@@ -399,8 +398,8 @@
 			"categoryId": "1",
 			"id": "24",
 			"position": [
-				1261,
-				1005.5
+				-4218,
+				-3805
 			],
 			"popup": {
 				"title": "Hotspot - Littlehead Porgy",
@@ -415,8 +414,8 @@
 			"categoryId": "1",
 			"id": "25",
 			"position": [
-				805.5,
-				939.5
+				-7133,
+				-4227
 			],
 			"popup": {
 				"title": "Hotspot - Redbreast Sunfish",
@@ -431,8 +430,8 @@
 			"categoryId": "1",
 			"id": "26",
 			"position": [
-				751,
-				868.5
+				-7482,
+				-4682
 			],
 			"popup": {
 				"title": "Hotspot - Blue Striped Grunt",
@@ -447,8 +446,8 @@
 			"categoryId": "1",
 			"id": "27",
 			"position": [
-				1376,
-				858
+				-3482,
+				-4749
 			],
 			"popup": {
 				"title": "Hotspot - Atlantic Herring",
@@ -463,8 +462,8 @@
 			"categoryId": "1",
 			"id": "28",
 			"position": [
-				1738,
-				721.5
+				-1165,
+				-5622
 			],
 			"popup": {
 				"title": "Hotspot - Lake Chubsucker",
@@ -479,8 +478,8 @@
 			"categoryId": "1",
 			"id": "29",
 			"position": [
-				1319.5,
-				692
+				-3843,
+				-5811
 			],
 			"popup": {
 				"title": "Hotspot - Striped Bass",
@@ -495,8 +494,8 @@
 			"categoryId": "1",
 			"id": "30",
 			"position": [
-				1651.5,
-				629
+				-1718,
+				-6214
 			],
 			"popup": {
 				"title": "Hotspot - Greater Amberjack",
@@ -511,8 +510,8 @@
 			"categoryId": "1",
 			"id": "31",
 			"position": [
-				1526.5,
-				537
+				-2518,
+				-6803
 			],
 			"popup": {
 				"title": "Hotspot - Spotted Moray Eel",
@@ -527,8 +526,8 @@
 			"categoryId": "1",
 			"id": "32",
 			"position": [
-				630,
-				521
+				-8256,
+				-6906
 			],
 			"popup": {
 				"title": "Hotspot - Permit",
@@ -543,8 +542,8 @@
 			"categoryId": "1",
 			"id": "33",
 			"position": [
-				1144,
-				453
+				-4966,
+				-7341
 			],
 			"popup": {
 				"title": "Hotspot - American Eel",
@@ -559,8 +558,8 @@
 			"categoryId": "1",
 			"id": "34",
 			"position": [
-				1311.5,
-				419
+				-3894,
+				-7558
 			],
 			"popup": {
 				"title": "Hotspot - Bluegill",
@@ -575,8 +574,8 @@
 			"categoryId": "1",
 			"id": "35",
 			"position": [
-				1564,
-				300.5
+				-2278,
+				-8317
 			],
 			"popup": {
 				"title": "Hotspot - Atlantic Tarpon",
@@ -591,8 +590,8 @@
 			"categoryId": "1",
 			"id": "36",
 			"position": [
-				1570.31,
-				300
+				-2238,
+				-8320
 			],
 			"popup": {
 				"title": "Hotspot - Atlantic Spadefish",
