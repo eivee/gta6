@@ -34273,6 +34273,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "20",
+			"id": "2132",
+			"position": [
+				-3888,
+				1610
+			],
+			"popup": {
+				"title": "Heavy-Duty Blade",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a stranded boat, next to 3 half-kilos of cocaine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
