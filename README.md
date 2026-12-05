@@ -181,8 +181,8 @@ Everything here lives in `public/` and is served as is.
 - `data/surface.json`: GeoJSON polygons in map units, each with a `layer`: `shallow` (shallow water along the coasts),
   `park`, `urban` (built-up ground), `paved` (runways), `building` and `sand`.
 - `data/roads.json`: GeoJSON lines in map units, every road with its `kind`: `highway`, `main`, `street` or `minor`
-  (country roads and tracks).
-- `data/rails.json`: GeoJSON lines in map units, the railways.
+  (country roads and tracks). Traced from the in-game map tiles by `scripts/roads/ingame.ts` (see `scripts/roads/README.md`).
+- `data/rails.json`: GeoJSON lines in map units, the railways, traced from Rockstar's printable Leonida map.
 - `data/routes.json`: the highway route shields on Rockstar's printable map: `ref` (`I-97`, `US-35`, `SR-1A`, `CR-62`...),
   `kind` (`interstate`, `us`, `state`, `toll` or `county`) and `x`/`y` in map units. The map has no street names, so
   there are none here.

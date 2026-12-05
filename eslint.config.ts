@@ -5,7 +5,7 @@ import globals from "globals";
 import tseslint from "typescript-eslint";
 
 export default defineConfig(
-  { ignores: ["dist/", "public/", "node_modules/"] },
+  { ignores: ["dist/", "public/", "node_modules/", "scripts/tiles/.venv/"] }, // the tile renderer's Python env
   js.configs.recommended,
   tseslint.configs.recommendedTypeChecked,
   {

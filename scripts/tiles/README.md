@@ -1,5 +1,10 @@
 # Tile pipeline
 
+> Roads and railways are no longer traced here: `scripts/roads/` traces them from Rockstar's printable
+> map alone, and `scripts/roads/ground.ts` rebuilds the ground grid (`cls_z5_pbase.npy`) from the
+> published `land.json` and `surface.json`, so the tiles can be redrawn without the files below. See
+> `scripts/roads/README.md`. The steps below are how the ground was first made.
+
 Builds the map as data first, then draws the Night and Day base maps in `public/tiles/` from it.
 
 Two sources:

@@ -171,7 +171,8 @@ def tile(z, y, x, st):
             img = img * (1 - rb) + f('rail') * rb
             img = img * (1 - rd) + f('raildash') * rd
     for kind, kc, kk, cas_w in (('minor', 'road', 'casing', 1.6), ('street', 'road', 'casing', 2.0), ('main', 'main', 'casing', 2.6), ('highway', 'main', 'hwycasing', 2.6)):
-        if (kind == 'street' and z <= 2) or (kind == 'minor' and z <= 3):
+        # MapLibre shows each tile level one zoom early (512 px tiles), so streets start at level 2.
+        if (kind == 'street' and z <= 1) or (kind == 'minor' and z <= 2):
             continue
         lines = [ROADS[i] for i in found if ROADS[i][1] == kind]
         if not lines:

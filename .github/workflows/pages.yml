@@ -87,6 +87,15 @@ jobs:
 
       # Pull requests from forks get a read-only token, so they can't push a preview to gh-pages.
       # They still run the checks and the build above; only the preview is skipped.
+      # A PR that changes thousands of tiles left .git/shallow.lock behind, and the preview's fetch of
+      # gh-pages then failed. Show what git work is still running, wait for it, then clear a stale lock.
+      - name: Clear a stale git lock
+        if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
+        run: |
+          ps -eo pid,etime,args | grep '[g]it ' || echo "no git process running"
+          for _ in $(seq 1 30); do pgrep -x git >/dev/null || break; sleep 2; done
+          if [ -f .git/shallow.lock ]; then ls -la .git/shallow.lock; rm -f .git/shallow.lock; fi
+
       - name: Deploy PR preview
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
         uses: rossjrw/pr-preview-action@v1

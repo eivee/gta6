@@ -23,6 +23,15 @@ export const PINS: Record<string, [body: string, glyph: string, glyphColour: str
   "message-bottle": ["#48cae4", "scroll-text", "#ffffff"],
   cinema: ["#3c096c", "clapperboard", "#ffd166"],
   "ahol-street-art": ["#06d6a0", "spray-can", INK],
+  "yellow-loot-box": ["#ffd60a", "package-open", INK],
+  "scoop-container": ["#fb8500", "container", INK],
+  "luxury-watch": ["#c9a227", "watch", INK],
+  "easter-egg": ["#cdb4db", "egg", INK],
+  helipad: ["#4361ee", "helicopter", "#ffffff"],
+  "kitty-litter-lab": ["#2a9d8f", "flask-conical", "#ffffff"],
+  "wyman-car": ["#9d0208", "car", "#ffffff"],
+  "car-meet": ["#7209b7", "car-front", "#ffffff"],
+  "waink-noflusher": ["#7ae582", "toilet", INK],
 };
 
 // 56 x 64: rounded body from (3,3) to (53,51), tail tip at (28,61).
