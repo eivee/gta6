@@ -85419,5 +85419,15 @@
         "type": "Unique Weapon",
         "description": "Unique weapon, a gift from Tyrone for clearing out the Kitty Litter operation. After Spin On This, Jason collects it at Tyrone's apartment in La Perle (side mission Collect Tyrone's Gift).",
         "screenshot": "screenshots/gta6-unique-weapon-094.webp"
+    },
+    {
+        "id": "weapon-spawn-198",
+        "kind": "weapon",
+        "x": 390.5,
+        "y": 461.6875,
+        "name": "Heavy-Duty Blade",
+        "type": "Weapon pickup",
+        "description": "On a stranded boat, next to 3 half-kilos of cocaine.",
+        "screenshot": "screenshots/gta6-weapon-spawn-198.webp"
     }
 ]
