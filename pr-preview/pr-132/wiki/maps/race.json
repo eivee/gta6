@@ -1,0 +1,895 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Race",
+			"color": "#06d6a0",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-3290,
+				6432
+			],
+			"popup": {
+				"title": "Mount Kalaga - Cycling Trial",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the summit of Mount Kalaga",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-3126,
+				7002
+			],
+			"popup": {
+				"title": "Animal Crackers - Mountainside",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-3133,
+				6995
+			],
+			"popup": {
+				"title": "Animal Crackers - Strip Mine",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-5766,
+				6602
+			],
+			"popup": {
+				"title": "Animal Crackers - Red Canyon Run",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-5763,
+				6602
+			],
+			"popup": {
+				"title": "Animal Crackers - Farm Tour",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-1437,
+				6528
+			],
+			"popup": {
+				"title": "Animal Crackers - Log Jam",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-1443,
+				6528
+			],
+			"popup": {
+				"title": "Animal Crackers - Golf Tour",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-426,
+				5037
+			],
+			"popup": {
+				"title": "Waning Sands - Motocross Stunt Run",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-3882,
+				5008
+			],
+			"popup": {
+				"title": "Thrillbilly Mud Club - Oval Trial",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-3702,
+				5002
+			],
+			"popup": {
+				"title": "Thrillbilly Mud Club - Drag Trial",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-3926,
+				4995
+			],
+			"popup": {
+				"title": "Thrillbilly Mud Club - Skid Loop",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-3923,
+				4995
+			],
+			"popup": {
+				"title": "Thrillbilly Mud Club - Figure 8 Blitz",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-3725,
+				4966
+			],
+			"popup": {
+				"title": "Thrillbilly Mud Club - Swamp Run Trial",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-4003,
+				4912
+			],
+			"popup": {
+				"title": "Thrillbilly Mud Club - Air Time Stunt Run",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-3747,
+				4877
+			],
+			"popup": {
+				"title": "Thrillbilly Mud Club - Hill Climb Trial",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-2896,
+				4829
+			],
+			"popup": {
+				"title": "Ambrosia Raceway - Oval",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-2890,
+				4826
+			],
+			"popup": {
+				"title": "Ambrosia Raceway - Figure 8",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-4035,
+				4704
+			],
+			"popup": {
+				"title": "Thrillbilly Mud Club - Big Mud",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-4038,
+				4701
+			],
+			"popup": {
+				"title": "Thrillbilly Mud Club - Hog Hustle",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-4038,
+				4698
+			],
+			"popup": {
+				"title": "Thrillbilly Mud Club - Muck Scramble",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-4038,
+				4694
+			],
+			"popup": {
+				"title": "Thrillbilly Mud Club - Dirt Slam",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-4042,
+				4694
+			],
+			"popup": {
+				"title": "Thrillbilly Mud Club - Sludge Rush",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-4042,
+				4691
+			],
+			"popup": {
+				"title": "Thrillbilly Mud Club - Trash Dash",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-2973,
+				4672
+			],
+			"popup": {
+				"title": "Ambrosia Raceway - Raceway Trial",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-4243,
+				4355
+			],
+			"popup": {
+				"title": "Thrillbilly Mud Club - Dirt Track Trial",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-6698,
+				2774
+			],
+			"popup": {
+				"title": "Gellhorn Raceway - Dragway Trial",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-6726,
+				2349
+			],
+			"popup": {
+				"title": "Gellhorn Raceway - Long Loop",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-6730,
+				2349
+			],
+			"popup": {
+				"title": "Gellhorn Raceway - Intermediate Loop CCW",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-6730,
+				2346
+			],
+			"popup": {
+				"title": "Gellhorn Raceway - Short Loop",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-6733,
+				2342
+			],
+			"popup": {
+				"title": "Gellhorn Raceway - Basic Loop",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-6698,
+				2336
+			],
+			"popup": {
+				"title": "Gellhorn Raceway - Introduction",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-6816,
+				2246
+			],
+			"popup": {
+				"title": "Gellhorn Raceway - Full Loop CCW",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-6819,
+				2240
+			],
+			"popup": {
+				"title": "Gellhorn Raceway - Long Loop CCW",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-6822,
+				2237
+			],
+			"popup": {
+				"title": "Gellhorn Raceway - Short Loop CCW",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				-6845,
+				2214
+			],
+			"popup": {
+				"title": "Gellhorn Raceway - Full Loop",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "36",
+			"position": [
+				-6726,
+				2211
+			],
+			"popup": {
+				"title": "Gellhorn Raceway - Raceway Trial",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				-6848,
+				2211
+			],
+			"popup": {
+				"title": "Gellhorn Raceway - Intermediate Loop",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "38",
+			"position": [
+				-6851,
+				2205
+			],
+			"popup": {
+				"title": "Gellhorn Raceway - Basic Loop CCW",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "39",
+			"position": [
+				-634,
+				1946
+			],
+			"popup": {
+				"title": "Hit 'N' Run VC - Little Cuba Run",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "40",
+			"position": [
+				-627,
+				1942
+			],
+			"popup": {
+				"title": "Hit 'N' Run VC - Mural Tour",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "41",
+			"position": [
+				1430,
+				1325
+			],
+			"popup": {
+				"title": "Hit 'N' Run VC - Beach Blast",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "42",
+			"position": [
+				1427,
+				1325
+			],
+			"popup": {
+				"title": "Hit 'N' Run VC - Rialto Run",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "43",
+			"position": [
+				-1315,
+				-422
+			],
+			"popup": {
+				"title": "Hit 'N' Run VC - Airport Run",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "44",
+			"position": [
+				-1318,
+				-422
+			],
+			"popup": {
+				"title": "Hit 'N' Run VC - Freeway Run",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "45",
+			"position": [
+				-1322,
+				-426
+			],
+			"popup": {
+				"title": "Hit 'N' Run VC - Shoreline",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "46",
+			"position": [
+				682,
+				-1837
+			],
+			"popup": {
+				"title": "Hit 'N' Run VC - The Tunnel",
+				"description": "Location: [[Gloriana Key]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "47",
+			"position": [
+				682,
+				-1840
+			],
+			"popup": {
+				"title": "Hit 'N' Run VC - Port Cruise",
+				"description": "Location: [[Gloriana Key]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "48",
+			"position": [
+				-4701,
+				-2461
+			],
+			"popup": {
+				"title": "Animal Crackers - Wetlands Circuit",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "49",
+			"position": [
+				-4694,
+				-2464
+			],
+			"popup": {
+				"title": "Animal Crackers - Landfill",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "50",
+			"position": [
+				-2579,
+				-3098
+			],
+			"popup": {
+				"title": "Hamlet - BMX Stunt Run",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "51",
+			"position": [
+				-3085,
+				-3363
+			],
+			"popup": {
+				"title": "Boone Speedway - Speedway Trial",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "52",
+			"position": [
+				-3194,
+				-3482
+			],
+			"popup": {
+				"title": "Boone Speedway - Oval",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "53",
+			"position": [
+				-3187,
+				-3485
+			],
+			"popup": {
+				"title": "Boone Speedway - Figure 8",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "54",
+			"position": [
+				-5762,
+				6598
+			],
+			"popup": {
+				"title": "Animal Crackers - Grayson",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>An Animal Crackers race, starting next to the Farm Tour and Red Canyon Run races.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}
