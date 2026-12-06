@@ -29,6 +29,20 @@ export function sameJson(current: string | undefined, next: string): boolean {
   }
 }
 
+/**
+ * Editors often embed our pages with {{Map|data=Map:GTA VI: ...}}, copied from the GTA V articles. That template
+ * only draws image maps (mapImage), so on our tiled pages it leaves an empty box. Swap it for <map>.
+ */
+export function fixMapEmbeds(text: string): string {
+  return text.replace(/\{\{\s*[Mm]ap\s*\|([^{}]*)\}\}/g, (call, params: string) => {
+    const data = params
+      .split("|")
+      .map((p) => /^\s*data\s*=\s*(Map:GTA VI:.*?)\s*$/.exec(p)?.[1])
+      .find(Boolean);
+    return data ? `<map width="100%" height="600px">${data}</map>` : call;
+  });
+}
+
 /** A tiny API client that keeps the session cookies MediaWiki needs between login and edits. */
 function client(api: string) {
   const cookies = new Map<string, string>();
@@ -141,6 +155,49 @@ async function main() {
     }
     edited++;
     console.log(`wiki sync: ${current === undefined ? "created" : "updated"} ${m.title}`);
+    await sleep(EDIT_GAP_MS);
+  }
+
+  // Pages that draw one of our maps through {{Map}}, which can't (see fixMapEmbeds).
+  // The API returns the content of 50 pages at a time; continue until it has sent them all.
+  const embedded: { title: string; current: string }[] = [];
+  let more: Record<string, string> = {};
+  do {
+    const r = (await call({
+      action: "query",
+      generator: "embeddedin",
+      geititle: "Template:Map",
+      geilimit: "500",
+      prop: "revisions",
+      rvprop: "content",
+      rvslots: "main",
+      ...more,
+    })) as {
+      query?: { pages: { title: string; revisions?: { slots: { main: { content: string } } }[] }[] };
+      continue?: Record<string, string>;
+    };
+    for (const p of r.query?.pages ?? []) {
+      const current = p.revisions?.[0]?.slots.main.content;
+      if (current !== undefined) embedded.push({ title: p.title, current });
+    }
+    more = r.continue ?? {};
+  } while (Object.keys(more).length);
+  for (const { title, current } of embedded) {
+    const next = fixMapEmbeds(current);
+    if (next === current) continue;
+    if (dryRun) {
+      console.log(`wiki sync (dry run): would fix the map embed on ${title}`);
+      continue;
+    }
+    const r = await write({
+      action: "edit",
+      title,
+      text: next,
+      summary: "Map:GTA VI pages are tiled; {{Map}} only draws image maps, so embed with <map>",
+      bot: "1",
+    });
+    if (r.error) console.warn(`wiki sync: could not fix the map embed on ${title}: ${r.error.code}`);
+    else console.log(`wiki sync: fixed the map embed on ${title}`);
     await sleep(EDIT_GAP_MS);
   }
 

@@ -89,7 +89,8 @@ reading `Location: [[District]]`, drawn on the wiki's own tiled Leonida map (`Ma
 [Weird Gloop tiles](https://maps.weirdgloop.org/tiles/gta/leonida-day/1795106372277/view?map=LeonidaDay)), with markers
 in game coordinates. When that page moves to a new tile version, update `LEONIDA_TILES` in `scripts/export-wiki.ts`. Embed one in an
 article with `<map width="100%" height="600px">Map:GTA VI: Hidden Packages</map>`; the older `{{Map|data=...}}` template
-only draws image maps.
+only draws image maps and leaves an empty box, so the sync below rewrites any `{{Map|data=Map:GTA VI: ...}}` it finds
+to `<map>`.
 
 - `https://fbritoferreira.github.io/gta6/wiki/index.json`: the page titles and where to get each one
 - `https://fbritoferreira.github.io/gta6/wiki/maps/<kind>.json`: the JSON for a `Map:GTA VI: ...` page
@@ -106,7 +107,7 @@ is skipped, so to add an article, put the comments on the page and add it to `AR
 
 After every deploy to `main`, `scripts/sync-wiki.ts` (`pnpm sync:wiki`) logs in to the
 [MediaWiki API](https://www.mediawiki.org/wiki/API:Main_page) with a bot password and edits only the map pages and article blocks
-that changed. To enable it:
+that changed, plus any page that embeds a `Map:GTA VI` page through `{{Map}}`. To enable it:
 
 1. On gta.wiki, open [Special:BotPasswords](https://gta.wiki/w/Special:BotPasswords), create a bot (for example
    `map-sync`) with the grants "Edit existing pages", "Create, edit, and move pages", "Upload new files" and "Upload,

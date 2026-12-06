@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { sameJson } from "./sync-wiki.ts";
+import { fixMapEmbeds, sameJson } from "./sync-wiki.ts";
 
 describe("sameJson", () => {
   it("treats re-indented JSON as unchanged, so the wiki isn't edited for formatting", () => {
@@ -10,5 +10,23 @@ describe("sameJson", () => {
     expect(sameJson('{"a":[1,2]}', '{"a":[1,3]}')).toBe(false);
     expect(sameJson(undefined, '{"a":1}')).toBe(false);
     expect(sameJson("not json", '{"a":1}')).toBe(false);
+  });
+});
+
+describe("fixMapEmbeds", () => {
+  const tag = (t: string) => `<map width="100%" height="600px">${t}</map>`;
+
+  it("swaps {{Map|data=Map:GTA VI: ...}} for <map>, which draws our tiled pages", () => {
+    expect(fixMapEmbeds("==Interactive Map==\n{{Map|data=Map:GTA VI: Stunt Jumps}}\n")).toBe(
+      `==Interactive Map==\n${tag("Map:GTA VI: Stunt Jumps")}\n`,
+    );
+    expect(fixMapEmbeds("{{ map | categories=1 | data = Map:GTA VI: BASE Jumps |80%}}")).toBe(
+      tag("Map:GTA VI: BASE Jumps"),
+    );
+  });
+
+  it("leaves other games' image maps and existing <map> tags alone", () => {
+    const page = `{{Map|data=Map:GTA V: Nuclear Waste}}\n${tag("Map:GTA VI: Knife Flights")}`;
+    expect(fixMapEmbeds(page)).toBe(page);
   });
 });
