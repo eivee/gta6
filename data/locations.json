@@ -89209,5 +89209,15 @@
         "type": "Car Dealership",
         "description": "Übermacht dealership in the round glass building. An Übermacht Sentinel '85 is on display inside.",
         "screenshot": null
+    },
+    {
+        "id": "random-event-668",
+        "kind": "event",
+        "x": 432.75,
+        "y": 628.75,
+        "name": "M7 Gang Initiation",
+        "type": "Random event",
+        "description": "A victim lies on the ground being beaten. Talk to the victim to learn about the M7 location: Nova Auto Junkyard.",
+        "screenshot": "screenshots/gta6-random-event-668.webp"
     }
 ]

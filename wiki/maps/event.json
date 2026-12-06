@@ -10681,6 +10681,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "667",
+			"position": [
+				-2536,
+				-3736
+			],
+			"popup": {
+				"title": "M7 Gang Initiation",
+				"description": "Location: [[Hamlet]]<br/>A victim lies on the ground being beaten. Talk to the victim to learn about the M7 location: Nova Auto Junkyard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
