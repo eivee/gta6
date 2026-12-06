@@ -5129,6 +5129,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "320",
+			"position": [
+				-9177,
+				-6880
+			],
+			"popup": {
+				"title": "Meteorite Fragments (underwater, 2)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two fragments south of the underwater base, next to a large meteorite.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

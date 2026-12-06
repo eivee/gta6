@@ -4857,6 +4857,134 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "303",
+			"position": [
+				-1554,
+				-86
+			],
+			"popup": {
+				"title": "Cash Box (office filing cabinet)",
+				"description": "Location: [[Vice City]]<br/>Inside the office door, on the white filing cabinet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "304",
+			"position": [
+				861,
+				3412
+			],
+			"popup": {
+				"title": "Purple Drank (scam call center)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Go through the door, then right: on the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "305",
+			"position": [
+				999,
+				3406
+			],
+			"popup": {
+				"title": "Purple Drank and Ecstasy (beach)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the beach by the tower, near the mattress and chair.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "306",
+			"position": [
+				934,
+				2928
+			],
+			"popup": {
+				"title": "Weed (mini fridge)",
+				"description": "Location: [[Vice Beach]]<br/>On the mini fridge, near the collectible card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "307",
+			"position": [
+				190,
+				2375
+			],
+			"popup": {
+				"title": "Purple Drank (garage)",
+				"description": "Location: [[Vice City]]<br/>At the back of the garage, on one of the tables.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "308",
+			"position": [
+				-6589,
+				3707
+			],
+			"popup": {
+				"title": "Mailbox",
+				"description": "Location: [[Port Gellhorn]]<br/>Random loot or nothing.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "309",
+			"position": [
+				-6929,
+				162
+			],
+			"popup": {
+				"title": "Weed (below the card)",
+				"description": "Location: [[Capri]]<br/>Right below the collectible card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "310",
+			"position": [
+				-6660,
+				605
+			],
+			"popup": {
+				"title": "Cash Box (Vulcar Marine)",
+				"description": "Location: [[Capri]]<br/>Inside the office cabin, upstairs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

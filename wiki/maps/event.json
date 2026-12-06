@@ -11737,6 +11737,358 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "733",
+			"position": [
+				-1025,
+				125
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>A lawyer living in a dumpster asks for pills, then gives you legal or life advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "734",
+			"position": [
+				-1081,
+				1292
+			],
+			"popup": {
+				"title": "Carjacking Women",
+				"description": "Location: [[Vice City]]<br/>Two women block the road and try to carjack you.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "735",
+			"position": [
+				1751,
+				1721
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice Beach]]<br/>A lawyer living in a dumpster: give him pills for life or legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "736",
+			"position": [
+				1725,
+				1473
+			],
+			"popup": {
+				"title": "Taser Mishap",
+				"description": "Location: [[Vice Beach]]<br/>Police officers try to stop a woman escaping from a police car: they use a Taser but hit one of their own.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "737",
+			"position": [
+				-630,
+				1216
+			],
+			"popup": {
+				"title": "Follow the Police",
+				"description": "Location: [[Vice City]]<br/>You hear sirens: the police lead you to one of the Kitty Litter lab sites north of the hospital in Rockridge. Does not appear if you already completed that lab.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "738",
+			"position": [
+				2020,
+				944
+			],
+			"popup": {
+				"title": "Woman Asks to Borrow $500",
+				"description": "Location: [[Vice Beach]]<br/>After you deposit money at the ATM, a woman asks if you can lend her $500.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "739",
+			"position": [
+				-3035,
+				8144
+			],
+			"popup": {
+				"title": "Carjacking at Gunpoint",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A group of men try to steal your vehicle at gunpoint.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "740",
+			"position": [
+				-6762,
+				-97
+			],
+			"popup": {
+				"title": "Man Pays You to Leave Town",
+				"description": "Location: [[Capri]]<br/>A man offers you money to leave his town, twice ($100 or $200). In the end you can beat him and take a random amount.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "741",
+			"position": [
+				-6339,
+				3521
+			],
+			"popup": {
+				"title": "Bad at Pumping Gas",
+				"description": "Location: [[Port Gellhorn]]<br/>A man pumps gas but not into his tank. The attendant tells him off over the loudspeaker; he drives off and his car explodes. His body has a hat and $9.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "742",
+			"position": [
+				-5749,
+				6618
+			],
+			"popup": {
+				"title": "Cashier Asks to Hold Your Gun",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Threaten to rob the store: the cashier asks to hold your gun. Give it to him: he threatens to shoot, then peacefully hands you the money.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "743",
+			"position": [
+				-1402,
+				1065
+			],
+			"popup": {
+				"title": "Autonomous Car",
+				"description": "Location: [[Vice City]]<br/>A Schafter S that locks you inside, drives itself and calls the cops on you for stealing it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "744",
+			"position": [
+				-418,
+				2207
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>A man in a dumpster calls you, asks for pills, then makes a world-ending prediction.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "745",
+			"position": [
+				-5728,
+				-49
+			],
+			"popup": {
+				"title": "Taillight Arrest",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At night a woman smashes her own taillight with a golf club and is harshly arrested over the missing light.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "746",
+			"position": [
+				-6386,
+				3924
+			],
+			"popup": {
+				"title": "Trunk Thief",
+				"description": "Location: [[Port Gellhorn]]<br/>If you have something stashed in your trunk and leave the car, a man takes the stash bag out of your trunk.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "747",
+			"position": [
+				-5544,
+				6919
+			],
+			"popup": {
+				"title": "House Fire",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A house suddenly catches fire.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "748",
+			"position": [
+				-4324,
+				3507
+			],
+			"popup": {
+				"title": "Traffic Stop",
+				"description": "Location: [[Ambrosia]]<br/>A cop pulls a driver over, then lets them go.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "749",
+			"position": [
+				-6498,
+				3423
+			],
+			"popup": {
+				"title": "Traffic Stop",
+				"description": "Location: [[Port Gellhorn]]<br/>A cop pulls a driver over and lets them go soon after you arrive.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "750",
+			"position": [
+				-3101,
+				4304
+			],
+			"popup": {
+				"title": "Pissed Off Influencer",
+				"description": "Location: [[Ambrosia]]<br/>A woman complains about bad service on her phone, then storms off in anger.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "751",
+			"position": [
+				-3720,
+				5354
+			],
+			"popup": {
+				"title": "Ride to the Mud Race",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Give a stranger a ride to the mud race.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "752",
+			"position": [
+				-1156,
+				-1200
+			],
+			"popup": {
+				"title": "Car Thief (Los Bollos)",
+				"description": "Location: [[Vice City]]<br/>Outside Los Bollos - Tequesta a man tries to steal your car, then runs off when you reach him.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "753",
+			"position": [
+				1549,
+				2069
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice Beach]]<br/>A lawyer in a dumpster looks for drugs: give him pills for legal advice or his life story.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "754",
+			"position": [
+				-3019,
+				824
+			],
+			"popup": {
+				"title": "Tyre-Throwing Teens",
+				"description": "Location: [[Vice City]]<br/>Three teenagers with a car parked on the overpass throw tyres onto the highway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

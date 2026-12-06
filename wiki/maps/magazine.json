@@ -2713,6 +2713,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "169",
+			"position": [
+				-5249,
+				-3415
+			],
+			"popup": {
+				"title": "Book: Children of Wizard Wang",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the railing overlooking the sea.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

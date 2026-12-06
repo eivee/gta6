@@ -617,6 +617,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "38",
+			"position": [
+				-2589,
+				-8398
+			],
+			"popup": {
+				"title": "Hotspot - Northern Red Snapper",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Fishing spot for Northern Red Snapper.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

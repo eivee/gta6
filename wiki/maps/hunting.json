@@ -713,6 +713,86 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "44",
+			"position": [
+				-6638,
+				-7
+			],
+			"popup": {
+				"title": "Blue Axanthic Iguana",
+				"description": "Location: [[Capri]]<br/>Between the backyards of the two houses.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "45",
+			"position": [
+				-3426,
+				-4316
+			],
+			"popup": {
+				"title": "Albino American Alligator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Albino American alligator.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "46",
+			"position": [
+				-4402,
+				7360
+			],
+			"popup": {
+				"title": "Mosaic Mottled Duck",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A unique duck in the water with other ducks. Sneak up and use a Small Game Rifle .22 for a pristine kill; you may have to push it out of the water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "47",
+			"position": [
+				-4340,
+				-464
+			],
+			"popup": {
+				"title": "Albino American Alligator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "48",
+			"position": [
+				1863,
+				-1334
+			],
+			"popup": {
+				"title": "Eastern Great Horned Owl",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the tip of the spear sculpture. Approach carefully: it flies off if you get too close.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

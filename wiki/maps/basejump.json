@@ -825,6 +825,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "51",
+			"position": [
+				-2840,
+				-3583
+			],
+			"popup": {
+				"title": "Parachute (Southern Hamlet)",
+				"description": "Location: [[Hamlet]]<br/>At the top of the telecommunications tower in southern Hamlet: climb to the metal platform, the orange parachute bag rests against the railing.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

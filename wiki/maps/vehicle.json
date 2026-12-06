@@ -9881,6 +9881,422 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "617",
+			"position": [
+				-1705,
+				-1410
+			],
+			"popup": {
+				"title": "Walter Crusher",
+				"description": "Location: [[Vice City]]<br/>In the building with the partly open garage door. An Eastern Diamondback is in the garage: have full health.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "618",
+			"position": [
+				-1050,
+				-1824
+			],
+			"popup": {
+				"title": "Endurex Aerobike",
+				"description": "Location: [[Vice City]]<br/>Behind the apartment complex, on the bike rack.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "619",
+			"position": [
+				-1138,
+				305
+			],
+			"popup": {
+				"title": "Declasse Impaler '80",
+				"description": "Location: [[Vice City]]<br/>In the driveway of the home.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "620",
+			"position": [
+				-2034,
+				-550
+			],
+			"popup": {
+				"title": "Whiffler Airport Bus",
+				"description": "Location: [[Vice City]]<br/>Enter the airport through the gate and turn left: buses are parked here. Buses also drive around.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "621",
+			"position": [
+				258,
+				3904
+			],
+			"popup": {
+				"title": "Bravado Banshee",
+				"description": "Location: [[Waning Sands]]<br/>Parked outside in the yard. Key cloner, alarm, standard tracker.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "622",
+			"position": [
+				-765,
+				951
+			],
+			"popup": {
+				"title": "HVY Bulldozer",
+				"description": "Location: [[Vice City]]<br/>At the construction site on the street in front of the tattoo shop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "623",
+			"position": [
+				-1890,
+				7012
+			],
+			"popup": {
+				"title": "Beast Chino",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the driveway of Evergreen Cabin. You must first complete the puzzle (screenshot both emails). If the car is not there, go inside and loot, then come back out.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "624",
+			"position": [
+				-361,
+				-613
+			],
+			"popup": {
+				"title": "Granforma Zorrusso",
+				"description": "Location: [[Vice City]]<br/>On the brick road near the river.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "625",
+			"position": [
+				1814,
+				-377
+			],
+			"popup": {
+				"title": "Pfister Growler",
+				"description": "Location: [[Vice Beach]]<br/>A Pfister Growler for Randy's request.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "626",
+			"position": [
+				-6386,
+				3256
+			],
+			"popup": {
+				"title": "Monster Futo",
+				"description": "Location: [[Port Gellhorn]]<br/>Set: Leonida Man; Inside the SCOOP shipping container. Dark turquoise Futo with yellow and black stripes, lift kit and off-road tyres.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "627",
+			"position": [
+				-261,
+				-1947
+			],
+			"popup": {
+				"title": "Benefactor Spiritz",
+				"description": "Location: [[Vice City]]<br/>Front-left section of the tennis stadium.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "628",
+			"position": [
+				-2691,
+				4193
+			],
+			"popup": {
+				"title": "Vapid Rumpo",
+				"description": "Location: [[Ambrosia]]<br/>Rumpo with an American flag livery.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "629",
+			"position": [
+				-4389,
+				-6943
+			],
+			"popup": {
+				"title": "Bravado Youga XL '79",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "630",
+			"position": [
+				-487,
+				-854
+			],
+			"popup": {
+				"title": "Buckingham Volatus",
+				"description": "Location: [[Vice City]]<br/>On the helipad.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "631",
+			"position": [
+				-2072,
+				-1892
+			],
+			"popup": {
+				"title": "Albany Emperor '85",
+				"description": "Location: [[Vice City]]<br/>Scrap car in poor condition.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "632",
+			"position": [
+				527,
+				1343
+			],
+			"popup": {
+				"title": "Ascot Paragon",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near a jet ski and a Dubsta.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "633",
+			"position": [
+				-512,
+				-794
+			],
+			"popup": {
+				"title": "Buckingham Swift",
+				"description": "Location: [[Vice City]]<br/>On the helipad.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "634",
+			"position": [
+				-7398,
+				3621
+			],
+			"popup": {
+				"title": "Osprey Journey '78",
+				"description": "Location: [[Port Gellhorn]]<br/>Breaking Bad easter egg: the RV parked by the beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "635",
+			"position": [
+				-5765,
+				197
+			],
+			"popup": {
+				"title": "Seashark Sedena",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the water in the bay.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "636",
+			"position": [
+				-6256,
+				3192
+			],
+			"popup": {
+				"title": "Interstate Yankee '80",
+				"description": "Location: [[Port Gellhorn]]<br/>A tow truck is always parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "637",
+			"position": [
+				-2929,
+				-3539
+			],
+			"popup": {
+				"title": "BF Muckspreader Bandito",
+				"description": "Location: [[Hamlet]]<br/>Heavily customized all-terrain '77 BF Bandito with huge rear tyres and extra thrust, in a container in the Hamlet junkyard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "638",
+			"position": [
+				-1358,
+				-2090
+			],
+			"popup": {
+				"title": "Buckingham Volatus",
+				"description": "Location: [[Vice City]]<br/>On the helipad of the SW 5th Ave towers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "639",
+			"position": [
+				-1367,
+				-382
+			],
+			"popup": {
+				"title": "Dinka Ahol Blista",
+				"description": "Location: [[Vice City]]<br/>Unlocked after finding all the Ahol street art.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "640",
+			"position": [
+				-841,
+				7116
+			],
+			"popup": {
+				"title": "Bravado Bullion Gauntlet",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Open the SCOOP container to find it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "641",
+			"position": [
+				-2748,
+				-3303
+			],
+			"popup": {
+				"title": "Ocelot Jugular",
+				"description": "Location: [[Hamlet]]<br/>Silver. Seen parked in two spots close to each other here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "642",
+			"position": [
+				-1846,
+				-2013
+			],
+			"popup": {
+				"title": "Bravado Gauntlet Hellfire",
+				"description": "Location: [[Vice City]]<br/>Red, at a brown house in Southside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

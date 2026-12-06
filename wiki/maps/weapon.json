@@ -5001,6 +5001,150 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "312",
+			"position": [
+				-4448,
+				-3752
+			],
+			"popup": {
+				"title": "Vegetable Knife",
+				"description": "Location: [[Watson Bay]]<br/>Inside the office, after climbing the industrial structure.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "313",
+			"position": [
+				-4587,
+				-2910
+			],
+			"popup": {
+				"title": "Pipe",
+				"description": "Location: [[Watson Bay]]<br/>Next to the swimming pool.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "314",
+			"position": [
+				-4964,
+				-2900
+			],
+			"popup": {
+				"title": "Whee Disc",
+				"description": "Location: [[Watson Bay]]<br/>Inside the house, on the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "315",
+			"position": [
+				-5406,
+				-3144
+			],
+			"popup": {
+				"title": "Cleaver",
+				"description": "Location: [[Watson Bay]]<br/>On a crate inside the hideout.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "316",
+			"position": [
+				-4122,
+				-4834
+			],
+			"popup": {
+				"title": "Cleaver",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a wooden table with a fillet knife, a blue cooler and a white bucket, just north of the Dead Sharks.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "317",
+			"position": [
+				1760,
+				209
+			],
+			"popup": {
+				"title": "Fortune & Son Laird 350",
+				"description": "Location: [[Vice Beach]]<br/>On the roof of the building, near some lawn chairs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "318",
+			"position": [
+				-710,
+				1310
+			],
+			"popup": {
+				"title": "Kozlov KZ-59",
+				"description": "Location: [[Vice City]]<br/>Leaning against the couch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "319",
+			"position": [
+				-3034,
+				4338
+			],
+			"popup": {
+				"title": "Hauners H-AT",
+				"description": "Location: [[Ambrosia]]<br/>In a crate in the stopped train.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "320",
+			"position": [
+				-3087,
+				4029
+			],
+			"popup": {
+				"title": "Brass Knuckles",
+				"description": "Location: [[Ambrosia]]<br/>In the top-floor office, on the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
