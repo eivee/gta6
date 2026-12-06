@@ -14,7 +14,7 @@
     {
       "title": "Map:GTA VI: Magazines, Books and Comics",
       "path": "maps/magazine.json",
-      "markers": 160
+      "markers": 168
     },
     {
       "title": "Map:GTA VI: Underwater Discoveries",
@@ -84,7 +84,7 @@
     {
       "title": "Map:GTA VI: Hidden Packages",
       "path": "maps/package.json",
-      "markers": 278
+      "markers": 302
     },
     {
       "title": "Map:GTA VI: Meteorites",
@@ -114,7 +114,7 @@
     {
       "title": "Map:GTA VI: Standout Vehicles",
       "path": "maps/vehicle.json",
-      "markers": 570
+      "markers": 616
     },
     {
       "title": "Map:GTA VI: Under the Bridge Flights",
@@ -129,27 +129,27 @@
     {
       "title": "Map:GTA VI: BASE Jumps",
       "path": "maps/basejump.json",
-      "markers": 48
+      "markers": 50
     },
     {
       "title": "Map:GTA VI: Fishing Spots",
       "path": "maps/fishing.json",
-      "markers": 36
+      "markers": 37
     },
     {
       "title": "Map:GTA VI: Hunting Locations",
       "path": "maps/hunting.json",
-      "markers": 32
+      "markers": 43
     },
     {
       "title": "Map:GTA VI: Random Events",
       "path": "maps/event.json",
-      "markers": 667
+      "markers": 732
     },
     {
       "title": "Map:GTA VI: Safes",
       "path": "maps/safe.json",
-      "markers": 314
+      "markers": 317
     },
     {
       "title": "Map:GTA VI: Towable ATMs",
@@ -164,12 +164,12 @@
     {
       "title": "Map:GTA VI: Weapon Pickups",
       "path": "maps/weapon.json",
-      "markers": 289
+      "markers": 311
     },
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2132
+      "markers": 2164
     }
   ],
   "articles": [

@@ -10697,6 +10697,1046 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "668",
+			"position": [
+				1349,
+				2502
+			],
+			"popup": {
+				"title": "Drug Dealer Shot (3 sniper rifles)",
+				"description": "Location: [[Vice Beach]]<br/>At midnight, from the top of the parking garage, watch a man panicking by a blue convertible until a sniper shoots him. His trunk has drugs and cash. Then go up the three skyscrapers (Aichi, Crimson Palms and The Wash Haus) for the IAA SMS-01, Internal Affairs FF-SR and FIB SM-69.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "669",
+			"position": [
+				-3974,
+				2129
+			],
+			"popup": {
+				"title": "Bag Robbery (gas station)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>When you walk into the gas station carrying a bag, a man tries to rob you at gunpoint. If you refuse and threaten him, he runs away.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "670",
+			"position": [
+				-4083,
+				7257
+			],
+			"popup": {
+				"title": "Car Accident (rollover)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A car has rolled over on the grass beside the road.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "671",
+			"position": [
+				-1062,
+				162
+			],
+			"popup": {
+				"title": "Drive-By Shooting",
+				"description": "Location: [[Vice City]]<br/>A man is on the phone when an SUV pulls up and the people inside shoot him dead.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "672",
+			"position": [
+				-2050,
+				-2119
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>A lawyer pops out of the dumpster to greet you.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "673",
+			"position": [
+				-6255,
+				4336
+			],
+			"popup": {
+				"title": "Attempted Robbery",
+				"description": "Location: [[Port Gellhorn]]<br/>Walk to the car wash and two men come up wanting a word: it turns into a robbery attempt.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "674",
+			"position": [
+				-6269,
+				4316
+			],
+			"popup": {
+				"title": "Car Doing Donuts",
+				"description": "Location: [[Port Gellhorn]]<br/>A man spins donuts in his car here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "675",
+			"position": [
+				-1255,
+				40
+			],
+			"popup": {
+				"title": "Hitman Hostage",
+				"description": "Location: [[Vice City]]<br/>A hitman in a suit jumps into your car and forces you to drive.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "676",
+			"position": [
+				-2962,
+				-3154
+			],
+			"popup": {
+				"title": "Drive-By Shooting",
+				"description": "Location: [[Hamlet]]<br/>A man in a car shoots the person talking to him, then speeds off.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "677",
+			"position": [
+				-2973,
+				-3167
+			],
+			"popup": {
+				"title": "Carjacking (woman with a bag)",
+				"description": "Location: [[Hamlet]]<br/>A woman carrying a stash bag tries to steal your car and get away.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "678",
+			"position": [
+				-3486,
+				3197
+			],
+			"popup": {
+				"title": "Roadside Pee Break",
+				"description": "Location: [[Ambrosia]]<br/>A man regularly stops by the side of the road here to relieve himself.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "679",
+			"position": [
+				-5245,
+				3502
+			],
+			"popup": {
+				"title": "Ambulance at Taco Bomb",
+				"description": "Location: [[Port Gellhorn]]<br/>Paramedics load a woman into an ambulance in the Taco Bomb parking lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "680",
+			"position": [
+				2200,
+				-510
+			],
+			"popup": {
+				"title": "Lotion Girl",
+				"description": "Location: [[Vice Beach]]<br/>Listen to a couple arguing: he leaves and you can put lotion on her. Then seagulls start attacking her.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "681",
+			"position": [
+				-1200,
+				96
+			],
+			"popup": {
+				"title": "Drug Addict's Advice",
+				"description": "Location: [[Vice City]]<br/>Outside the store, a drug addict gives you funny advice for a couple of dollars.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "682",
+			"position": [
+				-6348,
+				2754
+			],
+			"popup": {
+				"title": "Fortune Teller",
+				"description": "Location: [[Port Gellhorn]]<br/>A fortune teller offers bad advice for $1, good advice for $5, great advice for $10, a secret for $100 and your future for $1,000.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "683",
+			"position": [
+				-3538,
+				-2914
+			],
+			"popup": {
+				"title": "Bigfoot Scare",
+				"description": "Location: [[Hamlet]]<br/>A man dressed as Bigfoot startles you while you use the telescope.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "684",
+			"position": [
+				-2993,
+				7029
+			],
+			"popup": {
+				"title": "Missing Person: Warehouse",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Once all the missing people's bodies are found, Alvan kidnaps Lucia: go alone to this warehouse to save her.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "685",
+			"position": [
+				1850,
+				248
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice Beach]]<br/>A lawyer pops out of the dumpster: he asks you for drugs and gives you some advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "686",
+			"position": [
+				-761,
+				1794
+			],
+			"popup": {
+				"title": "Drive-By Shooting",
+				"description": "Location: [[Vice City]]<br/>The Guardia brothers pull up and shoot a guard in a drive-by.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "687",
+			"position": [
+				-1652,
+				80
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>A lawyer pops out of the dumpster and asks you for medication.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "688",
+			"position": [
+				-2760,
+				-4253
+			],
+			"popup": {
+				"title": "Plane Drug Deal",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A plane lands and two bags are loaded into it. A member found $28,000.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "689",
+			"position": [
+				-5647,
+				4072
+			],
+			"popup": {
+				"title": "Target Practice",
+				"description": "Location: [[Port Gellhorn]]<br/>Three guys shooting at targets: join in and bet $250 on who can shoot the most iguanas.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "690",
+			"position": [
+				-5329,
+				3507
+			],
+			"popup": {
+				"title": "Shaneese and Linda Talk About Rent",
+				"description": "Location: [[Port Gellhorn]]<br/>Shaneese discusses the rent with Linda in the lobby.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "691",
+			"position": [
+				-1127,
+				1191
+			],
+			"popup": {
+				"title": "Police Shakedown",
+				"description": "Location: [[Vice City]]<br/>Two officers shake down a local.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "692",
+			"position": [
+				-375,
+				1868
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>In the dumpster across from the tattoo shop: give him pills for legal advice.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "693",
+			"position": [
+				-1151,
+				67
+			],
+			"popup": {
+				"title": "The Hunt (sofa trap)",
+				"description": "Location: [[Vice City]]<br/>Help the woman with her couch: she knocks you out and you wake up in a container, with a Saw-style video and an electronic necklace.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "694",
+			"position": [
+				1856,
+				1148
+			],
+			"popup": {
+				"title": "Man in the Trunk",
+				"description": "Location: [[Vice Beach]]<br/>A man is stuck in the trunk of a car, with a fun little story behind it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "695",
+			"position": [
+				-1198,
+				-495
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>A lawyer pops out of the dumpster to greet you.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "696",
+			"position": [
+				-780,
+				2922
+			],
+			"popup": {
+				"title": "Road Raging Cyclist",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A cyclist confronts you while you refuel, complaining about bad driving: apologize or let him throw a fit.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "697",
+			"position": [
+				-5345,
+				3500
+			],
+			"popup": {
+				"title": "Linda and Danny Talk About Roaches",
+				"description": "Location: [[Port Gellhorn]]<br/>In the motel lobby, Linda tells Danny about the roaches. You can insult Linda.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "698",
+			"position": [
+				-3178,
+				-3377
+			],
+			"popup": {
+				"title": "Woman Asking for a Cigarette",
+				"description": "Location: [[Hamlet]]<br/>A woman asks you for a cigarette and talks about the M7 group.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "699",
+			"position": [
+				-5091,
+				4420
+			],
+			"popup": {
+				"title": "Wife Asks for Help",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A woman asks for help: her husband had an accident on the farm, and she takes you to the house to help him.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "700",
+			"position": [
+				-2572,
+				-3306
+			],
+			"popup": {
+				"title": "Lost MC and M7 Exchange",
+				"description": "Location: [[Hamlet]]<br/>Four Lost MC bikers head to a nearby M7 compound at the junkyard. If you have not found it yet, you learn about a robbery opportunity.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "701",
+			"position": [
+				-1130,
+				933
+			],
+			"popup": {
+				"title": "Carjacking Women",
+				"description": "Location: [[Vice City]]<br/>Two women pull up on you and want your ride.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "702",
+			"position": [
+				-2651,
+				4146
+			],
+			"popup": {
+				"title": "Somersaulting Man",
+				"description": "Location: [[Ambrosia]]<br/>A man tumbling around on the roof.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "703",
+			"position": [
+				2217,
+				1564
+			],
+			"popup": {
+				"title": "Influencer Taking Photos",
+				"description": "Location: [[Vice Beach]]<br/>A woman asks you to take a photo of her with your phone. If you help, she is attacked by birds, and once she goes into the water a shark attacks her.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "704",
+			"position": [
+				-1487,
+				5367
+			],
+			"popup": {
+				"title": "Give Ole' Beefslap a Ride",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Ole' Beefslap asks you for a ride.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "705",
+			"position": [
+				-1397,
+				6445
+			],
+			"popup": {
+				"title": "Just Cheese",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A \"Karen\" at this Pollo Diablo asks for \"just cheese\" and nothing else.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "706",
+			"position": [
+				-5333,
+				3502
+			],
+			"popup": {
+				"title": "Linda Complains About Reviews",
+				"description": "Location: [[Port Gellhorn]]<br/>In the motel office, Linda complains about the reviews.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "707",
+			"position": [
+				-1256,
+				-411
+			],
+			"popup": {
+				"title": "Three Men Causing Trouble",
+				"description": "Location: [[Vice City]]<br/>If you try to go inside, one of them flicks a cigarette at you and starts trouble.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "708",
+			"position": [
+				-2253,
+				-5489
+			],
+			"popup": {
+				"title": "Naked Man Dancing",
+				"description": "Location: [[Key Lento]]<br/>A half-naked man dances in front of his girlfriend's house. The homeowner comes out and they argue, then calm down when they realize they belong to the same group.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "709",
+			"position": [
+				-3718,
+				4934
+			],
+			"popup": {
+				"title": "Mud Pit Brawl",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the flooded section of the dirt track near the checkered flags and the red-and-white tire barriers: two women fighting in the mud.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "710",
+			"position": [
+				-2904,
+				2798
+			],
+			"popup": {
+				"title": "Getaway Passenger",
+				"description": "Location: [[Ambrosia]]<br/>Stop here with your car unlocked: a woman fleeing her ex-boyfriend's gang jumps into the back seat. You can help her get her dog back from him.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "711",
+			"position": [
+				-2218,
+				-5469
+			],
+			"popup": {
+				"title": "Bert Spies on His Neighbors",
+				"description": "Location: [[Key Lento]]<br/>Bert tries to spy on his noisy neighbors.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "712",
+			"position": [
+				-633,
+				1643
+			],
+			"popup": {
+				"title": "Robbers Gunned Down",
+				"description": "Location: [[Vice City]]<br/>Two guys rob the store and run with the cash: the clerk runs out and kills them both.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "713",
+			"position": [
+				-6364,
+				2773
+			],
+			"popup": {
+				"title": "Kolt & Associates Ambush (store)",
+				"description": "Location: [[Port Gellhorn]]<br/>While you are inside, someone on the phone says \"she's walking in the store right now\". When you walk out, several Kolt & Associates members shoot at you.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "714",
+			"position": [
+				-2550,
+				-3460
+			],
+			"popup": {
+				"title": "Naked Man Fights a Cop",
+				"description": "Location: [[Hamlet]]<br/>A naked man fights a police officer, then runs onto the highway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "715",
+			"position": [
+				-3695,
+				8201
+			],
+			"popup": {
+				"title": "Bud: Satellite Landing",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Bud sits by the side of the road when something flaming falls from the sky: get in his truck to see the crash site.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "716",
+			"position": [
+				-4764,
+				584
+			],
+			"popup": {
+				"title": "Todd and Paul",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Paul accidentally shoots Todd: take him to the hospital in Capri to save him. Then Todd tells Paul he slept with his wife...",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "717",
+			"position": [
+				1665,
+				1349
+			],
+			"popup": {
+				"title": "Botched Robbery",
+				"description": "Location: [[Vice Beach]]<br/>Two women are robbing the jewelry store, one stuck in the roof. Help them escape by breaking the front door down, then take the unique ski mask from the glass cabinet. You can finish looting the store with no police.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "718",
+			"position": [
+				-430,
+				2299
+			],
+			"popup": {
+				"title": "'90s Elegy Street Racer",
+				"description": "Location: [[Vice City]]<br/>Driving south, a street racer challenges you to a race to exit 8. Win and he tries to shoot you, giving you the chance to steal his car with a unique track setup.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "719",
+			"position": [
+				-7120,
+				52
+			],
+			"popup": {
+				"title": "Hotel Guest Yelling at the Manager",
+				"description": "Location: [[Capri]]<br/>A hotel guest yells at the manager and threatens to sue: he is only staying a couple of days while his home is fumigated.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "720",
+			"position": [
+				-972,
+				1020
+			],
+			"popup": {
+				"title": "Dumpster Lawyer",
+				"description": "Location: [[Vice City]]<br/>A man in a dumpster calls you over and asks for drugs.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "721",
+			"position": [
+				360,
+				502
+			],
+			"popup": {
+				"title": "Talking Parrots",
+				"description": "Location: [[Vice City]]<br/>Parrots in the trees that talk to you.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "722",
+			"position": [
+				-994,
+				1532
+			],
+			"popup": {
+				"title": "Store Burglary",
+				"description": "Location: [[Vice City]]<br/>At night two burglars hold up the store: the rear garage door is open with a van parked there. There is money both in the van and inside the store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "723",
+			"position": [
+				-5202,
+				6489
+			],
+			"popup": {
+				"title": "Two Men Shooting",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>You hear gunshots in the forest: follow the sound to find the two men.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "724",
+			"position": [
+				-4909,
+				-4045
+			],
+			"popup": {
+				"title": "Gator Ritual",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A sacrificial alligator ritual, with a shrine and candles.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "725",
+			"position": [
+				1680,
+				-316
+			],
+			"popup": {
+				"title": "Man Who Likes Being Slapped",
+				"description": "Location: [[Vice Beach]]<br/>If you slap the man sitting on this bench, he likes it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "726",
+			"position": [
+				-1024,
+				1438
+			],
+			"popup": {
+				"title": "San4San Gang Attack",
+				"description": "Location: [[Vice City]]<br/>Four San4San gang members attack strangers who pull up on their corner.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "727",
+			"position": [
+				-5712,
+				4650
+			],
+			"popup": {
+				"title": "Bud and the Falling Satellite",
+				"description": "Location: [[Port Gellhorn]]<br/>You meet Bud here. After some small talk he sees a satellite falling: ride with him or follow to the crash site, where he thinks it is a UFO, tries to open it and gets electrocuted.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "728",
+			"position": [
+				1276,
+				447
+			],
+			"popup": {
+				"title": "Car Theft Lesson",
+				"description": "Location: [[Vice Beach]]<br/>A vagrant has trouble stealing a car in the parking garage. You can help him.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "729",
+			"position": [
+				-5174,
+				6487
+			],
+			"popup": {
+				"title": "Zeke Pimple: Target Practice",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two men shoot at bottles and ask if you want to shoot with Pimple.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "730",
+			"position": [
+				-3282,
+				4264
+			],
+			"popup": {
+				"title": "Broken-Down Car",
+				"description": "Location: [[Ambrosia]]<br/>A woman has a broken-down car and refuses your help. Check the trunk: there is a stash bag with $1,600.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "731",
+			"position": [
+				-579,
+				22
+			],
+			"popup": {
+				"title": "ATM Thieves (tow truck)",
+				"description": "Location: [[Vice City]]<br/>Two men use a tow truck to steal an ATM. You can step in and rob the thieves of the cash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "732",
+			"position": [
+				-904,
+				-983
+			],
+			"popup": {
+				"title": "Flirty Breathalyzer Test",
+				"description": "Location: [[Vice City]]<br/>A police officer gives a woman a breathalyzer test: she puts on a show, then he invites her for a drink and they drive off together. You can follow them.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

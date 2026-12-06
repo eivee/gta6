@@ -601,6 +601,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				-2120,
+				8912
+			],
+			"popup": {
+				"title": "Hotspot - Striped Bass",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Around the waters surrounding the small island in Partridge Bay. Needs a Medium Saltwater Lure.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

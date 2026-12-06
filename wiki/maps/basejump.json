@@ -793,6 +793,38 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "49",
+			"position": [
+				-466,
+				309
+			],
+			"popup": {
+				"title": "Parachute (hotel roof)",
+				"description": "Location: [[Vice City]]<br/>Take the red elevator to the roof (the other one does not get you there): the parachute is just outside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "50",
+			"position": [
+				-4489,
+				835
+			],
+			"popup": {
+				"title": "Parachute (tower)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

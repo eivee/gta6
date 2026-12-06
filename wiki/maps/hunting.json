@@ -537,6 +537,182 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-2194,
+				-5836
+			],
+			"popup": {
+				"title": "Northern Albino Raccoon",
+				"description": "Location: [[Key Lento]]<br/>Spawns near the garage entrance, only at night. Use low-power weapons.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-3552,
+				-2891
+			],
+			"popup": {
+				"title": "Burmese Python (car trunk)",
+				"description": "Location: [[Hamlet]]<br/>A Burmese python in the trunk of a car at the Marshland Animal Park.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				-7532,
+				3254
+			],
+			"popup": {
+				"title": "White-tailed Buck",
+				"description": "Location: [[Port Gellhorn]]<br/>Around the fence area.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "36",
+			"position": [
+				-7368,
+				3073
+			],
+			"popup": {
+				"title": "Piebald Whitetail Buck",
+				"description": "Location: [[Port Gellhorn]]<br/>Around the grass area.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				-7365,
+				3079
+			],
+			"popup": {
+				"title": "Whitetail Doe",
+				"description": "Location: [[Port Gellhorn]]<br/>Around the grass area.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "38",
+			"position": [
+				-5816,
+				-2799
+			],
+			"popup": {
+				"title": "Blue Axanthic Iguana",
+				"description": "Location: [[Watson Bay]]<br/>Spotted here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "39",
+			"position": [
+				-3839,
+				-3897
+			],
+			"popup": {
+				"title": "Albino American Alligator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Can spawn anywhere in the Grassrivers, but a member finds it here often.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "40",
+			"position": [
+				-5941,
+				1829
+			],
+			"popup": {
+				"title": "Spotted Wild Boar",
+				"description": "Location: [[Port Gellhorn]]<br/>In this area, along with common wild boars.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "41",
+			"position": [
+				-1416,
+				2512
+			],
+			"popup": {
+				"title": "Leonida Bobcat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the store's garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "42",
+			"position": [
+				-1467,
+				8056
+			],
+			"popup": {
+				"title": "Legendary Gang Panther",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A legendary black panther wearing a collar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "43",
+			"position": [
+				-4852,
+				-2226
+			],
+			"popup": {
+				"title": "Leonida Black Panther (den)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Its den is here: it either spawns freely or growls at you and starts hunting you. Use the SM-69 with focus to kill it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

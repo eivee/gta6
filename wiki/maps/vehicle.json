@@ -9145,6 +9145,742 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "571",
+			"position": [
+				-1330,
+				-571
+			],
+			"popup": {
+				"title": "Annis Elegy",
+				"description": "Location: [[Vice City]]<br/>A member spotted three classic Elegys parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "572",
+			"position": [
+				-1348,
+				540
+			],
+			"popup": {
+				"title": "Karin Feroci",
+				"description": "Location: [[Vice City]]<br/>Spawns in this parking lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "573",
+			"position": [
+				-6266,
+				4469
+			],
+			"popup": {
+				"title": "Vapid Stainer G2 (taxi)",
+				"description": "Location: [[Port Gellhorn]]<br/>A taxi often spawns in the back parking lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "574",
+			"position": [
+				-1916,
+				6655
+			],
+			"popup": {
+				"title": "Canis Kamacho",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Silver, near the bulldozer and the log piles.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "575",
+			"position": [
+				1568,
+				41
+			],
+			"popup": {
+				"title": "Pfister Neon",
+				"description": "Location: [[Vice Beach]]<br/>In the parking lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "576",
+			"position": [
+				-2590,
+				4097
+			],
+			"popup": {
+				"title": "Declasse Akane (Princess Robot Bubblegum wrap)",
+				"description": "Location: [[Ambrosia]]<br/>Parked in the driveway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "577",
+			"position": [
+				-5102,
+				1496
+			],
+			"popup": {
+				"title": "Bravado Gauntlet Hellfire (unmarked)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a small gated lot next to some small buildings. A van and an unmarked Gauntlet Hellfire spawn here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "578",
+			"position": [
+				-2818,
+				-3328
+			],
+			"popup": {
+				"title": "LCC Avarus",
+				"description": "Location: [[Hamlet]]<br/>A motorcycle with a unique paint job, by the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "579",
+			"position": [
+				-4079,
+				366
+			],
+			"popup": {
+				"title": "Übermacht Sentinel '85",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A dinged-up Sentinel with blue upholstery, at Schlott Construction.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "580",
+			"position": [
+				-787,
+				762
+			],
+			"popup": {
+				"title": "Buckingham Maverick (Lacewing)",
+				"description": "Location: [[Vice City]]<br/>On the roof of the Crosstown police station.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "581",
+			"position": [
+				-6642,
+				3021
+			],
+			"popup": {
+				"title": "Nagasaki SFB1000",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside Hargrove Service Co.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "582",
+			"position": [
+				833,
+				1387
+			],
+			"popup": {
+				"title": "Reynolds Kit Car",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Parked in front of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "583",
+			"position": [
+				-2664,
+				-3596
+			],
+			"popup": {
+				"title": "Übermacht Sentinel '85",
+				"description": "Location: [[Hamlet]]<br/>At the police impound.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "584",
+			"position": [
+				-3202,
+				1384
+			],
+			"popup": {
+				"title": "Albany Primo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the parking lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "585",
+			"position": [
+				-68,
+				3620
+			],
+			"popup": {
+				"title": "Albany Manana '77",
+				"description": "Location: [[Waning Sands]]<br/>No security, no tracker.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "586",
+			"position": [
+				-2222,
+				3949
+			],
+			"popup": {
+				"title": "Dundreary Chino '65",
+				"description": "Location: [[Ambrosia]]<br/>Under the bridge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "587",
+			"position": [
+				-181,
+				3101
+			],
+			"popup": {
+				"title": "Dundreary Landstalker XL (casino livery)",
+				"description": "Location: [[Waning Sands]]<br/>By the casino entrance, with the casino livery.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "588",
+			"position": [
+				-6747,
+				2278
+			],
+			"popup": {
+				"title": "V-STR (race livery)",
+				"description": "Location: [[Port Gellhorn]]<br/>Race car sponsored by Buckin Bay and Alpha Connect, number 13. No security, no tracker. A member reports it sells for $4,400 and costs $14,750 to register.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "589",
+			"position": [
+				-3648,
+				-3857
+			],
+			"popup": {
+				"title": "Airgator Airboat 09",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>An airboat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "590",
+			"position": [
+				-6221,
+				3304
+			],
+			"popup": {
+				"title": "Tuff BMX",
+				"description": "Location: [[Port Gellhorn]]<br/>A beat-up BMX leaning against the concrete base of the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "591",
+			"position": [
+				-1150,
+				750
+			],
+			"popup": {
+				"title": "Maibatsu Penumbra",
+				"description": "Location: [[Vice City]]<br/>Parked by the graffiti wall.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "592",
+			"position": [
+				-2858,
+				-6311
+			],
+			"popup": {
+				"title": "Bravado Gauntlet Hellfire",
+				"description": "Location: [[Key Lento]]<br/>Parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "593",
+			"position": [
+				-2545,
+				-5778
+			],
+			"popup": {
+				"title": "Mammoth Dodo (Brian's)",
+				"description": "Location: [[Key Lento]]<br/>Brian's seaplane.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "594",
+			"position": [
+				-6954,
+				596
+			],
+			"popup": {
+				"title": "Bravado Banshee",
+				"description": "Location: [[Capri]]<br/>In the parking lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "595",
+			"position": [
+				1763,
+				392
+			],
+			"popup": {
+				"title": "Progen Emerus",
+				"description": "Location: [[Vice Beach]]<br/>In the garage: go around to the back of the warehouse and lockpick the back door. No fight needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "596",
+			"position": [
+				-6377,
+				4358
+			],
+			"popup": {
+				"title": "Vapid Riata",
+				"description": "Location: [[Port Gellhorn]]<br/>Outside the Kolt & Associates stash house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "597",
+			"position": [
+				-1296,
+				792
+			],
+			"popup": {
+				"title": "Taci Ragno",
+				"description": "Location: [[Vice City]]<br/>A scooter.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "598",
+			"position": [
+				-2719,
+				4356
+			],
+			"popup": {
+				"title": "Declasse Picador '72",
+				"description": "Location: [[Ambrosia]]<br/>At Rickie's Tires Co. A restored 1970s car in top condition.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "599",
+			"position": [
+				1314,
+				2715
+			],
+			"popup": {
+				"title": "Dundreary Chino '65",
+				"description": "Location: [[Vice Beach]]<br/>Parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "600",
+			"position": [
+				1493,
+				2632
+			],
+			"popup": {
+				"title": "Pegassi Vitello",
+				"description": "Location: [[Vice Beach]]<br/>Level 4 of the parking garage. Advanced security; a member reports $43,750 to register.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "601",
+			"position": [
+				-6373,
+				-6668
+			],
+			"popup": {
+				"title": "Canis Kamacho",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Right outside the hangar, with other pickups.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "602",
+			"position": [
+				-2380,
+				5670
+			],
+			"popup": {
+				"title": "Karin Futo '85 (scrap)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In poor, scrap condition.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "603",
+			"position": [
+				55,
+				3375
+			],
+			"popup": {
+				"title": "Gallivanter Baller ST-D",
+				"description": "Location: [[Waning Sands]]<br/>Uncommon colour and wheel combo, with a roof rack.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "604",
+			"position": [
+				421,
+				-1383
+			],
+			"popup": {
+				"title": "Karin Contender",
+				"description": "Location: [[Gloriana Key]]<br/>Inside the garage, with a unique livery (colours may differ). Standard tracker; a member registered it in Chapter 3 for about $30,000. Watch out for guards.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "605",
+			"position": [
+				-1625,
+				3298
+			],
+			"popup": {
+				"title": "Lapwing Mammatus",
+				"description": "Location: [[Ambrosia]]<br/>In the alarmed hangar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "606",
+			"position": [
+				-1019,
+				1489
+			],
+			"popup": {
+				"title": "Declasse Tulip M-100 '78 (BUSSIN plates)",
+				"description": "Location: [[Vice City]]<br/>Custom Declasse Tulip with plates spelling 8U5 5IN (BUSSIN).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "607",
+			"position": [
+				371,
+				3148
+			],
+			"popup": {
+				"title": "Ambergris Torlan",
+				"description": "Location: [[Waning Sands]]<br/>Set: Blinged Up; Walk through the door: the boat is in the middle of the room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "608",
+			"position": [
+				-436,
+				-2770
+			],
+			"popup": {
+				"title": "Western Nightblade",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "609",
+			"position": [
+				840,
+				1283
+			],
+			"popup": {
+				"title": "Pegassi Toros",
+				"description": "Location: [[Vice Beach]]<br/>Red. Parked in front of the garage at the side of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "610",
+			"position": [
+				-4395,
+				1193
+			],
+			"popup": {
+				"title": "Vapid Riata",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Parked here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "611",
+			"position": [
+				436,
+				411
+			],
+			"popup": {
+				"title": "Pegassi Toros",
+				"description": "Location: [[Vice City]]<br/>Orange.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "612",
+			"position": [
+				-5691,
+				6740
+			],
+			"popup": {
+				"title": "Endurex Aerobike",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the side of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "613",
+			"position": [
+				-3308,
+				8348
+			],
+			"popup": {
+				"title": "Nagasaki Street Blazer",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "614",
+			"position": [
+				-5346,
+				6909
+			],
+			"popup": {
+				"title": "Stanley Furrow TC 2350",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under the roof of an open barn, under a green light.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "615",
+			"position": [
+				-1241,
+				2982
+			],
+			"popup": {
+				"title": "Cavalcade XL",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two possible spawns in the driveway of this white house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "616",
+			"position": [
+				-336,
+				1472
+			],
+			"popup": {
+				"title": "Bravado Gauntlet Hellfire",
+				"description": "Location: [[Vice City]]<br/>Light brown / yellowish.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

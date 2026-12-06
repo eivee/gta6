@@ -5049,6 +5049,54 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "315",
+			"position": [
+				-283,
+				2227
+			],
+			"popup": {
+				"title": "Safe (Blanc & Giroux)",
+				"description": "Location: [[Vice City]]<br/>Code 2025: it is on a sticker on the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "316",
+			"position": [
+				1639,
+				-187
+			],
+			"popup": {
+				"title": "Safe (unlocked)",
+				"description": "Location: [[Vice Beach]]<br/>Take the elevator up: first room on the left, on the drawers. It is unlocked.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "317",
+			"position": [
+				-1095,
+				-883
+			],
+			"popup": {
+				"title": "Safe (Xero Food Mart - Tequesta)",
+				"description": "Location: [[Vice City]]<br/>A small safe inside the gas station store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

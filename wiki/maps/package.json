@@ -4473,6 +4473,390 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "279",
+			"position": [
+				-1864,
+				-5332
+			],
+			"popup": {
+				"title": "Weed",
+				"description": "Location: [[Key Lento]]<br/>A bag of weed in the upstairs bedroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "280",
+			"position": [
+				-3231,
+				-4829
+			],
+			"popup": {
+				"title": "Drug Camp",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A camp with various drugs lying around.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "281",
+			"position": [
+				-2922,
+				7469
+			],
+			"popup": {
+				"title": "Cash and Frisbee (car trunk)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Cash and a frisbee in the trunk of the car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "282",
+			"position": [
+				-1437,
+				-6866
+			],
+			"popup": {
+				"title": "Shrooms (Burg Facility 5)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a basket on the desk inside the Burg facility.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "283",
+			"position": [
+				-509,
+				292
+			],
+			"popup": {
+				"title": "Cash Box (staff-only pallet room)",
+				"description": "Location: [[Vice City]]<br/>In the staff-only area of the pallet room (same area as the yellow box): a black box with $200 cash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "284",
+			"position": [
+				-7155,
+				-2412
+			],
+			"popup": {
+				"title": "Stash Bag (cartel boat, lower deck)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the cartel boat: on the main level, around the middle of the boat, a slightly hidden stairway leads down. Cash and a stash bag are at the bottom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "285",
+			"position": [
+				801,
+				1251
+			],
+			"popup": {
+				"title": "Cocaine (top floor table)",
+				"description": "Location: [[Vice Beach]]<br/>On a table on the top floor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "286",
+			"position": [
+				-2187,
+				-5816
+			],
+			"popup": {
+				"title": "Manatee Mailbox",
+				"description": "Location: [[Key Lento]]<br/>Kick the manatee mailbox: a member found the Diego card (America's Next Top Hooker) in it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "287",
+			"position": [
+				-5320,
+				1075
+			],
+			"popup": {
+				"title": "Cash Box (storage room behind the garage)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Open the garage with the dirt bike, go into the next storage room and grab the cash box. Entering the Xero Food Mart through the garage does not raise an alert.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "288",
+			"position": [
+				-6830,
+				3915
+			],
+			"popup": {
+				"title": "Mailbox",
+				"description": "Location: [[Port Gellhorn]]<br/>Kick the mailbox for random loot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "289",
+			"position": [
+				-2241,
+				-5480
+			],
+			"popup": {
+				"title": "Mailbox",
+				"description": "Location: [[Key Lento]]<br/>Use focus on the mailbox in front of the house: if it is highlighted, kick it (or hit it with a bicycle) for random loot. A member got a collectible card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "290",
+			"position": [
+				-4842,
+				-3368
+			],
+			"popup": {
+				"title": "Cash ($650, gas mart 2nd floor)",
+				"description": "Location: [[Watson Bay]]<br/>On the 2nd floor of the gas mart: $650 cash.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "291",
+			"position": [
+				-1120,
+				1360
+			],
+			"popup": {
+				"title": "Cocaine ($600, bedroom)",
+				"description": "Location: [[Vice City]]<br/>$600 of cocaine on the bedside table in the bedroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "292",
+			"position": [
+				-1162,
+				1313
+			],
+			"popup": {
+				"title": "Purple Drank and Acid (living room)",
+				"description": "Location: [[Vice City]]<br/>$2,150 of drugs (purple drank and acid) in the living room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "293",
+			"position": [
+				-1643,
+				-584
+			],
+			"popup": {
+				"title": "Purple Drank (bathroom)",
+				"description": "Location: [[Vice City]]<br/>In the same apartment as the luxury watch, in the bathroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "294",
+			"position": [
+				-1649,
+				-585
+			],
+			"popup": {
+				"title": "Purple Drank (old lady's apartment)",
+				"description": "Location: [[Vice City]]<br/>First floor, right side, in the apartment with an old lady.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "295",
+			"position": [
+				590,
+				-1824
+			],
+			"popup": {
+				"title": "Acid and Purple Drank (Aqua Stadium)",
+				"description": "Location: [[Gloriana Key]]<br/>Go up to the top of the bleachers and onto the rusty catwalk in the middle of the stadium. Follow it past two vagrants to the viewing platform: acid and purple drank on a table and on the floor to the left.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "296",
+			"position": [
+				-3560,
+				8152
+			],
+			"popup": {
+				"title": "Cash (fireplace)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Search the fireplace for money.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "297",
+			"position": [
+				-695,
+				1322
+			],
+			"popup": {
+				"title": "Floor Vent Cash",
+				"description": "Location: [[Vice City]]<br/>Through the open door on the second floor: $3,000+ in the vent. A SWAT team may be leaving, and two officers keep watch at the front fence: you can sneak in out of sight.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "298",
+			"position": [
+				-4616,
+				6213
+			],
+			"popup": {
+				"title": "Weed (ruins)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two packages of weed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "299",
+			"position": [
+				-1470,
+				2750
+			],
+			"popup": {
+				"title": "Cash Envelope (dining table)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A cash envelope on the dining room table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "300",
+			"position": [
+				-6501,
+				3786
+			],
+			"popup": {
+				"title": "Purple Drank (trailer bathroom)",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the trailer, in the bathroom next to the sink.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "301",
+			"position": [
+				-5085,
+				3894
+			],
+			"popup": {
+				"title": "Shrooms and Acid (hobo camp)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under the bridge, in the hobo camp.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "302",
+			"position": [
+				-2032,
+				7596
+			],
+			"popup": {
+				"title": "Cocaine (bag in the bushes)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A bag with 2 cocaine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

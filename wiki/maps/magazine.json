@@ -2585,6 +2585,134 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "161",
+			"position": [
+				2013,
+				1598
+			],
+			"popup": {
+				"title": "Help Me, Help You, Help Me",
+				"description": "Location: [[Vice Beach]]<br/>On a table near the pool at the Y Hotel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "162",
+			"position": [
+				-5268,
+				8141
+			],
+			"popup": {
+				"title": "Tattoo Magazine: Stranded Merchandise",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the container.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "163",
+			"position": [
+				-1680,
+				-2180
+			],
+			"popup": {
+				"title": "Pêche Number 69",
+				"description": "Location: [[Vice City]]<br/>On the magazine rack in the store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "164",
+			"position": [
+				-6839,
+				538
+			],
+			"popup": {
+				"title": "Body Copy",
+				"description": "Location: [[Capri]]<br/>Issue: Pump Action America. On the magazine rack, next to another magazine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "165",
+			"position": [
+				-1266,
+				6347
+			],
+			"popup": {
+				"title": "Book: The Cowboy's Prayer",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the table next to the ATM.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "166",
+			"position": [
+				-168,
+				2177
+			],
+			"popup": {
+				"title": "Book: Two Pricks in the Bush",
+				"description": "Location: [[Vice City]]<br/>On the coffee table (the same one as in Andy's first delivery mission).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "167",
+			"position": [
+				1680,
+				1124
+			],
+			"popup": {
+				"title": "Lethal By Design",
+				"description": "Location: [[Vice Beach]]<br/>On the counter inside Blue Hamlet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "168",
+			"position": [
+				1701,
+				1247
+			],
+			"popup": {
+				"title": "Off the Hook",
+				"description": "Location: [[Vice Beach]]<br/>Issue: Reel Talk. On the magazine rack on the right as you enter Gifts a GoGo.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

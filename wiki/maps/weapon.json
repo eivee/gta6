@@ -4649,6 +4649,358 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "290",
+			"position": [
+				-6572,
+				4324
+			],
+			"popup": {
+				"title": "Pipe Wrench",
+				"description": "Location: [[Port Gellhorn]]<br/>In the generator room, inside the big warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "291",
+			"position": [
+				-6566,
+				4325
+			],
+			"popup": {
+				"title": "Jerry Can",
+				"description": "Location: [[Port Gellhorn]]<br/>In the generator room, inside the big warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "292",
+			"position": [
+				-6516,
+				4307
+			],
+			"popup": {
+				"title": "Hammer",
+				"description": "Location: [[Port Gellhorn]]<br/>On an oil tank, below the covered boat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "293",
+			"position": [
+				-5065,
+				3674
+			],
+			"popup": {
+				"title": "Shovel",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Leaning against the wooden fence.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "294",
+			"position": [
+				-6318,
+				4407
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>In the backyard, next to the push-up bar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "295",
+			"position": [
+				-1492,
+				7306
+			],
+			"popup": {
+				"title": "Shrewsbury Hobo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the locked door in the middle of the roundabout.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "296",
+			"position": [
+				-6184,
+				4540
+			],
+			"popup": {
+				"title": "Girardi ES9",
+				"description": "Location: [[Port Gellhorn]]<br/>In the manager's office, on the desk.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "297",
+			"position": [
+				-6286,
+				4474
+			],
+			"popup": {
+				"title": "Scorpio Nipper .38",
+				"description": "Location: [[Port Gellhorn]]<br/>On a table at the back.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "298",
+			"position": [
+				-6377,
+				4279
+			],
+			"popup": {
+				"title": "Pipe Wrench",
+				"description": "Location: [[Port Gellhorn]]<br/>Behind the house, next to a toolbox.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "299",
+			"position": [
+				-6462,
+				4279
+			],
+			"popup": {
+				"title": "Golf Club",
+				"description": "Location: [[Port Gellhorn]]<br/>In the back yard, in a golf bag.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "300",
+			"position": [
+				-6426,
+				4348
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>Leaning against the outside wall of the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "301",
+			"position": [
+				-6429,
+				4359
+			],
+			"popup": {
+				"title": "Hammer",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the garage, on the workbench.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "302",
+			"position": [
+				-6820,
+				3813
+			],
+			"popup": {
+				"title": "Spade",
+				"description": "Location: [[Port Gellhorn]]<br/>Leaning on the mini trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "303",
+			"position": [
+				-6822,
+				3833
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Port Gellhorn]]<br/>Leaning on the back of the blue couch in the yard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "304",
+			"position": [
+				-6854,
+				3885
+			],
+			"popup": {
+				"title": "Fairview Kalinga .50",
+				"description": "Location: [[Port Gellhorn]]<br/>On the table inside the trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "305",
+			"position": [
+				-6859,
+				3889
+			],
+			"popup": {
+				"title": "Duke Arms Mustang .357",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the trailer, in the kitchen, next to the sink.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "306",
+			"position": [
+				-2209,
+				-5233
+			],
+			"popup": {
+				"title": "Wortham W-10",
+				"description": "Location: [[Key Lento]]<br/>On the roof of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "307",
+			"position": [
+				86,
+				-3044
+			],
+			"popup": {
+				"title": "Molotov Cocktails",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In a red crate at the end of the small pier, next to two blue barrels, under the larger structure.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "308",
+			"position": [
+				-2311,
+				5985
+			],
+			"popup": {
+				"title": "Hobo Shotgun",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the outhouse, next to the toilet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "309",
+			"position": [
+				-3631,
+				3633
+			],
+			"popup": {
+				"title": "Shotgun and Sniper Rifle (Mer-Can Blast)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A shotgun and a sniper rifle in the Mer-Can Blast.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "310",
+			"position": [
+				-6517,
+				3803
+			],
+			"popup": {
+				"title": "Nipper .38 Pistol",
+				"description": "Location: [[Port Gellhorn]]<br/>Inside the trailer, on the washing machine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "311",
+			"position": [
+				-1117,
+				1346
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[Vice City]]<br/>Aluminum bat, right beside the Mateo Caballero card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
