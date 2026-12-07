@@ -1,0 +1,736 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Gang Operation",
+			"color": "#d62828",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-1715,
+				-1830
+			],
+			"popup": {
+				"title": "PTT Youngin$ Compound",
+				"description": "Location: [[Vice City]]<br/>The compound of one of Southside Vice City's loudest gangs. Raid it and get away to score special items and contraband. Part of the Ultimate Edition.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-4502,
+				-4435
+			],
+			"popup": {
+				"title": "Fishing Shacks",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The Kingfishers traffic cocaine from the privacy of this remote fishing shack in Wetman Bay.; Gang: Kingfishers; Security: High; Take value: $4,000 - $16,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-3478,
+				-4490
+			],
+			"popup": {
+				"title": "Sunrise RV Park",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The Kingfishers use the Sunrise RV Park to handle cocaine shipments and breed exotic animals.; Gang: Kingfishers; Security: High; Take value: $23,800 - $42,200",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-3011,
+				-4118
+			],
+			"popup": {
+				"title": "Manatee Motel",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The Kingfishers use this run-down motel for their illegal exotic animal business.; Gang: Kingfishers; Security: High; Take value: $2,800 - $6,200",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-6387,
+				3216
+			],
+			"popup": {
+				"title": "Kingpin Bowling",
+				"description": "Location: [[Port Gellhorn]]<br/>Kolt & Associates have a pill operation hidden in the abandoned Kingpin Bowling alley.; Gang: Kolt & Associates; Security: High; Take value: $15,100 - $25,600",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-6499,
+				3558
+			],
+			"popup": {
+				"title": "June Warehouse",
+				"description": "Location: [[Port Gellhorn]]<br/>Kolt & Associates use the June Warehouse to store vans they use to move pills.; Gang: Kolt & Associates; Security: High; Take value: $5,800 - $10,200",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-6861,
+				3958
+			],
+			"popup": {
+				"title": "La Cascara Motel",
+				"description": "Location: [[Port Gellhorn]]<br/>Kolt & Associates use the abandoned La Cascara Motel as a base for a large pill dealing and weed farming operation.; Gang: Kolt & Associates; Security: High; Take value: $21,600 - $47,200",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-6557,
+				4339
+			],
+			"popup": {
+				"title": "Brooks Boatworks",
+				"description": "Location: [[Port Gellhorn]]<br/>Kolt & Associates move prescription meds through the Brooks Boatworks docks.; Gang: Kolt & Associates; Security: High; Take value: $30,100 - $42,600",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-6362,
+				4323
+			],
+			"popup": {
+				"title": "Robbery Opportunity - Kolts & Associates",
+				"description": "Location: [[Port Gellhorn]]<br/>Vicki mentioned Kolt & Associates sell drugs here.; Gang: Kolt & Associates",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-2477,
+				-3408
+			],
+			"popup": {
+				"title": "M7: Nova Auto Junkyard",
+				"description": "Location: [[Hamlet]]<br/>Gang: M7",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-1357,
+				7114
+			],
+			"popup": {
+				"title": "Robbery Opportunity - M7",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Tyrone mentioned that M7 has a drug operation in this compound.; Gang: M7",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-5357,
+				-3136
+			],
+			"popup": {
+				"title": "Palmer Fishing Warehouse",
+				"description": "Location: [[Watson Bay]]<br/>Gang: La Polilla Negra",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-1197,
+				3722
+			],
+			"popup": {
+				"title": "Farm Fix Meth Lab",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Unlocked in the final chapter.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-2013,
+				3917
+			],
+			"popup": {
+				"title": "Robbery Opportunity",
+				"description": "Location: [[Ambrosia]]<br/>Unlocked in the final chapter.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-3021,
+				3965
+			],
+			"popup": {
+				"title": "Irons Building Supply",
+				"description": "Location: [[Ambrosia]]<br/>The Final Chapter use Irons Building Supply as a club house and hub for their cocaine distribution network.; Unlocked: Final chapter; Security: High; Take value: $9,400 - $24,600",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-390,
+				1920
+			],
+			"popup": {
+				"title": "Sound4Sound Studio",
+				"description": "Location: [[Vice City]]<br/>San4San use this studio to record tracks and move cocaine on the side.; Gang: San4San; Security: High; Take value: $8,000 - $18,900",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-784,
+				1706
+			],
+			"popup": {
+				"title": "San4San: La Perle Trap House",
+				"description": "Location: [[Vice City]]<br/>You saw criminal activity here.; Gang: San4San",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-995,
+				1491
+			],
+			"popup": {
+				"title": "Robbery Opportunity - San4San",
+				"description": "Location: [[Vice City]]<br/>A man slipped into the back room of this store.; Gang: San4San",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-1264,
+				1203
+			],
+			"popup": {
+				"title": "JanJak’s Garage",
+				"description": "Location: [[Vice City]]<br/>Gang: San4San",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-1334,
+				701
+			],
+			"popup": {
+				"title": "Robbery Opportunity - San4San",
+				"description": "Location: [[Vice City]]<br/>A local said bodies keep turning up by this apartment building and San4San are rumored to be involved.; Gang: San4San",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-1683,
+				-1971
+			],
+			"popup": {
+				"title": "PTT Youngin$: Kamar Devon Community Center",
+				"description": "Location: [[Vice City]]<br/>Boobie mentioned PTT Youngin$ keep stolen goods at this community center.; Gang: PTT Youngin$",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-1715,
+				-2160
+			],
+			"popup": {
+				"title": "PTT Youngin$: Southside Trap House",
+				"description": "Location: [[Vice City]]<br/>Gang: PTT Youngin$",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-1418,
+				179
+			],
+			"popup": {
+				"title": "Robbery Opportunity - The Guardia Brothers",
+				"description": "Location: [[Vice City]]<br/>Gang: The Guardia Brothers",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-1130,
+				387
+			],
+			"popup": {
+				"title": "Casa Guardia",
+				"description": "Location: [[Vice City]]<br/>Gang: The Guardia Brothers",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-1539,
+				579
+			],
+			"popup": {
+				"title": "Robbery Opportunity - The Guardia Brothers",
+				"description": "Location: [[Vice City]]<br/>Karim mentioned the Guardia Brothers store drugs at this shipping facility.; Gang: The Guardia Brothers",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-2454,
+				-5984
+			],
+			"popup": {
+				"title": "Exotic Animals Front",
+				"description": "Location: [[Key Lento]]<br/>This liquor store has an illegal exotic animal operation hidden in the back.; Gang: Independent; Security: Medium; Take value: $5,000 - $7,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-1427,
+				-1344
+			],
+			"popup": {
+				"title": "Slator Towing Inc",
+				"description": "Location: [[Vice City]]<br/>There's an illegal chop shop operating out of the Slator Towing Inc lot.; Gang: Independent; Security: High; Take value: $5,500 - $7,500",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				125,
+				358
+			],
+			"popup": {
+				"title": "Chatfield Storage & Logistics",
+				"description": "Location: [[Vice City]]<br/>A criminal group use the Chatfield Storage & Logistics dock to move high-end, stolen vehicles.; Gang: Independent; Security: High; Take value: $5,500 - $6,500",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-2342,
+				691
+			],
+			"popup": {
+				"title": "Leonida Carrier Warehouse",
+				"description": "Location: [[Vice City]]<br/>An ex-military group are using a Leonida Carrier warehouse to export illegal firearms.; Gang: Independent; Security: High; Take value: $12,000 - $13,600",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-1062,
+				1261
+			],
+			"popup": {
+				"title": "Cigar Import Front",
+				"description": "Location: [[Vice City]]<br/>This liquor store is a cover for an illegal cigar import operation.; Gang: Independent; Security: Low; Take value: $9,500 - $10,500",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-3379,
+				2822
+			],
+			"popup": {
+				"title": "Gas Station Meth Front",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Criminals are running a crystal meth operation in the back room of this convenience store.; Gang: Independent; Security: Low; Take value: $8,100 - $14,400",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-6336,
+				3283
+			],
+			"popup": {
+				"title": "Backroom Weed Front",
+				"description": "Location: [[Port Gellhorn]]<br/>Some criminals are using this salon as a front for their weed business.; Gang: Independent; Security: Low; Take value: $7,000 - $13,500",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-3891,
+				8595
+			],
+			"popup": {
+				"title": "Carter Mining Boathouse",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Independent criminal operation.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-835,
+				2778
+			],
+			"popup": {
+				"title": "Drumboyz",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Scouse gang",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				-4714,
+				4150
+			],
+			"popup": {
+				"title": "Criminals: Walker Farm",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "36",
+			"position": [
+				-2765,
+				4064
+			],
+			"popup": {
+				"title": "Final Chapter: Hog Stars Garage",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				496,
+				1213
+			],
+			"popup": {
+				"title": "Criminals: Vespucci Mansion",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "38",
+			"position": [
+				1818,
+				602
+			],
+			"popup": {
+				"title": "Criminals: Ocean Beach Lab",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "39",
+			"position": [
+				-5341,
+				-1168
+			],
+			"popup": {
+				"title": "Criminals: Industrial Weed Grow",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "40",
+			"position": [
+				-1706,
+				-1818
+			],
+			"popup": {
+				"title": "PTT Youngin$: Illegal Goods Store",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "41",
+			"position": [
+				-4947,
+				-2547
+			],
+			"popup": {
+				"title": "Criminals: Mill Station Radar Base",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "42",
+			"position": [
+				-4576,
+				-2938
+			],
+			"popup": {
+				"title": "La Polilla Negra: Watson Bay Safehouse",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "43",
+			"position": [
+				-4204,
+				1924
+			],
+			"popup": {
+				"title": "Small Weed Farm",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Knock out the man at the front and enter the room: a small weed farm, loot around $1,000.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "44",
+			"position": [
+				-4573,
+				-2933
+			],
+			"popup": {
+				"title": "Gang Compound",
+				"description": "Location: [[Watson Bay]]<br/>Armed guards; can be robbed for a big payout.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}
