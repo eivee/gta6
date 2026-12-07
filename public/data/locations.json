@@ -41680,11 +41680,11 @@
     {
         "id": "card-ed-comics-005",
         "kind": "card",
-        "x": 420.7,
-        "y": 284.1,
-        "name": "Ed Comics Universe card: Great Uncle Sam",
-        "type": "Ed Comics card",
-        "description": "Inside the shed, on the table next to the red car.",
+        "x": 435.2,
+        "y": 328.76875,
+        "name": "Right Wing: America's Hero card: Great Uncle Sam (Blue)",
+        "type": "Right Wing card",
+        "description": "On the workbench next to the Albany DriveShaft Devanity.",
         "screenshot": "screenshots/card-ed-comics-005.webp",
         "region": "vice",
         "confidence": "community",
@@ -42551,18 +42551,14 @@
         "region": "hamlet"
     },
     {
-        "id": "collectible-card-115",
-        "kind": "card",
+        "id": "yellow-loot-box-9115",
+        "kind": "other",
         "x": 347.5625,
         "y": 400.34375,
-        "name": "Collectible Card",
-        "type": "Collectible card",
-        "description": "On the roof of the gas station.",
-        "screenshot": null,
-        "area": "Port Gellhorn",
-        "confidence": "community",
-        "source_urls": [],
-        "region": "gellhorn"
+        "name": "Yellow Loot Box (gas station roof)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). A member found the Axel Hughes card (Backyard Wrestling) here. On the roof of the gas station.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-9115.webp"
     },
     {
         "id": "weapon-spawn-037",
@@ -46172,7 +46168,7 @@
     },
     {
         "id": "comics-003",
-        "kind": "shop",
+        "kind": "magazine",
         "x": 489.6875,
         "y": 476.21875,
         "name": "Special Friends Force",
@@ -46182,7 +46178,7 @@
     },
     {
         "id": "comics-004",
-        "kind": "shop",
+        "kind": "magazine",
         "x": 489.40625,
         "y": 476.21875,
         "name": "The Johnsons",
@@ -48752,7 +48748,7 @@
     },
     {
         "id": "comics-005",
-        "kind": "shop",
+        "kind": "magazine",
         "x": 493.78125,
         "y": 477.5625,
         "name": "Children of Wizard Wang",
@@ -50362,7 +50358,7 @@
     },
     {
         "id": "comics-006",
-        "kind": "shop",
+        "kind": "magazine",
         "x": 500.03125,
         "y": 455.25,
         "name": "Children of Wizard Wang",
@@ -50582,7 +50578,7 @@
     },
     {
         "id": "comics-007",
-        "kind": "shop",
+        "kind": "magazine",
         "x": 492.28125,
         "y": 451.625,
         "name": "Ed Comics Universe comics (magazine racks)",
@@ -51882,7 +51878,7 @@
     },
     {
         "id": "comics-008",
-        "kind": "shop",
+        "kind": "magazine",
         "x": 346.90625,
         "y": 399.9375,
         "name": "The Johnsons Halloween Special",
@@ -57637,7 +57633,7 @@
         "y": 402.15625,
         "name": "Harper Hiding in Your Car",
         "type": "Random event",
-        "description": "Harper hides in your car because she is being followed, and asks for a ride to a garage.",
+        "description": "Harper hides in your car because she is being followed, and asks for a ride to a garage. A player reports she asks for help getting her dog back.",
         "screenshot": null
     },
     {
@@ -58297,7 +58293,7 @@
         "y": 396.46875,
         "name": "SCOOP Container (Hobo shotgun)",
         "type": "Scoop Container",
-        "description": "Force it open: a Shrewsbury Hobo shotgun inside.",
+        "description": "Force it open. A Shrewsbury Hobo shotgun inside; 3 members found a Deever Tech GLR40 grenade launcher instead.",
         "screenshot": null
     },
     {
@@ -59265,9 +59261,9 @@
         "kind": "event",
         "x": 363.28125,
         "y": 401.9375,
-        "name": "Tractor Request",
+        "name": "Caleb, the Drunk Tractor Driver",
         "type": "Random event",
-        "description": "A drunk man needs someone to drive his tractor to his girlfriend's house.",
+        "description": "A drunk man driving a tractor full of manure asks you to drive him to his ex-boss's house to get revenge.",
         "screenshot": null
     },
     {
@@ -63231,16 +63227,6 @@
         "screenshot": null
     },
     {
-        "id": "hidden-package-185",
-        "kind": "package",
-        "x": 427.53125,
-        "y": 280.65625,
-        "name": "Shrooms",
-        "type": "Hidden package",
-        "description": "Free shrooms.",
-        "screenshot": null
-    },
-    {
         "id": "yellow-loot-box-335",
         "kind": "other",
         "x": 456.03125,
@@ -64671,16 +64657,6 @@
         "screenshot": null
     },
     {
-        "id": "unique-weapon-081",
-        "kind": "weapon",
-        "x": 480.5625,
-        "y": 380.34375,
-        "name": "Pete's KZ-59 Assault Rifle",
-        "type": "Unique Weapon",
-        "description": "On a desk in the office.",
-        "screenshot": null
-    },
-    {
         "id": "hunting-016",
         "kind": "hunting",
         "x": 355.03125,
@@ -65542,7 +65518,7 @@
     },
     {
         "id": "comics-009",
-        "kind": "shop",
+        "kind": "magazine",
         "x": 443.03125,
         "y": 611.53125,
         "name": "Special Friends Force",
@@ -71042,7 +71018,7 @@
     },
     {
         "id": "comics-010",
-        "kind": "shop",
+        "kind": "magazine",
         "x": 471.71875,
         "y": 480.625,
         "name": "RX Men: Paging Dr. Placebo!",
@@ -78359,16 +78335,6 @@
         "type": "Vice City Flamingos card",
         "description": "Inside Scoops Container.",
         "screenshot": "screenshots/gta6-card-vice-city-flamingos-033.webp"
-    },
-    {
-        "id": "landmark-055",
-        "kind": "building",
-        "x": 474.25,
-        "y": 520.0625,
-        "name": "IAA'S FRIENDS OF FREEDOM",
-        "type": "Landmark",
-        "description": "",
-        "screenshot": "screenshots/gta6-landmark-055.webp"
     },
     {
         "id": "yellow-loot-box-544",
@@ -91642,7 +91608,7 @@
     },
     {
         "id": "comics-011",
-        "kind": "shop",
+        "kind": "magazine",
         "x": 564.875,
         "y": 472.96875,
         "name": "RX Men",
