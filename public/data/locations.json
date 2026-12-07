@@ -93219,5 +93219,465 @@
         "type": "Random event",
         "description": "Three teenagers with a car parked on the overpass throw tyres onto the highway.",
         "screenshot": "screenshots/gta6-random-event-755.webp"
+    },
+    {
+        "id": "easter-egg-187",
+        "kind": "other",
+        "x": 532.3125,
+        "y": 295.1875,
+        "name": "Sperm Whale",
+        "type": "Easter Egg",
+        "description": "Grab a scuba suit and dive here to see a sperm whale.",
+        "screenshot": "screenshots/gta6-easter-egg-187.webp"
+    },
+    {
+        "id": "hunting-049",
+        "kind": "hunting",
+        "x": 324.625,
+        "y": 594.28125,
+        "name": "Blue Axanthic Iguana",
+        "type": "Hunting",
+        "description": "A rare iguana that lacks red and yellow pigments, giving it an electric blue colour. Spawn point.",
+        "screenshot": "screenshots/gta6-hunting-049.webp"
+    },
+    {
+        "id": "random-event-757",
+        "kind": "event",
+        "x": 428.28125,
+        "y": 624.8125,
+        "name": "Snake in the Trunk",
+        "type": "Random event",
+        "description": "A snake hides in the trunk of one of the cars.",
+        "screenshot": "screenshots/gta6-random-event-757.webp"
+    },
+    {
+        "id": "easter-egg-188",
+        "kind": "other",
+        "x": 503,
+        "y": 395.1875,
+        "name": "Arthur Morgan Plushie",
+        "type": "Easter Egg",
+        "description": "Arthur Morgan rides again: a little plushie on the back of a dog statue at Frontier Adventure Golf.",
+        "screenshot": "screenshots/gta6-easter-egg-188.webp"
+    },
+    {
+        "id": "clothing-sportswear-001",
+        "kind": "other",
+        "x": 566.25,
+        "y": 493.34375,
+        "name": "Alpha Sports - Ocean Beach",
+        "type": "Clothing Sportswear",
+        "description": "Alpha Sports sportswear store.",
+        "screenshot": "screenshots/gta6-clothing-sportswear-001.webp"
+    },
+    {
+        "id": "parking-garage-030",
+        "kind": "other",
+        "x": 493.90625,
+        "y": 542.03125,
+        "name": "Fenestra Plaza Parking 1",
+        "type": "Parking Garage",
+        "description": "Parking garage with 6 floors.",
+        "screenshot": "screenshots/gta6-parking-garage-030.webp"
+    },
+    {
+        "id": "parking-garage-031",
+        "kind": "other",
+        "x": 493.625,
+        "y": 544.1875,
+        "name": "Fenestra Plaza Parking 2",
+        "type": "Parking Garage",
+        "description": "Parking garage with 5 floors.",
+        "screenshot": "screenshots/gta6-parking-garage-031.webp"
+    },
+    {
+        "id": "standout-vehicle-310",
+        "kind": "vehicle",
+        "x": 364.6875,
+        "y": 327.03125,
+        "name": "Interdimensional Youga",
+        "type": "Standout vehicle",
+        "description": "Standout vehicle spot.",
+        "screenshot": "screenshots/gta6-standout-vehicle-310.webp"
+    },
+    {
+        "id": "vehicle-spawn-325",
+        "kind": "vehicle",
+        "x": 348.6875,
+        "y": 619.21875,
+        "name": "Bravado Banshee",
+        "type": "Standout vehicle",
+        "description": "A Bravado Banshee with double stripes (blue or red) parks by the Captain's Pier building near the Queen's Cream shop in Watson Bay.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-325.webp"
+    },
+    {
+        "id": "meteorite-325",
+        "kind": "meteorite",
+        "x": 328.71875,
+        "y": 338.5625,
+        "name": "Meteorite Fragment (inside the globe)",
+        "type": "Meteorite",
+        "description": "Inside the globe: jump in from a helicopter or a plane.",
+        "screenshot": "screenshots/gta6-meteorite-325.webp"
+    },
+    {
+        "id": "hunting-050",
+        "kind": "hunting",
+        "x": 458.46875,
+        "y": 344.03125,
+        "name": "Mosaic Mottled Duck",
+        "type": "Hunting",
+        "description": "Groups of Mottled Ducks here often include a single Mosaic duck, in the part of the swamp you can still walk in.",
+        "screenshot": "screenshots/gta6-hunting-050.webp"
+    },
+    {
+        "id": "helipad-056",
+        "kind": "other",
+        "x": 574.0625,
+        "y": 468.34375,
+        "name": "Crystal Beach Club Helipad",
+        "type": "Helipad",
+        "description": "Helipad by the outdoor bar of the Crystal Beach Club.",
+        "screenshot": "screenshots/gta6-helipad-056.webp"
+    },
+    {
+        "id": "vehicle-spawn-326",
+        "kind": "vehicle",
+        "x": 335.96875,
+        "y": 552.90625,
+        "name": "Bravado Bison 1800 Police",
+        "type": "Standout vehicle",
+        "description": "Mariana County Sheriff Bison 1800: the only police vehicle you can register and store. It may spawn as a construction truck or a plain one instead: reload the autosave until it shows up.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-326.webp"
+    },
+    {
+        "id": "random-event-758",
+        "kind": "event",
+        "x": 436.53125,
+        "y": 475.1875,
+        "name": "Bunker Explosion",
+        "type": "Random event",
+        "description": "When you enter the bunker under the trailer, you hear an explosion. Check the phone on the floor next to the headless man to learn what happened.",
+        "screenshot": "screenshots/gta6-random-event-758.webp"
+    },
+    {
+        "id": "hidden-package-330",
+        "kind": "package",
+        "x": 419.5625,
+        "y": 711.9375,
+        "name": "Manatee Mailbox",
+        "type": "Hidden package",
+        "description": "Hit the manatee mailbox to open it. A member found a collectible card inside (Dimitri Petrov).",
+        "screenshot": "screenshots/gta6-hidden-package-330.webp"
+    },
+    {
+        "id": "easter-egg-189",
+        "kind": "other",
+        "x": 511.5,
+        "y": 490.875,
+        "name": "Nude Party Beach House",
+        "type": "Easter Egg",
+        "description": "A beach house hosting a nude party.",
+        "screenshot": "screenshots/gta6-easter-egg-189.webp"
+    },
+    {
+        "id": "vehicle-spawn-327",
+        "kind": "vehicle",
+        "x": 444.53125,
+        "y": 681.3125,
+        "name": "Walter Cruiser",
+        "type": "Standout vehicle",
+        "description": "Vintage 1970s cruiser bike.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-327.webp"
+    },
+    {
+        "id": "yellow-loot-box-795",
+        "kind": "other",
+        "x": 537.9375,
+        "y": 400.4375,
+        "name": "Yellow Loot Box (pool area table)",
+        "type": "Yellow Loot Box",
+        "description": "On a table in the outdoor area in front of the pool. A member found a collectible card inside; the content may vary.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-795.webp"
+    },
+    {
+        "id": "random-event-759",
+        "kind": "event",
+        "x": 486.203125,
+        "y": 467.5,
+        "name": "Cigarette Tip-Off",
+        "type": "Random event",
+        "description": "A man asks you for a cigarette. Pick the friendly dialogue options and he tells you bodies keep turning up at an apartment building, which unlocks a San4San robbery opportunity in Rockridge.",
+        "screenshot": "screenshots/gta6-random-event-759.webp"
+    },
+    {
+        "id": "random-event-760",
+        "kind": "event",
+        "x": 486.40625,
+        "y": 467.5625,
+        "name": "Mugging Attempt",
+        "type": "Random event",
+        "description": "When you go to drop your stash off with Tyrone, a San4San gang member stops you and asks you to hand over your bag.",
+        "screenshot": "screenshots/gta6-random-event-760.webp"
+    },
+    {
+        "id": "weapon-spawn-230",
+        "kind": "weapon",
+        "x": 325.5,
+        "y": 369.28125,
+        "name": "Wortham W-14",
+        "type": "Weapon pickup",
+        "description": "Weapon pickup in the back room of the gun store.",
+        "screenshot": "screenshots/gta6-weapon-spawn-230.webp"
+    },
+    {
+        "id": "yellow-loot-box-796",
+        "kind": "other",
+        "x": 469.53125,
+        "y": 531.3125,
+        "name": "Yellow Loot Box (Ammu-Nation roof)",
+        "type": "Yellow Loot Box",
+        "description": "On the roof of the Ammu-Nation (Vice City Firearms).",
+        "screenshot": "screenshots/gta6-yellow-loot-box-796.webp"
+    },
+    {
+        "id": "yellow-loot-box-797",
+        "kind": "other",
+        "x": 511.21875,
+        "y": 380.53125,
+        "name": "Yellow Loot Box (Taco Bomb roof)",
+        "type": "Yellow Loot Box",
+        "description": "On the roof of the Taco Bomb in Waning Sands.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-797.webp"
+    },
+    {
+        "id": "hunting-051",
+        "kind": "hunting",
+        "x": 527.15625,
+        "y": 435.59375,
+        "name": "Albino Alligator (Leaf Links)",
+        "type": "Hunting",
+        "description": "Spawns around the 4th hole of the Leaf Links golf course.",
+        "screenshot": "screenshots/gta6-hunting-051.webp"
+    },
+    {
+        "id": "vehicle-spawn-328",
+        "kind": "vehicle",
+        "x": 443.71875,
+        "y": 683.59375,
+        "name": "Del Perro Scorcher",
+        "type": "Standout vehicle",
+        "description": "Mountain bike parked by the stairs of the house.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-328.webp"
+    },
+    {
+        "id": "hidden-package-331",
+        "kind": "package",
+        "x": 387,
+        "y": 641.046875,
+        "name": "Runaway Bag (shed, code 0212)",
+        "type": "Hidden package",
+        "description": "Inside the shed (door code 0212), a runaway bag on the ground worth about $18,000.",
+        "screenshot": "screenshots/gta6-hidden-package-331.webp"
+    },
+    {
+        "id": "vehicle-spawn-329",
+        "kind": "vehicle",
+        "x": 438.71875,
+        "y": 688.40625,
+        "name": "Tuff BMX",
+        "type": "Standout vehicle",
+        "description": "A BMX by the house.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-329.webp"
+    },
+    {
+        "id": "random-event-761",
+        "kind": "event",
+        "x": 571.125,
+        "y": 529.03125,
+        "name": "Choke-Out Challenge",
+        "type": "Random event",
+        "description": "A man challenges you to choke him out for $1,000. Win and you can loot your winnings from him.",
+        "screenshot": "screenshots/gta6-random-event-761.webp"
+    },
+    {
+        "id": "random-event-762",
+        "kind": "event",
+        "x": 408.0625,
+        "y": 719.46875,
+        "name": "Jimmy the Sailor's Beer",
+        "type": "Random event",
+        "description": "Jimmy the sailor is after some alcohol: follow the dialogue and he steals a beer and gives it to you.",
+        "screenshot": "screenshots/gta6-random-event-762.webp"
+    },
+    {
+        "id": "random-event-763",
+        "kind": "event",
+        "x": 578.25,
+        "y": 534.21875,
+        "name": "Naked Man on the Beach",
+        "type": "Random event",
+        "description": "One of the spots where you can find the naked man on the beach.",
+        "screenshot": "screenshots/gta6-random-event-763.webp"
+    },
+    {
+        "id": "random-event-764",
+        "kind": "event",
+        "x": 580.15625,
+        "y": 536.90625,
+        "name": "Influencer Photo Shoot",
+        "type": "Random event",
+        "description": "After arguing with her boyfriend, an influencer asks you to rub oil on her and take photos of her. Jason only.",
+        "screenshot": "screenshots/gta6-random-event-764.webp"
+    },
+    {
+        "id": "vehicle-spawn-330",
+        "kind": "vehicle",
+        "x": 433.625,
+        "y": 691.6875,
+        "name": "Del Perro Scorcher",
+        "type": "Standout vehicle",
+        "description": "Mountain bikes parked by the jetty.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-330.webp"
+    },
+    {
+        "id": "hidden-package-332",
+        "kind": "package",
+        "x": 349.6875,
+        "y": 346.5,
+        "name": "Drug Stash (cave)",
+        "type": "Hidden package",
+        "description": "Enter the cave to pick up drugs and about $1,350.",
+        "screenshot": "screenshots/gta6-hidden-package-332.webp"
+    },
+    {
+        "id": "random-event-765",
+        "kind": "event",
+        "x": 480.53125,
+        "y": 250.90625,
+        "name": "Dog Camp",
+        "type": "Random event",
+        "description": "A cool dog on a jet ski picks you up and takes you to his base here.",
+        "screenshot": "screenshots/gta6-random-event-765.webp"
+    },
+    {
+        "id": "random-event-766",
+        "kind": "event",
+        "x": 316.4375,
+        "y": 535.9375,
+        "name": "Bear in a Dumpster",
+        "type": "Random event",
+        "description": "Walk close to the trash bins to lure the bear out.",
+        "screenshot": "screenshots/gta6-random-event-766.webp"
+    },
+    {
+        "id": "hidden-package-333",
+        "kind": "package",
+        "x": 493.90625,
+        "y": 477.625,
+        "name": "Purple Drank (TV cabinet)",
+        "type": "Hidden package",
+        "description": "Purple drank on the TV cabinet.",
+        "screenshot": "screenshots/gta6-hidden-package-333.webp"
+    },
+    {
+        "id": "clothing-pickups-017",
+        "kind": "other",
+        "x": 502.78125,
+        "y": 395.1875,
+        "name": "Arthur Morgan's Hat",
+        "type": "Clothing Pickups",
+        "description": "On top of the second floor of the green general store building at hole 1 of Frontier Adventure Golf, Waning Sands.",
+        "screenshot": "screenshots/gta6-clothing-pickups-017.webp"
+    },
+    {
+        "id": "easter-egg-190",
+        "kind": "other",
+        "x": 387.03125,
+        "y": 587.96875,
+        "name": "Aliens Took My Dad",
+        "type": "Easter Egg",
+        "description": "Graffiti on the back of the bathrooms.",
+        "screenshot": "screenshots/gta6-easter-egg-190.webp"
+    },
+    {
+        "id": "parachuting-027",
+        "kind": "basejump",
+        "x": 386.828125,
+        "y": 587.553125,
+        "name": "Parachute (radio tower)",
+        "type": "Parachuting",
+        "description": "A parachute at the top of the radio tower.",
+        "screenshot": "screenshots/gta6-parachuting-027.webp"
+    },
+    {
+        "id": "luxury-watch-045",
+        "kind": "other",
+        "x": 528.59375,
+        "y": 379.09375,
+        "name": "Luxury Watch (dog's stash)",
+        "type": "Luxury Watch",
+        "description": "A random dog event on the beach to the south leads you to this spot, where you find a luxury watch. The dog also drops a wallet with some cash.",
+        "screenshot": "screenshots/gta6-luxury-watch-045.webp"
+    },
+    {
+        "id": "yellow-loot-box-798",
+        "kind": "other",
+        "x": 426.9375,
+        "y": 626.625,
+        "name": "Yellow Loot Box (wall)",
+        "type": "Yellow Loot Box",
+        "description": "A yellow loot box on the wall. A member found a collectible card inside (Bill Norton).",
+        "screenshot": "screenshots/gta6-yellow-loot-box-798.webp"
+    },
+    {
+        "id": "parachuting-028",
+        "kind": "basejump",
+        "x": 435.3125,
+        "y": 486,
+        "name": "Parachute (north tower)",
+        "type": "Parachuting",
+        "description": "A parachute and a wallet at the top of the northern of the two towers.",
+        "screenshot": "screenshots/gta6-parachuting-028.webp"
+    },
+    {
+        "id": "easter-egg-191",
+        "kind": "other",
+        "x": 288.6875,
+        "y": 509.625,
+        "name": "Makeshift Rooftop Mini Golf",
+        "type": "Easter Egg",
+        "description": "A makeshift mini golf hole on a Capri hotel rooftop, built from books, boards, cardboard tubes and a box. You can place a golf ball and try to putt it into the target.",
+        "screenshot": "screenshots/gta6-easter-egg-191.webp"
+    },
+    {
+        "id": "random-event-767",
+        "kind": "event",
+        "x": 566.28125,
+        "y": 465.40625,
+        "name": "Bus on Fire",
+        "type": "Random event",
+        "description": "The inside of a bus catches fire at the bus stop and people run away.",
+        "screenshot": "screenshots/gta6-random-event-767.webp"
+    },
+    {
+        "id": "vehicle-spawn-331",
+        "kind": "vehicle",
+        "x": 528.6875,
+        "y": 466.71875,
+        "name": "Buckingham Jubilee",
+        "type": "Standout vehicle",
+        "description": "A Buckingham Jubilee from Randy's car list. It may not always be here.",
+        "screenshot": "screenshots/gta6-vehicle-spawn-331.webp"
+    },
+    {
+        "id": "easter-egg-186",
+        "kind": "other",
+        "x": 492.53125,
+        "y": 490.90625,
+        "name": "Gunther Griffin Paper Company",
+        "type": "Easter Egg",
+        "description": "A reference to the Dunder Mifflin Paper Company from the TV series The Office.",
+        "screenshot": "screenshots/gta6-easter-egg-186.webp"
     }
 ]
