@@ -122,6 +122,15 @@ export function validateData(root: string): string[] {
       .map((l) => `${l.id} (usually ${usual(l.id)})`),
   );
 
+  // The sync files some cocaine flamingos as hidden packages; there they get the yellow package pin among
+  // weed and cash stashes, and miss the Cocaine Flamingos map.
+  report(
+    "Cocaine flamingos filed outside the flamingo category",
+    locations
+      .filter((l) => l.kind !== "flamingo" && /cocaine flamingo/i.test(l.name))
+      .map((l) => `${l.id} ("${l.name}")`),
+  );
+
   // data/removed.json lists ids taken out on purpose; the data sync skips them, so they must stay out.
   const removedPath = join(root, "data/removed.json");
   const removed = existsSync(removedPath) ? read<{ id: string; reason: string }[]>("data/removed.json") : [];

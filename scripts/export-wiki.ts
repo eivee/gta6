@@ -30,6 +30,7 @@ export const WIKI_NAMES: Record<string, [plural: string, singular: string]> = {
   waink: ["WAiNK Scans", "WAiNK Scan"],
   magazine: ["Magazines, Books and Comics", "Magazine, Book or Comic"],
   playlist: ["Unique Playlists", "Unique Playlist"],
+  flamingo: ["Cocaine Flamingos", "Cocaine Flamingo"],
   package: ["Hidden Packages", "Hidden Package"],
   meteorite: ["Meteorites", "Meteorite"],
   treasure: ["Treasures", "Treasure"],

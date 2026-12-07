@@ -46,6 +46,17 @@ describe("validateData", () => {
     expect(validateData(root).join()).toContain("bank-003 (usually bank)");
   });
 
+  it("reports a cocaine flamingo filed as a hidden package", () => {
+    const root = fixture({
+      "data/categories.json": { kinds: [{ key: "bank" }, { key: "food" }, { key: "package" }] },
+      "data/locations.json": [
+        { id: "bank-001", kind: "bank", name: "Bank", x: 1, y: 1, screenshot: "screenshots/bank-001.webp" },
+        { id: "hidden-package-001", kind: "package", name: "Cocaine Flamingo (floating)", x: 5, y: 5 },
+      ],
+    });
+    expect(validateData(root).join()).toContain(`hidden-package-001 ("Cocaine Flamingo (floating)")`);
+  });
+
   it("reports an id from data/removed.json that is back in the data", () => {
     const root = fixture({ "data/removed.json": [{ id: "L1", reason: "duplicate" }] });
     expect(validateData(root).join()).toContain("back in the data:\n  L1");

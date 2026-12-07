@@ -97,7 +97,8 @@ to `<map>`.
 - `https://fbritoferreira.github.io/gta6/wiki/articles/<n>.wiki`: the generated block of an article (below)
 
 `scripts/export-wiki.ts` builds them; Places (shops, food, transport) are left out, as the wiki maps only collectibles
-and activities. `Map:GTA VI: 100% Completion` combines the completion items into one map with a layer each.
+and activities. Cocaine flamingos have their own map, `Map:GTA VI: Cocaine Flamingos`, apart from the other hidden
+packages (weed, cash, mailboxes); `pnpm validate` fails when a data sync files one as a hidden package. `Map:GTA VI: 100% Completion` combines the completion items into one map with a layer each.
 
 Some articles also carry a generated block: the interactive map and a sortable table of every location (`ARTICLES` in
 `scripts/export-wiki.ts`, for example `Payday Loans`, `Bank Jobs`, `Stick Ups`, `Meditation Spots`). The build writes each block to
