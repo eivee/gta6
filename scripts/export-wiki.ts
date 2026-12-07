@@ -152,6 +152,7 @@ export const COMPLETION_LAYERS: [kind: string, name: string][] = [
   ["card", "Collectible Cards"],
   ["magazine", "Magazines, Books & Comics"],
   ["bookswap", "Book Swaps"],
+  ["flamingo", "Cocaine Flamingos"],
   ["playlist", "Unique Playlists"],
   ["race", "Unique Races"],
   ["range", "Shooting Ranges"],
