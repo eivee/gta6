@@ -2,6 +2,11 @@
   "note": "GloopMaps pages and article blocks for gta.wiki; scripts/sync-wiki.ts publishes them.",
   "maps": [
     {
+      "title": "Map:GTA VI: Cocaine Flamingos",
+      "path": "maps/flamingo.json",
+      "markers": 122
+    },
+    {
       "title": "Map:GTA VI: Collectible Cards",
       "path": "maps/card.json",
       "markers": 604
@@ -84,7 +89,7 @@
     {
       "title": "Map:GTA VI: Hidden Packages",
       "path": "maps/package.json",
-      "markers": 314
+      "markers": 259
     },
     {
       "title": "Map:GTA VI: Meteorites",

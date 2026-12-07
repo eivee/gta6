@@ -37719,11 +37719,11 @@
     },
     {
         "id": "hidden-package-019",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 390.8,
         "y": 667.3,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Destroy the flamingo to find two half cocaine bricks",
         "screenshot": "screenshots/hidden-package-019.webp",
         "region": "keys",
@@ -37732,11 +37732,11 @@
     },
     {
         "id": "hidden-package-020",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 327.1,
         "y": 705,
         "name": "Cocaine Flamingo (beach party)",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "At the beach party",
         "screenshot": null,
         "region": "hamlet",
@@ -38847,11 +38847,11 @@
     },
     {
         "id": "hidden-package-024",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 265,
         "y": 721.7,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "In the same building as the other cocaine, among the candles.",
         "screenshot": null,
         "confidence": "community",
@@ -39551,11 +39551,11 @@
     },
     {
         "id": "hidden-package-032",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 426,
         "y": 608.2,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "",
         "screenshot": null,
         "area": "Hamlet",
@@ -39984,11 +39984,11 @@
     },
     {
         "id": "hidden-package-034",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 300.7,
         "y": 389,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "",
         "screenshot": "screenshots/hidden-package-034.webp",
         "area": "Port Gellhorn",
@@ -40288,11 +40288,11 @@
     },
     {
         "id": "hidden-package-035",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 387.2,
         "y": 608.2,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "In the corner",
         "screenshot": null,
         "area": "Watson Bay",
@@ -40343,11 +40343,11 @@
     },
     {
         "id": "hidden-package-029",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 443.8,
         "y": 693.2,
         "name": "Cocaine Flamingo ($160)",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "$160 half a brick of cocaine. In left from yard of house. Use focus to see highlighted in white",
         "screenshot": "screenshots/hidden-package-029.webp",
         "area": "Key Lento",
@@ -40413,11 +40413,11 @@
     },
     {
         "id": "hidden-package-036",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 421.4,
         "y": 716.3,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "There's a unique house here with a lot of weird decoration. There is a cocaine flamingo here with some cocaine (1 of 32)",
         "screenshot": "screenshots/hidden-package-036.webp",
         "area": "Key Lento",
@@ -41160,11 +41160,11 @@
     },
     {
         "id": "hidden-package-041",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 319.5,
         "y": 730.1,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Inside a small building, on the table.",
         "screenshot": null,
         "region": "hamlet",
@@ -41596,11 +41596,11 @@
     },
     {
         "id": "hidden-package-042",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 445.6,
         "y": 674.3,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Lying on the ground in the corner between two trees, left of the fire hydrant.",
         "screenshot": null,
         "area": "Key Lento",
@@ -42602,11 +42602,11 @@
     },
     {
         "id": "hidden-package-044",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 261,
         "y": 377.625,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "On top of the garbage mountain, under the fridge.",
         "screenshot": null
     },
@@ -43582,11 +43582,11 @@
     },
     {
         "id": "hidden-package-050",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 250.96875,
         "y": 521.84375,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Next to the sunken ship, among a group of flamingos: use Focus to make it light up.",
         "screenshot": null
     },
@@ -43632,11 +43632,11 @@
     },
     {
         "id": "hidden-package-051",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 262.3125,
         "y": 528.5625,
         "name": "Cocaine Flamingos (dock)",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "3 cocaine flamingos: 1 on the dock next to the dead man, the other 2 closer to the music. Use Focus to find them.",
         "screenshot": null
     },
@@ -44562,11 +44562,11 @@
     },
     {
         "id": "hidden-package-054",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 238.5,
         "y": 496.53125,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Under the dock.",
         "screenshot": null
     },
@@ -44792,11 +44792,11 @@
     },
     {
         "id": "hidden-package-057",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 382.3125,
         "y": 743.96875,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Among the flamingos on the beach. Use focus to spot the right one.",
         "screenshot": null
     },
@@ -44922,11 +44922,11 @@
     },
     {
         "id": "hidden-package-055",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 425.75,
         "y": 702.59375,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "",
         "screenshot": null
     },
@@ -45892,11 +45892,11 @@
     },
     {
         "id": "hidden-package-062",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 474.625,
         "y": 490.1875,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "In the store lockup.",
         "screenshot": null
     },
@@ -45912,11 +45912,11 @@
     },
     {
         "id": "hidden-package-063",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 308.25,
         "y": 395.8125,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "",
         "screenshot": null
     },
@@ -46052,11 +46052,11 @@
     },
     {
         "id": "hidden-package-060",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 319.03125,
         "y": 730.46875,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Near the one inside the house: walk out, go straight to the damaged wall and look far right.",
         "screenshot": null
     },
@@ -46102,11 +46102,11 @@
     },
     {
         "id": "hidden-package-065",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 310.4375,
         "y": 423.53125,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "At the front of the house.",
         "screenshot": "screenshots/gta6-hidden-package-065.webp"
     },
@@ -46192,11 +46192,11 @@
     },
     {
         "id": "hidden-package-069",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 314.84375,
         "y": 373.40625,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "On the roof (white beak).",
         "screenshot": null
     },
@@ -46402,11 +46402,11 @@
     },
     {
         "id": "hidden-package-070",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 363.25,
         "y": 587.25,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "In the small cave off the side of the road.",
         "screenshot": null
     },
@@ -46522,11 +46522,11 @@
     },
     {
         "id": "hidden-package-068",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 286.8125,
         "y": 492.15625,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "White beak, behind the grill.",
         "screenshot": null
     },
@@ -46592,11 +46592,11 @@
     },
     {
         "id": "hidden-package-071",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 241.9375,
         "y": 523.1875,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Near the shipping containers, by the burning pile.",
         "screenshot": null
     },
@@ -46842,11 +46842,11 @@
     },
     {
         "id": "hidden-package-073",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 304.125,
         "y": 510.46875,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Among the flamingos in the middle of the Halloween House's front yard.",
         "screenshot": null
     },
@@ -47002,11 +47002,11 @@
     },
     {
         "id": "hidden-package-074",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 309.65625,
         "y": 407.125,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "In front of the house by the highway.",
         "screenshot": null
     },
@@ -49032,11 +49032,11 @@
     },
     {
         "id": "hidden-package-081",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 458.40625,
         "y": 571.90625,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "In front of the brick and white house with the hearts.",
         "screenshot": "screenshots/gta6-hidden-package-081.webp"
     },
@@ -49292,11 +49292,11 @@
     },
     {
         "id": "hidden-package-084",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 427.5,
         "y": 623.3125,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "",
         "screenshot": null
     },
@@ -49972,11 +49972,11 @@
     },
     {
         "id": "hidden-package-092",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 260.5,
         "y": 724.3125,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "In the house.",
         "screenshot": null
     },
@@ -50182,11 +50182,11 @@
     },
     {
         "id": "hidden-package-094",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 310.28125,
         "y": 381.40625,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "In the backyard full of flamingos: use focus to find the right one.",
         "screenshot": null
     },
@@ -50312,11 +50312,11 @@
     },
     {
         "id": "hidden-package-096",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 389.84375,
         "y": 468.75,
         "name": "Cocaine Flamingo (floating)",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Floating plastic flamingos: shoot one of them to reveal packs of cocaine.",
         "screenshot": null
     },
@@ -50592,11 +50592,11 @@
     },
     {
         "id": "hidden-package-100",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 484.53125,
         "y": 465.96875,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Hidden in the alley.",
         "screenshot": "screenshots/gta6-hidden-package-100.webp"
     },
@@ -50742,11 +50742,11 @@
     },
     {
         "id": "hidden-package-102",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 292,
         "y": 508.375,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "In the garden at the hotel entrance.",
         "screenshot": null
     },
@@ -50882,11 +50882,11 @@
     },
     {
         "id": "hidden-package-103",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 315.4375,
         "y": 398.71875,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Two flamingos: shoot one of them for the cocaine.",
         "screenshot": null
     },
@@ -51352,11 +51352,11 @@
     },
     {
         "id": "hidden-package-108",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 311.4375,
         "y": 385.59375,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "At the middle building.",
         "screenshot": null
     },
@@ -51462,21 +51462,21 @@
     },
     {
         "id": "hidden-package-110",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 348.5625,
         "y": 258.34375,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Two of them: one in the water and one on top of a shipping crate. The ones standing upright have cocaine inside.",
         "screenshot": null
     },
     {
         "id": "hidden-package-111",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 460.84375,
         "y": 663.65625,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Among the real flamingos.",
         "screenshot": "screenshots/gta6-hidden-package-111.webp"
     },
@@ -51512,11 +51512,11 @@
     },
     {
         "id": "hidden-package-113",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 418.375,
         "y": 709.46875,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "The flamingo standing on the shore, near several flamingos drifting on the water.",
         "screenshot": null
     },
@@ -51552,11 +51552,11 @@
     },
     {
         "id": "hidden-package-114",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 357.71875,
         "y": 605,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Next to the palm tree in front of the house.",
         "screenshot": null
     },
@@ -53632,11 +53632,11 @@
     },
     {
         "id": "hidden-package-120",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 262.78125,
         "y": 527.5625,
         "name": "Cocaine Flamingo (lighthouse)",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "At the top of the light tower.",
         "screenshot": null
     },
@@ -53692,11 +53692,11 @@
     },
     {
         "id": "hidden-package-121",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 266.375,
         "y": 527.4375,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "In the dock.",
         "screenshot": null
     },
@@ -54062,11 +54062,11 @@
     },
     {
         "id": "hidden-package-125",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 289.4375,
         "y": 498.125,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "In the yard of the blue house, among a large group of flamingos: the coke flamingo is in the centre.",
         "screenshot": null
     },
@@ -54672,11 +54672,11 @@
     },
     {
         "id": "hidden-package-133",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 537.375,
         "y": 402.375,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Behind the car in the garage.",
         "screenshot": null
     },
@@ -55532,11 +55532,11 @@
     },
     {
         "id": "hidden-package-137",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 342.28125,
         "y": 255.34375,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "A short distance from the yellow loot box.",
         "screenshot": null
     },
@@ -55682,11 +55682,11 @@
     },
     {
         "id": "hidden-package-142",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 509.40625,
         "y": 333.15625,
         "name": "Cocaine Flamingos (2)",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "",
         "screenshot": null
     },
@@ -55722,11 +55722,11 @@
     },
     {
         "id": "hidden-package-143",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 346.90625,
         "y": 258.125,
         "name": "Cocaine Flamingo (shipwreck container)",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "On top of a container that fell off the shipwreck. Destroy the flamingo that is still standing.",
         "screenshot": null
     },
@@ -55922,11 +55922,11 @@
     },
     {
         "id": "hidden-package-135",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 379.875,
         "y": 218.03125,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "At the very top of the island. Just the one flamingo.",
         "screenshot": "screenshots/gta6-hidden-package-135.webp"
     },
@@ -56382,11 +56382,11 @@
     },
     {
         "id": "hidden-package-149",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 512.15625,
         "y": 510.21875,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Right in front of the cabana, on the boardwalk.",
         "screenshot": null
     },
@@ -56652,11 +56652,11 @@
     },
     {
         "id": "hidden-package-150",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 470.9375,
         "y": 418.59375,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "In front of the house.",
         "screenshot": null
     },
@@ -57492,11 +57492,11 @@
     },
     {
         "id": "hidden-package-155",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 341,
         "y": 255.3125,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Near the washed-up plastic flamingos.",
         "screenshot": null
     },
@@ -57542,11 +57542,11 @@
     },
     {
         "id": "hidden-package-156",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 341.875,
         "y": 251.90625,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Lying on the beach.",
         "screenshot": null
     },
@@ -57612,11 +57612,11 @@
     },
     {
         "id": "hidden-package-157",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 392.875,
         "y": 279.4375,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Lying flat on a rock next to the river.",
         "screenshot": null
     },
@@ -58042,11 +58042,11 @@
     },
     {
         "id": "hidden-package-162",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 439.375,
         "y": 392.875,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Next to the woman vendor.",
         "screenshot": null
     },
@@ -58122,11 +58122,11 @@
     },
     {
         "id": "hidden-package-163",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 532.71875,
         "y": 479.1875,
         "name": "Cocaine Flamingos",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "Just below the For Sale / For Lease sign.",
         "screenshot": "screenshots/gta6-hidden-package-163.webp"
     },
@@ -58362,11 +58362,11 @@
     },
     {
         "id": "hidden-package-164",
-        "kind": "package",
+        "kind": "flamingo",
         "x": 340.0625,
         "y": 294,
         "name": "Cocaine Flamingo",
-        "type": "Hidden package",
+        "type": "Cocaine Flamingo",
         "description": "In front of the house.",
         "screenshot": null
     },
