@@ -4243,7 +4243,7 @@
 			],
 			"popup": {
 				"title": "Harper Hiding in Your Car",
-				"description": "Location: [[Port Gellhorn]]<br/>Harper hides in your car because she is being followed, and asks for a ride to a garage.",
+				"description": "Location: [[Port Gellhorn]]<br/>Harper hides in your car because she is being followed, and asks for a ride to a garage. A player reports she asks for help getting her dog back.",
 				"link": {
 					"url": "",
 					"label": ""
@@ -4690,8 +4690,8 @@
 				3522
 			],
 			"popup": {
-				"title": "Tractor Request",
-				"description": "Location: [[State of Leonida|Leonida]]<br/>A drunk man needs someone to drive his tractor to his girlfriend's house.",
+				"title": "Caleb, the Drunk Tractor Driver",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A drunk man driving a tractor full of manure asks you to drive him to his ex-boss's house to get revenge.",
 				"link": {
 					"url": "",
 					"label": ""

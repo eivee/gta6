@@ -9,7 +9,7 @@
     {
       "title": "Map:GTA VI: Collectible Cards",
       "path": "maps/card.json",
-      "markers": 604
+      "markers": 603
     },
     {
       "title": "Map:GTA VI: WAiNK Scans",
@@ -19,7 +19,7 @@
     {
       "title": "Map:GTA VI: Magazines, Books and Comics",
       "path": "maps/magazine.json",
-      "markers": 169
+      "markers": 178
     },
     {
       "title": "Map:GTA VI: Underwater Discoveries",
@@ -89,7 +89,7 @@
     {
       "title": "Map:GTA VI: Hidden Packages",
       "path": "maps/package.json",
-      "markers": 259
+      "markers": 258
     },
     {
       "title": "Map:GTA VI: Meteorites",
@@ -169,12 +169,12 @@
     {
       "title": "Map:GTA VI: Weapon Pickups",
       "path": "maps/weapon.json",
-      "markers": 321
+      "markers": 320
     },
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2300
+      "markers": 2307
     }
   ],
   "articles": [
