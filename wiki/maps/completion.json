@@ -15,6 +15,7 @@
 	"defaultSort": "",
 	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
 	"useMarkerClustering": true,
+	"showLegend": true,
 	"categories": [
 		{
 			"id": "1",
