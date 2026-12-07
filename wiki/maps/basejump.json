@@ -841,6 +841,38 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "52",
+			"position": [
+				-4005,
+				-2418
+			],
+			"popup": {
+				"title": "Parachute (radio tower)",
+				"description": "Location: [[Watson Bay]]<br/>A parachute at the top of the radio tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "53",
+			"position": [
+				-2454,
+				832
+			],
+			"popup": {
+				"title": "Parachute (north tower)",
+				"description": "Location: [[Vice City]]<br/>A parachute and a wallet at the top of the northern of the two towers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

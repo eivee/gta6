@@ -5145,6 +5145,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "321",
+			"position": [
+				-5865,
+				5550
+			],
+			"popup": {
+				"title": "Meteorite Fragment (inside the globe)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the globe: jump in from a helicopter or a plane.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

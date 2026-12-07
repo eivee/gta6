@@ -4985,6 +4985,70 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "311",
+			"position": [
+				-2958,
+				-6398
+			],
+			"popup": {
+				"title": "Manatee Mailbox",
+				"description": "Location: [[Key Lento]]<br/>Hit the manatee mailbox to open it. A member found a collectible card inside (Dimitri Petrov).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "312",
+			"position": [
+				-4000,
+				-4129
+			],
+			"popup": {
+				"title": "Runaway Bag (shed, code 0212)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the shed (door code 0212), a runaway bag on the ground worth about $18,000.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "313",
+			"position": [
+				-5194,
+				5296
+			],
+			"popup": {
+				"title": "Drug Stash (cave)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Enter the cave to pick up drugs and about $1,350.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "314",
+			"position": [
+				-579,
+				1100
+			],
+			"popup": {
+				"title": "Purple Drank (TV cabinet)",
+				"description": "Location: [[Vice City]]<br/>Purple drank on the TV cabinet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

@@ -84,12 +84,12 @@
     {
       "title": "Map:GTA VI: Hidden Packages",
       "path": "maps/package.json",
-      "markers": 310
+      "markers": 314
     },
     {
       "title": "Map:GTA VI: Meteorites",
       "path": "maps/meteorite.json",
-      "markers": 320
+      "markers": 321
     },
     {
       "title": "Map:GTA VI: Treasures",
@@ -114,7 +114,7 @@
     {
       "title": "Map:GTA VI: Standout Vehicles",
       "path": "maps/vehicle.json",
-      "markers": 642
+      "markers": 650
     },
     {
       "title": "Map:GTA VI: Under the Bridge Flights",
@@ -129,7 +129,7 @@
     {
       "title": "Map:GTA VI: BASE Jumps",
       "path": "maps/basejump.json",
-      "markers": 51
+      "markers": 53
     },
     {
       "title": "Map:GTA VI: Fishing Spots",
@@ -139,12 +139,12 @@
     {
       "title": "Map:GTA VI: Hunting Locations",
       "path": "maps/hunting.json",
-      "markers": 48
+      "markers": 51
     },
     {
       "title": "Map:GTA VI: Random Events",
       "path": "maps/event.json",
-      "markers": 754
+      "markers": 765
     },
     {
       "title": "Map:GTA VI: Safes",
@@ -164,12 +164,12 @@
     {
       "title": "Map:GTA VI: Weapon Pickups",
       "path": "maps/weapon.json",
-      "markers": 320
+      "markers": 321
     },
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2175
+      "markers": 2178
     }
   ],
   "articles": [

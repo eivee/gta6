@@ -5145,6 +5145,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "321",
+			"position": [
+				-5968,
+				4567
+			],
+			"popup": {
+				"title": "Wortham W-14",
+				"description": "Location: [[Port Gellhorn]]<br/>Weapon pickup in the back room of the gun store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

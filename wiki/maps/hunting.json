@@ -793,6 +793,54 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "49",
+			"position": [
+				-5996,
+				-2633
+			],
+			"popup": {
+				"title": "Blue Axanthic Iguana",
+				"description": "Location: [[Watson Bay]]<br/>A rare iguana that lacks red and yellow pigments, giving it an electric blue colour. Spawn point.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "50",
+			"position": [
+				-1713,
+				5375
+			],
+			"popup": {
+				"title": "Mosaic Mottled Duck",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Groups of Mottled Ducks here often include a single Mosaic duck, in the part of the swamp you can still walk in.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "51",
+			"position": [
+				485,
+				2445
+			],
+			"popup": {
+				"title": "Albino Alligator (Leaf Links)",
+				"description": "Location: [[Vice Beach]]<br/>Spawns around the 4th hole of the Leaf Links golf course.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

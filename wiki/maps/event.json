@@ -12089,6 +12089,182 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "755",
+			"position": [
+				-2679,
+				-3610
+			],
+			"popup": {
+				"title": "Snake in the Trunk",
+				"description": "Location: [[Hamlet]]<br/>A snake hides in the trunk of one of the cars.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "756",
+			"position": [
+				-2415,
+				1178
+			],
+			"popup": {
+				"title": "Bunker Explosion",
+				"description": "Location: [[Vice City]]<br/>When you enter the bunker under the trailer, you hear an explosion. Check the phone on the floor next to the headless man to learn what happened.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "757",
+			"position": [
+				-825,
+				1424
+			],
+			"popup": {
+				"title": "Cigarette Tip-Off",
+				"description": "Location: [[Vice City]]<br/>A man asks you for a cigarette. Pick the friendly dialogue options and he tells you bodies keep turning up at an apartment building, which unlocks a San4San robbery opportunity in Rockridge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "758",
+			"position": [
+				-819,
+				1422
+			],
+			"popup": {
+				"title": "Mugging Attempt",
+				"description": "Location: [[Vice City]]<br/>When you go to drop your stash off with Tyrone, a San4San gang member stops you and asks you to hand over your bag.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "759",
+			"position": [
+				1892,
+				-545
+			],
+			"popup": {
+				"title": "Choke-Out Challenge",
+				"description": "Location: [[Vice Beach]]<br/>A man challenges you to choke him out for $1,000. Win and you can loot your winnings from him.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "760",
+			"position": [
+				-3326,
+				-6639
+			],
+			"popup": {
+				"title": "Jimmy the Sailor's Beer",
+				"description": "Location: [[Key Lento]]<br/>Jimmy the sailor is after some alcohol: follow the dialogue and he steals a beer and gives it to you.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "761",
+			"position": [
+				2120,
+				-711
+			],
+			"popup": {
+				"title": "Naked Man on the Beach",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>One of the spots where you can find the naked man on the beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "762",
+			"position": [
+				2181,
+				-797
+			],
+			"popup": {
+				"title": "Influencer Photo Shoot",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>After arguing with her boyfriend, an influencer asks you to rub oil on her and take photos of her. Jason only.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "763",
+			"position": [
+				-1007,
+				8355
+			],
+			"popup": {
+				"title": "Dog Camp",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A cool dog on a jet ski picks you up and takes you to his base here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "764",
+			"position": [
+				-6258,
+				-766
+			],
+			"popup": {
+				"title": "Bear in a Dumpster",
+				"description": "Location: [[Capri]]<br/>Walk close to the trash bins to lure the bear out.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "765",
+			"position": [
+				1737,
+				1491
+			],
+			"popup": {
+				"title": "Bus on Fire",
+				"description": "Location: [[Vice Beach]]<br/>The inside of a bus catches fire at the bus stop and people run away.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

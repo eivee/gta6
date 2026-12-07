@@ -10297,6 +10297,134 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "643",
+			"position": [
+				-4714,
+				5919
+			],
+			"popup": {
+				"title": "Interdimensional Youga",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Standout vehicle spot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "644",
+			"position": [
+				-5226,
+				-3431
+			],
+			"popup": {
+				"title": "Bravado Banshee",
+				"description": "Location: [[Watson Bay]]<br/>A Bravado Banshee with double stripes (blue or red) parks by the Captain's Pier building near the Queen's Cream shop in Watson Bay.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "645",
+			"position": [
+				-5633,
+				-1309
+			],
+			"popup": {
+				"title": "Bravado Bison 1800 Police",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Mariana County Sheriff Bison 1800: the only police vehicle you can register and store. It may spawn as a construction truck or a plain one instead: reload the autosave until it shows up.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "646",
+			"position": [
+				-2159,
+				-5418
+			],
+			"popup": {
+				"title": "Walter Cruiser",
+				"description": "Location: [[Key Lento]]<br/>Vintage 1970s cruiser bike.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "647",
+			"position": [
+				-2185,
+				-5491
+			],
+			"popup": {
+				"title": "Del Perro Scorcher",
+				"description": "Location: [[Key Lento]]<br/>Mountain bike parked by the stairs of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "648",
+			"position": [
+				-2345,
+				-5645
+			],
+			"popup": {
+				"title": "Tuff BMX",
+				"description": "Location: [[Key Lento]]<br/>A BMX by the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "649",
+			"position": [
+				-2508,
+				-5750
+			],
+			"popup": {
+				"title": "Del Perro Scorcher",
+				"description": "Location: [[Key Lento]]<br/>Mountain bikes parked by the jetty.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "650",
+			"position": [
+				534,
+				1449
+			],
+			"popup": {
+				"title": "Buckingham Jubilee",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A Buckingham Jubilee from Randy's car list. It may not always be here.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
