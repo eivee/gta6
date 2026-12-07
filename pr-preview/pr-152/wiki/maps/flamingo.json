@@ -1,0 +1,1983 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Cocaine Flamingo",
+			"color": "#ff6fae",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-3878,
+				-4970
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Destroy the flamingo to find two half cocaine bricks",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-5917,
+				-6176
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (beach party)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the beach party",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-7904,
+				-6710
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the same building as the other cocaine, among the candles.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-2752,
+				-3078
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-6762,
+				3936
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-3994,
+				-3078
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Watson Bay]]<br/>In the corner",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-2182,
+				-5798
+			],
+			"popup": {
+				"title": "Cocaine Flamingo ($160)",
+				"description": "Location: [[Key Lento]]<br/>$160 half a brick of cocaine. In left from yard of house. Use focus to see highlighted in white",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-2899,
+				-6538
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Key Lento]]<br/>There's a unique house here with a lot of weird decoration. There is a cocaine flamingo here with some cocaine (1 of 32)",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-6160,
+				-6979
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside a small building, on the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-2125,
+				-5194
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Key Lento]]<br/>Lying on the ground in the corner between two trees, left of the fire hydrant.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-8032,
+				4300
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Port Gellhorn]]<br/>On top of the garbage mountain, under the fridge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-8353,
+				-315
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to the sunken ship, among a group of flamingos: use Focus to make it light up.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-7990,
+				-530
+			],
+			"popup": {
+				"title": "Cocaine Flamingos (dock)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>3 cocaine flamingos: 1 on the dock next to the dead man, the other 2 closer to the music. Use Focus to find them.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-8752,
+				495
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Under the dock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-4150,
+				-7423
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Among the flamingos on the beach. Use focus to spot the right one.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-2760,
+				-6099
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Key Lento]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-1196,
+				698
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Vice City]]<br/>In the store lockup.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-6520,
+				3718
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				-6175,
+				-6991
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the one inside the house: walk out, go straight to the damaged wall and look far right.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				-6450,
+				2831
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Port Gellhorn]]<br/>At the front of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				-6309,
+				4435
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Port Gellhorn]]<br/>On the roof (white beak).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-4760,
+				-2408
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the small cave off the side of the road.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-7206,
+				635
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Capri]]<br/>White beak, behind the grill.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-8642,
+				-358
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the shipping containers, by the burning pile.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-6652,
+				49
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Capri]]<br/>Among the flamingos in the middle of the Halloween House's front yard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-6475,
+				3356
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Port Gellhorn]]<br/>In front of the house by the highway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-1715,
+				-1917
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Vice City]]<br/>In front of the brick and white house with the hearts.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-2704,
+				-3562
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-8048,
+				-6794
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-6455,
+				4179
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Port Gellhorn]]<br/>In the backyard full of flamingos: use focus to find the right one.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-3909,
+				1384
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (floating)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Floating plastic flamingos: shoot one of them to reveal packs of cocaine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-879,
+				1473
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Vice City]]<br/>Hidden in the alley.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-7040,
+				116
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Capri]]<br/>In the garden at the hotel entrance.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-6290,
+				3625
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Port Gellhorn]]<br/>Two flamingos: shoot one of them for the cocaine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				-6418,
+				4045
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Port Gellhorn]]<br/>At the middle building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "36",
+			"position": [
+				-5230,
+				8117
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two of them: one in the water and one on top of a shipping crate. The ones standing upright have cocaine inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				-1637,
+				-4853
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Key Lento]]<br/>Among the real flamingos.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "38",
+			"position": [
+				-2996,
+				-6319
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The flamingo standing on the shore, near several flamingos drifting on the water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "39",
+			"position": [
+				-4937,
+				-2976
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Watson Bay]]<br/>Next to the palm tree in front of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "40",
+			"position": [
+				-7975,
+				-498
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (lighthouse)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the top of the light tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "41",
+			"position": [
+				-7860,
+				-494
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the dock.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "42",
+			"position": [
+				-7122,
+				444
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Capri]]<br/>In the yard of the blue house, among a large group of flamingos: the coke flamingo is in the centre.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "43",
+			"position": [
+				812,
+				3508
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the car in the garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "44",
+			"position": [
+				-5431,
+				8213
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A short distance from the yellow loot box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "45",
+			"position": [
+				-83,
+				5723
+			],
+			"popup": {
+				"title": "Cocaine Flamingos (2)",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "46",
+			"position": [
+				-5283,
+				8124
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (shipwreck container)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of a container that fell off the shipwreck. Destroy the flamingo that is still standing.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "47",
+			"position": [
+				-4228,
+				9407
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>At the very top of the island. Just the one flamingo.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "48",
+			"position": [
+				5,
+				57
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Vice City]]<br/>Right in front of the cabana, on the boardwalk.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "49",
+			"position": [
+				-1314,
+				2989
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In front of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "50",
+			"position": [
+				-5472,
+				8214
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the washed-up plastic flamingos.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "51",
+			"position": [
+				-5444,
+				8323
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Lying on the beach.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "52",
+			"position": [
+				-3812,
+				7442
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Lying flat on a rock next to the river.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "53",
+			"position": [
+				-2324,
+				3812
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Ambrosia]]<br/>Next to the woman vendor.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "54",
+			"position": [
+				663,
+				1050
+			],
+			"popup": {
+				"title": "Cocaine Flamingos",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Just below the For Sale / For Lease sign.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "55",
+			"position": [
+				-5502,
+				6976
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In front of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "56",
+			"position": [
+				-7118,
+				582
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Capri #5",
+				"description": "Location: [[Capri]]<br/>Under the east side of the bridge.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "57",
+			"position": [
+				-3301,
+				4011
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Ambrosia #2",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "58",
+			"position": [
+				-2053,
+				5099
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Lake Leonida",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Lying next to the old boat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "59",
+			"position": [
+				-271,
+				2161
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Decor District",
+				"description": "Location: [[Vice City]]<br/>On the rooftop of the Art District building with the Nola clothes shop; use the ramp to the east. Among a few other flamingos.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "60",
+			"position": [
+				-4829,
+				219
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (restrooms)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Right in front of the restrooms.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "61",
+			"position": [
+				-4708,
+				8012
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>$200 of cocaine.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "62",
+			"position": [
+				-5799,
+				4872
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (island)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the west side of the small island. Beware of alligators.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "63",
+			"position": [
+				-3055,
+				8382
+			],
+			"popup": {
+				"title": "Cocaine Flamingos (2)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two cocaine flamingos.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "64",
+			"position": [
+				16,
+				-1651
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "65",
+			"position": [
+				-5333,
+				8087
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (beach)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the beach near the container.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "66",
+			"position": [
+				-913,
+				1232
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (white house)",
+				"description": "Location: [[Vice City]]<br/>In front of the white house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "67",
+			"position": [
+				-1756,
+				930
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (river)",
+				"description": "Location: [[Vice City]]<br/>On the edge of the river.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "68",
+			"position": [
+				-721,
+				952
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (garbage bins)",
+				"description": "Location: [[Vice City]]<br/>By the garbage bins.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "69",
+			"position": [
+				-1864,
+				-2174
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (front of the house)",
+				"description": "Location: [[Vice City]]<br/>In front of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "70",
+			"position": [
+				-2696,
+				-3280
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (front of the house)",
+				"description": "Location: [[Hamlet]]<br/>In front of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "71",
+			"position": [
+				-564,
+				1027
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (fence)",
+				"description": "Location: [[Vice City]]<br/>Behind the fence by the road.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "72",
+			"position": [
+				-6759,
+				3833
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (trailer)",
+				"description": "Location: [[Port Gellhorn]]<br/>Next to a trailer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "73",
+			"position": [
+				-1278,
+				-26
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (Little Cuba)",
+				"description": "Location: [[Vice City]]<br/>Two flamingos in front of the house: the right one.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "74",
+			"position": [
+				-2864,
+				2927
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (floating)",
+				"description": "Location: [[Ambrosia]]<br/>Several are floating in the water: only one is real (white with a black beak).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "75",
+			"position": [
+				-3846,
+				1351
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (small island)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a small island.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "76",
+			"position": [
+				-2829,
+				824
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (Zotico's)",
+				"description": "Location: [[Vice City]]<br/>In front of Zotico's Bar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "77",
+			"position": [
+				396,
+				2418
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (floaty)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A flamingo floaty with cocaine underneath.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "78",
+			"position": [
+				-2668,
+				4275
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (porch)",
+				"description": "Location: [[Ambrosia]]<br/>At the front left corner of the house's porch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "79",
+			"position": [
+				-3841,
+				1351
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (swamp camp)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Next to a chair.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "80",
+			"position": [
+				-2570,
+				8088
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (use Focus)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Use Focus to find the breakable flamingo with drugs among the plastic ones.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "81",
+			"position": [
+				-3554,
+				6574
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (waterfall)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the waterfall at the wooden bridge, on a ledge to the left.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "82",
+			"position": [
+				-2848,
+				722
+			],
+			"popup": {
+				"title": "Cocaine Flamingo",
+				"description": "Location: [[Vice City]]<br/>South of the bathroom.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "83",
+			"position": [
+				643,
+				6122
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (Little Hardin Island)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Between the two water holes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "84",
+			"position": [
+				-7001,
+				594
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (roadside shop)",
+				"description": "Location: [[Capri]]<br/>Outside the shop by the road: use Focus to see it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "85",
+			"position": [
+				-4776,
+				-2986
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (front door)",
+				"description": "Location: [[Watson Bay]]<br/>To the right of the front door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "86",
+			"position": [
+				-1386,
+				-2323
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (Emory Ave)",
+				"description": "Location: [[Vice City]]<br/>On Emory Ave.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "87",
+			"position": [
+				-5142,
+				-3527
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (alley)",
+				"description": "Location: [[Watson Bay]]<br/>At the side of the alley by the candy shop.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "88",
+			"position": [
+				-404,
+				800
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (Bayside, chess game)",
+				"description": "Location: [[Vice City]]<br/>Take the elevator in the building up to the chess game.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "89",
+			"position": [
+				-2770,
+				600
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Balsero",
+				"description": "Location: [[Vice City]]<br/>In the back of the plant nursery.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "90",
+			"position": [
+				1598,
+				2022
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Washington Beach",
+				"description": "Location: [[Vice Beach]]<br/>On Bonita Court, behind the bush.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "91",
+			"position": [
+				877,
+				3536
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Leonard County",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the maze.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "92",
+			"position": [
+				-1154,
+				-588
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Salton",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "93",
+			"position": [
+				-1935,
+				-3829
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Hamlet #3",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "94",
+			"position": [
+				-4770,
+				-3420
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Watson Bay #2",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "95",
+			"position": [
+				-3526,
+				-3381
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Mariana County #12",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "96",
+			"position": [
+				-3501,
+				-3372
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Mariana County #13",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "97",
+			"position": [
+				-2221,
+				-2419
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Southside #2",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "98",
+			"position": [
+				-1949,
+				-1962
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Southside #3",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "99",
+			"position": [
+				-1129,
+				-1904
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Peacock Bay",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "100",
+			"position": [
+				818,
+				-1499
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Gloriana Key",
+				"description": "Location: [[Gloriana Key]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "101",
+			"position": [
+				-723,
+				-1169
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Tequesta",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "102",
+			"position": [
+				-1351,
+				-799
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Salton #2",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "103",
+			"position": [
+				-3769,
+				21
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Vice-Dale County",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "104",
+			"position": [
+				1689,
+				108
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Ocean Beach",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "105",
+			"position": [
+				1676,
+				662
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Vice Beach",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "106",
+			"position": [
+				1568,
+				1121
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Vice Beach #2",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "107",
+			"position": [
+				-1224,
+				1596
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: La Perle #2",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "108",
+			"position": [
+				-693,
+				1837
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: La Perle #3",
+				"description": "Location: [[Vice City]]<br/>In a group of flamingos by the fence/concrete barrier on the north side, near potted plants.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "109",
+			"position": [
+				-1410,
+				2708
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Belville #2",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "110",
+			"position": [
+				113,
+				3292
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Waning Sands #2",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "111",
+			"position": [
+				-2283,
+				3355
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Leonard County #2",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "112",
+			"position": [
+				19,
+				3423
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Waning Sands #3",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "113",
+			"position": [
+				12,
+				3424
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Waning Sands #4",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "114",
+			"position": [
+				119,
+				3816
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Waning Sands #5",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "115",
+			"position": [
+				-6953,
+				3722
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Port Gellhorn #9",
+				"description": "Location: [[Port Gellhorn]]<br/>In the swimming pool.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "116",
+			"position": [
+				-4072,
+				8541
+			],
+			"popup": {
+				"title": "Cocaine Flamingo: Lummox County #8",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "117",
+			"position": [
+				-3900,
+				7477
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (by the fire pit)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Sitting next to the white wooden lounge chair by the fire pit.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "118",
+			"position": [
+				-2180,
+				-5799
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (corner of the house)",
+				"description": "Location: [[Key Lento]]<br/>On the corner of the House.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "119",
+			"position": [
+				-5093,
+				-3019
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (driveway)",
+				"description": "Location: [[Watson Bay]]<br/>On the driveway in front of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "120",
+			"position": [
+				-2890,
+				725
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (shelf under a gnome)",
+				"description": "Location: [[Vice City]]<br/>On a shelf beneath a gnome statue, in a small alley in the market.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "121",
+			"position": [
+				-5264,
+				8115
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (by the rusty ship part)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>The second flamingo at the shipwreck: on its own on the right, by a rusty ship part. The other one is on top of the container.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "122",
+			"position": [
+				-3413,
+				4152
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (parking lot)",
+				"description": "Location: [[Ambrosia]]<br/>In the parking lot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}
