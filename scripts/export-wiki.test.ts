@@ -79,6 +79,11 @@ describe("buildCompletionMap", () => {
     expect(map.json.categories.map((c) => c.name)).toEqual(["Gang Operations", "Weapons"]);
   });
 
+  it("shows the layer control, which single-category maps leave out", () => {
+    expect(map.json.showLegend).toBe(true);
+    expect(buildWikiMaps(kinds, locations, [square], "https://github.com/o/r")[0].json.showLegend).toBe(false);
+  });
+
   it("puts each marker in its layer, with ids unique across layers", () => {
     expect(map.json.markers.map((m) => m.categoryId)).toEqual(["1", "2", "2"]);
     expect(new Set(map.json.markers.map((m) => m.id)).size).toBe(3);

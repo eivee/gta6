@@ -91,6 +91,8 @@ function mapPage(
     defaultSort: "",
     description: `Marker data from [${repoUrl} Open GTA 6 Map] (CC BY 4.0).`,
     useMarkerClustering: true,
+    // GloopMaps adds its layer control (show or hide each category) only when asked.
+    showLegend: layers.length > 1,
     categories: layers.map((l, i) => ({
       id: String(i + 1),
       listId: i + 1,
