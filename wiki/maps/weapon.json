@@ -5146,6 +5146,214 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "321",
+			"position": [
+				-5085,
+				7066
+			],
+			"popup": {
+				"title": "Gorse 425",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On a couch outside the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "322",
+			"position": [
+				-5083,
+				7073
+			],
+			"popup": {
+				"title": "W-22 Small Game Rifle",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the house, under the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "323",
+			"position": [
+				-6547,
+				4245
+			],
+			"popup": {
+				"title": "Kozlov KZ-59",
+				"description": "Location: [[Port Gellhorn]]<br/>Weapon pickup next to a hole in the fence.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "324",
+			"position": [
+				-3043,
+				-6592
+			],
+			"popup": {
+				"title": "Hammer",
+				"description": "Location: [[Key Lento]]<br/>Weapon pickup on the pallet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "325",
+			"position": [
+				-1179,
+				3751
+			],
+			"popup": {
+				"title": "Molotov Cocktails",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the workbench on the 2nd floor of the warehouse.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "326",
+			"position": [
+				-1050,
+				1600
+			],
+			"popup": {
+				"title": "Sticky Bombs",
+				"description": "Location: [[Vice City]]<br/>Crate in the parking garage.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "327",
+			"position": [
+				-3262,
+				4057
+			],
+			"popup": {
+				"title": "Mason & Keen Longshot",
+				"description": "Location: [[Ambrosia]]<br/>In one of the bedrooms.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "328",
+			"position": [
+				-5270,
+				3595
+			],
+			"popup": {
+				"title": "Jerry Can",
+				"description": "Location: [[Port Gellhorn]]<br/>Behind the Alpha Convenience Store - Gellhorn.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "329",
+			"position": [
+				-5626,
+				6302
+			],
+			"popup": {
+				"title": "SM-69 Sniper Rifle",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the porch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "330",
+			"position": [
+				-1170,
+				7132
+			],
+			"popup": {
+				"title": "Baseball Bat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Behind the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "331",
+			"position": [
+				-9704,
+				3328
+			],
+			"popup": {
+				"title": "Knife",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the left counter inside the vessel.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "332",
+			"position": [
+				-2351,
+				-5631
+			],
+			"popup": {
+				"title": "Wortham WCR-1",
+				"description": "Location: [[Key Lento]]<br/>On the blue loveseat on the north side of the mobile home.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "333",
+			"position": [
+				-2632,
+				676
+			],
+			"popup": {
+				"title": "SM-69 Sniper Rifle",
+				"description": "Location: [[Vice City]]<br/>In the bedroom, behind the door, leaning against a dresser. Easy to miss.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

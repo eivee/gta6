@@ -57,10 +57,12 @@
 |x:-3194, y:-3482, title:Boone Speedway - Oval, description:Hamlet
 |x:-3187, y:-3485, title:Boone Speedway - Figure 8, description:Hamlet
 |x:-5762, y:6598, title:Animal Crackers - Grayson, description:Leonida
+|x:-6704, y:2338, title:Gellhorn Raceway - Rallycross Loop, description:Port Gellhorn
+|x:-293, y:3657, title:Top Fun Drones - Waning Sands, description:Waning Sands
 }}
 
 ==Locations==
-54 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
+56 locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>
 {| class="wikitable sortable"
 ! Name
 ! Area
@@ -336,5 +338,15 @@
 |[[State of Leonida|Leonida]]
 |An Animal Crackers race, starting next to the Farm Tour and Red Canyon Run races.
 |{{LeonidaDayMap|x:-5762, y:6598|width=300|height=200|zoom=3}}
+|-
+|Gellhorn Raceway - Rallycross Loop
+|[[Port Gellhorn]]
+|3 laps, 10 racers, off-road rating 500-780.
+|{{LeonidaDayMap|x:-6704, y:2338|width=300|height=200|zoom=3}}
+|-
+|Top Fun Drones - Waning Sands
+|[[Waning Sands]]
+|
+|{{LeonidaDayMap|x:-293, y:3657|width=300|height=200|zoom=3}}
 |}
 <!-- Open GTA 6 Map: end -->

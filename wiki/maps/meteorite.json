@@ -5162,6 +5162,86 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "322",
+			"position": [
+				-8812,
+				-6763
+			],
+			"popup": {
+				"title": "Meteorite Fragments (west of Burg Facility 1)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two meteorite fragments west of Burg Facility 1. You need a metal detector.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "323",
+			"position": [
+				-8767,
+				-6798
+			],
+			"popup": {
+				"title": "Meteorite Fragments (ocean floor, Underwater Base)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two meteorites on the ocean floor next to the big one, in front of the underwater base.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "324",
+			"position": [
+				-7481,
+				-4144
+			],
+			"popup": {
+				"title": "Meteorite Fragment (island north of Mile Zero)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the small island north of Mile Zero.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "325",
+			"position": [
+				-7264,
+				-5277
+			],
+			"popup": {
+				"title": "Meteorite Fragment (underwater cliff)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Hard to spot even with the metal detector.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "326",
+			"position": [
+				-2807,
+				6896
+			],
+			"popup": {
+				"title": "Meteorite Fragment (Dawson Dam reservoir exit)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Near the reservoir water exit at Dawson Dam.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

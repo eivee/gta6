@@ -4154,6 +4154,438 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "259",
+			"position": [
+				-4517,
+				-3094
+			],
+			"popup": {
+				"title": "Weed (bedroom bed)",
+				"description": "Location: [[Watson Bay]]<br/>On the bed in the second room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "260",
+			"position": [
+				-921,
+				1237
+			],
+			"popup": {
+				"title": "Mailbox (shoot it open)",
+				"description": "Location: [[Vice City]]<br/>A mailbox next to the flamingo: shoot it to open it. A member found a collectible card inside (Julian Hall).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "261",
+			"position": [
+				-4990,
+				-7361
+			],
+			"popup": {
+				"title": "Cocaine (underwater pallet)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Underwater by the shipwreck: a cocaine shipment under a pallet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "262",
+			"position": [
+				-4275,
+				7545
+			],
+			"popup": {
+				"title": "Pills Stash (by the railway)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Hidden under some metal pieces by the rundown railway.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "263",
+			"position": [
+				-2015,
+				7040
+			],
+			"popup": {
+				"title": "Ecstasy (living room table)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the table in the living room.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "264",
+			"position": [
+				1557,
+				1128
+			],
+			"popup": {
+				"title": "Mailbox (slap it open)",
+				"description": "Location: [[Vice Beach]]<br/>The mailbox of the house with the cocaine flamingo: hit it to open it. A member found a collectible card inside (Miguel Ayala).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "265",
+			"position": [
+				328,
+				4678
+			],
+			"popup": {
+				"title": "Drugs (backyard table)",
+				"description": "Location: [[Waning Sands]]<br/>Drugs on a table in the backyard.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "266",
+			"position": [
+				-4102,
+				-1683
+			],
+			"popup": {
+				"title": "Crystal (abandoned freight car)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the abandoned rusty freight car by the curved railway tracks, on the wooden floor next to a knife.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "267",
+			"position": [
+				-5301,
+				1091
+			],
+			"popup": {
+				"title": "Black Loot Box (storage room)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the small storage room at the back of the store. A member found loot inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "268",
+			"position": [
+				-218,
+				6159
+			],
+			"popup": {
+				"title": "Cocaine (sunken boat)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Cocaine inside the sunken boat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "269",
+			"position": [
+				857,
+				-1686
+			],
+			"popup": {
+				"title": "Cocaine (grounded red boat)",
+				"description": "Location: [[Gloriana Key]]<br/>Inside the grounded red boat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "270",
+			"position": [
+				-6014,
+				3339
+			],
+			"popup": {
+				"title": "Weed Package (by the lantern)",
+				"description": "Location: [[Port Gellhorn]]<br/>Next to the lantern.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "271",
+			"position": [
+				-4773,
+				6564
+			],
+			"popup": {
+				"title": "Shrooms (overturned truck)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>By the overturned truck.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "272",
+			"position": [
+				-2653,
+				-6345
+			],
+			"popup": {
+				"title": "Mailbox (in front of the house)",
+				"description": "Location: [[Key Lento]]<br/>Mailbox in front of the house. Kick it open: a card can be inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "273",
+			"position": [
+				-2656,
+				-5921
+			],
+			"popup": {
+				"title": "Mailbox (dolphin)",
+				"description": "Location: [[Key Lento]]<br/>Kick or shoot it open. Random contents: a card, cash or nothing. Use Focus to spot mailboxes with loot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "274",
+			"position": [
+				1543,
+				539
+			],
+			"popup": {
+				"title": "Cocaine (balcony table)",
+				"description": "Location: [[Vice Beach]]<br/>Two half bricks on the table. Find a ladder to the roof and drop down to the balcony.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "275",
+			"position": [
+				-6563,
+				-13
+			],
+			"popup": {
+				"title": "Mailbox (punch it open)",
+				"description": "Location: [[Capri]]<br/>Punch it open: a card can be inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "276",
+			"position": [
+				1067,
+				904
+			],
+			"popup": {
+				"title": "Wallet (yacht)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the yacht, on the table by the red bench.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "277",
+			"position": [
+				-2775,
+				6861
+			],
+			"popup": {
+				"title": "Hanging Sofa ($200)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Shoot down the sofa hanging from the tree and sit on it to find $200.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "278",
+			"position": [
+				-7199,
+				614
+			],
+			"popup": {
+				"title": "Weed (balcony)",
+				"description": "Location: [[Capri]]<br/>On the balcony floor next to the sofa.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "279",
+			"position": [
+				-9699,
+				3314
+			],
+			"popup": {
+				"title": "Ecstasy (Burg Facility 3 vessel)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside the vessel, under the left counter at the end.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "280",
+			"position": [
+				482,
+				1202
+			],
+			"popup": {
+				"title": "Cocaine (Vespucci Mansion table)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A full bag of cocaine on the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "281",
+			"position": [
+				52,
+				3380
+			],
+			"popup": {
+				"title": "Clutch Bags (yoga studio garage)",
+				"description": "Location: [[Waning Sands]]<br/>Clutch bags full of cash in the yoga studio garage. Enter through the side door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "282",
+			"position": [
+				-4924,
+				-2987
+			],
+			"popup": {
+				"title": "Drugs (house)",
+				"description": "Location: [[Watson Bay]]<br/>Two half bricks of cocaine and two packs of weed: under the bed, under the dresser and on a dining room chair. Some loose cash too.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "283",
+			"position": [
+				-4971,
+				-2911
+			],
+			"popup": {
+				"title": "Cocaine (rear bedroom nightstand)",
+				"description": "Location: [[Watson Bay]]<br/>In the bottom of the nightstand in one of the rear bedrooms.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "284",
+			"position": [
+				-4973,
+				-2905
+			],
+			"popup": {
+				"title": "Weed (under the bed)",
+				"description": "Location: [[Watson Bay]]<br/>Under the bed, in the bedroom with the style magazine and the card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "285",
+			"position": [
+				-4970,
+				-2899
+			],
+			"popup": {
+				"title": "Shrooms (dining room table)",
+				"description": "Location: [[Watson Bay]]<br/>On the dining room table. The front door is alarmed: go up the stairs and round the back to the open sliding door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

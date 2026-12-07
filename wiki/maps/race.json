@@ -890,6 +890,38 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "55",
+			"position": [
+				-6704,
+				2338
+			],
+			"popup": {
+				"title": "Gellhorn Raceway - Rallycross Loop",
+				"description": "Location: [[Port Gellhorn]]<br/>3 laps, 10 racers, off-road rating 500-780.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "56",
+			"position": [
+				-293,
+				3657
+			],
+			"popup": {
+				"title": "Top Fun Drones - Waning Sands",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

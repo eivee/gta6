@@ -2874,6 +2874,102 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "179",
+			"position": [
+				-5101,
+				-3506
+			],
+			"popup": {
+				"title": "Off the Hook",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the boat.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "180",
+			"position": [
+				-1661,
+				-2050
+			],
+			"popup": {
+				"title": "Book: Help Me, Help You, Help Me",
+				"description": "Location: [[Vice City]]<br/>In the Payday Loans store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "181",
+			"position": [
+				-2662,
+				6564
+			],
+			"popup": {
+				"title": "Lovers Logbook",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the mattress at the lovers' camp.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "182",
+			"position": [
+				-5349,
+				3513
+			],
+			"popup": {
+				"title": "Rodgers Ranch & Shooting Range Brochure",
+				"description": "Location: [[Port Gellhorn]]<br/>Right side of the brochure rack under the TV in the Starlet Motel reception office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "183",
+			"position": [
+				-5332,
+				3513
+			],
+			"popup": {
+				"title": "King Gator Adventure Golf Brochure",
+				"description": "Location: [[Port Gellhorn]]<br/>Middle of the brochure rack under the TV in the Starlet Motel reception office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "184",
+			"position": [
+				-5354,
+				3509
+			],
+			"popup": {
+				"title": "Gellhorn International Raceway Brochure",
+				"description": "Location: [[Port Gellhorn]]<br/>Left side of the brochure rack under the TV in the Starlet Motel reception office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

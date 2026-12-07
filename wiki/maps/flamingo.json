@@ -1978,6 +1978,38 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "123",
+			"position": [
+				-8647,
+				-343
+			],
+			"popup": {
+				"title": "Cocaine Flamingo Bonfire",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Seen at night: a big bonfire of cocaine flamingos. Getting close makes Jason/Lucia woozy until they pass out. It was gone the next day.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "124",
+			"position": [
+				-5318,
+				8103
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (between containers)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Half-submerged, between two shipping containers.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

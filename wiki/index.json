@@ -4,7 +4,7 @@
     {
       "title": "Map:GTA VI: Cocaine Flamingos",
       "path": "maps/flamingo.json",
-      "markers": 122
+      "markers": 124
     },
     {
       "title": "Map:GTA VI: Collectible Cards",
@@ -19,7 +19,7 @@
     {
       "title": "Map:GTA VI: Magazines, Books and Comics",
       "path": "maps/magazine.json",
-      "markers": 178
+      "markers": 184
     },
     {
       "title": "Map:GTA VI: Underwater Discoveries",
@@ -44,7 +44,7 @@
     {
       "title": "Map:GTA VI: Races",
       "path": "maps/race.json",
-      "markers": 54
+      "markers": 56
     },
     {
       "title": "Map:GTA VI: Drone Time Trials",
@@ -89,12 +89,12 @@
     {
       "title": "Map:GTA VI: Hidden Packages",
       "path": "maps/package.json",
-      "markers": 258
+      "markers": 285
     },
     {
       "title": "Map:GTA VI: Meteorites",
       "path": "maps/meteorite.json",
-      "markers": 321
+      "markers": 326
     },
     {
       "title": "Map:GTA VI: Treasures",
@@ -119,7 +119,7 @@
     {
       "title": "Map:GTA VI: Standout Vehicles",
       "path": "maps/vehicle.json",
-      "markers": 650
+      "markers": 711
     },
     {
       "title": "Map:GTA VI: Under the Bridge Flights",
@@ -134,7 +134,7 @@
     {
       "title": "Map:GTA VI: BASE Jumps",
       "path": "maps/basejump.json",
-      "markers": 53
+      "markers": 58
     },
     {
       "title": "Map:GTA VI: Fishing Spots",
@@ -144,17 +144,17 @@
     {
       "title": "Map:GTA VI: Hunting Locations",
       "path": "maps/hunting.json",
-      "markers": 51
+      "markers": 57
     },
     {
       "title": "Map:GTA VI: Random Events",
       "path": "maps/event.json",
-      "markers": 765
+      "markers": 845
     },
     {
       "title": "Map:GTA VI: Safes",
       "path": "maps/safe.json",
-      "markers": 317
+      "markers": 319
     },
     {
       "title": "Map:GTA VI: Towable ATMs",
@@ -169,12 +169,12 @@
     {
       "title": "Map:GTA VI: Weapon Pickups",
       "path": "maps/weapon.json",
-      "markers": 320
+      "markers": 333
     },
     {
       "title": "Map:GTA VI: 100% Completion",
       "path": "maps/completion.json",
-      "markers": 2307
+      "markers": 2335
     }
   ],
   "articles": [

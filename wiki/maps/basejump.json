@@ -874,6 +874,86 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "54",
+			"position": [
+				-819,
+				-1312
+			],
+			"popup": {
+				"title": "Parachute (top of the tower)",
+				"description": "Location: [[Vice City]]<br/>At the top of the tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "55",
+			"position": [
+				-13,
+				2367
+			],
+			"popup": {
+				"title": "Parachutes (rooftop)",
+				"description": "Location: [[Vice City]]<br/>Take the elevator to the rooftop: several parachutes are right there.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "56",
+			"position": [
+				1082,
+				1849
+			],
+			"popup": {
+				"title": "Parachute (Penmarch radio tower)",
+				"description": "Location: [[Vice Beach]]<br/>At the top of the radio tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "57",
+			"position": [
+				1734,
+				-199
+			],
+			"popup": {
+				"title": "Parachute (Annabelle tower roof)",
+				"description": "Location: [[Vice Beach]]<br/>Parachute on the roof of the Annabelle tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "58",
+			"position": [
+				1666,
+				1831
+			],
+			"popup": {
+				"title": "Parachute (Hotel Sapphire roof)",
+				"description": "Location: [[Vice Beach]]<br/>Take the lift to the roof access.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

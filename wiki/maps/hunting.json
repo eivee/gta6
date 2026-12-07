@@ -842,6 +842,102 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "52",
+			"position": [
+				-5052,
+				-1616
+			],
+			"popup": {
+				"title": "Northern Silver Coyote",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A rare Northern Silver Coyote, in the woods west of Dome Depot.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "53",
+			"position": [
+				-1831,
+				-3739
+			],
+			"popup": {
+				"title": "Mutated Eastern Brown Pelican",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "54",
+			"position": [
+				-5021,
+				6809
+			],
+			"popup": {
+				"title": "Spotted Wild Boar",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "55",
+			"position": [
+				-5138,
+				3975
+			],
+			"popup": {
+				"title": "Leonida Black Bobcat",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Spawns between 7 and 10 pm right next to the river. If it is not black, come back another day.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "56",
+			"position": [
+				-4197,
+				1347
+			],
+			"popup": {
+				"title": "Mosaic Mottled Duck",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "57",
+			"position": [
+				-4237,
+				6355
+			],
+			"popup": {
+				"title": "Piebald Whitetail Buck",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Pristine pelt worth $1,300-$2,250.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

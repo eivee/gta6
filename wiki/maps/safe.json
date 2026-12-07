@@ -5098,6 +5098,38 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "318",
+			"position": [
+				-6534,
+				-176
+			],
+			"popup": {
+				"title": "Safe (Xero Food Mart, Capri)",
+				"description": "Location: [[Capri]]<br/>In the back office of the Xero Food Mart in south-east Capri, on top of a filing cabinet left of the computer desk. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "319",
+			"position": [
+				-5298,
+				1088
+			],
+			"popup": {
+				"title": "Safe: Xero Food Mart (South Kelly County)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the back office of Xero Food Mart on US-183. Enter through the garage next door so the clerk does not see you and the alarm stays off. A black lockbox on a filing cabinet between a plant and a shelf with a microwave. About $978 inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
