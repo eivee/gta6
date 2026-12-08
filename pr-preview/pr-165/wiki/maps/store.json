@@ -1,0 +1,1424 @@
+{
+	"mapTiles": "leonida-day",
+	"mapTilesVersion": "1795106372277",
+	"mapBounds": [
+		[
+			-12000,
+			-10000
+		],
+		[
+			5000,
+			12000
+		]
+	],
+	"pageCategories": [],
+	"defaultSort": "",
+	"description": "Marker data from [https://github.com/fbritoferreira/gta6 Open GTA 6 Map] (CC BY 4.0).",
+	"useMarkerClustering": true,
+	"showLegend": false,
+	"categories": [
+		{
+			"id": "1",
+			"listId": 1,
+			"name": "Store Robbery",
+			"color": "#8ecae6",
+			"symbol": "",
+			"symbolColor": ""
+		}
+	],
+	"markers": [
+		{
+			"categoryId": "1",
+			"id": "1",
+			"position": [
+				-2000,
+				-5344
+			],
+			"popup": {
+				"title": "247 - Key Lento",
+				"description": "Location: [[Key Lento]]<br/>A 24/7 supermarket in Key Lento.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "2",
+			"position": [
+				-1667,
+				-2192
+			],
+			"popup": {
+				"title": "Xero Food Mart - Southside",
+				"description": "Location: [[Vice City]]<br/>A grocery store on El Joven Boulevard, Southside, Vice City.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "3",
+			"position": [
+				-6365,
+				3866
+			],
+			"popup": {
+				"title": "Uncle Jack’s Liquor - Port Gellhorn",
+				"description": "Location: [[Port Gellhorn]]<br/>A liquor store in Port Gellhorn.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "4",
+			"position": [
+				-1008,
+				1536
+			],
+			"popup": {
+				"title": "Vetiver Minimarket",
+				"description": "Location: [[Vice City]]<br/>A minimarket in La Perle, Vice City.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "5",
+			"position": [
+				-2800,
+				-6294
+			],
+			"popup": {
+				"title": "Leonida Key Lento Mini Mart",
+				"description": "Location: [[Key Lento]]<br/>A convenience store in Key Lento.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "6",
+			"position": [
+				-2755,
+				-3350
+			],
+			"popup": {
+				"title": "Hamlet Convenience Store",
+				"description": "Location: [[Hamlet]]<br/>A convenience store in Hamlet.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "7",
+			"position": [
+				-1120,
+				6470
+			],
+			"popup": {
+				"title": "Trotman's Super Market",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A convenience store in Millport.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "8",
+			"position": [
+				-298,
+				4237
+			],
+			"popup": {
+				"title": "247 - Waning Sands",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "9",
+			"position": [
+				-67,
+				1936
+			],
+			"popup": {
+				"title": "RON Stop'N'Snack - Bayside",
+				"description": "Location: [[Vice City]]<br/>Convenience store located on the upper left corner of Bayside, on Coral Ave.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "10",
+			"position": [
+				-3091,
+				-6522
+			],
+			"popup": {
+				"title": "One Stop Liquor - Key Lento",
+				"description": "Location: [[Key Lento]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $100 - $1,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "11",
+			"position": [
+				-2477,
+				-5974
+			],
+			"popup": {
+				"title": "Three Sheets Liquor",
+				"description": "Location: [[Key Lento]]<br/>Pirate-themed liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $100 - $1,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "12",
+			"position": [
+				-1981,
+				-2160
+			],
+			"popup": {
+				"title": "Discount Liquors",
+				"description": "Location: [[Vice City]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $100 - $1,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "13",
+			"position": [
+				-813,
+				-970
+			],
+			"popup": {
+				"title": "Uncle Jack’s Liquor - Tequesta",
+				"description": "Location: [[Vice City]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $500 - $2,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "14",
+			"position": [
+				-1296,
+				-397
+			],
+			"popup": {
+				"title": "Liquor Store",
+				"description": "Location: [[Vice City]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $100 - $1,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "15",
+			"position": [
+				-1066,
+				1270
+			],
+			"popup": {
+				"title": "Palmis Liquor",
+				"description": "Location: [[Vice City]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $100 - $1,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "16",
+			"position": [
+				-646,
+				1216
+			],
+			"popup": {
+				"title": "Dutch Courage",
+				"description": "Location: [[Vice City]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $100 - $1,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "17",
+			"position": [
+				-390,
+				1258
+			],
+			"popup": {
+				"title": "Uncle Jack’s Liquor - Bayside",
+				"description": "Location: [[Vice City]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $500 - $2,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "18",
+			"position": [
+				-749,
+				1789
+			],
+			"popup": {
+				"title": "Zak’s Liquor",
+				"description": "Location: [[Vice City]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $100 - $1,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "19",
+			"position": [
+				1789,
+				1395
+			],
+			"popup": {
+				"title": "One Stop Liquor - Ocean Beach",
+				"description": "Location: [[Vice Beach]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $1,000 - $3,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "20",
+			"position": [
+				1744,
+				1014
+			],
+			"popup": {
+				"title": "Corked Wine Bank",
+				"description": "Location: [[Vice Beach]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $1,000 - $3,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "21",
+			"position": [
+				1696,
+				390
+			],
+			"popup": {
+				"title": "Ocean Beach Liquor",
+				"description": "Location: [[Vice Beach]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $1,000 - $3,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "22",
+			"position": [
+				-3219,
+				4259
+			],
+			"popup": {
+				"title": "Ambrosia Liquors",
+				"description": "Location: [[Ambrosia]]<br/>Liquor store selling beer, snacks, and smokes.; Security: Low; Take value: $1,000 - $3,000",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "23",
+			"position": [
+				-1702,
+				-1773
+			],
+			"popup": {
+				"title": "RON Stop'N'Snack - Southside",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "24",
+			"position": [
+				-1264,
+				-1766
+			],
+			"popup": {
+				"title": "Wells Rosa",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "25",
+			"position": [
+				-4096,
+				-2371
+			],
+			"popup": {
+				"title": "Xero Food Mart - Grassrivers",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "26",
+			"position": [
+				-3274,
+				-2957
+			],
+			"popup": {
+				"title": "Leonida Truck Stop",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "27",
+			"position": [
+				-2579,
+				-3050
+			],
+			"popup": {
+				"title": "LTD Food Mart - Hamlet",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "28",
+			"position": [
+				-5139,
+				-3184
+			],
+			"popup": {
+				"title": "Jim's Mini Mart",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "29",
+			"position": [
+				-2227,
+				-3184
+			],
+			"popup": {
+				"title": "247 - Hamlet",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "30",
+			"position": [
+				-2579,
+				-3293
+			],
+			"popup": {
+				"title": "Ramon's Groceries",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "31",
+			"position": [
+				-2813,
+				-3424
+			],
+			"popup": {
+				"title": "Globe Oil Food Center - Hamlet",
+				"description": "Location: [[Hamlet]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "32",
+			"position": [
+				-4928,
+				-3424
+			],
+			"popup": {
+				"title": "Poppers Convenience Store",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "33",
+			"position": [
+				-4842,
+				-3382
+			],
+			"popup": {
+				"title": "Randy's Big Gas Mart",
+				"description": "Location: [[Watson Bay]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "34",
+			"position": [
+				-6384,
+				-6410
+			],
+			"popup": {
+				"title": "Xero Food Mart - Southwind",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "35",
+			"position": [
+				-422,
+				1632
+			],
+			"popup": {
+				"title": "247 - Bayside",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "36",
+			"position": [
+				-2064,
+				1146
+			],
+			"popup": {
+				"title": "RON Stop'N'Snack - Balsero",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "37",
+			"position": [
+				-5312,
+				1101
+			],
+			"popup": {
+				"title": "Xero Food Mart - South Kelly County",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "38",
+			"position": [
+				-2752,
+				922
+			],
+			"popup": {
+				"title": "RON Stop'N'Snack - Balsero",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "39",
+			"position": [
+				-3626,
+				736
+			],
+			"popup": {
+				"title": "Xero Food Mart - Buckskin Swamp 1",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "40",
+			"position": [
+				-6851,
+				544
+			],
+			"popup": {
+				"title": "LTD Food Mart - Capri",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "41",
+			"position": [
+				-1830,
+				378
+			],
+			"popup": {
+				"title": "Delgado & Sons",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "42",
+			"position": [
+				-4483,
+				230
+			],
+			"popup": {
+				"title": "247 - West Vice-Dale County",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "43",
+			"position": [
+				-899,
+				102
+			],
+			"popup": {
+				"title": "247 - Downtown",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "44",
+			"position": [
+				-1050,
+				211
+			],
+			"popup": {
+				"title": "RON Stop'N'Snack - Little Cuba",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "45",
+			"position": [
+				-1974,
+				176
+			],
+			"popup": {
+				"title": "RON Stop'N'Snack - Salton",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "46",
+			"position": [
+				-1562,
+				-86
+			],
+			"popup": {
+				"title": "Xero Food Mart - Salton",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "47",
+			"position": [
+				-6534,
+				-189
+			],
+			"popup": {
+				"title": "Xero Food Mart - Capri",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "48",
+			"position": [
+				-790,
+				-269
+			],
+			"popup": {
+				"title": "Quick Picks Mini Mart",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "49",
+			"position": [
+				-6234,
+				-781
+			],
+			"popup": {
+				"title": "Xero Food Mart - Grassrivers",
+				"description": "Location: [[Capri]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "50",
+			"position": [
+				-1101,
+				-890
+			],
+			"popup": {
+				"title": "Xero Food Mart - Tequesta",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "51",
+			"position": [
+				-621,
+				1917
+			],
+			"popup": {
+				"title": "Xero Food Mart - La Perle",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "52",
+			"position": [
+				1654,
+				1734
+			],
+			"popup": {
+				"title": "RON Stop'N'Snack - Washington Beach",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "53",
+			"position": [
+				1949,
+				1312
+			],
+			"popup": {
+				"title": "A&L Surf Mart",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "54",
+			"position": [
+				-877,
+				893
+			],
+			"popup": {
+				"title": "Hugo's Quick-Mart",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "55",
+			"position": [
+				-778,
+				992
+			],
+			"popup": {
+				"title": "XYZ Market",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "56",
+			"position": [
+				-1286,
+				1002
+			],
+			"popup": {
+				"title": "Xero Food Mart - Rockridge",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "57",
+			"position": [
+				-1280,
+				810
+			],
+			"popup": {
+				"title": "Rico's Convenience Store",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "58",
+			"position": [
+				-1088,
+				733
+			],
+			"popup": {
+				"title": "Emilio's Auto Center Food Store",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "59",
+			"position": [
+				-762,
+				659
+			],
+			"popup": {
+				"title": "Globe Oil Food Center - Crosstown",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "60",
+			"position": [
+				1818,
+				314
+			],
+			"popup": {
+				"title": "247 - Ocean Beach",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "61",
+			"position": [
+				1622,
+				122
+			],
+			"popup": {
+				"title": "LTD Food Mart - Ocean Beach",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "62",
+			"position": [
+				1802,
+				45
+			],
+			"popup": {
+				"title": "¡Superprecios! Market",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "63",
+			"position": [
+				170,
+				4035
+			],
+			"popup": {
+				"title": "Xero Food Mart - Waning Sands",
+				"description": "Location: [[Waning Sands]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "64",
+			"position": [
+				-787,
+				2938
+			],
+			"popup": {
+				"title": "Alpha Convenience Store - Belville",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "65",
+			"position": [
+				947,
+				2909
+			],
+			"popup": {
+				"title": "247 - Washington Beach",
+				"description": "Location: [[Vice Beach]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "66",
+			"position": [
+				-1792,
+				2704
+			],
+			"popup": {
+				"title": "247 - Belville",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "67",
+			"position": [
+				-1418,
+				2518
+			],
+			"popup": {
+				"title": "Xero Food Mart - Belville",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "68",
+			"position": [
+				-1421,
+				6365
+			],
+			"popup": {
+				"title": "247 - Millport",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "69",
+			"position": [
+				-1270,
+				6352
+			],
+			"popup": {
+				"title": "Xero Food Mart - Millport",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "70",
+			"position": [
+				-2794,
+				4374
+			],
+			"popup": {
+				"title": "Cane Grocery",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "71",
+			"position": [
+				-2656,
+				4157
+			],
+			"popup": {
+				"title": "Xero Food Mart - Ambrosia",
+				"description": "Location: [[Ambrosia]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "72",
+			"position": [
+				-3370,
+				2816
+			],
+			"popup": {
+				"title": "247 - Emerald Springs",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "73",
+			"position": [
+				-4000,
+				5718
+			],
+			"popup": {
+				"title": "Bunch Farms Country Store",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "74",
+			"position": [
+				-5280,
+				3581
+			],
+			"popup": {
+				"title": "Alpha Convenience Store - Gellhorn",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "75",
+			"position": [
+				-6541,
+				3606
+			],
+			"popup": {
+				"title": "Sarena's Bargain Store",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "76",
+			"position": [
+				-6358,
+				3533
+			],
+			"popup": {
+				"title": "247 - Port Gellhorn",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "77",
+			"position": [
+				-6326,
+				3302
+			],
+			"popup": {
+				"title": "Dale's Shopwell",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "78",
+			"position": [
+				-3754,
+				2947
+			],
+			"popup": {
+				"title": "Tucker's Citrus Farms",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "79",
+			"position": [
+				-6333,
+				2749
+			],
+			"popup": {
+				"title": "Eager Beaver Express",
+				"description": "Location: [[Port Gellhorn]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "80",
+			"position": [
+				-3155,
+				6976
+			],
+			"popup": {
+				"title": "Redshaw's General Store",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "81",
+			"position": [
+				-5757,
+				6621
+			],
+			"popup": {
+				"title": "Huck's Pump N Go",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "82",
+			"position": [
+				-4038,
+				7181
+			],
+			"popup": {
+				"title": "247 - West Kalaga",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "83",
+			"position": [
+				-3994,
+				2125
+			],
+			"popup": {
+				"title": "Emerald Springs Country Store",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "84",
+			"position": [
+				-1088,
+				1200
+			],
+			"popup": {
+				"title": "Blessed Food Market",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "85",
+			"position": [
+				-701,
+				1152
+			],
+			"popup": {
+				"title": "Xero Food Mart - Crosstown",
+				"description": "Location: [[Vice City]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "86",
+			"position": [
+				-3558,
+				832
+			],
+			"popup": {
+				"title": "Xero Food Mart - Buckskin Swamp 2",
+				"description": "Location: [[State of Leonida|Leonida]]",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "87",
+			"position": [
+				-6820,
+				248
+			],
+			"popup": {
+				"title": "The Lock Box Gift Shoppe",
+				"description": "Location: [[Capri]]<br/>Sells vapes.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		}
+	],
+	"markerProgress": true
+}
