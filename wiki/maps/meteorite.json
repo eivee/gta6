@@ -5242,6 +5242,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "327",
+			"position": [
+				-1398,
+				-5707
+			],
+			"popup": {
+				"title": "Meteorite Fragment (underwater cave)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Find the big sunken boat, then swim down in the direction the boat is facing: the cave is down there.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

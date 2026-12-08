@@ -2970,6 +2970,86 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "185",
+			"position": [
+				-3241,
+				-1809
+			],
+			"popup": {
+				"title": "Book: The Cowboy's Prayer",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the table on the porch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "186",
+			"position": [
+				-1281,
+				997
+			],
+			"popup": {
+				"title": "Body Copy",
+				"description": "Location: [[Vice City]]<br/>Issue \"Pump Action America\", on the magazine rack inside the gas station.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "187",
+			"position": [
+				-1042,
+				224
+			],
+			"popup": {
+				"title": "Legends of Ratface: Vermin Vigilante",
+				"description": "Location: [[Vice City]]<br/>Inside the Ron Stop'N'Snack convenience store in Little Cuba.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "188",
+			"position": [
+				-1048,
+				222
+			],
+			"popup": {
+				"title": "¡Bombazo!",
+				"description": "Location: [[Vice City]]<br/>Inside the Ron Stop'N'Snack convenience store in Little Cuba.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "189",
+			"position": [
+				-2766,
+				-3354
+			],
+			"popup": {
+				"title": "Pêche",
+				"description": "Location: [[Hamlet]]<br/>Inside the Righto Cash & Carry convenience store, on the magazine rack on the right as you walk in the front entrance.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

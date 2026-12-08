@@ -9674,6 +9674,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "604",
+			"position": [
+				-3685,
+				6943
+			],
+			"popup": {
+				"title": "Kalvyn · America's Next Top Hooker card",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside a shipping container, next to a yellow loot box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

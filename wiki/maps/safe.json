@@ -5130,6 +5130,118 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "320",
+			"position": [
+				-388,
+				1574
+			],
+			"popup": {
+				"title": "Cash Box (Bang For Your Buck office)",
+				"description": "Location: [[Vice City]]<br/>Locked cash box, no code needed. In the office, reached from the back alley through an unlocked door (not the safe of the bank next door).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "321",
+			"position": [
+				-5156,
+				-3196
+			],
+			"popup": {
+				"title": "Safe (office behind the shutter)",
+				"description": "Location: [[Watson Bay]]<br/>No code needed: open the shutter at the back and go through the office door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "322",
+			"position": [
+				-6379,
+				3892
+			],
+			"popup": {
+				"title": "Cash Box (office behind the bike garage)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the office, reached through the garage with the bike in it (not the payday loan store's safe).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "323",
+			"position": [
+				-6654,
+				604
+			],
+			"popup": {
+				"title": "Safe (boat hangar office)",
+				"description": "Location: [[Capri]]<br/>Up the stairs, in the office of the boat hangar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "324",
+			"position": [
+				950,
+				2912
+			],
+			"popup": {
+				"title": "Safe (convenience store back office)",
+				"description": "Location: [[Vice Beach]]<br/>In the back office of the convenience store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "325",
+			"position": [
+				1645,
+				1739
+			],
+			"popup": {
+				"title": "Safe (convenience store back office)",
+				"description": "Location: [[Vice Beach]]<br/>In the back office of the convenience store.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "326",
+			"position": [
+				-6357,
+				2742
+			],
+			"popup": {
+				"title": "Safe (Eager Beaver, Port Gellhorn)",
+				"description": "Location: [[Port Gellhorn]]<br/>In the back office of Eager Beaver, on the desk to the left of the computer. No code needed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

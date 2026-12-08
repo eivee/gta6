@@ -954,6 +954,38 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "59",
+			"position": [
+				-5411,
+				1002
+			],
+			"popup": {
+				"title": "Parachute (radio tower)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the radio tower.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "60",
+			"position": [
+				-2668,
+				-4180
+			],
+			"popup": {
+				"title": "Parachute (tower)",
+				"description": "Location: [[Hamlet]]<br/>At the very top of the tower there is a parachute, so you can jump off.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

@@ -4586,6 +4586,438 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "286",
+			"position": [
+				-1640,
+				-1650
+			],
+			"popup": {
+				"title": "Cash Box (behind the motorcycle spawn)",
+				"description": "Location: [[Vice City]]<br/>Dark green metal cash box on a barrel next to the electrical boxes, in the rear area behind the motorcycle spawn.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "287",
+			"position": [
+				-1346,
+				6526
+			],
+			"popup": {
+				"title": "Drugs (bed, next to the card)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On or next to the bed, right next to the collectible card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "288",
+			"position": [
+				-7543,
+				2021
+			],
+			"popup": {
+				"title": "Pills (second crate)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Inside a wooden crate, in a different store room from the other pills crate.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "289",
+			"position": [
+				291,
+				5616
+			],
+			"popup": {
+				"title": "Shrooms (in the water)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the shallow water.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "290",
+			"position": [
+				-6633,
+				1727
+			],
+			"popup": {
+				"title": "Weed (billboard)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On top of the billboard, next to the collectible card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "291",
+			"position": [
+				-6765,
+				845
+			],
+			"popup": {
+				"title": "Weed (next to the couch)",
+				"description": "Location: [[Capri]]<br/>On the floor, right next to the couch.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "292",
+			"position": [
+				-630,
+				1572
+			],
+			"popup": {
+				"title": "Cocaine (trailer)",
+				"description": "Location: [[Vice City]]<br/>One half brick of cocaine near the collectible card and two at the opposite end of the trailer, below the pizza box.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "293",
+			"position": [
+				1935,
+				987
+			],
+			"popup": {
+				"title": "Cash Box (garage office)",
+				"description": "Location: [[Vice Beach]]<br/>A black cash box inside the office, reached from the garage behind the parked truck.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "294",
+			"position": [
+				-679,
+				1610
+			],
+			"popup": {
+				"title": "Crystal Meth (cat house)",
+				"description": "Location: [[Vice City]]<br/>A pack of crystal in the run-down cat house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "295",
+			"position": [
+				-923,
+				888
+			],
+			"popup": {
+				"title": "Cash and Drugs (Lock'N'Store unit)",
+				"description": "Location: [[Vice City]]<br/>Cash and drugs inside a Lock'N'Store storage unit. A member found the drugs in another unit on the other side: $1,800 of anabolics, plus an adrenaline shot and a usable squat rack.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "296",
+			"position": [
+				-4636,
+				-3170
+			],
+			"popup": {
+				"title": "Pills (living room)",
+				"description": "Location: [[Watson Bay]]<br/>On the coffee table in the living room, right after you enter.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "297",
+			"position": [
+				-2943,
+				-2656
+			],
+			"popup": {
+				"title": "Pills and Purple Drank (store shelves)",
+				"description": "Location: [[Hamlet]]<br/>3 Pills and 1 Purple Drank on the back shelf, and 1 more Pills on the table.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "298",
+			"position": [
+				-7317,
+				723
+			],
+			"popup": {
+				"title": "Clutch Bag (garage)",
+				"description": "Location: [[Capri]]<br/>In the same garage as the Purple Drank.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "299",
+			"position": [
+				-3588,
+				8012
+			],
+			"popup": {
+				"title": "Mailbox (shoot it)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Use Focus mode: the mailbox shines white. Shoot it to get a collectible card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "300",
+			"position": [
+				-6294,
+				-6583
+			],
+			"popup": {
+				"title": "Drug Bag (hangar)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A bag full of drugs inside the hangar.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "301",
+			"position": [
+				-3634,
+				-6637
+			],
+			"popup": {
+				"title": "Cocaine in Sunken Car",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Three packages of cocaine in the trunk of a sunken car.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "302",
+			"position": [
+				-7945,
+				-479
+			],
+			"popup": {
+				"title": "Cash (RHIB boat)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Loose cash at the front of the RHIB boat on the trailer (no yellow loot box).",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "303",
+			"position": [
+				-5240,
+				8148
+			],
+			"popup": {
+				"title": "Half Brick of Cocaine",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the floor, next to the collectible card.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "304",
+			"position": [
+				-685,
+				1608
+			],
+			"popup": {
+				"title": "Crystal Meth (bedroom with cats)",
+				"description": "Location: [[Vice City]]<br/>In the bedroom with the cats, at the top of the bed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "305",
+			"position": [
+				-6423,
+				3805
+			],
+			"popup": {
+				"title": "Weed (table)",
+				"description": "Location: [[Port Gellhorn]]<br/>A bag of weed on the table inside the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "306",
+			"position": [
+				1791,
+				737
+			],
+			"popup": {
+				"title": "Cocaine (two half bricks)",
+				"description": "Location: [[Vice Beach]]<br/>On a shelf in the garage, next to the Bravado Youga.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "307",
+			"position": [
+				-2609,
+				-1569
+			],
+			"popup": {
+				"title": "Black Loot Box (office desk)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>On the desk in the office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "308",
+			"position": [
+				-2611,
+				-1563
+			],
+			"popup": {
+				"title": "Purple Drank (office kitchen)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the kitchen area of the office.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "309",
+			"position": [
+				-1434,
+				2497
+			],
+			"popup": {
+				"title": "Cash Box (gas station office)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the back office of the Xero gas station. A member found $1,810 inside.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "310",
+			"position": [
+				-1744,
+				7163
+			],
+			"popup": {
+				"title": "Shrooms (shallow water)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>A package of shrooms in the shallow water, just past the plastic chair.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "311",
+			"position": [
+				-476,
+				4428
+			],
+			"popup": {
+				"title": "Weed and Purple Drank (garage)",
+				"description": "Location: [[Waning Sands]]<br/>On the back shelf of the garage: the door is on the left side of the house.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "312",
+			"position": [
+				-13,
+				3528
+			],
+			"popup": {
+				"title": "Purple Drank (garage)",
+				"description": "Location: [[Waning Sands]]<br/>In the back left corner of the garage: enter through the unlocked side door.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

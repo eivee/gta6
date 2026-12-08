@@ -2058,6 +2058,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "128",
+			"position": [
+				-6322,
+				4078
+			],
+			"popup": {
+				"title": "#NoFlushers Flyer (church billboard)",
+				"description": "Location: [[Port Gellhorn]]<br/>On the billboard at the church in Gellhorn.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

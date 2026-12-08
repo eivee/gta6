@@ -2010,6 +2010,22 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "125",
+			"position": [
+				-8005,
+				-514
+			],
+			"popup": {
+				"title": "Cocaine Flamingo (building corner)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Standing at the corner of the building.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

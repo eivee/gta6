@@ -5354,6 +5354,214 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "334",
+			"position": [
+				-4767,
+				-3135
+			],
+			"popup": {
+				"title": "Gun Nut SMS-01",
+				"description": "Location: [[Watson Bay]]<br/>Unique sniper rifle, upstairs just inside the door. It probably only spawns here if you missed it in the Keys.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "335",
+			"position": [
+				-340,
+				1664
+			],
+			"popup": {
+				"title": "Gil's Kalinga .50",
+				"description": "Location: [[Vice City]]<br/>Unique pistol inside the safe you steal from Gil's office in the main mission Safe Word. Open the safe here in Raul's garage at the end of the mission to get it.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "336",
+			"position": [
+				-6649,
+				801
+			],
+			"popup": {
+				"title": "CPD Moreland 850",
+				"description": "Location: [[Capri]]<br/>This is where you actually pick up the shotgun, at the exit of the hidden cells. First trigger the By Invitation Only secret mission (Capri Cops Kidnap You): get a 1- or 2-star wanted level from the Capri police in the town center (the other CPD Moreland 850 marker) and surrender. After breaking out, grab it from the open trunk of a police car to the right of the exit before you escape.; Missable: By Invitation Only (Chapter 3), before you escape",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "337",
+			"position": [
+				-2235,
+				-5382
+			],
+			"popup": {
+				"title": "Hauners H-AT",
+				"description": "Location: [[Key Lento]]<br/>In the bathtub of the Gun Nut's house. You can't grab it where it lies, so throw bottles at it to knock it down first.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "338",
+			"position": [
+				-4965,
+				-2912
+			],
+			"popup": {
+				"title": "Golf Club",
+				"description": "Location: [[Watson Bay]]<br/>A full set of golf clubs in the bedroom with a skull on one of the dressers, behind the last door on the right.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "339",
+			"position": [
+				-7400,
+				535
+			],
+			"popup": {
+				"title": "Pipe Wrench",
+				"description": "Location: [[Capri]]<br/>Second floor, in one of the tiny rooms.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "340",
+			"position": [
+				-3115,
+				-2044
+			],
+			"popup": {
+				"title": "Weapon Stash (armoury room)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Body armour and a cache of weapons with sights, pistols and a weapon bench.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "341",
+			"position": [
+				-3363,
+				1479
+			],
+			"popup": {
+				"title": "Hammer & Club Hammer",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Two kinds of hammer here: a claw hammer and a club hammer.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "342",
+			"position": [
+				-2954,
+				-1699
+			],
+			"popup": {
+				"title": "Molotov Cocktails",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Molotov Cocktails and Adrenaline inside the shed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "343",
+			"position": [
+				1335,
+				-152
+			],
+			"popup": {
+				"title": "Raul's CQB 556",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Unique rifle from the main mission Sunset (Chapter 4): before escaping from Raul's houseboat, Jason takes it from Raul's gun locker, together with Raul's Heist 556.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "344",
+			"position": [
+				-689,
+				1515
+			],
+			"popup": {
+				"title": "Wrench",
+				"description": "Location: [[Vice City]]<br/>In the trailer under the bridge, on the bed.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "345",
+			"position": [
+				1341,
+				-152
+			],
+			"popup": {
+				"title": "Raul's Heist 556",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Unique rifle from the main mission Sunset (Chapter 4): before escaping from Raul's houseboat, Jason takes it from Raul's gun locker, together with Raul's CQB 556.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "346",
+			"position": [
+				152,
+				3555
+			],
+			"popup": {
+				"title": "Tennis Racket",
+				"description": "Location: [[Waning Sands]]<br/>On the right wall of the garage, next to the Comet S2 convertible, with some tennis balls.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true

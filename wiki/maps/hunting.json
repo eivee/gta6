@@ -938,6 +938,54 @@
 					"label": ""
 				}
 			}
+		},
+		{
+			"categoryId": "1",
+			"id": "58",
+			"position": [
+				-5644,
+				6606
+			],
+			"popup": {
+				"title": "Gomez (unique cat)",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>Do the black cat Easter egg nearby first.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "59",
+			"position": [
+				-3814,
+				7452
+			],
+			"popup": {
+				"title": "Northern Albino Raccoon",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the mannequin village.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
+		},
+		{
+			"categoryId": "1",
+			"id": "60",
+			"position": [
+				-1121,
+				3140
+			],
+			"popup": {
+				"title": "Albino American Alligator",
+				"description": "Location: [[State of Leonida|Leonida]]<br/>In the lake, found at daybreak.",
+				"link": {
+					"url": "",
+					"label": ""
+				}
+			}
 		}
 	],
 	"markerProgress": true
