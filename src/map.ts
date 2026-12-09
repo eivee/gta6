@@ -300,7 +300,7 @@ export async function createMap(o: MapOptions) {
       .sort((a, b) => b[1] - a[1]);
 
   // --- Map -----------------------------------------------------------------------------------
-  // Image names the layers ask for; styleimagemissing below draws each one the first time it's needed.
+  // Image names the layers ask for; the missing-image resolver below draws each one the first time it's needed.
   //   pin|<slug>|<r>|<done>, badge|<kind>|<r>|<done>, cl|<count>|<count per kind, in `kinds` order>
   const sized = (r: string): ExpressionSpecification => [
     "concat",
@@ -472,7 +472,9 @@ export async function createMap(o: MapOptions) {
   });
   map.touchZoomRotate.disableRotation();
   map.keyboard.disableRotation();
-  map.on("styleimagemissing", ({ id }) => {
+  // A resolver, not a styleimagemissing listener: since MapLibre 6.20 a listener's image comes too
+  // late for the request that asked, so new pins and clusters (after any filter change) drew blank.
+  map.setMissingStyleImageResolver((id) => {
     const [type, a, b, c] = id.split("|");
     let s: Sprite;
     if (type === "cl") {

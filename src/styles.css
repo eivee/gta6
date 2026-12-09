@@ -350,6 +350,7 @@ details.group:not([open]) .chev,
   text-align: left;
 }
 .kind {
+  position: relative; /* keeps its hidden checkbox inside the scrolling list: focusing it must not scroll the page */
   display: flex;
   align-items: center;
   gap: 10px;
