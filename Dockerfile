@@ -1,71 +1,32 @@
-# Builds https://github.com/fbritoferreira/gta6 (static Vite site) and serves dist/ with nginx.
-FROM node:26 AS build
-ARG REPO=https://github.com/fbritoferreira/gta6.git
-ARG BRANCH=main
+# Fork addition: the map plus the sync server (server/) in one image, deployed by Coolify.
+# The SQLite database lives in /data, which Coolify mounts as a volume.
+
+FROM node:26 AS web
 WORKDIR /app
 RUN npm install -g pnpm@12.21.0
-# Busts the layer cache whenever the branch head moves, so a redeploy always builds the latest commit.
-ADD https://api.github.com/repos/fbritoferreira/gta6/commits/main /tmp/head.json
-RUN git clone --depth 1 --branch "$BRANCH" "$REPO" . && git log -1 --format='%H %s' && git rev-parse HEAD > /build-commit
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 RUN pnpm install --frozen-lockfile
+COPY . .
 RUN pnpm build
 
-FROM nginx:1.29-alpine
-RUN apk add --no-cache curl
-COPY --from=build /build-commit /build-commit
+FROM golang:1.27-alpine AS server
+WORKDIR /src
+COPY server/go.mod server/go.sum ./
+RUN go mod download
+COPY server/ ./
+# Coolify passes the deployed commit; update-check compares it with the branch head.
+ARG SOURCE_COMMIT=""
+RUN CGO_ENABLED=0 go build -trimpath -ldflags "-s -w -X main.commit=${SOURCE_COMMIT}" -o /out/server .
 
-# Run nightly by a Coolify scheduled task: redeploys through the Coolify API when main has moved
-# past the commit this image was built from. Needs COOLIFY_API_URL, COOLIFY_API_TOKEN (deploy
-# permission) and GTA6_APP_UUID in the container environment.
-RUN cat > /usr/local/bin/update-check <<'EOF' && chmod +x /usr/local/bin/update-check
-#!/bin/sh
-set -eu
-head=$(curl -fsS -m 30 -H 'Accept: application/vnd.github.sha' https://api.github.com/repos/fbritoferreira/gta6/commits/main)
-built=$(cat /build-commit)
-if [ "$head" = "$built" ]; then
-  echo "Up to date at $built"
-  exit 0
-fi
-echo "main is at $head, site was built from $built: starting a deploy"
-curl -fsS -m 30 -X POST "$COOLIFY_API_URL/api/v1/deploy" \
-  -H "Authorization: Bearer $COOLIFY_API_TOKEN" -H 'Content-Type: application/json' \
-  -d "{\"uuid\":\"$GTA6_APP_UUID\"}"
-echo
-EOF
-RUN cat > /etc/nginx/conf.d/default.conf <<'EOF'
-server {
-    listen 80;
-    server_name _;
-    root /usr/share/nginx/html;
-    index index.html;
-
-    # nginx's default mime.types has no .mjs; MapLibre's worker is a module script and browsers
-    # refuse to run it as application/octet-stream.
-    include /etc/nginx/mime.types;
-    types { text/javascript mjs; }
-
-    gzip on;
-    gzip_types text/plain text/css application/javascript application/json image/svg+xml application/xml;
-
-    location / {
-        try_files $uri $uri/ $uri.html =404;
-    }
-
-    # The service worker and HTML must not be cached long, so updates show up.
-    location = /sw.js { add_header Cache-Control "no-cache"; }
-    location ~* \.html$ { add_header Cache-Control "no-cache"; }
-
-    location ~* \.(webp|jpg|png|svg|woff2?)$ {
-        add_header Access-Control-Allow-Origin "*";
-        add_header Cache-Control "public, max-age=86400";
-    }
-    location ~* \.json$ {
-        add_header Access-Control-Allow-Origin "*";
-        add_header Cache-Control "no-cache";
-    }
-
-    error_page 404 /404.html;
-}
-EOF
-COPY --from=build /app/dist /usr/share/nginx/html
-EXPOSE 80
+FROM alpine:3.23
+RUN apk add --no-cache ca-certificates tzdata \
+  && adduser -D -H -u 10001 app \
+  && mkdir -p /data && chown app:app /data
+COPY --from=web /app/dist /srv/www
+COPY --from=server /out/server /usr/local/bin/server
+USER app
+ENV ADDR=:8080 DATA_DIR=/data WEB_ROOT=/srv/www
+EXPOSE 8080
+VOLUME /data
+HEALTHCHECK --interval=30s --timeout=5s --start-period=10s CMD wget -qO- http://127.0.0.1:8080/healthz || exit 1
+CMD ["server"]

@@ -1,0 +1,103 @@
+# Fork addition: every night, merge fbritoferreira/gta6 main into this fork's main, run the checks,
+# and push only if they pass. Coolify's nightly update check (03:00 Europe/Berlin) then deploys main.
+# A conflict or failing check pushes nothing and opens an issue instead, so the site keeps running
+# the last good version.
+#
+# Pushing uses SYNC_TOKEN (a fine-grained token for this repo with Contents and Workflows write):
+# the built-in token may not push commits that touch .github/workflows/, and upstream's do.
+
+name: Sync upstream
+
+on:
+  schedule:
+    - cron: "17 0 * * *" # 01:17 / 02:17 in Berlin, before the 03:00 update check
+  workflow_dispatch:
+    inputs:
+      check:
+        description: Run the checks even when upstream has nothing new
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: sync-upstream
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.SYNC_TOKEN }}
+
+      - name: Merge upstream
+        id: merge
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git remote add upstream https://github.com/fbritoferreira/gta6.git
+          git fetch --no-tags upstream main
+          if git merge-base --is-ancestor upstream/main HEAD; then
+            echo "main already contains upstream/main ($(git rev-parse --short upstream/main))"
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git merge --no-edit -m "Merge upstream $(git rev-parse --short upstream/main)" upstream/main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: pnpm/action-setup@v6
+        if: steps.merge.outputs.changed == 'true' || inputs.check
+      - uses: actions/setup-node@v7
+        if: steps.merge.outputs.changed == 'true' || inputs.check
+        with:
+          node-version: 26
+          cache: pnpm
+      - uses: actions/setup-go@v6
+        if: steps.merge.outputs.changed == 'true' || inputs.check
+        with:
+          go-version-file: server/go.mod
+          cache-dependency-path: server/go.sum
+
+      - name: Check the site
+        if: steps.merge.outputs.changed == 'true' || inputs.check
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm lint
+          pnpm format:check
+          pnpm test
+          pnpm build
+
+      - name: Check the server
+        if: steps.merge.outputs.changed == 'true' || inputs.check
+        working-directory: server
+        run: |
+          test -z "$(gofmt -l .)" || { gofmt -l .; exit 1; }
+          go vet ./...
+          go test ./...
+
+      - name: Push
+        if: steps.merge.outputs.changed == 'true'
+        run: git push origin HEAD:main
+
+      - name: Open an issue
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TITLE: Nightly upstream sync failed
+        run: |
+          run="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+          open=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number')
+          if [ -n "$open" ]; then
+            gh issue comment "$open" --body "Failed again: $run"
+          else
+            gh issue create --title "$TITLE" --body "Nothing was pushed, so the site keeps running the last good version.
+
+          Run: $run
+
+          A merge conflict means a fork change (Dockerfile, server/, src/sync*.ts, the import in src/main.tsx, one line in public/sw.js) overlaps an upstream change: merge upstream/main locally, resolve, and push. A failing check after a clean merge usually means upstream changed something the fork relies on."
+          fi

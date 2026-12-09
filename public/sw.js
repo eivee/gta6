@@ -18,6 +18,7 @@ self.addEventListener("activate", (e) => e.waitUntil(self.clients.claim()));
 self.addEventListener("fetch", (e) => {
   const url = new URL(e.request.url);
   if (e.request.method !== "GET" || url.origin !== location.origin || url.pathname.endsWith("/sw.js")) return;
+  if (url.pathname.includes("/api/")) return; // fork: the sync API (server/) must never come from the cache
   const p = url.pathname;
   e.respondWith(
     FRESH_FIRST.test(p) ? networkFirst(e.request) : p.includes("/assets/") ? cacheFirst(e.request) : staleWhileRevalidate(e),

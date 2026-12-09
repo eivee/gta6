@@ -1,0 +1,10 @@
+.git
+node_modules
+dist
+test-results
+playwright-report
+scripts/tiles/.venv
+scripts/tiles/source
+scripts/tiles/out
+server/*.db*
+server/backups

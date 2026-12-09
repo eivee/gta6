@@ -1,3 +1,4 @@
+import "./sync"; // fork: pulls synced progress before anything reads localStorage
 import "maplibre-gl/dist/maplibre-gl.css";
 import "./styles.css";
 import { render } from "@solidjs/web";
