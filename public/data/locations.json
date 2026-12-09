@@ -45588,7 +45588,7 @@
     },
     {
         "id": "scoop-container-001",
-        "kind": "other",
+        "kind": "scoop",
         "x": 306.78125,
         "y": 387.46875,
         "name": "SCOOP Container (billboard)",
@@ -45958,7 +45958,7 @@
     },
     {
         "id": "scoop-container-002",
-        "kind": "other",
+        "kind": "scoop",
         "x": 431.71875,
         "y": 708.78125,
         "name": "SCOOP Container (garage)",
@@ -46818,7 +46818,7 @@
     },
     {
         "id": "scoop-container-003",
-        "kind": "other",
+        "kind": "scoop",
         "x": 259.15625,
         "y": 724.28125,
         "name": "SCOOP Container (island)",
@@ -46858,7 +46858,7 @@
     },
     {
         "id": "scoop-container-004",
-        "kind": "other",
+        "kind": "scoop",
         "x": 262.125,
         "y": 719.8125,
         "name": "SCOOP Container (armory)",
@@ -48778,7 +48778,7 @@
     },
     {
         "id": "scoop-container-005",
-        "kind": "other",
+        "kind": "scoop",
         "x": 269.75,
         "y": 412.8125,
         "name": "SCOOP Container (Wyman kit car)",
@@ -49398,7 +49398,7 @@
     },
     {
         "id": "scoop-container-006",
-        "kind": "other",
+        "kind": "scoop",
         "x": 388.59375,
         "y": 640.46875,
         "name": "SCOOP Container",
@@ -50078,7 +50078,7 @@
     },
     {
         "id": "scoop-container-007",
-        "kind": "other",
+        "kind": "scoop",
         "x": 270.28125,
         "y": 716.8125,
         "name": "SCOOP Container (dock)",
@@ -50138,7 +50138,7 @@
     },
     {
         "id": "scoop-container-008",
-        "kind": "other",
+        "kind": "scoop",
         "x": 277.65625,
         "y": 715.53125,
         "name": "SCOOP Container (boat)",
@@ -50838,7 +50838,7 @@
     },
     {
         "id": "scoop-container-009",
-        "kind": "other",
+        "kind": "scoop",
         "x": 439.09375,
         "y": 623.40625,
         "name": "SCOOP Container",
@@ -50898,7 +50898,7 @@
     },
     {
         "id": "scoop-container-010",
-        "kind": "other",
+        "kind": "scoop",
         "x": 333.53125,
         "y": 379.125,
         "name": "SCOOP Container",
@@ -51248,7 +51248,7 @@
     },
     {
         "id": "scoop-container-011",
-        "kind": "other",
+        "kind": "scoop",
         "x": 468.21875,
         "y": 516.15625,
         "name": "SCOOP Container (yacht warehouse)",
@@ -53518,7 +53518,7 @@
     },
     {
         "id": "scoop-container-012",
-        "kind": "other",
+        "kind": "scoop",
         "x": 388.6875,
         "y": 576.28125,
         "name": "SCOOP Containers (dozer)",
@@ -53668,7 +53668,7 @@
     },
     {
         "id": "scoop-container-013",
-        "kind": "other",
+        "kind": "scoop",
         "x": 409.1875,
         "y": 674.5,
         "name": "SCOOP Containers (two)",
@@ -53928,7 +53928,7 @@
     },
     {
         "id": "scoop-container-014",
-        "kind": "other",
+        "kind": "scoop",
         "x": 417.53125,
         "y": 387,
         "name": "SCOOP Container",
@@ -53958,7 +53958,7 @@
     },
     {
         "id": "scoop-container-015",
-        "kind": "other",
+        "kind": "scoop",
         "x": 423.28125,
         "y": 622.1875,
         "name": "SCOOP Container",
@@ -54128,7 +54128,7 @@
     },
     {
         "id": "scoop-container-016",
-        "kind": "other",
+        "kind": "scoop",
         "x": 434.9375,
         "y": 328.15625,
         "name": "SCOOP Container",
@@ -54248,7 +54248,7 @@
     },
     {
         "id": "scoop-container-017",
-        "kind": "other",
+        "kind": "scoop",
         "x": 481.625,
         "y": 479.09375,
         "name": "SCOOP Crate (wooden)",
@@ -54348,7 +54348,7 @@
     },
     {
         "id": "scoop-container-018",
-        "kind": "other",
+        "kind": "scoop",
         "x": 317,
         "y": 476.125,
         "name": "SCOOP Container",
@@ -54438,7 +54438,7 @@
     },
     {
         "id": "scoop-container-019",
-        "kind": "other",
+        "kind": "scoop",
         "x": 426.3125,
         "y": 363.03125,
         "name": "SCOOP Container (football field)",
@@ -54538,7 +54538,7 @@
     },
     {
         "id": "scoop-container-020",
-        "kind": "other",
+        "kind": "scoop",
         "x": 283.625,
         "y": 349.90625,
         "name": "SCOOP Container (on the blue containers)",
@@ -54698,7 +54698,7 @@
     },
     {
         "id": "scoop-container-021",
-        "kind": "other",
+        "kind": "scoop",
         "x": 445.84375,
         "y": 502.1875,
         "name": "SCOOP Container",
@@ -55128,7 +55128,7 @@
     },
     {
         "id": "scoop-container-024",
-        "kind": "other",
+        "kind": "scoop",
         "x": 406.625,
         "y": 373.09375,
         "name": "SCOOP Container",
@@ -55238,7 +55238,7 @@
     },
     {
         "id": "scoop-container-025",
-        "kind": "other",
+        "kind": "scoop",
         "x": 490.84375,
         "y": 601.875,
         "name": "SCOOP Containers (2)",
@@ -55258,7 +55258,7 @@
     },
     {
         "id": "scoop-container-026",
-        "kind": "other",
+        "kind": "scoop",
         "x": 385.84375,
         "y": 354.96875,
         "name": "SCOOP Container",
@@ -55268,7 +55268,7 @@
     },
     {
         "id": "scoop-container-027",
-        "kind": "other",
+        "kind": "scoop",
         "x": 350.15625,
         "y": 384.78125,
         "name": "SCOOP Container",
@@ -55298,7 +55298,7 @@
     },
     {
         "id": "scoop-container-028",
-        "kind": "other",
+        "kind": "scoop",
         "x": 416.125,
         "y": 623.03125,
         "name": "SCOOP Container",
@@ -55338,7 +55338,7 @@
     },
     {
         "id": "scoop-container-029",
-        "kind": "other",
+        "kind": "scoop",
         "x": 457.1875,
         "y": 495.4375,
         "name": "SCOOP Container",
@@ -55488,7 +55488,7 @@
     },
     {
         "id": "scoop-container-030",
-        "kind": "other",
+        "kind": "scoop",
         "x": 390.78125,
         "y": 344.59375,
         "name": "SCOOP Container",
@@ -55848,7 +55848,7 @@
     },
     {
         "id": "scoop-container-031",
-        "kind": "other",
+        "kind": "scoop",
         "x": 411,
         "y": 722.78125,
         "name": "SCOOP Container",
@@ -55998,7 +55998,7 @@
     },
     {
         "id": "scoop-container-022",
-        "kind": "other",
+        "kind": "scoop",
         "x": 344.65625,
         "y": 259.28125,
         "name": "SCOOP Container",
@@ -56008,7 +56008,7 @@
     },
     {
         "id": "scoop-container-023",
-        "kind": "other",
+        "kind": "scoop",
         "x": 342.875,
         "y": 259.21875,
         "name": "SCOOP Container",
@@ -56168,7 +56168,7 @@
     },
     {
         "id": "scoop-container-032",
-        "kind": "other",
+        "kind": "scoop",
         "x": 477.6875,
         "y": 274.4375,
         "name": "SCOOP Container",
@@ -56208,7 +56208,7 @@
     },
     {
         "id": "scoop-container-033",
-        "kind": "other",
+        "kind": "scoop",
         "x": 486.1875,
         "y": 289.78125,
         "name": "SCOOP Container (muscle car)",
@@ -56238,7 +56238,7 @@
     },
     {
         "id": "scoop-container-034",
-        "kind": "other",
+        "kind": "scoop",
         "x": 490.65625,
         "y": 304.5625,
         "name": "SCOOP Container (drugs)",
@@ -56248,7 +56248,7 @@
     },
     {
         "id": "scoop-container-035",
-        "kind": "other",
+        "kind": "scoop",
         "x": 286.21875,
         "y": 403.78125,
         "name": "SCOOP Container",
@@ -56418,7 +56418,7 @@
     },
     {
         "id": "scoop-container-036",
-        "kind": "other",
+        "kind": "scoop",
         "x": 506.78125,
         "y": 449,
         "name": "SCOOP Container",
@@ -56658,7 +56658,7 @@
     },
     {
         "id": "scoop-container-037",
-        "kind": "other",
+        "kind": "scoop",
         "x": 277.25,
         "y": 331.875,
         "name": "SCOOP Container",
@@ -56728,7 +56728,7 @@
     },
     {
         "id": "scoop-container-038",
-        "kind": "other",
+        "kind": "scoop",
         "x": 353.3125,
         "y": 427.4375,
         "name": "SCOOP Container",
@@ -56788,7 +56788,7 @@
     },
     {
         "id": "scoop-container-039",
-        "kind": "other",
+        "kind": "scoop",
         "x": 347.53125,
         "y": 581.96875,
         "name": "SCOOP Container",
@@ -56818,7 +56818,7 @@
     },
     {
         "id": "scoop-container-040",
-        "kind": "other",
+        "kind": "scoop",
         "x": 313.375,
         "y": 372,
         "name": "SCOOP Container (Molotovs)",
@@ -57008,7 +57008,7 @@
     },
     {
         "id": "scoop-container-041",
-        "kind": "other",
+        "kind": "scoop",
         "x": 267.125,
         "y": 383.21875,
         "name": "SCOOP Container (weapons cache)",
@@ -57218,7 +57218,7 @@
     },
     {
         "id": "scoop-container-042",
-        "kind": "other",
+        "kind": "scoop",
         "x": 312.28125,
         "y": 410.40625,
         "name": "SCOOP Container",
@@ -57228,7 +57228,7 @@
     },
     {
         "id": "scoop-container-043",
-        "kind": "other",
+        "kind": "scoop",
         "x": 361.6875,
         "y": 466.5,
         "name": "SCOOP Container",
@@ -57288,7 +57288,7 @@
     },
     {
         "id": "scoop-container-044",
-        "kind": "other",
+        "kind": "scoop",
         "x": 519.65625,
         "y": 522.09375,
         "name": "SCOOP Crate",
@@ -57448,7 +57448,7 @@
     },
     {
         "id": "scoop-container-045",
-        "kind": "other",
+        "kind": "scoop",
         "x": 348.09375,
         "y": 259.0625,
         "name": "SCOOP Container (Hillinger Boomer)",
@@ -57778,7 +57778,7 @@
     },
     {
         "id": "scoop-container-046",
-        "kind": "other",
+        "kind": "scoop",
         "x": 572.0625,
         "y": 543.0625,
         "name": "SCOOP Container (boat)",
@@ -57798,7 +57798,7 @@
     },
     {
         "id": "scoop-container-047",
-        "kind": "other",
+        "kind": "scoop",
         "x": 571.96875,
         "y": 543.71875,
         "name": "SCOOP Container",
@@ -57848,7 +57848,7 @@
     },
     {
         "id": "scoop-container-048",
-        "kind": "other",
+        "kind": "scoop",
         "x": 349.9375,
         "y": 437.40625,
         "name": "SCOOP Container",
@@ -57858,7 +57858,7 @@
     },
     {
         "id": "scoop-container-049",
-        "kind": "other",
+        "kind": "scoop",
         "x": 575,
         "y": 547.9375,
         "name": "SCOOP Container",
@@ -58288,7 +58288,7 @@
     },
     {
         "id": "scoop-container-050",
-        "kind": "other",
+        "kind": "scoop",
         "x": 311.1875,
         "y": 396.46875,
         "name": "SCOOP Container (Hobo shotgun)",
@@ -58318,7 +58318,7 @@
     },
     {
         "id": "scoop-container-051",
-        "kind": "other",
+        "kind": "scoop",
         "x": 429.21875,
         "y": 624.96875,
         "name": "SCOOP Container",
@@ -58328,7 +58328,7 @@
     },
     {
         "id": "scoop-container-052",
-        "kind": "other",
+        "kind": "scoop",
         "x": 307.0625,
         "y": 408.09375,
         "name": "SCOOP Container (buggy)",
@@ -58458,7 +58458,7 @@
     },
     {
         "id": "scoop-container-053",
-        "kind": "other",
+        "kind": "scoop",
         "x": 396.3125,
         "y": 335.53125,
         "name": "SCOOP Container",
@@ -58488,7 +58488,7 @@
     },
     {
         "id": "scoop-container-054",
-        "kind": "other",
+        "kind": "scoop",
         "x": 451.40625,
         "y": 684.46875,
         "name": "SCOOP Container (acid)",
@@ -59018,7 +59018,7 @@
     },
     {
         "id": "scoop-container-055",
-        "kind": "other",
+        "kind": "scoop",
         "x": 313.59375,
         "y": 426.5625,
         "name": "SCOOP Container (HAT launcher)",
@@ -59198,7 +59198,7 @@
     },
     {
         "id": "scoop-container-056",
-        "kind": "other",
+        "kind": "scoop",
         "x": 535.125,
         "y": 500.875,
         "name": "SCOOP Container (weapons)",
@@ -59308,7 +59308,7 @@
     },
     {
         "id": "scoop-container-057",
-        "kind": "other",
+        "kind": "scoop",
         "x": 342.15625,
         "y": 395.8125,
         "name": "SCOOP Container (construction site)",
@@ -59568,7 +59568,7 @@
     },
     {
         "id": "scoop-container-058",
-        "kind": "other",
+        "kind": "scoop",
         "x": 495.125,
         "y": 475.9375,
         "name": "SCOOP Container: Crosstown",
@@ -59648,7 +59648,7 @@
     },
     {
         "id": "scoop-container-059",
-        "kind": "other",
+        "kind": "scoop",
         "x": 432.1875,
         "y": 704.28125,
         "name": "SCOOP Container (scuba gear)",
@@ -59988,7 +59988,7 @@
     },
     {
         "id": "scoop-container-060",
-        "kind": "other",
+        "kind": "scoop",
         "x": 423.53125,
         "y": 383.6875,
         "name": "SCOOP Container: Ambrosia #4",
@@ -60028,7 +60028,7 @@
     },
     {
         "id": "scoop-container-061",
-        "kind": "other",
+        "kind": "scoop",
         "x": 245.84375,
         "y": 360.8125,
         "name": "SCOOP Container: Port Gellhorn #3",
@@ -60208,7 +60208,7 @@
     },
     {
         "id": "scoop-container-062",
-        "kind": "other",
+        "kind": "scoop",
         "x": 497.8125,
         "y": 466.53125,
         "name": "SCOOP Container: Bayside",
@@ -60338,7 +60338,7 @@
     },
     {
         "id": "scoop-container-063",
-        "kind": "other",
+        "kind": "scoop",
         "x": 366.46875,
         "y": 380.84375,
         "name": "SCOOP Container: Thrillbilly Mud Club #3",
@@ -60798,7 +60798,7 @@
     },
     {
         "id": "scoop-container-064",
-        "kind": "other",
+        "kind": "scoop",
         "x": 374.5,
         "y": 337.40625,
         "name": "SCOOP Container (warehouse)",
@@ -60818,7 +60818,7 @@
     },
     {
         "id": "scoop-container-065",
-        "kind": "other",
+        "kind": "scoop",
         "x": 411.84375,
         "y": 465.4375,
         "name": "SCOOP Container",
@@ -61028,7 +61028,7 @@
     },
     {
         "id": "scoop-container-066",
-        "kind": "other",
+        "kind": "scoop",
         "x": 547.71875,
         "y": 514,
         "name": "SCOOP Container (back of the ship)",
@@ -61038,7 +61038,7 @@
     },
     {
         "id": "scoop-container-067",
-        "kind": "other",
+        "kind": "scoop",
         "x": 346.96875,
         "y": 567.6875,
         "name": "SCOOP Container (Big Pine)",
@@ -61098,7 +61098,7 @@
     },
     {
         "id": "scoop-container-068",
-        "kind": "other",
+        "kind": "scoop",
         "x": 436.09375,
         "y": 475.90625,
         "name": "SCOOP Container",
@@ -61238,7 +61238,7 @@
     },
     {
         "id": "scoop-container-069",
-        "kind": "other",
+        "kind": "scoop",
         "x": 539.59375,
         "y": 518.0625,
         "name": "SCOOP Container (scissor lift)",
@@ -61298,7 +61298,7 @@
     },
     {
         "id": "scoop-container-070",
-        "kind": "other",
+        "kind": "scoop",
         "x": 516.53125,
         "y": 505,
         "name": "SCOOP Container ($330)",
@@ -61368,7 +61368,7 @@
     },
     {
         "id": "scoop-container-071",
-        "kind": "other",
+        "kind": "scoop",
         "x": 394.96875,
         "y": 532.46875,
         "name": "Wooden Crate (cash)",
@@ -61378,7 +61378,7 @@
     },
     {
         "id": "scoop-container-072",
-        "kind": "other",
+        "kind": "scoop",
         "x": 453.40625,
         "y": 559,
         "name": "SCOOP Container (VCIA)",
@@ -61418,7 +61418,7 @@
     },
     {
         "id": "scoop-container-073",
-        "kind": "other",
+        "kind": "scoop",
         "x": 379.96875,
         "y": 523.53125,
         "name": "SCOOP Container (impound)",
@@ -61428,7 +61428,7 @@
     },
     {
         "id": "scoop-container-074",
-        "kind": "other",
+        "kind": "scoop",
         "x": 436.3125,
         "y": 609.25,
         "name": "SCOOP Container (cash)",
@@ -61608,7 +61608,7 @@
     },
     {
         "id": "scoop-container-075",
-        "kind": "other",
+        "kind": "scoop",
         "x": 477.5625,
         "y": 308.90625,
         "name": "SCOOP Container (behind the bar)",
@@ -61618,7 +61618,7 @@
     },
     {
         "id": "scoop-container-076",
-        "kind": "other",
+        "kind": "scoop",
         "x": 386.9375,
         "y": 497.78125,
         "name": "SCOOP Container (boat)",
@@ -61988,7 +61988,7 @@
     },
     {
         "id": "scoop-container-077",
-        "kind": "other",
+        "kind": "scoop",
         "x": 543.3125,
         "y": 494.96875,
         "name": "SCOOP Container (construction workers)",
@@ -62098,7 +62098,7 @@
     },
     {
         "id": "scoop-container-078",
-        "kind": "other",
+        "kind": "scoop",
         "x": 301.34375,
         "y": 386.125,
         "name": "SCOOP Container (behind the gun shop)",
@@ -62148,7 +62148,7 @@
     },
     {
         "id": "scoop-container-079",
-        "kind": "other",
+        "kind": "scoop",
         "x": 317.125,
         "y": 403.40625,
         "name": "SCOOP Crate (warehouse)",
@@ -62308,7 +62308,7 @@
     },
     {
         "id": "scoop-container-080",
-        "kind": "other",
+        "kind": "scoop",
         "x": 460.53125,
         "y": 494.96875,
         "name": "SCOOP Container (railroad)",
@@ -62358,7 +62358,7 @@
     },
     {
         "id": "scoop-container-081",
-        "kind": "other",
+        "kind": "scoop",
         "x": 353.5,
         "y": 590.5625,
         "name": "SCOOP Container ($332)",
@@ -62898,7 +62898,7 @@
     },
     {
         "id": "scoop-container-082",
-        "kind": "other",
+        "kind": "scoop",
         "x": 294.25,
         "y": 515.46875,
         "name": "SCOOP Container (construction site)",
@@ -62918,7 +62918,7 @@
     },
     {
         "id": "scoop-container-083",
-        "kind": "other",
+        "kind": "scoop",
         "x": 499.65625,
         "y": 440.71875,
         "name": "SCOOP Container (Decor District)",
@@ -62998,7 +62998,7 @@
     },
     {
         "id": "scoop-container-084",
-        "kind": "other",
+        "kind": "scoop",
         "x": 491.65625,
         "y": 465.84375,
         "name": "SCOOP Crate (garage)",
@@ -63098,7 +63098,7 @@
     },
     {
         "id": "scoop-container-085",
-        "kind": "other",
+        "kind": "scoop",
         "x": 452.46875,
         "y": 488.375,
         "name": "SCOOP Containers (cargo ship)",
@@ -63288,7 +63288,7 @@
     },
     {
         "id": "scoop-container-086",
-        "kind": "other",
+        "kind": "scoop",
         "x": 377.34375,
         "y": 337.5,
         "name": "SCOOP Container (blue container)",
@@ -63988,7 +63988,7 @@
     },
     {
         "id": "scoop-container-087",
-        "kind": "other",
+        "kind": "scoop",
         "x": 303.90625,
         "y": 398.4375,
         "name": "SCOOP Crate (train car)",
@@ -64038,7 +64038,7 @@
     },
     {
         "id": "scoop-container-088",
-        "kind": "other",
+        "kind": "scoop",
         "x": 443.5,
         "y": 686.5625,
         "name": "SCOOP Container (acid)",
@@ -64048,7 +64048,7 @@
     },
     {
         "id": "scoop-container-089",
-        "kind": "other",
+        "kind": "scoop",
         "x": 312.0625,
         "y": 405.5625,
         "name": "SCOOP Container (construction site)",
@@ -64198,7 +64198,7 @@
     },
     {
         "id": "scoop-container-093",
-        "kind": "other",
+        "kind": "scoop",
         "x": 453.25,
         "y": 638.5625,
         "name": "SCOOP Container",
@@ -64588,7 +64588,7 @@
     },
     {
         "id": "scoop-container-095",
-        "kind": "other",
+        "kind": "scoop",
         "x": 308.375,
         "y": 550.875,
         "name": "SCOOP Crate (frag grenades)",
@@ -64748,7 +64748,7 @@
     },
     {
         "id": "scoop-container-099",
-        "kind": "other",
+        "kind": "scoop",
         "x": 312.0625,
         "y": 401.71875,
         "name": "SCOOP Container (lumber yard)",
@@ -64848,7 +64848,7 @@
     },
     {
         "id": "scoop-container-100",
-        "kind": "other",
+        "kind": "scoop",
         "x": 413.5625,
         "y": 292.875,
         "name": "SCOOP Container (gas station)",
@@ -64948,7 +64948,7 @@
     },
     {
         "id": "scoop-container-102",
-        "kind": "other",
+        "kind": "scoop",
         "x": 466.375,
         "y": 282.875,
         "name": "SCOOP Crate (greenhouse)",
@@ -64958,7 +64958,7 @@
     },
     {
         "id": "scoop-container-101",
-        "kind": "other",
+        "kind": "scoop",
         "x": 461.375,
         "y": 512.40625,
         "name": "SCOOP Crate (train wagon)",
@@ -65138,7 +65138,7 @@
     },
     {
         "id": "scoop-container-098",
-        "kind": "other",
+        "kind": "scoop",
         "x": 472.53125,
         "y": 522.65625,
         "name": "SCOOP Container (forklift)",
@@ -65178,7 +65178,7 @@
     },
     {
         "id": "scoop-container-097",
-        "kind": "other",
+        "kind": "scoop",
         "x": 470.75,
         "y": 520,
         "name": "SCOOP Container (barge)",
@@ -65278,7 +65278,7 @@
     },
     {
         "id": "scoop-container-096",
-        "kind": "other",
+        "kind": "scoop",
         "x": 271.15625,
         "y": 450.34375,
         "name": "SCOOP Container (dumpster)",
@@ -65298,7 +65298,7 @@
     },
     {
         "id": "scoop-container-094",
-        "kind": "other",
+        "kind": "scoop",
         "x": 481.84375,
         "y": 476.25,
         "name": "SCOOP Crate (garage)",
@@ -65668,7 +65668,7 @@
     },
     {
         "id": "scoop-container-092",
-        "kind": "other",
+        "kind": "scoop",
         "x": 472.5625,
         "y": 273.3125,
         "name": "SCOOP Crate (closed)",
@@ -65678,7 +65678,7 @@
     },
     {
         "id": "scoop-container-091",
-        "kind": "other",
+        "kind": "scoop",
         "x": 313.46875,
         "y": 406.9375,
         "name": "SCOOP Crate (Pawn & Gun)",
@@ -65688,7 +65688,7 @@
     },
     {
         "id": "scoop-container-090",
-        "kind": "other",
+        "kind": "scoop",
         "x": 478.5,
         "y": 274.8125,
         "name": "SCOOP Crate (drugs)",
@@ -65858,7 +65858,7 @@
     },
     {
         "id": "scoop-container-103",
-        "kind": "other",
+        "kind": "scoop",
         "x": 480.9375,
         "y": 470.8125,
         "name": "SCOOP Container (parking lot)",
@@ -66218,7 +66218,7 @@
     },
     {
         "id": "scoop-container-105",
-        "kind": "other",
+        "kind": "scoop",
         "x": 432.0625,
         "y": 627.78125,
         "name": "SCOOP Crate (weed, warehouse)",
@@ -66388,7 +66388,7 @@
     },
     {
         "id": "scoop-container-107",
-        "kind": "other",
+        "kind": "scoop",
         "x": 445.84375,
         "y": 498.84375,
         "name": "SCOOP Crates (2)",
@@ -66728,7 +66728,7 @@
     },
     {
         "id": "scoop-container-106",
-        "kind": "other",
+        "kind": "scoop",
         "x": 468.625,
         "y": 569.21875,
         "name": "SCOOP Container (weed)",
@@ -68388,7 +68388,7 @@
     },
     {
         "id": "scoop-container-104",
-        "kind": "other",
+        "kind": "scoop",
         "x": 457.125,
         "y": 499,
         "name": "SCOOP Crate (alley)",
@@ -68608,7 +68608,7 @@
     },
     {
         "id": "scoop-container-109",
-        "kind": "other",
+        "kind": "scoop",
         "x": 526.15625,
         "y": 553.5,
         "name": "SCOOP Container (water treatment plant)",
@@ -68908,7 +68908,7 @@
     },
     {
         "id": "scoop-container-114",
-        "kind": "other",
+        "kind": "scoop",
         "x": 312.75,
         "y": 419.5,
         "name": "SCOOP Container",
@@ -69058,7 +69058,7 @@
     },
     {
         "id": "scoop-container-116",
-        "kind": "other",
+        "kind": "scoop",
         "x": 460.125,
         "y": 485.5625,
         "name": "SCOOP Container",
@@ -69068,7 +69068,7 @@
     },
     {
         "id": "scoop-container-115",
-        "kind": "other",
+        "kind": "scoop",
         "x": 437.75,
         "y": 600.3125,
         "name": "SCOOP Container (farm)",
@@ -69088,7 +69088,7 @@
     },
     {
         "id": "scoop-container-108",
-        "kind": "other",
+        "kind": "scoop",
         "x": 487.125,
         "y": 373.84375,
         "name": "SCOOP Container (warehouse)",
@@ -69198,7 +69198,7 @@
     },
     {
         "id": "scoop-container-113",
-        "kind": "other",
+        "kind": "scoop",
         "x": 434.53125,
         "y": 386.90625,
         "name": "SCOOP Container (floating platform)",
@@ -69268,7 +69268,7 @@
     },
     {
         "id": "scoop-container-112",
-        "kind": "other",
+        "kind": "scoop",
         "x": 304.34375,
         "y": 395.75,
         "name": "SCOOP Container",
@@ -69308,7 +69308,7 @@
     },
     {
         "id": "scoop-container-111",
-        "kind": "other",
+        "kind": "scoop",
         "x": 341.84375,
         "y": 295.6875,
         "name": "SCOOP Container (jewelry)",
@@ -69438,7 +69438,7 @@
     },
     {
         "id": "scoop-container-110",
-        "kind": "other",
+        "kind": "scoop",
         "x": 319.5,
         "y": 387.84375,
         "name": "SCOOP Container (Smokescreen Carbon RS)",
@@ -70018,7 +70018,7 @@
     },
     {
         "id": "scoop-container-117",
-        "kind": "other",
+        "kind": "scoop",
         "x": 476.96875,
         "y": 527.71875,
         "name": "SCOOP Container (dock)",
@@ -70038,7 +70038,7 @@
     },
     {
         "id": "scoop-container-118",
-        "kind": "other",
+        "kind": "scoop",
         "x": 477.15625,
         "y": 527.21875,
         "name": "SCOOP Container (dock, second)",
@@ -70238,7 +70238,7 @@
     },
     {
         "id": "scoop-container-119",
-        "kind": "other",
+        "kind": "scoop",
         "x": 312.21875,
         "y": 390.4375,
         "name": "SCOOP Wooden Box (back of the shop)",
@@ -70628,7 +70628,7 @@
     },
     {
         "id": "scoop-container-120",
-        "kind": "other",
+        "kind": "scoop",
         "x": 248.46875,
         "y": 448.3125,
         "name": "SCOOP Container (yellow ship, Crude Islands)",
@@ -70658,7 +70658,7 @@
     },
     {
         "id": "scoop-container-121",
-        "kind": "other",
+        "kind": "scoop",
         "x": 247.65625,
         "y": 450.375,
         "name": "SCOOP Container (yellow ship, jewelry crate)",
@@ -70668,7 +70668,7 @@
     },
     {
         "id": "scoop-container-122",
-        "kind": "other",
+        "kind": "scoop",
         "x": 424.03125,
         "y": 494.6875,
         "name": "SCOOP Container (forklift needed)",
@@ -70898,7 +70898,7 @@
     },
     {
         "id": "scoop-container-123",
-        "kind": "other",
+        "kind": "scoop",
         "x": 282.1875,
         "y": 707.5625,
         "name": "SCOOP Container (grenade launcher)",
@@ -70908,7 +70908,7 @@
     },
     {
         "id": "scoop-container-124",
-        "kind": "other",
+        "kind": "scoop",
         "x": 279.96875,
         "y": 715.5,
         "name": "SCOOP Container (explosives)",
@@ -70928,7 +70928,7 @@
     },
     {
         "id": "scoop-container-125",
-        "kind": "other",
+        "kind": "scoop",
         "x": 454.4375,
         "y": 544.25,
         "name": "SCOOP Container (Cut-off Tool)",
@@ -71088,7 +71088,7 @@
     },
     {
         "id": "scoop-container-126",
-        "kind": "other",
+        "kind": "scoop",
         "x": 481.34375,
         "y": 287.46875,
         "name": "SCOOP Container (medkits)",
@@ -71398,7 +71398,7 @@
     },
     {
         "id": "scoop-container-127",
-        "kind": "other",
+        "kind": "scoop",
         "x": 381.75,
         "y": 296.78125,
         "name": "SCOOP Container (factory)",
@@ -71458,7 +71458,7 @@
     },
     {
         "id": "scoop-container-128",
-        "kind": "other",
+        "kind": "scoop",
         "x": 475.3125,
         "y": 530.21875,
         "name": "SCOOP Box (by the workbench)",
@@ -71568,7 +71568,7 @@
     },
     {
         "id": "scoop-container-129",
-        "kind": "other",
+        "kind": "scoop",
         "x": 495.15625,
         "y": 469.03125,
         "name": "SCOOP Crate (cigarettes)",
@@ -71608,7 +71608,7 @@
     },
     {
         "id": "scoop-container-130",
-        "kind": "other",
+        "kind": "scoop",
         "x": 386.4375,
         "y": 556.09375,
         "name": "SCOOP Container (on the container stack)",
@@ -71648,7 +71648,7 @@
     },
     {
         "id": "scoop-container-131",
-        "kind": "other",
+        "kind": "scoop",
         "x": 501.21875,
         "y": 354.09375,
         "name": "SCOOP Container",
@@ -71768,7 +71768,7 @@
     },
     {
         "id": "scoop-container-132",
-        "kind": "other",
+        "kind": "scoop",
         "x": 470,
         "y": 517.75,
         "name": "SCOOP Box (warehouse)",
@@ -71948,7 +71948,7 @@
     },
     {
         "id": "scoop-container-133",
-        "kind": "other",
+        "kind": "scoop",
         "x": 462.5625,
         "y": 491.875,
         "name": "SCOOP Crate (garage, jewelry)",
@@ -72628,7 +72628,7 @@
     },
     {
         "id": "scoop-container-134",
-        "kind": "other",
+        "kind": "scoop",
         "x": 492,
         "y": 534.15625,
         "name": "SCOOP Containers (2)",
@@ -72658,7 +72658,7 @@
     },
     {
         "id": "scoop-container-135",
-        "kind": "other",
+        "kind": "scoop",
         "x": 483.0625,
         "y": 296.78125,
         "name": "SCOOP Container (rare weapon)",
@@ -72678,7 +72678,7 @@
     },
     {
         "id": "scoop-container-136",
-        "kind": "other",
+        "kind": "scoop",
         "x": 507,
         "y": 540.96875,
         "name": "SCOOP Container (construction site, '72 Cliffhanger)",
@@ -72808,7 +72808,7 @@
     },
     {
         "id": "scoop-container-137",
-        "kind": "other",
+        "kind": "scoop",
         "x": 369.40625,
         "y": 612.6875,
         "name": "SCOOP Box (Marina warehouse)",
@@ -72848,7 +72848,7 @@
     },
     {
         "id": "scoop-container-138",
-        "kind": "other",
+        "kind": "scoop",
         "x": 368.71875,
         "y": 613.625,
         "name": "SCOOP Box (Marina warehouse entrance)",
@@ -72878,7 +72878,7 @@
     },
     {
         "id": "scoop-container-139",
-        "kind": "other",
+        "kind": "scoop",
         "x": 552.78125,
         "y": 532.28125,
         "name": "SCOOP Container ($3,000)",
@@ -73828,7 +73828,7 @@
     },
     {
         "id": "scoop-container-140",
-        "kind": "other",
+        "kind": "scoop",
         "x": 548.1875,
         "y": 522,
         "name": "SCOOP Container (crane)",
@@ -74208,7 +74208,7 @@
     },
     {
         "id": "scoop-container-141",
-        "kind": "other",
+        "kind": "scoop",
         "x": 501.8125,
         "y": 497.96875,
         "name": "SCOOP Box (Sahara Arena loading bay)",
@@ -74258,7 +74258,7 @@
     },
     {
         "id": "scoop-container-142",
-        "kind": "other",
+        "kind": "scoop",
         "x": 549.1875,
         "y": 527.25,
         "name": "SCOOP Container (chocolate bars)",
@@ -74268,7 +74268,7 @@
     },
     {
         "id": "scoop-container-143",
-        "kind": "other",
+        "kind": "scoop",
         "x": 539.84375,
         "y": 523.0625,
         "name": "SCOOP Container (3 bricks of cocaine)",
@@ -74278,7 +74278,7 @@
     },
     {
         "id": "scoop-container-144",
-        "kind": "other",
+        "kind": "scoop",
         "x": 534.78125,
         "y": 527.3125,
         "name": "SCOOP Container (scuba gear)",
@@ -74308,7 +74308,7 @@
     },
     {
         "id": "scoop-container-145",
-        "kind": "other",
+        "kind": "scoop",
         "x": 301.34375,
         "y": 433.84375,
         "name": "SCOOP Container (sticky bombs, drift car garage)",
@@ -74358,7 +74358,7 @@
     },
     {
         "id": "scoop-container-146",
-        "kind": "other",
+        "kind": "scoop",
         "x": 450.03125,
         "y": 251.59375,
         "name": "SCOOP Container (visible from the water)",
@@ -74488,7 +74488,7 @@
     },
     {
         "id": "scoop-container-147",
-        "kind": "other",
+        "kind": "scoop",
         "x": 516.875,
         "y": 569.03125,
         "name": "SCOOP Containers",
@@ -74698,7 +74698,7 @@
     },
     {
         "id": "scoop-container-148",
-        "kind": "other",
+        "kind": "scoop",
         "x": 538.8125,
         "y": 467.21875,
         "name": "SCOOP Containers (wasteland)",
@@ -74848,7 +74848,7 @@
     },
     {
         "id": "scoop-container-149",
-        "kind": "other",
+        "kind": "scoop",
         "x": 567.65625,
         "y": 540.90625,
         "name": "SCOOP Container (North Dalton Island)",
@@ -74878,7 +74878,7 @@
     },
     {
         "id": "scoop-container-150",
-        "kind": "other",
+        "kind": "scoop",
         "x": 567.5625,
         "y": 540.0625,
         "name": "SCOOP Crate (North Dalton Island)",
@@ -74998,7 +74998,7 @@
     },
     {
         "id": "scoop-container-151",
-        "kind": "other",
+        "kind": "scoop",
         "x": 420.53125,
         "y": 622.28125,
         "name": "SCOOP Container (BF Bandito muck spreader)",
@@ -75088,7 +75088,7 @@
     },
     {
         "id": "scoop-container-152",
-        "kind": "other",
+        "kind": "scoop",
         "x": 301.28125,
         "y": 389.375,
         "name": "SCOOP Container (behind the red shed)",
@@ -75568,7 +75568,7 @@
     },
     {
         "id": "scoop-container-153",
-        "kind": "other",
+        "kind": "scoop",
         "x": 421.1875,
         "y": 307.28125,
         "name": "SCOOP Crate (cocaine)",
@@ -75678,7 +75678,7 @@
     },
     {
         "id": "scoop-container-154",
-        "kind": "other",
+        "kind": "scoop",
         "x": 486.3125,
         "y": 498.0625,
         "name": "SCOOP Container (roadside)",
@@ -75718,7 +75718,7 @@
     },
     {
         "id": "scoop-container-155",
-        "kind": "other",
+        "kind": "scoop",
         "x": 400.625,
         "y": 398.1875,
         "name": "SCOOP Wooden Box (medicine)",
@@ -77428,7 +77428,7 @@
     },
     {
         "id": "scoop-container-156",
-        "kind": "other",
+        "kind": "scoop",
         "x": 486.125,
         "y": 442.09375,
         "name": "SCOOP Container (cocaine)",
@@ -77608,7 +77608,7 @@
     },
     {
         "id": "scoop-container-157",
-        "kind": "other",
+        "kind": "scoop",
         "x": 481.65625,
         "y": 520.46875,
         "name": "Scoop Container",
@@ -77808,7 +77808,7 @@
     },
     {
         "id": "scoop-container-158",
-        "kind": "other",
+        "kind": "scoop",
         "x": 411,
         "y": 372.1875,
         "name": "Scoop container use cutting wheel",
@@ -77868,7 +77868,7 @@
     },
     {
         "id": "scoop-container-159",
-        "kind": "other",
+        "kind": "scoop",
         "x": 534.5625,
         "y": 539.1875,
         "name": "Scoop Container (On Ship)",
@@ -77938,7 +77938,7 @@
     },
     {
         "id": "scoop-container-160",
-        "kind": "other",
+        "kind": "scoop",
         "x": 313.625,
         "y": 522.25,
         "name": "Scoop container",
@@ -77968,7 +77968,7 @@
     },
     {
         "id": "scoop-container-161",
-        "kind": "other",
+        "kind": "scoop",
         "x": 316.34375,
         "y": 517.125,
         "name": "Scoop box",
@@ -78008,7 +78008,7 @@
     },
     {
         "id": "scoop-container-162",
-        "kind": "other",
+        "kind": "scoop",
         "x": 464,
         "y": 489.5,
         "name": "Scoop container",
@@ -78058,7 +78058,7 @@
     },
     {
         "id": "scoop-container-163",
-        "kind": "other",
+        "kind": "scoop",
         "x": 485.96875,
         "y": 441.96875,
         "name": "Loop containers",
@@ -78108,7 +78108,7 @@
     },
     {
         "id": "scoop-container-164",
-        "kind": "other",
+        "kind": "scoop",
         "x": 323.34375,
         "y": 520.40625,
         "name": "Scoop box",
@@ -78138,7 +78138,7 @@
     },
     {
         "id": "scoop-container-165",
-        "kind": "other",
+        "kind": "scoop",
         "x": 438.53125,
         "y": 465.59375,
         "name": "SCOOP Container",
@@ -78158,7 +78158,7 @@
     },
     {
         "id": "scoop-container-166",
-        "kind": "other",
+        "kind": "scoop",
         "x": 439.96875,
         "y": 496.0625,
         "name": "SCOOP box",
@@ -78188,7 +78188,7 @@
     },
     {
         "id": "scoop-container-167",
-        "kind": "other",
+        "kind": "scoop",
         "x": 343.1875,
         "y": 514.28125,
         "name": "Scoop box",
@@ -78218,7 +78218,7 @@
     },
     {
         "id": "scoop-container-172",
-        "kind": "other",
+        "kind": "scoop",
         "x": 396.59375,
         "y": 294.9375,
         "name": "SCOOP Container",
@@ -78268,7 +78268,7 @@
     },
     {
         "id": "scoop-container-168",
-        "kind": "other",
+        "kind": "scoop",
         "x": 466.0625,
         "y": 425.28125,
         "name": "SCOOP Box (Cigarettes)",
@@ -78288,7 +78288,7 @@
     },
     {
         "id": "scoop-container-169",
-        "kind": "other",
+        "kind": "scoop",
         "x": 436.6875,
         "y": 494.75,
         "name": "Scoop Container - Explosives",
@@ -78348,7 +78348,7 @@
     },
     {
         "id": "scoop-container-170",
-        "kind": "other",
+        "kind": "scoop",
         "x": 445.28125,
         "y": 491.84375,
         "name": "Scoop Container - Train Yard",
@@ -78688,7 +78688,7 @@
     },
     {
         "id": "scoop-container-171",
-        "kind": "other",
+        "kind": "scoop",
         "x": 459.6875,
         "y": 510.78125,
         "name": "Box",
@@ -78938,7 +78938,7 @@
     },
     {
         "id": "scoop-container-173",
-        "kind": "other",
+        "kind": "scoop",
         "x": 304.15625,
         "y": 429.125,
         "name": "SCOOP Container (Gellhorn Raceway)",
@@ -78978,7 +78978,7 @@
     },
     {
         "id": "scoop-container-174",
-        "kind": "other",
+        "kind": "scoop",
         "x": 275.5625,
         "y": 451.125,
         "name": "SCOOP Container (warehouse)",
@@ -79018,7 +79018,7 @@
     },
     {
         "id": "scoop-container-175",
-        "kind": "other",
+        "kind": "scoop",
         "x": 493.8125,
         "y": 491.25,
         "name": "SCOOP Container (garage)",
@@ -79088,7 +79088,7 @@
     },
     {
         "id": "scoop-container-176",
-        "kind": "other",
+        "kind": "scoop",
         "x": 459.34375,
         "y": 248.125,
         "name": "SCOOP Container",
@@ -79298,7 +79298,7 @@
     },
     {
         "id": "scoop-container-178",
-        "kind": "other",
+        "kind": "scoop",
         "x": 322.125,
         "y": 375.78125,
         "name": "SCOOP Container (behind the motel)",
@@ -79348,7 +79348,7 @@
     },
     {
         "id": "scoop-container-179",
-        "kind": "other",
+        "kind": "scoop",
         "x": 393.25,
         "y": 378.75,
         "name": "SCOOP Container (behind the barn)",
@@ -79788,7 +79788,7 @@
     },
     {
         "id": "scoop-container-180",
-        "kind": "other",
+        "kind": "scoop",
         "x": 361.375,
         "y": 564.28125,
         "name": "SCOOP Container (Molotovs)",
@@ -79908,7 +79908,7 @@
     },
     {
         "id": "scoop-container-181",
-        "kind": "other",
+        "kind": "scoop",
         "x": 381.96875,
         "y": 605.3125,
         "name": "SCOOP Container (RV park)",
@@ -79988,7 +79988,7 @@
     },
     {
         "id": "scoop-container-182",
-        "kind": "other",
+        "kind": "scoop",
         "x": 476.21875,
         "y": 588.5625,
         "name": "SCOOP Container (Peacock Estates)",
@@ -80178,7 +80178,7 @@
     },
     {
         "id": "scoop-container-183",
-        "kind": "other",
+        "kind": "scoop",
         "x": 331.59375,
         "y": 593.5,
         "name": "SCOOP Container (blocked)",
@@ -80238,7 +80238,7 @@
     },
     {
         "id": "scoop-container-184",
-        "kind": "other",
+        "kind": "scoop",
         "x": 460.46875,
         "y": 487.90625,
         "name": "SCOOP Container (on the boat)",
@@ -80428,7 +80428,7 @@
     },
     {
         "id": "scoop-container-185",
-        "kind": "other",
+        "kind": "scoop",
         "x": 369.21875,
         "y": 297.59375,
         "name": "SCOOP Container (Mount Kalaga roadside)",
@@ -80518,7 +80518,7 @@
     },
     {
         "id": "scoop-container-186",
-        "kind": "other",
+        "kind": "scoop",
         "x": 413.5625,
         "y": 242.625,
         "name": "SCOOP Container (beach)",
@@ -80548,7 +80548,7 @@
     },
     {
         "id": "scoop-container-187",
-        "kind": "other",
+        "kind": "scoop",
         "x": 562.34375,
         "y": 513.5625,
         "name": "SCOOP Container (top of the building)",
@@ -80748,7 +80748,7 @@
     },
     {
         "id": "scoop-container-188",
-        "kind": "other",
+        "kind": "scoop",
         "x": 340.34375,
         "y": 529.78125,
         "name": "SCOOP Container (jewelry)",
@@ -80758,7 +80758,7 @@
     },
     {
         "id": "scoop-container-189",
-        "kind": "other",
+        "kind": "scoop",
         "x": 472.09375,
         "y": 312.03125,
         "name": "SCOOP Crate (behind the citrus store)",
@@ -80968,7 +80968,7 @@
     },
     {
         "id": "scoop-container-190",
-        "kind": "other",
+        "kind": "scoop",
         "x": 503.03125,
         "y": 384.375,
         "name": "SCOOP Container (shopping plaza)",
@@ -80998,7 +80998,7 @@
     },
     {
         "id": "scoop-container-191",
-        "kind": "other",
+        "kind": "scoop",
         "x": 461.46875,
         "y": 251.25,
         "name": "SCOOP Container (above the bunker)",
@@ -81428,7 +81428,7 @@
     },
     {
         "id": "scoop-container-192",
-        "kind": "other",
+        "kind": "scoop",
         "x": 451.40625,
         "y": 309.5,
         "name": "SCOOP Container (beers and a cash box)",
@@ -81628,7 +81628,7 @@
     },
     {
         "id": "scoop-container-193",
-        "kind": "other",
+        "kind": "scoop",
         "x": 282.96875,
         "y": 705.75,
         "name": "SCOOP Container (medkits)",
@@ -81688,7 +81688,7 @@
     },
     {
         "id": "scoop-container-194",
-        "kind": "other",
+        "kind": "scoop",
         "x": 461.5,
         "y": 542.1875,
         "name": "SCOOP Container (wallet)",
@@ -81708,7 +81708,7 @@
     },
     {
         "id": "scoop-container-195",
-        "kind": "other",
+        "kind": "scoop",
         "x": 409.375,
         "y": 512.375,
         "name": "SCOOP Container (cocaine)",
@@ -81838,7 +81838,7 @@
     },
     {
         "id": "scoop-container-196",
-        "kind": "other",
+        "kind": "scoop",
         "x": 443.03125,
         "y": 323.96875,
         "name": "SCOOP Crate (shed)",
@@ -82028,7 +82028,7 @@
     },
     {
         "id": "scoop-container-198",
-        "kind": "other",
+        "kind": "scoop",
         "x": 513.15625,
         "y": 441.65625,
         "name": "SCOOP Container (construction site, 14th floor)",
@@ -82158,7 +82158,7 @@
     },
     {
         "id": "scoop-container-199",
-        "kind": "other",
+        "kind": "scoop",
         "x": 431.40625,
         "y": 579.65625,
         "name": "SCOOP Container (blocked by crates)",
@@ -82288,7 +82288,7 @@
     },
     {
         "id": "scoop-container-200",
-        "kind": "other",
+        "kind": "scoop",
         "x": 526.5,
         "y": 409.375,
         "name": "SCOOP Container (boat storage)",
@@ -82298,7 +82298,7 @@
     },
     {
         "id": "scoop-container-201",
-        "kind": "other",
+        "kind": "scoop",
         "x": 498,
         "y": 363.28125,
         "name": "SCOOP Container (Molotovs)",
@@ -82428,7 +82428,7 @@
     },
     {
         "id": "scoop-container-202",
-        "kind": "other",
+        "kind": "scoop",
         "x": 400.375,
         "y": 603.78125,
         "name": "SCOOP Box (Marshland sign)",
@@ -82588,7 +82588,7 @@
     },
     {
         "id": "scoop-container-203",
-        "kind": "other",
+        "kind": "scoop",
         "x": 464.34375,
         "y": 504,
         "name": "SCOOP Crate (two bricks of cocaine)",
@@ -82728,7 +82728,7 @@
     },
     {
         "id": "scoop-container-204",
-        "kind": "other",
+        "kind": "scoop",
         "x": 266.8125,
         "y": 377.15625,
         "name": "SCOOP Container (wallet)",
@@ -82838,7 +82838,7 @@
     },
     {
         "id": "scoop-container-205",
-        "kind": "other",
+        "kind": "scoop",
         "x": 271.09375,
         "y": 355.65625,
         "name": "SCOOP Container (top of the stack)",
@@ -83228,7 +83228,7 @@
     },
     {
         "id": "scoop-container-206",
-        "kind": "other",
+        "kind": "scoop",
         "x": 457.46875,
         "y": 227.59375,
         "name": "SCOOP Container (island)",
@@ -83778,7 +83778,7 @@
     },
     {
         "id": "scoop-container-207",
-        "kind": "other",
+        "kind": "scoop",
         "x": 340.9375,
         "y": 546.1875,
         "name": "SCOOP Container",
@@ -83808,7 +83808,7 @@
     },
     {
         "id": "scoop-container-212",
-        "kind": "other",
+        "kind": "scoop",
         "x": 361.59375,
         "y": 524.34375,
         "name": "SCOOP Crate (Molotovs)",
@@ -83888,7 +83888,7 @@
     },
     {
         "id": "scoop-container-209",
-        "kind": "other",
+        "kind": "scoop",
         "x": 572.8125,
         "y": 545.03125,
         "name": "SCOOP Container (forklift)",
@@ -84028,7 +84028,7 @@
     },
     {
         "id": "scoop-container-210",
-        "kind": "other",
+        "kind": "scoop",
         "x": 443.84375,
         "y": 587.84375,
         "name": "SCOOP Container (blocked)",
@@ -84068,7 +84068,7 @@
     },
     {
         "id": "scoop-container-211",
-        "kind": "other",
+        "kind": "scoop",
         "x": 470.25,
         "y": 230.25,
         "name": "SCOOP Container",
@@ -84658,7 +84658,7 @@
     },
     {
         "id": "scoop-container-213",
-        "kind": "other",
+        "kind": "scoop",
         "x": 300.34375,
         "y": 496.125,
         "name": "SCOOP Crate (behind the steps)",
@@ -84678,7 +84678,7 @@
     },
     {
         "id": "scoop-container-208",
-        "kind": "other",
+        "kind": "scoop",
         "x": 403.09375,
         "y": 275.96875,
         "name": "SCOOP Container (ARMS)",
@@ -84858,7 +84858,7 @@
     },
     {
         "id": "scoop-container-214",
-        "kind": "other",
+        "kind": "scoop",
         "x": 401.75,
         "y": 575.11875,
         "name": "SCOOP Box (mechanic's workshop)",
@@ -84908,7 +84908,7 @@
     },
     {
         "id": "scoop-container-215",
-        "kind": "other",
+        "kind": "scoop",
         "x": 450.875,
         "y": 324.09375,
         "name": "SCOOP Container",
@@ -85108,7 +85108,7 @@
     },
     {
         "id": "scoop-container-216",
-        "kind": "other",
+        "kind": "scoop",
         "x": 468.375,
         "y": 485.9375,
         "name": "SCOOP Crate (storage area)",
@@ -85268,7 +85268,7 @@
     },
     {
         "id": "scoop-container-217",
-        "kind": "other",
+        "kind": "scoop",
         "x": 485.40625,
         "y": 504.15625,
         "name": "SCOOP Crate (construction site)",
@@ -85428,7 +85428,7 @@
     },
     {
         "id": "scoop-container-308",
-        "kind": "other",
+        "kind": "scoop",
         "x": 379.21875,
         "y": 505.9375,
         "name": "Cocaine container",
@@ -85438,7 +85438,7 @@
     },
     {
         "id": "scoop-container-309",
-        "kind": "other",
+        "kind": "scoop",
         "x": 574.15625,
         "y": 456.9375,
         "name": "Scoop container",
@@ -85448,7 +85448,7 @@
     },
     {
         "id": "scoop-container-310",
-        "kind": "other",
+        "kind": "scoop",
         "x": 480.03125,
         "y": 476.125,
         "name": "Scoop Molotov",
@@ -85478,7 +85478,7 @@
     },
     {
         "id": "scoop-container-311",
-        "kind": "other",
+        "kind": "scoop",
         "x": 408.90625,
         "y": 675,
         "name": "SCOOP Containers 12.5",
@@ -85488,7 +85488,7 @@
     },
     {
         "id": "scoop-container-312",
-        "kind": "other",
+        "kind": "scoop",
         "x": 573,
         "y": 545.0625,
         "name": "dalton dockyard",
@@ -85508,7 +85508,7 @@
     },
     {
         "id": "scoop-container-313",
-        "kind": "other",
+        "kind": "scoop",
         "x": 496.375,
         "y": 501.65625,
         "name": "Loading bay box",
@@ -85518,7 +85518,7 @@
     },
     {
         "id": "scoop-container-314",
-        "kind": "other",
+        "kind": "scoop",
         "x": 421.375,
         "y": 622.34375,
         "name": "SCOOP Container (Torture Room)",
@@ -85538,7 +85538,7 @@
     },
     {
         "id": "scoop-container-315",
-        "kind": "other",
+        "kind": "scoop",
         "x": 542.09375,
         "y": 423.03125,
         "name": "container with drugs",
@@ -85548,7 +85548,7 @@
     },
     {
         "id": "scoop-container-316",
-        "kind": "other",
+        "kind": "scoop",
         "x": 479.75,
         "y": 306.125,
         "name": "SCOOP Containers (behind the logs)",
@@ -85558,7 +85558,7 @@
     },
     {
         "id": "scoop-container-317",
-        "kind": "other",
+        "kind": "scoop",
         "x": 459.153125,
         "y": 587.296875,
         "name": "Scoop container southside",
@@ -85578,7 +85578,7 @@
     },
     {
         "id": "scoop-container-318",
-        "kind": "other",
+        "kind": "scoop",
         "x": 395.53125,
         "y": 535.75,
         "name": "Scoop Crate",
@@ -85588,7 +85588,7 @@
     },
     {
         "id": "scoop-container-319",
-        "kind": "other",
+        "kind": "scoop",
         "x": 475.90625,
         "y": 524.3125,
         "name": "SCOOP Small Container",
@@ -85598,7 +85598,7 @@
     },
     {
         "id": "scoop-container-320",
-        "kind": "other",
+        "kind": "scoop",
         "x": 350.171875,
         "y": 437.375,
         "name": "Scoop",
@@ -85618,7 +85618,7 @@
     },
     {
         "id": "scoop-container-321",
-        "kind": "other",
+        "kind": "scoop",
         "x": 452.28125,
         "y": 618.65625,
         "name": "SCOOP Box",
@@ -85678,7 +85678,7 @@
     },
     {
         "id": "scoop-container-322",
-        "kind": "other",
+        "kind": "scoop",
         "x": 481.8125,
         "y": 289.8125,
         "name": "Scoop container(hard)",
@@ -85688,7 +85688,7 @@
     },
     {
         "id": "scoop-container-323",
-        "kind": "other",
+        "kind": "scoop",
         "x": 364.28125,
         "y": 525.0625,
         "name": "SCOOP Container",
@@ -85708,7 +85708,7 @@
     },
     {
         "id": "scoop-container-324",
-        "kind": "other",
+        "kind": "scoop",
         "x": 560.09375,
         "y": 478.625,
         "name": "Container car",
@@ -85768,7 +85768,7 @@
     },
     {
         "id": "scoop-container-325",
-        "kind": "other",
+        "kind": "scoop",
         "x": 515.34375,
         "y": 410.6875,
         "name": "SCOOP Box (Explosives)",
@@ -85788,7 +85788,7 @@
     },
     {
         "id": "scoop-container-326",
-        "kind": "other",
+        "kind": "scoop",
         "x": 433.34375,
         "y": 634.4375,
         "name": "Scoop Box behind the house",
@@ -85808,7 +85808,7 @@
     },
     {
         "id": "scoop-container-327",
-        "kind": "other",
+        "kind": "scoop",
         "x": 460.71875,
         "y": 489.03125,
         "name": "Scoop Contanier (Chips)",
@@ -85838,7 +85838,7 @@
     },
     {
         "id": "scoop-container-328",
-        "kind": "other",
+        "kind": "scoop",
         "x": 308.09375,
         "y": 390.09375,
         "name": "scoop box",
@@ -85878,7 +85878,7 @@
     },
     {
         "id": "scoop-container-329",
-        "kind": "other",
+        "kind": "scoop",
         "x": 384.78125,
         "y": 512.4375,
         "name": "SCOOP loot box",
@@ -85908,7 +85908,7 @@
     },
     {
         "id": "scoop-container-330",
-        "kind": "other",
+        "kind": "scoop",
         "x": 350.34375,
         "y": 610.5625,
         "name": "cocaine",
@@ -85918,7 +85918,7 @@
     },
     {
         "id": "scoop-container-331",
-        "kind": "other",
+        "kind": "scoop",
         "x": 342.9375,
         "y": 297.5625,
         "name": "SCOOP Container (Cocaine)",
@@ -85928,7 +85928,7 @@
     },
     {
         "id": "scoop-container-332",
-        "kind": "other",
+        "kind": "scoop",
         "x": 528.0625,
         "y": 534.53125,
         "name": "3x SCOOP Containers",
@@ -85938,7 +85938,7 @@
     },
     {
         "id": "scoop-container-333",
-        "kind": "other",
+        "kind": "scoop",
         "x": 275.4375,
         "y": 351.0625,
         "name": "L33F JO3N1N",
@@ -85948,7 +85948,7 @@
     },
     {
         "id": "scoop-container-334",
-        "kind": "other",
+        "kind": "scoop",
         "x": 300.4375,
         "y": 438.625,
         "name": "SCOOP Crate (Sticky Bombs)",
@@ -85958,7 +85958,7 @@
     },
     {
         "id": "scoop-container-335",
-        "kind": "other",
+        "kind": "scoop",
         "x": 320.8125,
         "y": 348.65625,
         "name": "Sticky Bombs SCOOP Box",
@@ -85968,7 +85968,7 @@
     },
     {
         "id": "scoop-container-336",
-        "kind": "other",
+        "kind": "scoop",
         "x": 465.53125,
         "y": 491.78125,
         "name": "Scoop Container (Over River Scrapyard)",
@@ -85978,7 +85978,7 @@
     },
     {
         "id": "scoop-container-337",
-        "kind": "other",
+        "kind": "scoop",
         "x": 541.90625,
         "y": 423.25,
         "name": "Scoop container",
@@ -85998,7 +85998,7 @@
     },
     {
         "id": "scoop-container-338",
-        "kind": "other",
+        "kind": "scoop",
         "x": 482.40625,
         "y": 472.90625,
         "name": "Scoop Container",
@@ -86048,7 +86048,7 @@
     },
     {
         "id": "scoop-container-339",
-        "kind": "other",
+        "kind": "scoop",
         "x": 458.9375,
         "y": 586.8125,
         "name": "Scoop",
@@ -86068,7 +86068,7 @@
     },
     {
         "id": "scoop-container-340",
-        "kind": "other",
+        "kind": "scoop",
         "x": 442.125,
         "y": 601.65625,
         "name": "SCOOP Container",
@@ -86078,7 +86078,7 @@
     },
     {
         "id": "scoop-container-341",
-        "kind": "other",
+        "kind": "scoop",
         "x": 448.15625,
         "y": 606.375,
         "name": "SCOOP Container",
@@ -86088,7 +86088,7 @@
     },
     {
         "id": "scoop-container-342",
-        "kind": "other",
+        "kind": "scoop",
         "x": 363.15625,
         "y": 453.71875,
         "name": "SCOOP Container",
@@ -86098,7 +86098,7 @@
     },
     {
         "id": "scoop-container-343",
-        "kind": "other",
+        "kind": "scoop",
         "x": 390.240625,
         "y": 576.128125,
         "name": "Royal Sanchez",
@@ -86108,7 +86108,7 @@
     },
     {
         "id": "scoop-container-344",
-        "kind": "other",
+        "kind": "scoop",
         "x": 515.5,
         "y": 377.09375,
         "name": "SCOOP Box (Explosives)",
@@ -86118,7 +86118,7 @@
     },
     {
         "id": "scoop-container-345",
-        "kind": "other",
+        "kind": "scoop",
         "x": 430.875,
         "y": 593.59375,
         "name": "Scoop Wood Box",
@@ -87638,7 +87638,7 @@
     },
     {
         "id": "scoop-container-218",
-        "kind": "other",
+        "kind": "scoop",
         "x": 357.78125,
         "y": 521.15625,
         "name": "SCOOP Container",
@@ -87648,7 +87648,7 @@
     },
     {
         "id": "scoop-container-220",
-        "kind": "other",
+        "kind": "scoop",
         "x": 459.03125,
         "y": 487.4375,
         "name": "SCOOP Container",
@@ -87658,7 +87658,7 @@
     },
     {
         "id": "scoop-container-221",
-        "kind": "other",
+        "kind": "scoop",
         "x": 435.375,
         "y": 332.71875,
         "name": "SCOOP Container",
@@ -87668,7 +87668,7 @@
     },
     {
         "id": "scoop-container-222",
-        "kind": "other",
+        "kind": "scoop",
         "x": 441.84375,
         "y": 591.4375,
         "name": "SCOOP Container",
@@ -87678,7 +87678,7 @@
     },
     {
         "id": "scoop-container-223",
-        "kind": "other",
+        "kind": "scoop",
         "x": 395.34375,
         "y": 581.3125,
         "name": "SCOOP Container",
@@ -87688,7 +87688,7 @@
     },
     {
         "id": "scoop-container-224",
-        "kind": "other",
+        "kind": "scoop",
         "x": 418.21875,
         "y": 416.09375,
         "name": "SCOOP Container",
@@ -87698,7 +87698,7 @@
     },
     {
         "id": "scoop-container-225",
-        "kind": "other",
+        "kind": "scoop",
         "x": 513.5,
         "y": 445.9375,
         "name": "SCOOP Container",
@@ -87708,7 +87708,7 @@
     },
     {
         "id": "scoop-container-226",
-        "kind": "other",
+        "kind": "scoop",
         "x": 422.28125,
         "y": 598.34375,
         "name": "SCOOP Container",
@@ -87718,7 +87718,7 @@
     },
     {
         "id": "scoop-container-227",
-        "kind": "other",
+        "kind": "scoop",
         "x": 352.625,
         "y": 455.125,
         "name": "SCOOP Container",
@@ -87728,7 +87728,7 @@
     },
     {
         "id": "scoop-container-228",
-        "kind": "other",
+        "kind": "scoop",
         "x": 454.8125,
         "y": 601.125,
         "name": "SCOOP Container",
@@ -87738,7 +87738,7 @@
     },
     {
         "id": "scoop-container-229",
-        "kind": "other",
+        "kind": "scoop",
         "x": 373.8125,
         "y": 575.34375,
         "name": "SCOOP Container",
@@ -87748,7 +87748,7 @@
     },
     {
         "id": "scoop-container-230",
-        "kind": "other",
+        "kind": "scoop",
         "x": 439.1875,
         "y": 490.59375,
         "name": "SCOOP Container",
@@ -87758,7 +87758,7 @@
     },
     {
         "id": "scoop-container-231",
-        "kind": "other",
+        "kind": "scoop",
         "x": 465.875,
         "y": 595.0625,
         "name": "SCOOP Container",
@@ -87768,7 +87768,7 @@
     },
     {
         "id": "scoop-container-232",
-        "kind": "other",
+        "kind": "scoop",
         "x": 433.09375,
         "y": 486.46875,
         "name": "SCOOP Container",
@@ -87778,7 +87778,7 @@
     },
     {
         "id": "scoop-container-233",
-        "kind": "other",
+        "kind": "scoop",
         "x": 350.625,
         "y": 611.59375,
         "name": "SCOOP Container",
@@ -87788,7 +87788,7 @@
     },
     {
         "id": "scoop-container-234",
-        "kind": "other",
+        "kind": "scoop",
         "x": 507.40625,
         "y": 540.09375,
         "name": "SCOOP Container",
@@ -87798,7 +87798,7 @@
     },
     {
         "id": "scoop-container-235",
-        "kind": "other",
+        "kind": "scoop",
         "x": 352.65625,
         "y": 461.71875,
         "name": "SCOOP Container",
@@ -87808,7 +87808,7 @@
     },
     {
         "id": "scoop-container-236",
-        "kind": "other",
+        "kind": "scoop",
         "x": 424.09375,
         "y": 602,
         "name": "SCOOP Container",
@@ -87818,7 +87818,7 @@
     },
     {
         "id": "scoop-container-237",
-        "kind": "other",
+        "kind": "scoop",
         "x": 455.875,
         "y": 449.34375,
         "name": "SCOOP Container",
@@ -87828,7 +87828,7 @@
     },
     {
         "id": "scoop-container-238",
-        "kind": "other",
+        "kind": "scoop",
         "x": 328.71875,
         "y": 544.625,
         "name": "SCOOP Container",
@@ -87838,7 +87838,7 @@
     },
     {
         "id": "scoop-container-239",
-        "kind": "other",
+        "kind": "scoop",
         "x": 536.46875,
         "y": 567.78125,
         "name": "SCOOP Container",
@@ -87848,7 +87848,7 @@
     },
     {
         "id": "scoop-container-240",
-        "kind": "other",
+        "kind": "scoop",
         "x": 468.59375,
         "y": 512.90625,
         "name": "SCOOP Container",
@@ -87858,7 +87858,7 @@
     },
     {
         "id": "scoop-container-241",
-        "kind": "other",
+        "kind": "scoop",
         "x": 541.46875,
         "y": 444.21875,
         "name": "SCOOP Container",
@@ -87868,7 +87868,7 @@
     },
     {
         "id": "scoop-container-242",
-        "kind": "other",
+        "kind": "scoop",
         "x": 401.375,
         "y": 544.8125,
         "name": "SCOOP Container",
@@ -87878,7 +87878,7 @@
     },
     {
         "id": "scoop-container-243",
-        "kind": "other",
+        "kind": "scoop",
         "x": 454.875,
         "y": 544,
         "name": "SCOOP Container",
@@ -87888,7 +87888,7 @@
     },
     {
         "id": "scoop-container-244",
-        "kind": "other",
+        "kind": "scoop",
         "x": 354.4375,
         "y": 426.84375,
         "name": "SCOOP Container",
@@ -87898,7 +87898,7 @@
     },
     {
         "id": "scoop-container-245",
-        "kind": "other",
+        "kind": "scoop",
         "x": 346.0625,
         "y": 461.28125,
         "name": "SCOOP Container",
@@ -87908,7 +87908,7 @@
     },
     {
         "id": "scoop-container-246",
-        "kind": "other",
+        "kind": "scoop",
         "x": 504.5,
         "y": 440.90625,
         "name": "SCOOP Container",
@@ -87918,7 +87918,7 @@
     },
     {
         "id": "scoop-container-247",
-        "kind": "other",
+        "kind": "scoop",
         "x": 337.90625,
         "y": 345.3125,
         "name": "SCOOP Container",
@@ -87928,7 +87928,7 @@
     },
     {
         "id": "scoop-container-248",
-        "kind": "other",
+        "kind": "scoop",
         "x": 437.4375,
         "y": 432.15625,
         "name": "SCOOP Container",
@@ -87938,7 +87938,7 @@
     },
     {
         "id": "scoop-container-249",
-        "kind": "other",
+        "kind": "scoop",
         "x": 356,
         "y": 608.375,
         "name": "SCOOP Container",
@@ -87948,7 +87948,7 @@
     },
     {
         "id": "scoop-container-250",
-        "kind": "other",
+        "kind": "scoop",
         "x": 493.96875,
         "y": 441.25,
         "name": "SCOOP Container",
@@ -87958,7 +87958,7 @@
     },
     {
         "id": "scoop-container-251",
-        "kind": "other",
+        "kind": "scoop",
         "x": 448.625,
         "y": 576.25,
         "name": "SCOOP Container",
@@ -87968,7 +87968,7 @@
     },
     {
         "id": "scoop-container-252",
-        "kind": "other",
+        "kind": "scoop",
         "x": 468,
         "y": 617.21875,
         "name": "SCOOP Container",
@@ -87978,7 +87978,7 @@
     },
     {
         "id": "scoop-container-253",
-        "kind": "other",
+        "kind": "scoop",
         "x": 449.65625,
         "y": 498.25,
         "name": "SCOOP Container",
@@ -87988,7 +87988,7 @@
     },
     {
         "id": "scoop-container-254",
-        "kind": "other",
+        "kind": "scoop",
         "x": 479.59375,
         "y": 397.625,
         "name": "SCOOP Container",
@@ -87998,7 +87998,7 @@
     },
     {
         "id": "scoop-container-255",
-        "kind": "other",
+        "kind": "scoop",
         "x": 414.4375,
         "y": 580.90625,
         "name": "SCOOP Container",
@@ -88008,7 +88008,7 @@
     },
     {
         "id": "scoop-container-256",
-        "kind": "other",
+        "kind": "scoop",
         "x": 413.5,
         "y": 425.34375,
         "name": "SCOOP Container",
@@ -88018,7 +88018,7 @@
     },
     {
         "id": "scoop-container-257",
-        "kind": "other",
+        "kind": "scoop",
         "x": 476.40625,
         "y": 525.21875,
         "name": "SCOOP Container",
@@ -88028,7 +88028,7 @@
     },
     {
         "id": "scoop-container-258",
-        "kind": "other",
+        "kind": "scoop",
         "x": 524.5625,
         "y": 555.5625,
         "name": "SCOOP Container",
@@ -88038,7 +88038,7 @@
     },
     {
         "id": "scoop-container-259",
-        "kind": "other",
+        "kind": "scoop",
         "x": 562.15625,
         "y": 540.28125,
         "name": "SCOOP Container",
@@ -88048,7 +88048,7 @@
     },
     {
         "id": "scoop-container-260",
-        "kind": "other",
+        "kind": "scoop",
         "x": 554.5,
         "y": 494.90625,
         "name": "SCOOP Container",
@@ -88058,7 +88058,7 @@
     },
     {
         "id": "scoop-container-261",
-        "kind": "other",
+        "kind": "scoop",
         "x": 446.21875,
         "y": 483.25,
         "name": "SCOOP Container",
@@ -88068,7 +88068,7 @@
     },
     {
         "id": "scoop-container-262",
-        "kind": "other",
+        "kind": "scoop",
         "x": 356.4375,
         "y": 615.25,
         "name": "SCOOP Container",
@@ -88078,7 +88078,7 @@
     },
     {
         "id": "scoop-container-263",
-        "kind": "other",
+        "kind": "scoop",
         "x": 417.3125,
         "y": 576.65625,
         "name": "SCOOP Container",
@@ -88088,7 +88088,7 @@
     },
     {
         "id": "scoop-container-264",
-        "kind": "other",
+        "kind": "scoop",
         "x": 218.40625,
         "y": 427.75,
         "name": "SCOOP Container",
@@ -88098,7 +88098,7 @@
     },
     {
         "id": "scoop-container-265",
-        "kind": "other",
+        "kind": "scoop",
         "x": 462.5625,
         "y": 542.28125,
         "name": "SCOOP Container",
@@ -88108,7 +88108,7 @@
     },
     {
         "id": "scoop-container-266",
-        "kind": "other",
+        "kind": "scoop",
         "x": 317.34375,
         "y": 397,
         "name": "SCOOP Container",
@@ -88118,7 +88118,7 @@
     },
     {
         "id": "scoop-container-267",
-        "kind": "other",
+        "kind": "scoop",
         "x": 443.59375,
         "y": 476.46875,
         "name": "SCOOP Container",
@@ -88128,7 +88128,7 @@
     },
     {
         "id": "scoop-container-268",
-        "kind": "other",
+        "kind": "scoop",
         "x": 442.25,
         "y": 488.5625,
         "name": "SCOOP Container",
@@ -88138,7 +88138,7 @@
     },
     {
         "id": "scoop-container-269",
-        "kind": "other",
+        "kind": "scoop",
         "x": 355.9375,
         "y": 461.4375,
         "name": "SCOOP Container",
@@ -88148,7 +88148,7 @@
     },
     {
         "id": "scoop-container-272",
-        "kind": "other",
+        "kind": "scoop",
         "x": 415.78125,
         "y": 414.5625,
         "name": "SCOOP Container",
@@ -88158,7 +88158,7 @@
     },
     {
         "id": "scoop-container-273",
-        "kind": "other",
+        "kind": "scoop",
         "x": 530.09375,
         "y": 550.21875,
         "name": "SCOOP Container",
@@ -88168,7 +88168,7 @@
     },
     {
         "id": "scoop-container-274",
-        "kind": "other",
+        "kind": "scoop",
         "x": 325.375,
         "y": 530.53125,
         "name": "SCOOP Container",
@@ -88178,7 +88178,7 @@
     },
     {
         "id": "scoop-container-275",
-        "kind": "other",
+        "kind": "scoop",
         "x": 382.9375,
         "y": 414.375,
         "name": "SCOOP Container",
@@ -88188,7 +88188,7 @@
     },
     {
         "id": "scoop-container-276",
-        "kind": "other",
+        "kind": "scoop",
         "x": 464.125,
         "y": 537.1875,
         "name": "SCOOP Container",
@@ -88198,7 +88198,7 @@
     },
     {
         "id": "scoop-container-277",
-        "kind": "other",
+        "kind": "scoop",
         "x": 524,
         "y": 523.34375,
         "name": "SCOOP Container",
@@ -88208,7 +88208,7 @@
     },
     {
         "id": "scoop-container-278",
-        "kind": "other",
+        "kind": "scoop",
         "x": 365.03125,
         "y": 453.84375,
         "name": "SCOOP Container",
@@ -88218,7 +88218,7 @@
     },
     {
         "id": "scoop-container-279",
-        "kind": "other",
+        "kind": "scoop",
         "x": 316.09375,
         "y": 723.90625,
         "name": "SCOOP Container",
@@ -88228,7 +88228,7 @@
     },
     {
         "id": "scoop-container-280",
-        "kind": "other",
+        "kind": "scoop",
         "x": 324.34375,
         "y": 588.3125,
         "name": "SCOOP Container",
@@ -88238,7 +88238,7 @@
     },
     {
         "id": "scoop-container-281",
-        "kind": "other",
+        "kind": "scoop",
         "x": 451.65625,
         "y": 639.65625,
         "name": "SCOOP Container",
@@ -88248,7 +88248,7 @@
     },
     {
         "id": "scoop-container-282",
-        "kind": "other",
+        "kind": "scoop",
         "x": 441.5,
         "y": 688.84375,
         "name": "SCOOP Container",
@@ -88258,7 +88258,7 @@
     },
     {
         "id": "scoop-container-283",
-        "kind": "other",
+        "kind": "scoop",
         "x": 491.8125,
         "y": 504.65625,
         "name": "SCOOP Container",
@@ -88268,7 +88268,7 @@
     },
     {
         "id": "scoop-container-284",
-        "kind": "other",
+        "kind": "scoop",
         "x": 422.5,
         "y": 410.59375,
         "name": "SCOOP Container",
@@ -88278,7 +88278,7 @@
     },
     {
         "id": "scoop-container-285",
-        "kind": "other",
+        "kind": "scoop",
         "x": 323.65625,
         "y": 443.78125,
         "name": "SCOOP Container",
@@ -88288,7 +88288,7 @@
     },
     {
         "id": "scoop-container-286",
-        "kind": "other",
+        "kind": "scoop",
         "x": 425.53125,
         "y": 621.90625,
         "name": "SCOOP Container",
@@ -88298,7 +88298,7 @@
     },
     {
         "id": "scoop-container-288",
-        "kind": "other",
+        "kind": "scoop",
         "x": 383.96875,
         "y": 497.3125,
         "name": "SCOOP Container",
@@ -88308,7 +88308,7 @@
     },
     {
         "id": "scoop-container-289",
-        "kind": "other",
+        "kind": "scoop",
         "x": 490.5,
         "y": 392.15625,
         "name": "SCOOP Container",
@@ -88318,7 +88318,7 @@
     },
     {
         "id": "scoop-container-290",
-        "kind": "other",
+        "kind": "scoop",
         "x": 354.6875,
         "y": 545.9375,
         "name": "SCOOP Container",
@@ -88328,7 +88328,7 @@
     },
     {
         "id": "scoop-container-291",
-        "kind": "other",
+        "kind": "scoop",
         "x": 484.8125,
         "y": 305.375,
         "name": "SCOOP Container",
@@ -88338,7 +88338,7 @@
     },
     {
         "id": "scoop-container-292",
-        "kind": "other",
+        "kind": "scoop",
         "x": 316.9375,
         "y": 528.78125,
         "name": "SCOOP Container",
@@ -88348,7 +88348,7 @@
     },
     {
         "id": "scoop-container-293",
-        "kind": "other",
+        "kind": "scoop",
         "x": 471.3125,
         "y": 469.3125,
         "name": "SCOOP Container",
@@ -88358,7 +88358,7 @@
     },
     {
         "id": "scoop-container-294",
-        "kind": "other",
+        "kind": "scoop",
         "x": 439.53125,
         "y": 485.1875,
         "name": "SCOOP Container",
@@ -88368,7 +88368,7 @@
     },
     {
         "id": "scoop-container-295",
-        "kind": "other",
+        "kind": "scoop",
         "x": 462.53125,
         "y": 502.6875,
         "name": "SCOOP Container",
@@ -88378,7 +88378,7 @@
     },
     {
         "id": "scoop-container-296",
-        "kind": "other",
+        "kind": "scoop",
         "x": 444.84375,
         "y": 497.75,
         "name": "SCOOP Container",
@@ -88388,7 +88388,7 @@
     },
     {
         "id": "scoop-container-297",
-        "kind": "other",
+        "kind": "scoop",
         "x": 452.875,
         "y": 581.28125,
         "name": "SCOOP Container",
@@ -88398,7 +88398,7 @@
     },
     {
         "id": "scoop-container-298",
-        "kind": "other",
+        "kind": "scoop",
         "x": 429.40625,
         "y": 600.90625,
         "name": "SCOOP Container",
@@ -88408,7 +88408,7 @@
     },
     {
         "id": "scoop-container-299",
-        "kind": "other",
+        "kind": "scoop",
         "x": 348.46875,
         "y": 601.28125,
         "name": "SCOOP Container",
@@ -88418,7 +88418,7 @@
     },
     {
         "id": "scoop-container-300",
-        "kind": "other",
+        "kind": "scoop",
         "x": 333.4375,
         "y": 596.34375,
         "name": "SCOOP Container",
@@ -88428,7 +88428,7 @@
     },
     {
         "id": "scoop-container-303",
-        "kind": "other",
+        "kind": "scoop",
         "x": 474.65625,
         "y": 605.25,
         "name": "SCOOP Container",
@@ -88438,7 +88438,7 @@
     },
     {
         "id": "scoop-container-305",
-        "kind": "other",
+        "kind": "scoop",
         "x": 467.28125,
         "y": 503.46875,
         "name": "SCOOP Container",
@@ -88448,7 +88448,7 @@
     },
     {
         "id": "scoop-container-306",
-        "kind": "other",
+        "kind": "scoop",
         "x": 400.1875,
         "y": 266.6875,
         "name": "SCOOP Container",
@@ -89918,7 +89918,7 @@
     },
     {
         "id": "scoop-container-346",
-        "kind": "other",
+        "kind": "scoop",
         "x": 292.8125,
         "y": 366.09375,
         "name": "SCOOP Container (container ship deck)",
@@ -90068,7 +90068,7 @@
     },
     {
         "id": "scoop-container-347",
-        "kind": "other",
+        "kind": "scoop",
         "x": 484.1875,
         "y": 556.875,
         "name": "SCOOP Container (6th floor)",
@@ -90248,7 +90248,7 @@
     },
     {
         "id": "scoop-container-348",
-        "kind": "other",
+        "kind": "scoop",
         "x": 342.375,
         "y": 475.6875,
         "name": "SCOOP Crate (Hog House back yard)",
@@ -90398,7 +90398,7 @@
     },
     {
         "id": "scoop-container-349",
-        "kind": "other",
+        "kind": "scoop",
         "x": 448.6875,
         "y": 581.5625,
         "name": "SCOOP Container (car park east of the cemetery)",
@@ -91108,7 +91108,7 @@
     },
     {
         "id": "scoop-container-350",
-        "kind": "other",
+        "kind": "scoop",
         "x": 419.65625,
         "y": 278.34375,
         "name": "SCOOP Crate (barn)",
@@ -92278,7 +92278,7 @@
     },
     {
         "id": "scoop-container-304",
-        "kind": "other",
+        "kind": "scoop",
         "x": 536.46875,
         "y": 567.46875,
         "name": "SCOOP Crate",
@@ -92978,7 +92978,7 @@
     },
     {
         "id": "scoop-container-351",
-        "kind": "other",
+        "kind": "scoop",
         "x": 424.6875,
         "y": 566.53125,
         "name": "SCOOP Crate",
@@ -93718,7 +93718,7 @@
     },
     {
         "id": "scoop-container-352",
-        "kind": "other",
+        "kind": "scoop",
         "x": 420.15625,
         "y": 439.96875,
         "name": "SCOOP Box (sticky bombs)",
@@ -93918,7 +93918,7 @@
     },
     {
         "id": "scoop-container-353",
-        "kind": "other",
+        "kind": "scoop",
         "x": 436.53125,
         "y": 569.03125,
         "name": "SCOOP Box (sticky bombs)",
@@ -94528,7 +94528,7 @@
     },
     {
         "id": "scoop-container-354",
-        "kind": "other",
+        "kind": "scoop",
         "x": 433.53125,
         "y": 226.71875,
         "name": "SCOOP Container",
@@ -95088,7 +95088,7 @@
     },
     {
         "id": "scoop-container-355",
-        "kind": "other",
+        "kind": "scoop",
         "x": 421.5,
         "y": 412.5,
         "name": "SCOOP Container (train tracks)",
@@ -95278,7 +95278,7 @@
     },
     {
         "id": "scoop-container-356",
-        "kind": "other",
+        "kind": "scoop",
         "x": 421.5625,
         "y": 382.4375,
         "name": "SCOOP Container",
@@ -95528,7 +95528,7 @@
     },
     {
         "id": "scoop-container-357",
-        "kind": "other",
+        "kind": "scoop",
         "x": 433.875,
         "y": 595.59375,
         "name": "SCOOP Wood Box (behind the cabin)",
@@ -96108,7 +96108,7 @@
     },
     {
         "id": "scoop-container-358",
-        "kind": "other",
+        "kind": "scoop",
         "x": 406.125,
         "y": 582.5625,
         "name": "SCOOP Crate (car parts)",
@@ -96418,7 +96418,7 @@
     },
     {
         "id": "scoop-container-359",
-        "kind": "other",
+        "kind": "scoop",
         "x": 495.5,
         "y": 374,
         "name": "SCOOP Container (yellow box and shovel)",
@@ -96598,7 +96598,7 @@
     },
     {
         "id": "scoop-container-360",
-        "kind": "other",
+        "kind": "scoop",
         "x": 543.71875,
         "y": 411.5,
         "name": "SCOOP Crate (Flamingo Island seaplanes)",
@@ -96658,7 +96658,7 @@
     },
     {
         "id": "scoop-container-361",
-        "kind": "other",
+        "kind": "scoop",
         "x": 544.375,
         "y": 442.5625,
         "name": "SCOOP Container (medical supplies)",
@@ -96848,7 +96848,7 @@
     },
     {
         "id": "scoop-container-362",
-        "kind": "other",
+        "kind": "scoop",
         "x": 376.28125,
         "y": 520.875,
         "name": "SCOOP Container",
@@ -96878,7 +96878,7 @@
     },
     {
         "id": "scoop-container-363",
-        "kind": "other",
+        "kind": "scoop",
         "x": 542.9375,
         "y": 519.8125,
         "name": "SCOOP Crate (behind the chain-link fence)",
@@ -97998,7 +97998,7 @@
     },
     {
         "id": "scoop-container-364",
-        "kind": "other",
+        "kind": "scoop",
         "x": 347.75,
         "y": 538.6875,
         "name": "SCOOP Container (on top of containers)",
@@ -98018,7 +98018,7 @@
     },
     {
         "id": "scoop-container-365",
-        "kind": "other",
+        "kind": "scoop",
         "x": 396,
         "y": 337.84375,
         "name": "SCOOP Container (hangar entrance)",
@@ -98028,7 +98028,7 @@
     },
     {
         "id": "scoop-container-366",
-        "kind": "other",
+        "kind": "scoop",
         "x": 266,
         "y": 364.71875,
         "name": "SCOOP Container (Cuban Hermes)",
@@ -98068,7 +98068,7 @@
     },
     {
         "id": "scoop-container-367",
-        "kind": "other",
+        "kind": "scoop",
         "x": 382.96875,
         "y": 294.125,
         "name": "SCOOP Container (lumber yard)",
@@ -98558,7 +98558,7 @@
     },
     {
         "id": "scoop-container-368",
-        "kind": "other",
+        "kind": "scoop",
         "x": 559.625,
         "y": 502.03125,
         "name": "SCOOP Container (explosives)",
@@ -98588,7 +98588,7 @@
     },
     {
         "id": "scoop-container-369",
-        "kind": "other",
+        "kind": "scoop",
         "x": 449.3125,
         "y": 501.28125,
         "name": "SCOOP Crate (warehouse)",
@@ -98888,7 +98888,7 @@
     },
     {
         "id": "scoop-container-370",
-        "kind": "other",
+        "kind": "scoop",
         "x": 424.90625,
         "y": 536.65625,
         "name": "SCOOP Container (airport)",
@@ -98948,7 +98948,7 @@
     },
     {
         "id": "scoop-container-371",
-        "kind": "other",
+        "kind": "scoop",
         "x": 292.90625,
         "y": 710.40625,
         "name": "SCOOP Container (Duke 556)",
@@ -98968,7 +98968,7 @@
     },
     {
         "id": "scoop-container-372",
-        "kind": "other",
+        "kind": "scoop",
         "x": 287.5,
         "y": 708.28125,
         "name": "SCOOP Container (sticky bombs)",
@@ -98988,7 +98988,7 @@
     },
     {
         "id": "scoop-container-373",
-        "kind": "other",
+        "kind": "scoop",
         "x": 286.5,
         "y": 712.4375,
         "name": "SCOOP Crate (sniper ammo)",
@@ -99038,7 +99038,7 @@
     },
     {
         "id": "scoop-container-374",
-        "kind": "other",
+        "kind": "scoop",
         "x": 524.59375,
         "y": 408.40625,
         "name": "SCOOP Crate (boat storage bay)",
@@ -99068,7 +99068,7 @@
     },
     {
         "id": "scoop-container-375",
-        "kind": "other",
+        "kind": "scoop",
         "x": 291.8125,
         "y": 724.34375,
         "name": "SCOOP Container (ammunition)",
@@ -99288,7 +99288,7 @@
     },
     {
         "id": "scoop-container-376",
-        "kind": "other",
+        "kind": "scoop",
         "x": 304.96875,
         "y": 721.75,
         "name": "SCOOP Container (beer)",
@@ -99438,7 +99438,7 @@
     },
     {
         "id": "scoop-container-377",
-        "kind": "other",
+        "kind": "scoop",
         "x": 477.65625,
         "y": 587.6875,
         "name": "SCOOP Crate (first floor)",
@@ -99458,7 +99458,7 @@
     },
     {
         "id": "scoop-container-378",
-        "kind": "other",
+        "kind": "scoop",
         "x": 465.8125,
         "y": 618.875,
         "name": "SCOOP Container (sticky bombs)",

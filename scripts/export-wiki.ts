@@ -31,6 +31,7 @@ export const WIKI_NAMES: Record<string, [plural: string, singular: string]> = {
   magazine: ["Magazines, Books and Comics", "Magazine, Book or Comic"],
   playlist: ["Unique Playlists", "Unique Playlist"],
   flamingo: ["Cocaine Flamingos", "Cocaine Flamingo"],
+  scoop: ["SCOOP Containers", "SCOOP Container"],
   package: ["Hidden Packages", "Hidden Package"],
   meteorite: ["Meteorites", "Meteorite"],
   treasure: ["Treasures", "Treasure"],
@@ -195,6 +196,7 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp }[] = [
   { title: "Underwater Discoveries", kind: "underwater" },
   { title: "Unique Races", kind: "race" },
   { title: "Meditation Spots", kind: "meditation" },
+  { title: "SCOOP Containers", kind: "scoop" },
 ];
 
 export const SECTION_START =

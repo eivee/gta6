@@ -18,6 +18,14 @@
       "pinnable": true
     },
     {
+      "key": "scoop",
+      "name": "SCOOP containers",
+      "colour": "#fb8500",
+      "icon": "🧰",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
       "key": "waink",
       "name": "WAiNK scans",
       "colour": "#7ae582",
