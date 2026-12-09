@@ -58,7 +58,7 @@ describe("buildWikiMaps", () => {
   });
 
   it("has wiki names for every kind outside Places", () => {
-    expect(Object.keys(WIKI_NAMES)).toHaveLength(35);
+    expect(Object.keys(WIKI_NAMES)).toHaveLength(40);
   });
 
   it("splits a kind into layers by type, and leaves out types no layer matches", () => {

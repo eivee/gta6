@@ -170,6 +170,46 @@
       "pinnable": true
     },
     {
+      "key": "loot",
+      "name": "Yellow loot boxes",
+      "colour": "#ffe066",
+      "icon": "🎁",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "doubloon",
+      "name": "Doubloons",
+      "colour": "#d4a373",
+      "icon": "🪙",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "watch",
+      "name": "Luxury watches",
+      "colour": "#e0e1dd",
+      "icon": "⌚",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "clothing",
+      "name": "Clothing pickups",
+      "colour": "#f28482",
+      "icon": "👕",
+      "group": "Collectibles",
+      "pinnable": true
+    },
+    {
+      "key": "easteregg",
+      "name": "Secrets and easter eggs",
+      "colour": "#b5e48c",
+      "icon": "🥚",
+      "group": "Other",
+      "pinnable": true
+    },
+    {
       "key": "other",
       "name": "Other",
       "colour": "#ffffff",

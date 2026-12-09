@@ -61,6 +61,11 @@ export const WIKI_NAMES: Record<string, [plural: string, singular: string]> = {
   payday: ["Payday Loans", "Payday Loan"],
   underwater: ["Underwater Discoveries", "Underwater Discovery"],
   weapon: ["Weapon Pickups", "Weapon Pickup"],
+  loot: ["Yellow Loot Boxes", "Yellow Loot Box"],
+  doubloon: ["Doubloons", "Doubloon"],
+  watch: ["Luxury Watches", "Luxury Watch"],
+  clothing: ["Clothing Pickups", "Clothing Pickup"],
+  easteregg: ["Secrets and Easter Eggs", "Secret or Easter Egg"],
 };
 
 type Kind = { key: string; colour: string; pinnable: boolean };
@@ -215,7 +220,7 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp; mapOnly?: b
   { title: "Unique Races", kind: "race" },
   { title: "Meditation Spots", kind: "meditation" },
   { title: "SCOOP Containers", kind: "scoop" },
-  { title: "Luxury Watches", kind: "other", type: /^luxury watch$/i }, // filed under Other
+  { title: "Luxury Watches", kind: "watch" },
   { title: "1010 Murals", kind: "mural" },
   { title: "Ahol Street Art", kind: "streetart" },
   { title: "Jason's Magazine Styles", kind: "magazine", type: /^jason's magazine style$/i },
@@ -225,7 +230,7 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp; mapOnly?: b
   { title: "Safehouses in GTA VI", kind: "safehouse" },
   { title: "Fishing", kind: "fishing" },
   { title: "Barbers in GTA VI", kind: "shop", type: /^hair salon$/i },
-  { title: "Secrets and Easter Eggs in GTA VI", kind: "other", type: /^easter egg$/i, mapOnly: true },
+  { title: "Secrets and Easter Eggs in GTA VI", kind: "easteregg", mapOnly: true },
   { title: "Shooting Ranges in GTA VI", kind: "range" },
   { title: "Standard Issue Weapons", kind: "weapon", type: /^weapon pickup$/i, mapOnly: true },
 ];
