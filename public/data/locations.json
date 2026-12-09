@@ -12731,11 +12731,11 @@
     },
     {
         "id": "hidden-package-018",
-        "kind": "package",
+        "kind": "easteregg",
         "x": 387.9,
         "y": 639.6,
         "name": "Easter Egg: Giant Grab",
-        "type": "Hidden package",
+        "type": "Easter Egg",
         "description": "Enter a dead spot and activate the power box, the same one you use when entering the house. Go to the left room, interact with the paper, and use the last word as the computer password. Access the computer to get your sentence. Then, go to the safe in the house and enter the code “0072” to collect your items. Walk to the back, where you can explore for small health items. Find the dock, keep walking, and you’ll find a pin “0212” you will find a mp5 and $10k",
         "screenshot": null,
         "region": "keys",
@@ -12825,11 +12825,11 @@
     },
     {
         "id": "hidden-package-017",
-        "kind": "package",
+        "kind": "clothing",
         "x": 327.6,
         "y": 705.2,
         "name": "Scuba Gear",
-        "type": "Hidden package",
+        "type": "Clothing Pickups",
         "description": "Scuba Gear on the small white boat next to the shack (not the black RIB boat).",
         "screenshot": null,
         "region": "hamlet",
@@ -38482,11 +38482,11 @@
     },
     {
         "id": "hidden-package-022",
-        "kind": "package",
+        "kind": "easteregg",
         "x": 481.8,
         "y": 637.7,
         "name": "Easter Egg: QR Code (NoFlushers)",
-        "type": "Hidden package",
+        "type": "Easter Egg",
         "description": "A QR code on a \"Stop! Don't flush\" poster. It leads to a seized FIB page on Rockstar's website.",
         "screenshot": "screenshots/hidden-package-022.webp",
         "region": "vice",
@@ -42157,11 +42157,11 @@
     },
     {
         "id": "hidden-package-043",
-        "kind": "package",
+        "kind": "clothing",
         "x": 339.53125,
         "y": 698.875,
         "name": "Aviator Sunglasses",
-        "type": "Hidden package",
+        "type": "Clothing Pickups",
         "description": "On a table in a small hut.",
         "screenshot": null,
         "region": "hamlet",
@@ -46608,11 +46608,11 @@
     },
     {
         "id": "hidden-package-072",
-        "kind": "package",
+        "kind": "easteregg",
         "x": 443.28125,
         "y": 682.6875,
         "name": "Easter Egg: Evidence of a Murder",
-        "type": "Hidden package",
+        "type": "Easter Egg",
         "description": "Behind Mandy's house: a plastic drum big enough to fit a person, next to a body-sized patch of dug-up dirt.",
         "screenshot": "screenshots/gta6-hidden-package-072.webp"
     },
@@ -48148,11 +48148,11 @@
     },
     {
         "id": "hidden-package-076",
-        "kind": "package",
+        "kind": "easteregg",
         "x": 432.3125,
         "y": 585,
         "name": "Easter Egg: Bird Nest on the Mast",
-        "type": "Hidden package",
+        "type": "Easter Egg",
         "description": "Climb the mast all the way up to find a nest with an egg. Nothing to keep: you can only throw it.",
         "screenshot": null
     },
@@ -49128,23 +49128,13 @@
     },
     {
         "id": "hidden-package-082",
-        "kind": "package",
+        "kind": "easteregg",
         "x": 373.71875,
         "y": 344.75,
         "name": "Easter Egg: Beeping Bed (observatory)",
-        "type": "Hidden package",
+        "type": "Easter Egg",
         "description": "Enter the dome from the top and go all the way down. Sit on the chair, get up and walk to the bed on the floor to find something to interact with.",
         "screenshot": "screenshots/gta6-hidden-package-082.webp"
-    },
-    {
-        "id": "random-event-181",
-        "kind": "event",
-        "x": 382.25,
-        "y": 455.875,
-        "name": "Van Stuck in the Mud",
-        "type": "Random event",
-        "description": "Push the van out of the mud.",
-        "screenshot": null
     },
     {
         "id": "hidden-package-083",
@@ -49328,11 +49318,11 @@
     },
     {
         "id": "hidden-package-085",
-        "kind": "package",
+        "kind": "clothing",
         "x": 423.59375,
         "y": 616.09375,
         "name": "Gentrificator Mask",
-        "type": "Hidden package",
+        "type": "Clothing Pickups",
         "description": "After the caravan fight, go inside to find a mask you can use to hide your face in robberies.",
         "screenshot": null
     },
@@ -49548,11 +49538,11 @@
     },
     {
         "id": "hidden-package-090",
-        "kind": "package",
+        "kind": "scoop",
         "x": 390.4375,
         "y": 418.125,
         "name": "Scoop Shipping container",
-        "type": "Hidden package",
+        "type": "Scoop Container",
         "description": "Scoop Shipping container Require cutting tool from chapter 3",
         "screenshot": "screenshots/gta6-hidden-package-090.webp"
     },
@@ -49898,7 +49888,7 @@
     },
     {
         "id": "hidden-package-091",
-        "kind": "package",
+        "kind": "easteregg",
         "x": 287.0625,
         "y": 467.21875,
         "name": "Exploding Beached Whale",
@@ -50098,7 +50088,7 @@
     },
     {
         "id": "hidden-package-093",
-        "kind": "package",
+        "kind": "easteregg",
         "x": 442,
         "y": 680.5625,
         "name": "Easter Egg: Sex Dungeon",
@@ -50328,7 +50318,7 @@
     },
     {
         "id": "hidden-package-097",
-        "kind": "package",
+        "kind": "easteregg",
         "x": 304.59375,
         "y": 509.75,
         "name": "Easter Egg: Halloween House",
@@ -50938,7 +50928,7 @@
     },
     {
         "id": "hidden-package-105",
-        "kind": "package",
+        "kind": "easteregg",
         "x": 394.25,
         "y": 380.3125,
         "name": "Easter Egg: Porn Studio Basement",
@@ -51008,7 +50998,7 @@
     },
     {
         "id": "hidden-package-107",
-        "kind": "package",
+        "kind": "easteregg",
         "x": 395.625,
         "y": 469.71875,
         "name": "Lickable Frog",
@@ -53778,7 +53768,7 @@
     },
     {
         "id": "hidden-package-123",
-        "kind": "package",
+        "kind": "easteregg",
         "x": 464.96875,
         "y": 419,
         "name": "Easter Egg: GTA San Andreas Definitive Edition House",
@@ -54268,7 +54258,7 @@
     },
     {
         "id": "hidden-package-128",
-        "kind": "package",
+        "kind": "easteregg",
         "x": 388.03125,
         "y": 640.125,
         "name": "Mutated Giant Crab (research lab)",
@@ -54338,7 +54328,7 @@
     },
     {
         "id": "hidden-package-129",
-        "kind": "package",
+        "kind": "easteregg",
         "x": 298.28125,
         "y": 513.96875,
         "name": "Fountain of Youth",
@@ -55177,16 +55167,6 @@
         "screenshot": "screenshots/gta6-random-event-223.webp"
     },
     {
-        "id": "yellow-loot-box-166",
-        "kind": "loot",
-        "x": 389.375,
-        "y": 433.53125,
-        "name": "Yellow Loot Box",
-        "type": "Yellow Loot Box",
-        "description": "On top of the building; use the ladders at the back.",
-        "screenshot": "screenshots/gta6-yellow-loot-box-166.webp"
-    },
-    {
         "id": "yellow-loot-box-167",
         "kind": "loot",
         "x": 402.1875,
@@ -55244,16 +55224,6 @@
         "name": "SCOOP Container",
         "type": "Scoop Container",
         "description": "Open it with the Cut-Off Tool.",
-        "screenshot": null
-    },
-    {
-        "id": "yellow-loot-box-168",
-        "kind": "loot",
-        "x": 316.78125,
-        "y": 369.75,
-        "name": "Yellow Loot Box",
-        "type": "Yellow Loot Box",
-        "description": "Random contents (a card, cash, jewelry...).",
         "screenshot": null
     },
     {
@@ -56268,11 +56238,11 @@
     },
     {
         "id": "hidden-package-148",
-        "kind": "package",
+        "kind": "clothing",
         "x": 261.59375,
         "y": 363.6875,
         "name": "Scuba Gear",
-        "type": "Hidden package",
+        "type": "Clothing Pickups",
         "description": "",
         "screenshot": "screenshots/gta6-hidden-package-148.webp"
     },
@@ -81778,11 +81748,11 @@
     },
     {
         "id": "hidden-package-281",
-        "kind": "package",
+        "kind": "clothing",
         "x": 512.34375,
         "y": 566.71875,
         "name": "Scuba Gear (garage door)",
-        "type": "Hidden package",
+        "type": "Clothing Pickups",
         "description": "Scuba gear by the garage door.",
         "screenshot": "screenshots/gta6-hidden-package-281.webp"
     },

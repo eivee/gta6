@@ -51,6 +51,9 @@ const KIND_PINS: Record<string, string> = {
   transport: "bus-stop",
   safehouse: "safehouse",
   fence: "fence",
+  loot: "yellow-loot-box",
+  watch: "luxury-watch",
+  easteregg: "easter-egg",
 };
 
 const typeOf = (id: string) => id.replace(/-\d+$/, "");
