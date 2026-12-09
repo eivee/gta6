@@ -37666,8 +37666,8 @@
     {
         "id": "collectible-card-094",
         "kind": "card",
-        "x": 418.9,
-        "y": 638.6,
+        "x": 419.753125,
+        "y": 639.6375,
         "name": "Backyard Wrestling card: J.D. Wild",
         "type": "Backyard Wrestling card",
         "description": "Next to the headless aligator in the wooden shed",
@@ -38942,11 +38942,11 @@
     {
         "id": "card-los-santos-corkers-002",
         "kind": "card",
-        "x": 307.2,
-        "y": 385.8,
+        "x": 433.15625,
+        "y": 615,
         "name": "Los Santos Corkers card: Jesus De Fuente",
         "type": "Los Santos Corkers card",
-        "description": "Climb to the very top of the highest building.",
+        "description": "On the second-floor balcony of the large yellow apartment complex on Galerina St, central Hamlet, at the end of the railing.",
         "screenshot": null,
         "area": "Port Gellhorn",
         "region": "gellhorn",
@@ -42939,8 +42939,8 @@
     {
         "id": "card-los-santos-corkers-008",
         "kind": "card",
-        "x": 415.4375,
-        "y": 612.71875,
+        "x": 418.096875,
+        "y": 613.421875,
         "name": "Los Santos Corkers card: Xavier Gomez",
         "type": "Los Santos Corkers card",
         "description": "",
@@ -44727,12 +44727,12 @@
         "screenshot": null
     },
     {
-        "id": "clothing-071",
-        "kind": "shop",
+        "id": "clothing-pickups-9071",
+        "kind": "other",
         "x": 293.15625,
         "y": 496.5625,
         "name": "Scuba Gear",
-        "type": "Clothes shop",
+        "type": "Clothing Pickups",
         "description": "Open the right-hand garage: the scuba tank is at the back.",
         "screenshot": null
     },
@@ -45587,16 +45587,6 @@
         "screenshot": null
     },
     {
-        "id": "scoop-container-001",
-        "kind": "scoop",
-        "x": 306.78125,
-        "y": 387.46875,
-        "name": "SCOOP Container (billboard)",
-        "type": "Scoop Container",
-        "description": "Open it with the Cut-Off Tool. On top of the billboard. A member found the Bill Norton card (Vice City Flamingos) inside.",
-        "screenshot": null
-    },
-    {
         "id": "yellow-loot-box-008",
         "kind": "other",
         "x": 342.65625,
@@ -46407,16 +46397,6 @@
         "screenshot": null
     },
     {
-        "id": "luxury-watch-005",
-        "kind": "other",
-        "x": 463.5625,
-        "y": 493.5625,
-        "name": "Luxury Watch",
-        "type": "Luxury Watch",
-        "description": "In a room on the top floor, the one with the safe.",
-        "screenshot": null
-    },
-    {
         "id": "hidden-package-067",
         "kind": "package",
         "x": 349.875,
@@ -47017,12 +46997,12 @@
         "screenshot": "screenshots/gta6-meteorite-039.webp"
     },
     {
-        "id": "clothing-072",
-        "kind": "shop",
+        "id": "clothing-pickups-9072",
+        "kind": "other",
         "x": 439.3125,
         "y": 683.375,
         "name": "Scuba Gear",
-        "type": "Clothes shop",
+        "type": "Clothing Pickups",
         "description": "Behind the house.",
         "screenshot": null
     },
@@ -49839,11 +49819,11 @@
     {
         "id": "unique-weapon-033",
         "kind": "weapon",
-        "x": 435.40625,
-        "y": 617.75,
+        "x": 434.125,
+        "y": 616.84375,
         "name": "Marabunta Grande KZ-59",
         "type": "Unique Weapon",
-        "description": "Unique weapon, looted during the Nova Auto Junkyard Illegal Operation, in Hamlet.",
+        "description": "Unique weapon, looted during the Nova Auto Junkyard Illegal Operation, in Hamlet. Under the metal awning, in the center of the yard between the containers, where the M7 members hang out.",
         "screenshot": null
     },
     {
@@ -50655,16 +50635,6 @@
         "type": "Safe",
         "description": "In the 1st floor apartment.; Code: 8880",
         "screenshot": null
-    },
-    {
-        "id": "card-vice-city-narcos-014",
-        "kind": "card",
-        "x": 499.59375,
-        "y": 504.625,
-        "name": "Vice City Narcos card: Christoph Schulz",
-        "type": "Vice City Narcos card",
-        "description": "In the clothing store, on a shelf in the staff area.",
-        "screenshot": "screenshots/gta6-card-vice-city-narcos-014.webp"
     },
     {
         "id": "yellow-loot-box-097",
@@ -58331,9 +58301,9 @@
         "kind": "scoop",
         "x": 307.0625,
         "y": 408.09375,
-        "name": "SCOOP Container (buggy)",
+        "name": "SCOOP Container",
         "type": "Scoop Container",
-        "description": "A buggy inside.",
+        "description": "Random contents.",
         "screenshot": null
     },
     {
@@ -61687,14 +61657,14 @@
         "screenshot": null
     },
     {
-        "id": "clothing-073",
-        "kind": "shop",
+        "id": "clothing-pickups-9073",
+        "kind": "other",
         "x": 415.09375,
         "y": 718.8125,
         "name": "Coastal Auto Care (clothing)",
-        "type": "Clothes shop",
+        "type": "Clothing Pickups",
         "description": "T-shirts, tank tops and a large choice of sunglasses.",
-        "screenshot": "screenshots/gta6-clothing-073.webp"
+        "screenshot": "screenshots/gta6-clothing-pickups-9073.webp"
     },
     {
         "id": "random-event-343",
@@ -61867,14 +61837,14 @@
         "screenshot": "screenshots/gta6-random-event-346.webp"
     },
     {
-        "id": "clothing-074",
-        "kind": "shop",
+        "id": "clothing-pickups-9074",
+        "kind": "other",
         "x": 454.53125,
         "y": 682.59375,
         "name": "Scuba Gear",
-        "type": "Clothes shop",
+        "type": "Clothing Pickups",
         "description": "Next to a circle of chairs.",
-        "screenshot": "screenshots/gta6-clothing-074.webp"
+        "screenshot": "screenshots/gta6-clothing-pickups-9074.webp"
     },
     {
         "id": "style-magazine-003",
@@ -62277,14 +62247,14 @@
         "screenshot": null
     },
     {
-        "id": "clothing-075",
-        "kind": "shop",
+        "id": "clothing-pickups-9075",
+        "kind": "other",
         "x": 407.5,
         "y": 719.25,
         "name": "Scuba Gear (jetty)",
-        "type": "Clothes shop",
+        "type": "Clothing Pickups",
         "description": "On the jetty.",
-        "screenshot": "screenshots/gta6-clothing-075.webp"
+        "screenshot": "screenshots/gta6-clothing-pickups-9075.webp"
     },
     {
         "id": "magazine-098",
@@ -63427,12 +63397,12 @@
         "screenshot": null
     },
     {
-        "id": "clothing-076",
-        "kind": "shop",
+        "id": "clothing-pickups-9076",
+        "kind": "other",
         "x": 347.21875,
         "y": 257.90625,
         "name": "Scuba Gear (shipwreck)",
-        "type": "Clothes shop",
+        "type": "Clothing Pickups",
         "description": "In the container next to the shipwreck.",
         "screenshot": null
     },
@@ -63557,12 +63527,12 @@
         "screenshot": null
     },
     {
-        "id": "clothing-077",
-        "kind": "shop",
+        "id": "clothing-pickups-9077",
+        "kind": "other",
         "x": 428.28125,
         "y": 701.21875,
         "name": "Donnie's Aviators",
-        "type": "Clothes shop",
+        "type": "Clothing Pickups",
         "description": "Inside the trailer.",
         "screenshot": null
     },
@@ -64387,12 +64357,12 @@
         "screenshot": null
     },
     {
-        "id": "clothing-079",
-        "kind": "shop",
+        "id": "clothing-pickups-9079",
+        "kind": "other",
         "x": 375.15625,
         "y": 645.3125,
         "name": "Snakeskin Bucket Hat",
-        "type": "Clothes shop",
+        "type": "Clothing Pickups",
         "description": "On a table in the hut with hanging python skins.",
         "screenshot": null
     },
@@ -65357,12 +65327,12 @@
         "screenshot": "screenshots/gta6-random-event-393.webp"
     },
     {
-        "id": "clothing-080",
-        "kind": "shop",
+        "id": "clothing-pickups-9080",
+        "kind": "other",
         "x": 440.875,
         "y": 680.625,
         "name": "Scuba Gear",
-        "type": "Clothes shop",
+        "type": "Clothing Pickups",
         "description": "",
         "screenshot": null
     },
@@ -65767,12 +65737,12 @@
         "screenshot": null
     },
     {
-        "id": "clothing-078",
-        "kind": "shop",
+        "id": "clothing-pickups-9078",
+        "kind": "other",
         "x": 487.46875,
         "y": 582.28125,
         "name": "Scuba Gear (last dock)",
-        "type": "Clothes shop",
+        "type": "Clothing Pickups",
         "description": "On the last dock.",
         "screenshot": null
     },
@@ -80687,14 +80657,14 @@
         "screenshot": "screenshots/gta6-yellow-loot-box-593.webp"
     },
     {
-        "id": "clothing-081",
-        "kind": "shop",
+        "id": "clothing-pickups-9081",
+        "kind": "other",
         "x": 362.71875,
         "y": 373.21875,
         "name": "Thrillbilly Merch Store",
-        "type": "Clothes shop",
+        "type": "Clothing Pickups",
         "description": "A merch stand selling Thrillbilly-themed clothing.",
-        "screenshot": "screenshots/gta6-clothing-081.webp"
+        "screenshot": "screenshots/gta6-clothing-pickups-9081.webp"
     },
     {
         "id": "random-event-579",
@@ -83957,14 +83927,14 @@
         "screenshot": "screenshots/gta6-armor-spawn-001.webp"
     },
     {
-        "id": "clothing-082",
-        "kind": "shop",
+        "id": "clothing-pickups-9082",
+        "kind": "other",
         "x": 349.3125,
         "y": 620.59375,
         "name": "Scuba Gear",
-        "type": "Clothes shop",
+        "type": "Clothing Pickups",
         "description": "Scuba gear outfit pickup, on the table.",
-        "screenshot": "screenshots/gta6-clothing-082.webp"
+        "screenshot": "screenshots/gta6-clothing-pickups-9082.webp"
     },
     {
         "id": "vehicle-spawn-242",
@@ -94157,14 +94127,14 @@
         "screenshot": "screenshots/gta6-vehicle-spawn-337.webp"
     },
     {
-        "id": "clothing-083",
-        "kind": "shop",
+        "id": "clothing-pickups-9083",
+        "kind": "other",
         "x": 396.09375,
         "y": 610.5625,
         "name": "Scuba Gear",
-        "type": "Clothes shop",
+        "type": "Clothing Pickups",
         "description": "On the boat.",
-        "screenshot": "screenshots/gta6-clothing-083.webp"
+        "screenshot": "screenshots/gta6-clothing-pickups-9083.webp"
     },
     {
         "id": "easter-egg-194",
@@ -94257,14 +94227,14 @@
         "screenshot": "screenshots/gta6-vehicle-spawn-339.webp"
     },
     {
-        "id": "clothing-084",
-        "kind": "shop",
+        "id": "clothing-pickups-9084",
+        "kind": "other",
         "x": 448.78125,
         "y": 689.03125,
         "name": "Scuba Gear",
-        "type": "Clothes shop",
+        "type": "Clothing Pickups",
         "description": "On the boat, next to two blue barrels.",
-        "screenshot": "screenshots/gta6-clothing-084.webp"
+        "screenshot": "screenshots/gta6-clothing-pickups-9084.webp"
     },
     {
         "id": "standout-vehicle-312",
@@ -99335,6 +99305,16 @@
         "type": "Random event",
         "description": "Park here (for example during the side mission to save the chimp): when you come back, a man is asleep in the driver's seat. Wake him and choose whether to help him.",
         "screenshot": "screenshots/gta6-random-event-886.webp"
+    },
+    {
+        "id": "random-event-9001",
+        "kind": "event",
+        "x": 354.6,
+        "y": 372,
+        "name": "Jump Off the Bridge",
+        "type": "Random event",
+        "description": "A couple dares you to jump off the bridge. If you do, they steal your car and leave it about a mile away.",
+        "screenshot": null
     },
     {
         "id": "clothing-pickups-041",
