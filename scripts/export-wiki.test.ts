@@ -34,7 +34,7 @@ const locations = [
 ];
 
 describe("buildWikiMaps", () => {
-  const maps = buildWikiMaps(kinds, locations, [square], "https://github.com/o/r");
+  const maps = buildWikiMaps(kinds, locations, [square]);
 
   it("makes one page per exported kind, named like the wiki's maps", () => {
     expect(maps.map((m) => m.title)).toEqual(["Map:GTA VI: Hidden Packages"]);
@@ -53,8 +53,8 @@ describe("buildWikiMaps", () => {
     expect(inTown.position).toEqual([-64, 64]); // game coordinates, as Map:LeonidaDay uses
   });
 
-  it("credits the source once, in the map description", () => {
-    expect(maps[0].json.description).toContain("[https://github.com/o/r Open GTA 6 Map]");
+  it("carries no credit or link", () => {
+    expect(maps[0].json.description).toBe("");
   });
 
   it("has wiki names for every kind outside Places", () => {
@@ -71,7 +71,6 @@ describe("buildWikiMaps", () => {
         { id: "o1", kind: "fence", type: "Something else", ...at },
       ],
       [square],
-      "https://github.com/o/r",
     )[0].json;
     expect(fences.categories.map((c) => c.name)).toEqual(["Fence", "Pay 'n' Spray"]);
     expect(fences.markers.map((m) => m.categoryId)).toEqual(["1", "2"]);
@@ -89,7 +88,7 @@ describe("buildCompletionMap", () => {
     { id: "weapon-spawn-001", kind: "weapon", x: 300, y: 300, name: "Pistol" },
     { id: "weapon-spawn-002", kind: "weapon", x: 301, y: 300, name: "Shotgun" },
   ];
-  const map = buildCompletionMap(completionKinds, items, [square], "https://github.com/o/r");
+  const map = buildCompletionMap(completionKinds, items, [square]);
 
   it("is one page with a layer per completion item, named as the article names them", () => {
     expect(map.title).toBe("Map:GTA VI: 100% Completion");
@@ -98,7 +97,7 @@ describe("buildCompletionMap", () => {
 
   it("shows the layer control, which single-category maps leave out", () => {
     expect(map.json.showLegend).toBe(true);
-    expect(buildWikiMaps(kinds, locations, [square], "https://github.com/o/r")[0].json.showLegend).toBe(false);
+    expect(buildWikiMaps(kinds, locations, [square])[0].json.showLegend).toBe(false);
   });
 
   it("puts each marker in its layer, with ids unique across layers", () => {
@@ -128,7 +127,7 @@ describe("article blocks", () => {
     expect(section).toContain(
       "{{LeonidaDayMap\n|width=100%\n|height=600\n|x:-64, y:64, title:Fleeca, description:Vice City\n}}",
     );
-    expect(section).toContain("<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map]");
+    expect(section).not.toMatch(/Open GTA 6 Map|<ref>|https?:/);
     expect(section).toContain("|[[Vice City]]");
     expect(section).toContain("|Small bank.<br/>'''Security:''' High");
     expect(section).toContain("{{LeonidaDayMap|x:-64, y:64|width=300|height=200|zoom=3}}");
@@ -138,7 +137,6 @@ describe("article blocks", () => {
   it("draws only the map and a count when mapOnly is set", () => {
     const section = buildSection({ title: "Bank Jobs", kind: "bank", type: /^bank$/i, mapOnly: true }, bank, [square]);
     expect(section).toContain("|x:-64, y:64, title:Fleeca, description:Vice City");
-    expect(section).toContain("1 locations recorded on Open GTA 6 Map.<ref>");
     expect(section).not.toContain("==Locations==");
     expect(section.endsWith(SECTION_END)).toBe(true);
   });
@@ -149,5 +147,11 @@ describe("article blocks", () => {
       `Intro text.\n${SECTION_START}\nnew\n${SECTION_END}\n[[Category:GTA VI]]`,
     );
     expect(replaceSection("Hand-written page.", "x")).toBeUndefined();
+  });
+
+  it("still finds the markers older pages were made with", () => {
+    const old =
+      "<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->\nold\n<!-- Open GTA 6 Map: end -->";
+    expect(replaceSection(`Intro.\n${old}\nOutro.`, "new")).toBe("Intro.\nnew\nOutro.");
   });
 });

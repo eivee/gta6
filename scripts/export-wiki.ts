@@ -104,13 +104,13 @@ type Location = {
 const plain = (s: string) => s.replace(/[[\]{}<>|]/g, "");
 
 /** One GloopMaps page on the Leonida tiles, one category per entry in `layers`. */
-function mapPage(layers: Layer[], locations: Location[], districts: Outline[], repoUrl: string, progress: boolean) {
+function mapPage(layers: Layer[], locations: Location[], districts: Outline[], progress: boolean) {
   let id = 0;
   return {
     ...LEONIDA_TILES,
     pageCategories: [],
     defaultSort: "",
-    description: `Marker data from [${repoUrl} Open GTA 6 Map] (CC BY 4.0).`,
+    description: "",
     useMarkerClustering: true,
     // GloopMaps adds its layer control (show or hide each category) only when asked.
     showLegend: layers.length > 1,
@@ -144,7 +144,7 @@ function mapPage(layers: Layer[], locations: Location[], districts: Outline[], r
   };
 }
 
-export function buildWikiMaps(kinds: Kind[], locations: Location[], districts: Outline[], repoUrl: string) {
+export function buildWikiMaps(kinds: Kind[], locations: Location[], districts: Outline[]) {
   return kinds
     .filter((k) => WIKI_NAMES[k.key])
     .map((k) => ({
@@ -156,7 +156,6 @@ export function buildWikiMaps(kinds: Kind[], locations: Location[], districts: O
         ],
         locations,
         districts,
-        repoUrl,
         k.pinnable,
       ),
     }));
@@ -191,7 +190,7 @@ export const COMPLETION_LAYERS: [kind: string, name: string, type?: RegExp][] = 
   ["weapon", "Weapons"],
 ];
 
-export function buildCompletionMap(kinds: Kind[], locations: Location[], districts: Outline[], repoUrl: string) {
+export function buildCompletionMap(kinds: Kind[], locations: Location[], districts: Outline[]) {
   const colour = new Map(kinds.map((k) => [k.key, k.colour]));
   const layers = COMPLETION_LAYERS.filter(([kind]) => colour.has(kind)).map(([kind, name, type]) => ({
     kind,
@@ -202,7 +201,7 @@ export function buildCompletionMap(kinds: Kind[], locations: Location[], distric
   return {
     kind: "completion",
     title: "Map:GTA VI: 100% Completion",
-    json: mapPage(layers, locations, districts, repoUrl, true),
+    json: mapPage(layers, locations, districts, true),
   };
 }
 
@@ -211,7 +210,7 @@ export function buildCompletionMap(kinds: Kind[], locations: Location[], distric
  * The block sits between SECTION_START and SECTION_END; scripts/sync-wiki.ts replaces only that block,
  * so the article's own text, written by editors, is never touched.
  */
-/** mapOnly: the map and a count, no table, for lists too long for a table of small maps. */
+/** mapOnly: the map only, no table, for lists too long for a table of small maps. */
 export const ARTICLES: { title: string; kind: string; type?: RegExp; mapOnly?: boolean }[] = [
   { title: "Payday Loans", kind: "payday" },
   { title: "Bank Jobs", kind: "bank", type: /^bank$/i }, // the bank kind also holds ATMs
@@ -244,9 +243,17 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp; mapOnly?: b
   { title: "Take Out Kitty Litter", kind: "kittylab" },
 ];
 
+// The block carries no credit or link: gta.wiki treats those as self-promotion.
 export const SECTION_START =
-  "<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->";
-export const SECTION_END = "<!-- Open GTA 6 Map: end -->";
+  "<!-- Locations: from here to the end marker is updated automatically. Edit the text outside it. -->";
+export const SECTION_END = "<!-- Locations: end -->";
+/** The markers the first pages were made with; replaceSection still finds them. */
+const OLD_MARKERS: [string, string][] = [
+  [
+    "<!-- Open GTA 6 Map: from here to the end marker is updated from https://github.com/fbritoferreira/gta6 (CC BY 4.0). Edit the text outside it. -->",
+    "<!-- Open GTA 6 Map: end -->",
+  ],
+];
 
 /** Splits "Text.; Security: High; Take value: $1" into wiki lines. */
 const details = (d = "") =>
@@ -279,11 +286,9 @@ export function buildSection(a: (typeof ARTICLES)[number], locations: Location[]
     "}}",
     "",
   ];
-  const recorded = `${rows.length} locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>`;
-  if (a.mapOnly) return [...out, recorded, SECTION_END].join("\n");
+  if (a.mapOnly) return [...out, SECTION_END].join("\n");
   out.push(
     "==Locations==",
-    recorded,
     '{| class="wikitable sortable"',
     "! Name",
     "! Area",
@@ -310,22 +315,20 @@ export function buildSection(a: (typeof ARTICLES)[number], locations: Location[]
  * an editor) gets nothing back, so the sync leaves it alone.
  */
 export function replaceSection(page: string, section: string): string | undefined {
-  const i = page.indexOf(SECTION_START);
-  const j = page.indexOf(SECTION_END);
-  if (i < 0 || j < i) return undefined;
-  return page.slice(0, i) + section + page.slice(j + SECTION_END.length);
+  for (const [start, end] of [[SECTION_START, SECTION_END], ...OLD_MARKERS]) {
+    const i = page.indexOf(start);
+    const j = page.indexOf(end);
+    if (i >= 0 && j > i) return page.slice(0, i) + section + page.slice(j + end.length);
+  }
+  return undefined;
 }
 
 if (import.meta.main) {
   const read = <T>(path: string) => JSON.parse(readFileSync(path, "utf8")) as T;
-  const repoUrl = `https://github.com/${process.env.GITHUB_REPOSITORY ?? "fbritoferreira/gta6"}`;
   const kinds = read<{ kinds: Kind[] }>("public/data/categories.json").kinds;
   const locations = read<Location[]>("public/data/locations.json");
   const districts = read<Outline[]>("public/data/districts.json");
-  const maps = [
-    ...buildWikiMaps(kinds, locations, districts, repoUrl),
-    buildCompletionMap(kinds, locations, districts, repoUrl),
-  ];
+  const maps = [...buildWikiMaps(kinds, locations, districts), buildCompletionMap(kinds, locations, districts)];
   mkdirSync("dist/wiki/maps", { recursive: true });
   mkdirSync("dist/wiki/articles", { recursive: true });
   const articles = ARTICLES.map((a, i) => ({

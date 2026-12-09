@@ -1,7 +1,7 @@
 /**
  * Keeps the gta.wiki maps in step with the data: after each deploy to main, compares every page in
  * dist/wiki/index.json with what the wiki has, and only edits what changed. In the
- * articles (index.articles) it replaces only the Open GTA 6 Map block, leaving editors' text alone.
+ * articles (index.articles) it replaces only the generated locations block, leaving editors' text alone.
  * Uses the MediaWiki Action API with a bot password (Special:BotPasswords):
  *
  *   WIKI_BOT_USER=Fbritoferreira@map-sync WIKI_BOT_PASSWORD=... node scripts/sync-wiki.ts
@@ -80,7 +80,6 @@ async function main() {
     console.log("wiki sync: WIKI_BOT_USER / WIKI_BOT_PASSWORD not set, skipping");
     return;
   }
-  const sha = (process.env.GITHUB_SHA ?? "local").slice(0, 7);
   const index = JSON.parse(readFileSync("dist/wiki/index.json", "utf8")) as Index;
   const { call, post } = client(API);
 
@@ -130,7 +129,7 @@ async function main() {
     if (m.article) {
       const replaced = current === undefined ? undefined : replaceSection(current, generated.trimEnd());
       if (replaced === undefined) {
-        skipped.push(`${m.title}: no Open GTA 6 Map markers on the page`);
+        skipped.push(`${m.title}: no locations markers on the page`);
         continue;
       }
       if (replaced === current) continue;
@@ -145,7 +144,7 @@ async function main() {
       action: "edit",
       title: m.title,
       text: next,
-      summary: `Sync from Open GTA 6 Map (${sha}); data CC BY 4.0`,
+      summary: "Update locations",
       bot: "1",
     });
     if (r.error) {
