@@ -64,6 +64,26 @@ export const WIKI_NAMES: Record<string, [plural: string, singular: string]> = {
 };
 
 type Kind = { key: string; colour: string; pinnable: boolean };
+/** One category on a map page: a kind, optionally narrowed to the types that match. */
+type Layer = { kind: string; name: string; colour: string; type?: RegExp };
+
+/**
+ * Kinds whose map page splits by type, or leaves some types out, so it matches the wiki article it is
+ * embedded in: the Magazines, Books & Comics article counts only the titles, not the style and tattoo
+ * magazines, which have their own articles.
+ */
+export const WIKI_LAYERS: Record<string, [name: string, type: RegExp][]> = {
+  magazine: [["Magazine, Book or Comic", /^(magazine|comics?)$/i]],
+  fence: [
+    ["Fence", /^fence$/i],
+    ["Pay 'n' Spray", /^pay .n. spray$/i],
+  ],
+  arcade: [
+    ["Video Game", /^arcade$/i],
+    ["Pool", /^pool$/i],
+    ["Mini Golf", /^mini golf$/i],
+  ],
+};
 type Location = {
   id: string;
   kind: string;
@@ -78,13 +98,7 @@ type Location = {
 const plain = (s: string) => s.replace(/[[\]{}<>|]/g, "");
 
 /** One GloopMaps page on the Leonida tiles, one category per entry in `layers`. */
-function mapPage(
-  layers: { kind: string; name: string; colour: string }[],
-  locations: Location[],
-  districts: Outline[],
-  repoUrl: string,
-  progress: boolean,
-) {
+function mapPage(layers: Layer[], locations: Location[], districts: Outline[], repoUrl: string, progress: boolean) {
   let id = 0;
   return {
     ...LEONIDA_TILES,
@@ -104,7 +118,7 @@ function mapPage(
     })),
     markers: layers.flatMap((l, i) =>
       locations
-        .filter((it) => it.kind === l.kind)
+        .filter((it) => it.kind === l.kind && (!l.type || l.type.test(it.type ?? "")))
         .map((it) => {
           const district = districtAt(it.x, it.y, districts);
           const where = `Location: ${district ? `[[${district}]]` : "[[State of Leonida|Leonida]]"}`;
@@ -131,7 +145,9 @@ export function buildWikiMaps(kinds: Kind[], locations: Location[], districts: O
       kind: k.key,
       title: `Map:GTA VI: ${WIKI_NAMES[k.key][0]}`,
       json: mapPage(
-        [{ kind: k.key, name: WIKI_NAMES[k.key][1], colour: k.colour }],
+        WIKI_LAYERS[k.key]?.map(([name, type]) => ({ kind: k.key, name, colour: k.colour, type })) ?? [
+          { kind: k.key, name: WIKI_NAMES[k.key][1], colour: k.colour },
+        ],
         locations,
         districts,
         repoUrl,
@@ -145,15 +161,15 @@ export function buildWikiMaps(kinds: Kind[], locations: Location[], districts: O
  * them. One map with a layer per item: maps inside tabs draw blank (they size themselves while hidden),
  * so the article shows this single map instead of a tab per category.
  */
-export const COMPLETION_LAYERS: [kind: string, name: string][] = [
+export const COMPLETION_LAYERS: [kind: string, name: string, type?: RegExp][] = [
   ["gang", "Gang Operations"],
   ["bank", "Bank Jobs"],
   ["smash", "Smash 'N' Grabs"],
   ["store", "Stick Ups"],
-  ["fence", "Fences"],
+  ["fence", "Fences", WIKI_LAYERS.fence[0][1]],
   ["waink", "WAiNK Scans"],
   ["card", "Collectible Cards"],
-  ["magazine", "Magazines, Books & Comics"],
+  ["magazine", "Magazines, Books & Comics", WIKI_LAYERS.magazine[0][1]],
   ["bookswap", "Book Swaps"],
   ["flamingo", "Cocaine Flamingos"],
   ["playlist", "Unique Playlists"],
@@ -171,10 +187,11 @@ export const COMPLETION_LAYERS: [kind: string, name: string][] = [
 
 export function buildCompletionMap(kinds: Kind[], locations: Location[], districts: Outline[], repoUrl: string) {
   const colour = new Map(kinds.map((k) => [k.key, k.colour]));
-  const layers = COMPLETION_LAYERS.filter(([kind]) => colour.has(kind)).map(([kind, name]) => ({
+  const layers = COMPLETION_LAYERS.filter(([kind]) => colour.has(kind)).map(([kind, name, type]) => ({
     kind,
     name,
     colour: colour.get(kind)!,
+    type,
   }));
   return {
     kind: "completion",
@@ -209,6 +226,8 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp; mapOnly?: b
   { title: "Fishing", kind: "fishing" },
   { title: "Barbers in GTA VI", kind: "shop", type: /^hair salon$/i },
   { title: "Secrets and Easter Eggs in GTA VI", kind: "other", type: /^easter egg$/i, mapOnly: true },
+  { title: "Shooting Ranges in GTA VI", kind: "range" },
+  { title: "Standard Issue Weapons", kind: "weapon", type: /^weapon pickup$/i, mapOnly: true },
 ];
 
 export const SECTION_START =

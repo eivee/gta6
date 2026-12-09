@@ -98,10 +98,10 @@ to `<map>`.
 
 `scripts/export-wiki.ts` builds them; Places (shops, food, transport) are left out, as the wiki maps only collectibles
 and activities. Cocaine flamingos have their own map, `Map:GTA VI: Cocaine Flamingos`, apart from the other hidden
-packages (weed, cash, mailboxes); `pnpm validate` fails when a data sync files one as a hidden package. SCOOP containers have their own category and map too (`Map:GTA VI: SCOOP Containers`). `Map:GTA VI: 100% Completion` combines the completion items into one map with a layer each, and a layers button (`showLegend`) to show or hide them.
+packages (weed, cash, mailboxes); `pnpm validate` fails when a data sync files one as a hidden package. SCOOP containers have their own category and map too (`Map:GTA VI: SCOOP Containers`). Some map pages split a category into layers by type, or leave types out, to match the article they sit in (`WIKI_LAYERS`): Fences and Pay 'n' Spray, Video Games, Pool and Mini Golf, and Magazines, Books and Comics without the style and tattoo magazines. `Map:GTA VI: 100% Completion` combines the completion items into one map with a layer each, and a layers button (`showLegend`) to show or hide them.
 
 Some articles also carry a generated block: the interactive map and a sortable table of every location (`ARTICLES` in
-`scripts/export-wiki.ts`, for example `Payday Loans`, `Bank Jobs`, `Stick Ups`, `Meditation Spots`, `SCOOP Containers`, `Luxury Watches`, `1010 Murals`, `Ahol Street Art`, `Magazine Tattoos`, `Fences`, `Fishing`). An entry with `mapOnly` gets the map and a count but no table, for lists too long for one (`Secrets and Easter Eggs in GTA VI`). The build writes each block to
+`scripts/export-wiki.ts`, for example `Payday Loans`, `Bank Jobs`, `Stick Ups`, `Meditation Spots`, `SCOOP Containers`, `Luxury Watches`, `1010 Murals`, `Ahol Street Art`, `Magazine Tattoos`, `Fences`, `Fishing`, `Shooting Ranges in GTA VI`). An entry with `mapOnly` gets the map and a count but no table, for lists too long for one (`Secrets and Easter Eggs in GTA VI`). The build writes each block to
 `wiki/articles/<n>.wiki`. The block sits between two HTML comments that start with `<!-- Open GTA 6 Map`; the sync
 replaces only the text between them, so the rest of the article stays as editors wrote it. A page without both comments
 is skipped, so to add an article, put the comments on the page and add it to `ARTICLES`.

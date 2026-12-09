@@ -60,6 +60,23 @@ describe("buildWikiMaps", () => {
   it("has wiki names for every kind outside Places", () => {
     expect(Object.keys(WIKI_NAMES)).toHaveLength(35);
   });
+
+  it("splits a kind into layers by type, and leaves out types no layer matches", () => {
+    const at = { x: 1, y: 1, name: "x" };
+    const fences = buildWikiMaps(
+      [{ key: "fence", colour: "#111111", pinnable: false }],
+      [
+        { id: "f1", kind: "fence", type: "Fence", ...at },
+        { id: "p1", kind: "fence", type: "Pay 'n' Spray", ...at },
+        { id: "o1", kind: "fence", type: "Something else", ...at },
+      ],
+      [square],
+      "https://github.com/o/r",
+    )[0].json;
+    expect(fences.categories.map((c) => c.name)).toEqual(["Fence", "Pay 'n' Spray"]);
+    expect(fences.markers.map((m) => m.categoryId)).toEqual(["1", "2"]);
+    expect(fences.showLegend).toBe(true);
+  });
 });
 
 describe("buildCompletionMap", () => {
