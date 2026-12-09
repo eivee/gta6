@@ -188,7 +188,8 @@ export function buildCompletionMap(kinds: Kind[], locations: Location[], distric
  * The block sits between SECTION_START and SECTION_END; scripts/sync-wiki.ts replaces only that block,
  * so the article's own text, written by editors, is never touched.
  */
-export const ARTICLES: { title: string; kind: string; type?: RegExp }[] = [
+/** mapOnly: the map and a count, no table, for lists too long for a table of small maps. */
+export const ARTICLES: { title: string; kind: string; type?: RegExp; mapOnly?: boolean }[] = [
   { title: "Payday Loans", kind: "payday" },
   { title: "Bank Jobs", kind: "bank", type: /^bank$/i }, // the bank kind also holds ATMs
   { title: "Gang Operations", kind: "gang", type: /^gang operation$/i }, // and compounds
@@ -203,6 +204,11 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp }[] = [
   { title: "Jason's Magazine Styles", kind: "magazine", type: /^jason's magazine style$/i },
   { title: "Lucia's Magazine Styles", kind: "magazine", type: /^lucia's magazine style$/i },
   { title: "Magazine Tattoos", kind: "magazine", type: /^magazine tattoo$/i },
+  { title: "Fences", kind: "fence", type: /^fence$/i }, // the fence kind also holds Pay 'n' Sprays
+  { title: "Safehouses in GTA VI", kind: "safehouse" },
+  { title: "Fishing", kind: "fishing" },
+  { title: "Barbers in GTA VI", kind: "shop", type: /^hair salon$/i },
+  { title: "Secrets and Easter Eggs in GTA VI", kind: "other", type: /^easter egg$/i, mapOnly: true },
 ];
 
 export const SECTION_START =
@@ -240,9 +246,11 @@ export function buildSection(a: (typeof ARTICLES)[number], locations: Location[]
     "}}",
     "",
   ];
+  const recorded = `${rows.length} locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>`;
+  if (a.mapOnly) return [...out, recorded, SECTION_END].join("\n");
   out.push(
     "==Locations==",
-    `${rows.length} locations recorded on Open GTA 6 Map.<ref>[https://fbritoferreira.github.io/gta6/ Open GTA 6 Map], data under CC BY 4.0.</ref>`,
+    recorded,
     '{| class="wikitable sortable"',
     "! Name",
     "! Area",

@@ -118,6 +118,14 @@ describe("article blocks", () => {
     expect(section).not.toContain("ATM");
   });
 
+  it("draws only the map and a count when mapOnly is set", () => {
+    const section = buildSection({ title: "Bank Jobs", kind: "bank", type: /^bank$/i, mapOnly: true }, bank, [square]);
+    expect(section).toContain("|x:-64, y:64, title:Fleeca, description:Vice City");
+    expect(section).toContain("1 locations recorded on Open GTA 6 Map.<ref>");
+    expect(section).not.toContain("==Locations==");
+    expect(section.endsWith(SECTION_END)).toBe(true);
+  });
+
   it("replaces only the block, and leaves a page without markers alone", () => {
     const page = `Intro text.\n${SECTION_START}\nold table\n${SECTION_END}\n[[Category:GTA VI]]`;
     expect(replaceSection(page, `${SECTION_START}\nnew\n${SECTION_END}`)).toBe(
