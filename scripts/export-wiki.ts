@@ -197,6 +197,12 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp }[] = [
   { title: "Unique Races", kind: "race" },
   { title: "Meditation Spots", kind: "meditation" },
   { title: "SCOOP Containers", kind: "scoop" },
+  { title: "Luxury Watches", kind: "other", type: /^luxury watch$/i }, // filed under Other
+  { title: "1010 Murals", kind: "mural" },
+  { title: "Ahol Street Art", kind: "streetart" },
+  { title: "Jason's Magazine Styles", kind: "magazine", type: /^jason's magazine style$/i },
+  { title: "Lucia's Magazine Styles", kind: "magazine", type: /^lucia's magazine style$/i },
+  { title: "Magazine Tattoos", kind: "magazine", type: /^magazine tattoo$/i },
 ];
 
 export const SECTION_START =
