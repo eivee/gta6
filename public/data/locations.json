@@ -69508,7 +69508,7 @@
     },
     {
         "id": "kitty-litter-lab-001",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 491.253125,
         "y": 462.63125,
         "name": "Kitty Litter Lab: East La Perle Trailer",
@@ -69518,7 +69518,7 @@
     },
     {
         "id": "kitty-litter-lab-002",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 492.4875,
         "y": 476.828125,
         "name": "Kitty Litter Lab: Crosstown Condo",
@@ -69528,7 +69528,7 @@
     },
     {
         "id": "kitty-litter-lab-003",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 478.28125,
         "y": 477.03125,
         "name": "Kitty Litter Lab: Rockridge Lockup",
@@ -69538,7 +69538,7 @@
     },
     {
         "id": "kitty-litter-lab-004",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 468.265625,
         "y": 486.621875,
         "name": "Kitty Litter Lab: Rockridge Condo",
@@ -69548,7 +69548,7 @@
     },
     {
         "id": "kitty-litter-lab-005",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 475.478125,
         "y": 470.38125,
         "name": "Kitty Litter Lab: West La Perle Trailer",
@@ -69558,7 +69558,7 @@
     },
     {
         "id": "kitty-litter-lab-006",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 429.36875,
         "y": 492.821875,
         "name": "Kitty Litter Lab: Balsero Trailer",
@@ -69568,7 +69568,7 @@
     },
     {
         "id": "kitty-litter-lab-007",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 453.228125,
         "y": 497.25625,
         "name": "Kitty Litter Lab: South Balsero Lockup",
@@ -69578,7 +69578,7 @@
     },
     {
         "id": "kitty-litter-lab-008",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 450.2625,
         "y": 485.928125,
         "name": "Kitty Litter Lab: North Balsero Lockup",
@@ -69588,7 +69588,7 @@
     },
     {
         "id": "kitty-litter-lab-009",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 499.521875,
         "y": 445.871875,
         "name": "Kitty Litter Lab: Decor District",
@@ -69598,7 +69598,7 @@
     },
     {
         "id": "kitty-litter-lab-010",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 479.94375,
         "y": 507.69375,
         "name": "Kitty Litter Lab: Little Cuba Condo",
@@ -69608,7 +69608,7 @@
     },
     {
         "id": "kitty-litter-lab-011",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 466.85625,
         "y": 552.359375,
         "name": "Kitty Litter Lab: Salton Condo",
@@ -69618,7 +69618,7 @@
     },
     {
         "id": "kitty-litter-lab-012",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 461.1,
         "y": 510.015625,
         "name": "Kitty Litter Lab: Salton Lockup",
@@ -69628,7 +69628,7 @@
     },
     {
         "id": "kitty-litter-lab-013",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 476.759375,
         "y": 542.471875,
         "name": "Kitty Litter Lab: Tequesta Condo",
@@ -69638,7 +69638,7 @@
     },
     {
         "id": "kitty-litter-lab-014",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 484.253125,
         "y": 482.940625,
         "name": "Kitty Litter Lab: Vice City Lockup",
@@ -69648,7 +69648,7 @@
     },
     {
         "id": "kitty-litter-lab-015",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 464.115625,
         "y": 533.215625,
         "name": "Kitty Litter Lab: Vice-Dale Trailer",
@@ -69658,7 +69658,7 @@
     },
     {
         "id": "kitty-litter-lab-016",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 490.359375,
         "y": 482.8375,
         "name": "Kitty Litter Lab: Central Crosstown Lockup",
@@ -69668,7 +69668,7 @@
     },
     {
         "id": "kitty-litter-lab-017",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 473.85625,
         "y": 480.884375,
         "name": "Kitty Litter Lab: Central Rockridge Lockup",
@@ -69678,7 +69678,7 @@
     },
     {
         "id": "kitty-litter-lab-018",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 479.59375,
         "y": 487.125,
         "name": "Kitty Litter Lab: East Rockridge Condo",
@@ -69688,7 +69688,7 @@
     },
     {
         "id": "kitty-litter-lab-019",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 487.95625,
         "y": 475.175,
         "name": "Kitty Litter Lab: North Crosstown Condo",
@@ -69698,7 +69698,7 @@
     },
     {
         "id": "kitty-litter-lab-020",
-        "kind": "other",
+        "kind": "kittylab",
         "x": 492.334375,
         "y": 478.884375,
         "name": "Kitty Litter Lab: North Crosstown Lockup",

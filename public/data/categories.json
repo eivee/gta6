@@ -170,6 +170,14 @@
       "pinnable": true
     },
     {
+      "key": "kittylab",
+      "name": "Kitty Litter labs",
+      "colour": "#c86bfa",
+      "icon": "🐱",
+      "group": "Crime",
+      "pinnable": true
+    },
+    {
       "key": "loot",
       "name": "Yellow loot boxes",
       "colour": "#ffe066",

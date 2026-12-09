@@ -66,6 +66,7 @@ export const WIKI_NAMES: Record<string, [plural: string, singular: string]> = {
   watch: ["Luxury Watches", "Luxury Watch"],
   clothing: ["Clothing Pickups", "Clothing Pickup"],
   easteregg: ["Secrets and Easter Eggs", "Secret or Easter Egg"],
+  kittylab: ["Kitty Litter Labs", "Kitty Litter Lab"],
 };
 
 type Kind = { key: string; colour: string; pinnable: boolean };
@@ -233,6 +234,14 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp; mapOnly?: b
   { title: "Secrets and Easter Eggs in GTA VI", kind: "easteregg", mapOnly: true },
   { title: "Shooting Ranges in GTA VI", kind: "range" },
   { title: "Standard Issue Weapons", kind: "weapon", type: /^weapon pickup$/i, mapOnly: true },
+  { title: "Yellow Loot Boxes", kind: "loot", mapOnly: true },
+  { title: "Meteorites", kind: "meteorite", mapOnly: true },
+  { title: "Safes in GTA VI", kind: "safe", mapOnly: true },
+  { title: "Towable ATMs", kind: "towatm", mapOnly: true },
+  { title: "Doubloons", kind: "doubloon" },
+  { title: "Treasures in GTA VI", kind: "treasure" },
+  { title: "Messages in a Bottle", kind: "bottle" },
+  { title: "Take Out Kitty Litter", kind: "kittylab" },
 ];
 
 export const SECTION_START =
