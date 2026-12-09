@@ -38743,7 +38743,7 @@
         "x": 325,
         "y": 406,
         "name": "Tattoo Magazine: Home Street Home",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "Scan it to unlock tattoo styles.",
         "screenshot": "screenshots/magazine-031.webp",
         "area": "Port Gellhorn",
@@ -38824,7 +38824,7 @@
         "x": 349.1,
         "y": 740.3,
         "name": "Styling Magazine: Lucia Make-up",
-        "type": "Magazine",
+        "type": "Lucia's Magazine Style",
         "description": "Outside the staff-only door, next to a chair. Scan it to unlock a make-up style for Lucia.",
         "screenshot": null,
         "region": "keys",
@@ -38931,7 +38931,7 @@
         "x": 444.2,
         "y": 677.2,
         "name": "Styling Magazine: Square Goatee (Jason)",
-        "type": "Magazine",
+        "type": "Jason's Magazine Style",
         "description": "Inside the trailer, on the bed. Scan it to unlock the square goatee for Jason.",
         "screenshot": "screenshots/magazine-034.webp",
         "area": "Key Lento",
@@ -40500,7 +40500,7 @@
         "x": 313.8,
         "y": 375.5,
         "name": "Tattoo Magazine: Circles of Hell Skull",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "",
         "screenshot": "screenshots/magazine-042.webp",
         "area": "Port Gellhorn",
@@ -40952,7 +40952,7 @@
         "x": 228.2,
         "y": 455.2,
         "name": "Tattoo Magazine: Hovercraft",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "In the camp next to the hovercraft crash.",
         "screenshot": "screenshots/magazine-044.webp",
         "confidence": "community",
@@ -43322,7 +43322,7 @@
         "x": 426.1875,
         "y": 701.9375,
         "name": "Styling Magazine: Lucia Make-up",
-        "type": "Magazine",
+        "type": "Lucia's Magazine Style",
         "description": "On top of the bed. Scannable with Waink.",
         "screenshot": null
     },
@@ -43822,7 +43822,7 @@
         "x": 326.75,
         "y": 704.1875,
         "name": "Tattoo Magazine: The Freedom Raft",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "",
         "screenshot": null
     },
@@ -44432,7 +44432,7 @@
         "x": 423.875,
         "y": 616.6875,
         "name": "Tattoo Magazine: Backyard Wrestling Belt & Luchadora",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "On the sofa by the B.A.M. flag.",
         "screenshot": "screenshots/gta6-magazine-051.webp"
     },
@@ -45002,7 +45002,7 @@
         "x": 443.65625,
         "y": 679.78125,
         "name": "Styling Magazine: Beard Style",
-        "type": "Magazine",
+        "type": "Jason's Magazine Style",
         "description": "On the bed: read it to unlock a new beard style.",
         "screenshot": null
     },
@@ -45722,7 +45722,7 @@
         "x": 352.1875,
         "y": 390.875,
         "name": "Tattoo Magazine (under the bridge)",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "Under the bridge.",
         "screenshot": "screenshots/gta6-magazine-062.webp"
     },
@@ -45972,7 +45972,7 @@
         "x": 379.15625,
         "y": 307.46875,
         "name": "Waink Tattoo Style (tower)",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "At the top of the tower: scan it with the Waink app to unlock a tattoo style.",
         "screenshot": null
     },
@@ -46102,7 +46102,7 @@
         "x": 357.9375,
         "y": 605.4375,
         "name": "Styling Magazine: Cowboy Horseshoe Mustache",
-        "type": "Magazine",
+        "type": "Jason's Magazine Style",
         "description": "On the chair in the bedroom.",
         "screenshot": null
     },
@@ -46782,7 +46782,7 @@
         "x": 517.84375,
         "y": 563.5625,
         "name": "Mermaid Tattoo Book",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "In the same building as the mermaid statues: follow the door around the building.",
         "screenshot": null
     },
@@ -47542,7 +47542,7 @@
         "x": 428.6875,
         "y": 307.15625,
         "name": "Tattoo Magazine (lovers' camp)",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "Beside the bed in the lovers' camp.",
         "screenshot": null
     },
@@ -49292,7 +49292,7 @@
         "x": 463,
         "y": 419.8125,
         "name": "Styling Magazine (Lucia's make-up)",
-        "type": "Magazine",
+        "type": "Lucia's Magazine Style",
         "description": "A styling magazine that unlocks a new make-up style for Lucia.",
         "screenshot": null
     },
@@ -50312,7 +50312,7 @@
         "x": 346.5625,
         "y": 259.3125,
         "name": "Tattoo Magazine: Beached Cargo",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "On the ground inside the container.",
         "screenshot": null
     },
@@ -50662,7 +50662,7 @@
         "x": 424.375,
         "y": 615.8125,
         "name": "Styling Magazine: Lucia Buzz Cut",
-        "type": "Magazine",
+        "type": "Lucia's Magazine Style",
         "description": "On the coffee table.",
         "screenshot": null
     },
@@ -53512,7 +53512,7 @@
         "x": 353,
         "y": 390.46875,
         "name": "Tattoo Magazine: The Bridge to Enlightenment",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "In front of the yellow tent.",
         "screenshot": null
     },
@@ -53962,7 +53962,7 @@
         "x": 501.4375,
         "y": 592.875,
         "name": "Styling Magazine: Light Blonde Wavy Spikes",
-        "type": "Magazine",
+        "type": "Jason's Magazine Style",
         "description": "On a bed next to the pool. Jason's magazine.",
         "screenshot": "screenshots/gta6-magazine-080.webp"
     },
@@ -54152,7 +54152,7 @@
         "x": 429.875,
         "y": 620.40625,
         "name": "Styling Magazine: Gothic Garnet",
-        "type": "Magazine",
+        "type": "Lucia's Magazine Style",
         "description": "Unlocks the Gothic make-up style for Lucia. The entrance is right across the street from the police station.",
         "screenshot": "screenshots/gta6-magazine-082.webp"
     },
@@ -54552,7 +54552,7 @@
         "x": 504.65625,
         "y": 448.59375,
         "name": "Styling Magazine: Floral Bun with Wavy Framing",
-        "type": "Magazine",
+        "type": "Lucia's Magazine Style",
         "description": "Unlocks a Lucia hairstyle.",
         "screenshot": "screenshots/gta6-magazine-085.webp"
     },
@@ -54792,7 +54792,7 @@
         "x": 373.75,
         "y": 344.59375,
         "name": "Tattoos - Tarot card",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "WAiNK scan on the mattress to unlock",
         "screenshot": null
     },
@@ -57002,7 +57002,7 @@
         "x": 504.34375,
         "y": 443.78125,
         "name": "Styling Magazine: Van Dyke",
-        "type": "Magazine",
+        "type": "Jason's Magazine Style",
         "description": "In the middle of the shopping center, by the big round structure with stairs.",
         "screenshot": null
     },
@@ -59488,11 +59488,11 @@
     },
     {
         "id": "easter-egg-015",
-        "kind": "other",
+        "kind": "underwater",
         "x": 540.25,
         "y": 339,
-        "name": "Underwater Facility 2 (sea base)",
-        "type": "Easter Egg",
+        "name": "Burg Facility 2",
+        "type": "Underwater discovery",
         "description": "The computer in the base hints at 3 or 4 more around the map, marked by yellow buoys.",
         "screenshot": "screenshots/gta6-easter-egg-015.webp"
     },
@@ -60852,7 +60852,7 @@
         "x": 387.625,
         "y": 247.90625,
         "name": "Tattoo Magazine: Wandering Cowboy & Cowgirl",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "Lying on a pew inside the abandoned church: kick down the wooden barriers at the front door to get in. Scan it with WAiNK for the tattoos.",
         "screenshot": null
     },
@@ -61468,21 +61468,21 @@
     },
     {
         "id": "easter-egg-021",
-        "kind": "other",
+        "kind": "underwater",
         "x": 463.75,
         "y": 725.125,
-        "name": "Underwater Facility 5",
-        "type": "Easter Egg",
+        "name": "Burg Facility 5",
+        "type": "Underwater discovery",
         "description": "Under a yellow buoy. It starts the chain of finding meteorites in safes.",
         "screenshot": "screenshots/gta6-easter-egg-021.webp"
     },
     {
         "id": "easter-egg-022",
-        "kind": "other",
+        "kind": "underwater",
         "x": 236.875,
         "y": 721.6875,
-        "name": "Underwater Facility 1",
-        "type": "Easter Egg",
+        "name": "Burg Facility 1",
+        "type": "Underwater discovery",
         "description": "Under a yellow buoy. There is a safe inside with a meteorite (code 80085).",
         "screenshot": "screenshots/gta6-easter-egg-022.webp"
     },
@@ -61518,11 +61518,11 @@
     },
     {
         "id": "easter-egg-023",
-        "kind": "other",
+        "kind": "underwater",
         "x": 273.75,
         "y": 659.75,
-        "name": "Underwater Facility 4",
-        "type": "Easter Egg",
+        "name": "Burg Facility 4",
+        "type": "Underwater discovery",
         "description": "Under a yellow buoy.",
         "screenshot": "screenshots/gta6-easter-egg-023.webp"
     },
@@ -61548,11 +61548,11 @@
     },
     {
         "id": "easter-egg-024",
-        "kind": "other",
+        "kind": "underwater",
         "x": 212,
         "y": 409.5,
-        "name": "Underwater Facility 3",
-        "type": "Easter Egg",
+        "name": "Burg Facility 3",
+        "type": "Underwater discovery",
         "description": "Under a yellow buoy.",
         "screenshot": "screenshots/gta6-easter-egg-024.webp"
     },
@@ -68948,11 +68948,11 @@
     },
     {
         "id": "easter-egg-058",
-        "kind": "other",
+        "kind": "underwater",
         "x": 464.59375,
         "y": 734.40625,
-        "name": "Sunken Submarine",
-        "type": "Easter Egg",
+        "name": "Wrecked Submarine",
+        "type": "Underwater discovery",
         "description": "A submarine on the sea floor; a meteorite fragment lies beneath it.",
         "screenshot": "screenshots/gta6-easter-egg-058.webp"
     },
@@ -69298,11 +69298,11 @@
     },
     {
         "id": "easter-egg-053",
-        "kind": "other",
+        "kind": "underwater",
         "x": 474.0625,
         "y": 700.6875,
-        "name": "Sunken Cargo Ship",
-        "type": "Easter Egg",
+        "name": "Freighter Wreck",
+        "type": "Underwater discovery",
         "description": "A sunken cargo ship on the sea floor; a meteorite fragment lies inside.",
         "screenshot": "screenshots/gta6-easter-egg-053.webp"
     },
@@ -69438,11 +69438,11 @@
     },
     {
         "id": "easter-egg-051",
-        "kind": "other",
+        "kind": "underwater",
         "x": 278.4375,
         "y": 603.5,
-        "name": "Giant Skeleton (underwater)",
-        "type": "Easter Egg",
+        "name": "Aquatic Bones",
+        "type": "Underwater discovery",
         "description": "A huge animal skeleton on the sea floor.",
         "screenshot": "screenshots/gta6-easter-egg-051.webp"
     },
@@ -84872,7 +84872,7 @@
         "x": 500.003125,
         "y": 454.615625,
         "name": "Tattoo Magazine (Electric Fang Tattoo)",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "Tattoo book inside Electric Fang Tattoo.",
         "screenshot": "screenshots/gta6-magazine-141.webp"
     },
@@ -89942,7 +89942,7 @@
         "x": 347.375,
         "y": 257.59375,
         "name": "Tattoo Magazine: Stranded Merchandise",
-        "type": "Magazine",
+        "type": "Magazine Tattoo",
         "description": "Inside the container.",
         "screenshot": "screenshots/gta6-magazine-143.webp"
     },
