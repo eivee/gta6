@@ -1,7 +1,12 @@
-# Fork addition: every night, merge fbritoferreira/gta6 main into this fork's main, run the checks,
+# Fork addition: every night, bring fbritoferreira/gta6 main into this fork's main, run the checks,
 # and push only if they pass. Coolify's nightly update check (03:00 Europe/Berlin) then deploys main.
 # A conflict or failing check pushes nothing and opens an issue instead, so the site keeps running
 # the last good version.
+#
+# The branch upstream-base records the upstream commit main was last built on. Normally upstream
+# only adds commits, and they are merged. Upstream sometimes rewrites its history (git filter-repo),
+# and a merge would then conflict all over; in that case the fork's own commits (everything on main
+# that isn't in upstream-base) are replayed onto the new upstream and main is force-pushed.
 #
 # Pushing uses SYNC_TOKEN (a fine-grained token for this repo with Contents and Workflows write):
 # the built-in token may not push commits that touch .github/workflows/, and upstream's do.
@@ -35,36 +40,45 @@ jobs:
           fetch-depth: 0
           token: ${{ secrets.SYNC_TOKEN }}
 
-      - name: Merge upstream
+      - name: Bring in upstream
         id: merge
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git remote add upstream https://github.com/fbritoferreira/gta6.git
           git fetch --no-tags upstream main
-          if git merge-base --is-ancestor upstream/main HEAD; then
-            echo "main already contains upstream/main ($(git rev-parse --short upstream/main))"
-            echo "changed=false" >> "$GITHUB_OUTPUT"
+          git fetch --no-tags origin upstream-base
+          base=$(git rev-parse origin/upstream-base)
+          new=$(git rev-parse upstream/main)
+          echo "main=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          if [ "$base" = "$new" ]; then
+            echo "main is already built on upstream ${new:0:9}"
+            echo "mode=none" >> "$GITHUB_OUTPUT"
+          elif git merge-base --is-ancestor "$base" "$new"; then
+            git merge --no-edit -m "Merge upstream ${new:0:9}" upstream/main
+            echo "mode=merge" >> "$GITHUB_OUTPUT"
           else
-            git merge --no-edit -m "Merge upstream $(git rev-parse --short upstream/main)" upstream/main
-            echo "changed=true" >> "$GITHUB_OUTPUT"
+            echo "::warning::upstream rewrote its history (${base:0:9} is no longer in upstream/main): replaying this fork's commits onto ${new:0:9}"
+            git log --oneline --no-merges "$base"..HEAD
+            git rebase --onto upstream/main "$base"
+            echo "mode=rebase" >> "$GITHUB_OUTPUT"
           fi
 
       - uses: pnpm/action-setup@v6
-        if: steps.merge.outputs.changed == 'true' || inputs.check
+        if: steps.merge.outputs.mode != 'none' || inputs.check
       - uses: actions/setup-node@v7
-        if: steps.merge.outputs.changed == 'true' || inputs.check
+        if: steps.merge.outputs.mode != 'none' || inputs.check
         with:
           node-version: 26
           cache: pnpm
       - uses: actions/setup-go@v6
-        if: steps.merge.outputs.changed == 'true' || inputs.check
+        if: steps.merge.outputs.mode != 'none' || inputs.check
         with:
           go-version-file: server/go.mod
           cache-dependency-path: server/go.sum
 
       - name: Check the site
-        if: steps.merge.outputs.changed == 'true' || inputs.check
+        if: steps.merge.outputs.mode != 'none' || inputs.check
         run: |
           pnpm install --frozen-lockfile
           pnpm lint
@@ -73,7 +87,7 @@ jobs:
           pnpm build
 
       - name: Check the server
-        if: steps.merge.outputs.changed == 'true' || inputs.check
+        if: steps.merge.outputs.mode != 'none' || inputs.check
         working-directory: server
         run: |
           test -z "$(gofmt -l .)" || { gofmt -l .; exit 1; }
@@ -81,9 +95,21 @@ jobs:
           go test ./...
 
       - name: Push
-        if: steps.merge.outputs.changed == 'true'
-        run: git push origin HEAD:main
+        if: steps.merge.outputs.mode != 'none'
+        env:
+          MODE: ${{ steps.merge.outputs.mode }}
+          OLD_MAIN: ${{ steps.merge.outputs.main }}
+        run: |
+          if [ "$MODE" = rebase ]; then
+            # Only replace main if nobody pushed to it since this run checked it out.
+            git push --force-with-lease="main:$OLD_MAIN" origin HEAD:main
+          else
+            git push origin HEAD:main
+          fi
+          git push --force origin upstream/main:refs/heads/upstream-base
 
+      # gh must be told the repo: with a remote named "upstream", it would otherwise pick
+      # fbritoferreira/gta6.
       - name: Open an issue
         if: failure()
         env:
@@ -91,13 +117,13 @@ jobs:
           TITLE: Nightly upstream sync failed
         run: |
           run="$GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
-          open=$(gh issue list --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number')
+          open=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "\"$TITLE\" in:title" --json number --jq '.[0].number')
           if [ -n "$open" ]; then
-            gh issue comment "$open" --body "Failed again: $run"
+            gh issue comment "$open" -R "$GITHUB_REPOSITORY" --body "Failed again: $run"
           else
-            gh issue create --title "$TITLE" --body "Nothing was pushed, so the site keeps running the last good version.
+            gh issue create -R "$GITHUB_REPOSITORY" --title "$TITLE" --body "Nothing was pushed, so the site keeps running the last good version.
 
           Run: $run
 
-          A merge conflict means a fork change (Dockerfile, server/, src/sync*.ts, the import in src/main.tsx, one line in public/sw.js) overlaps an upstream change: merge upstream/main locally, resolve, and push. A failing check after a clean merge usually means upstream changed something the fork relies on."
+          A conflict means a fork change (Dockerfile, server/, src/sync*.ts, the import in src/main.tsx, one line in public/sw.js) overlaps an upstream change: bring upstream/main in locally, resolve, push main, and point the upstream-base branch at the upstream commit you built on. A failing check after a clean merge usually means upstream changed something the fork relies on."
           fi

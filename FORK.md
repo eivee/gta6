@@ -29,6 +29,11 @@ merges stay clean).
    `SYNC_TOKEN` secret (fine-grained, this repo only, Contents and Workflows write); the built-in
    token can't push upstream's workflow changes. Run it by hand from the Actions tab, with "Run the
    checks" ticked to test without upstream changes.
+   The `upstream-base` branch records which upstream commit main is built on. When upstream rewrites
+   its history (it uses `git filter-repo`; this happened on 2026-12-10), a merge would conflict
+   everywhere, so the workflow instead replays the fork's own commits onto the new upstream and
+   force-pushes main. If you fix a sync by hand, point `upstream-base` at the upstream commit you
+   built on: `git push --force origin <upstream-sha>:refs/heads/upstream-base`.
 2. **03:00 Europe/Berlin**: a Coolify scheduled task runs `server update-check` in the container. If
    main has moved past the deployed commit (`SOURCE_COMMIT`), it calls Coolify's deploy API with a
    deploy-only token. Coolify isn't reachable from GitHub, so it polls instead of using a webhook.
