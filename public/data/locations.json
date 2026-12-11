@@ -37812,20 +37812,6 @@
         "source_urls": []
     },
     {
-        "id": "book-swap-008",
-        "kind": "magazine",
-        "x": 420.4,
-        "y": 715.6,
-        "name": "Book: An Alien Love Saga",
-        "type": "Magazine",
-        "description": "Dicked down in Deep Space: An Alien Love Saga book by Benjamin Williams",
-        "screenshot": "screenshots/book-swap-008.webp",
-        "area": "Key Lento",
-        "region": "keys",
-        "confidence": "community",
-        "source_urls": []
-    },
-    {
         "id": "collectible-card-100",
         "kind": "card",
         "x": 375.6,
@@ -44994,16 +44980,6 @@
         "name": "Bear Protesters (animal transport)",
         "type": "Random event",
         "description": "Protesters block a truck carrying a live bear.",
-        "screenshot": null
-    },
-    {
-        "id": "magazine-052",
-        "kind": "magazine",
-        "x": 443.65625,
-        "y": 679.78125,
-        "name": "Styling Magazine: Beard Style",
-        "type": "Jason's Magazine Style",
-        "description": "On the bed: read it to unlock a new beard style.",
         "screenshot": null
     },
     {
