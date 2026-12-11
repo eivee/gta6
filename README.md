@@ -161,7 +161,7 @@ Everything here lives in `public/` and is served as is.
   (Leaflet `CRS.Simple`, latitude = -y). `tiles-low/` holds two coarser levels (-1 and -2) for the most zoomed-out
   views, made from zoom 0 by `node scripts/build-low-tiles.ts`. The app places the 1024-unit square inside a larger Web
   Mercator world for MapLibre (`src/coords.ts`); `?view=` links keep Leaflet zoom levels.
-- `data/locations.json`: collectibles, activities and services. `kind` is the map category, `type` the label shown,
+- `data/locations.json`: collectibles, activities and services. `kind` is the map category, `type` the label shown, `description` free text whose `; Label: value` parts (Take value, Security, Gang... listed in `src/facts.ts`) show as rows in the popup and on location pages,
   `x`/`y` map units, `screenshot` a path in `screenshots/` or null. `"edition": "ultimate"` marks what only the Ultimate Edition has; the map shows it
   with a badge, and the Standard edition option hides it. The sync doesn't set it: `pnpm validate` fails on a location whose
   description says it is Ultimate Edition only and that lacks the flag. A `type` has one spelling and one `kind`:

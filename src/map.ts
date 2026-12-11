@@ -24,6 +24,7 @@ import type { Data, Item } from "./data";
 import type { Filters, View } from "./url";
 import { copy } from "./copy";
 import { LICENSE_URL, REPO_URL } from "./repo";
+import { splitFacts } from "./facts";
 import { lngLatToUnits, tilePath, toLeafletZoom, toMapZoom, unitsToLngLat } from "./coords";
 import {
   districtAt,
@@ -558,6 +559,18 @@ export async function createMap(o: MapOptions) {
   }
   const openItem = (it: Item) => openPopup(at.get(it.id)!, popup(it), { minWidth: 280, offset: 22, ring: true });
 
+  /** The description's prose, then its labelled facts (take value, security...) as rows. */
+  function describe(description?: string) {
+    if (!description) return "";
+    const { text, facts } = splitFacts(description);
+    return (
+      (text ? `<p>${esc(text)}</p>` : "") +
+      (facts.length
+        ? `<dl class="pop-facts">${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`
+        : "")
+    );
+  }
+
   function popup(it: Item) {
     const c = catBy[it.kind];
     const el = document.createElement("div");
@@ -568,7 +581,7 @@ export async function createMap(o: MapOptions) {
         <div class="pop-kind"><img src="${itemIcon(it)}" alt="">${esc(it.type || c.name)}</div>
         <h3>${esc(it.name)}</h3>
         ${it.edition === "ultimate" ? '<p class="pop-edition">Ultimate Edition only</p>' : ""}
-        ${it.description ? `<p>${esc(it.description)}</p>` : ""}
+        ${describe(it.description)}
         ${it.area || it.district ? `<p class="muted">${esc(it.area || it.district)}</p>` : ""}
         ${it.real_life ? `<p><span class="muted">Real life:</span> <a href="${esc(realWorldMapUrl(it.real_life, it.real_life_lat, it.real_life_lng))}" target="_blank" rel="noopener">${esc(it.real_life)}</a>${it.real_life_street_view_pano ? ` (<a href="${esc(streetViewUrl(it.real_life_street_view_pano))}" target="_blank" rel="noopener">Street View</a>)` : ""}</p>` : ""}
         ${it.service ? `<p><span class="muted">Service:</span> ${esc(it.service)}</p>` : ""}
