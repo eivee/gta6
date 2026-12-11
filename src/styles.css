@@ -609,6 +609,16 @@ body:not(.closed) .ctl-filters {
   height: 22px;
   object-fit: contain;
 }
+.pop-edition {
+  display: inline-block;
+  margin: 6px 0 0;
+  padding: 1px 8px;
+  border: 1px solid var(--sand);
+  border-radius: 999px;
+  color: var(--sand);
+  font-size: 11.5px;
+  font-weight: 600;
+}
 .pop h3 {
   margin: 6px 0 0;
   font-size: 17px;

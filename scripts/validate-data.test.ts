@@ -99,6 +99,51 @@ describe("validateData", () => {
     expect(out).not.toContain("Café and takeout");
   });
 
+  it("reports a location described as Ultimate Edition only without the edition flag", () => {
+    const at = { x: 1, y: 1, screenshot: "screenshots/bank-001.webp" };
+    const root = fixture({
+      "data/locations.json": [
+        { id: "bank-001", kind: "bank", name: "Vault", description: "Ultimate Edition only.", ...at },
+        {
+          id: "bank-002",
+          kind: "bank",
+          name: "Marina",
+          description: "The Ultimate Edition boat is docked here.",
+          ...at,
+        },
+        {
+          id: "bank-003",
+          kind: "bank",
+          name: "Shop",
+          description: "Part of the Ultimate Edition.",
+          edition: "ultimate",
+          ...at,
+        },
+      ],
+    });
+    const out = validateData(root).join();
+    expect(out).toContain('bank-001 ("Vault")');
+    expect(out).not.toContain("bank-002");
+    expect(out).not.toContain("bank-003");
+  });
+
+  it("reports an edition the map doesn't know", () => {
+    const root = fixture({
+      "data/locations.json": [
+        {
+          id: "bank-001",
+          kind: "bank",
+          name: "Bank",
+          edition: "deluxe",
+          x: 1,
+          y: 1,
+          screenshot: "screenshots/bank-001.webp",
+        },
+      ],
+    });
+    expect(validateData(root).join()).toContain('bank-001 ("deluxe")');
+  });
+
   it("reports a place whose same_as points nowhere", () => {
     const root = fixture({
       "data/places.json": [{ id: "L1", kind: "food", name: "Diner", x: 2, y: 2, same_as: "nope-001" }],

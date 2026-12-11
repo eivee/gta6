@@ -42,8 +42,9 @@ describe("writeUrl", () => {
   });
 
   it("round-trips through readUrl", () => {
-    const query = "?style=day&kinds=shop&labels=0&hidefound=1&view=2.5/12.3/45.6";
+    const query = "?style=day&kinds=shop&labels=0&hidefound=1&edition=standard&view=2.5/12.3/45.6";
     const r = readUrl(query, known, defaults);
+    expect(r.filters.hideUltimate).toBe(true);
     const again = readUrl(`?${writeUrl(r.filters, defaults, r.view)}`, known, defaults);
     expect(again.filters).toEqual(r.filters);
     expect(again.view).toEqual(r.view);

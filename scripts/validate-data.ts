@@ -13,6 +13,8 @@ type Entry = {
   x: number;
   y: number;
   screenshot?: string | null;
+  edition?: string;
+  description?: string;
 };
 
 /** Closer than this (map units, about 32 game units) counts as the same spot. */
@@ -160,6 +162,22 @@ export function validateData(root: string): string[] {
   report(
     "Types spelled two ways or filed in two categories",
     [...typeUses.values()].filter((s) => s.size > 1).map((s) => [...s].join(" / ")),
+  );
+
+  // The map only knows "ultimate"; anything else would show in both editions without a badge.
+  report(
+    'Editions other than "ultimate"',
+    locations.filter((l) => l.edition !== undefined && l.edition !== "ultimate").map((l) => `${l.id} ("${l.edition}")`),
+  );
+  // The sync doesn't set edition; one whose text says it's Ultimate-only would show to standard players.
+  // Mentions like "the Ultimate Edition boat docked here" don't count: the place itself is in every edition.
+  const ULTIMATE_ONLY =
+    /ultimate edition (only|exclusive|content|reward)|part of the ultimate edition|only open with the ultimate edition|\(ultimate edition\)/i;
+  report(
+    'Described as Ultimate Edition only but without "edition": "ultimate"',
+    locations
+      .filter((l) => !l.edition && ULTIMATE_ONLY.test(`${l.name} ${l.description ?? ""}`))
+      .map((l) => `${l.id} ("${l.name}")`),
   );
 
   // A place's same_as names the location it is (src/merge.ts folds them together).

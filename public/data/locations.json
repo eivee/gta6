@@ -11,7 +11,8 @@
         "area": "Vice City",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "haircut-001",
@@ -25,7 +26,8 @@
         "area": "Hamlet",
         "region": "hamlet",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "tattoo-001",
@@ -39,7 +41,8 @@
         "area": "Vice City",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "safehouse-001",
@@ -465,7 +468,8 @@
         "area": "Vice City",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "ammu-nation-001",
@@ -493,7 +497,8 @@
         "area": "Watson Bay",
         "region": "watson",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "gang-compound-001",
@@ -507,7 +512,8 @@
         "area": "Vice City",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "public-transport-001",
@@ -5774,7 +5780,8 @@
         "screenshot": "screenshots/gta6-vehicle-mod-shop-015.webp",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "vehicle-mod-shop-016",
@@ -25576,7 +25583,8 @@
         "area": "Vice City",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "gang-operation-041",
@@ -29508,7 +29516,8 @@
         "area": "Vice City",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "standout-vehicle-065",
@@ -38355,7 +38364,8 @@
         "area": "Vice Beach",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "garage-014",
@@ -38369,7 +38379,8 @@
         "area": "Vice Beach",
         "region": "vice",
         "confidence": "community",
-        "source_urls": []
+        "source_urls": [],
+        "edition": "ultimate"
     },
     {
         "id": "card-vice-city-narcos-002",

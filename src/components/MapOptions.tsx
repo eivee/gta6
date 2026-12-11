@@ -47,6 +47,7 @@ export function MapOptions() {
       </Show>
       <Chip label="Districts" name="labels" checked={app.labels()} onChange={app.setLabels} />
       <Chip label="Hide found" name="hidefound" checked={app.hideFound()} onChange={app.setHideFound} />
+      <Chip label="Standard edition" name="edition" checked={app.hideUltimate()} onChange={app.setHideUltimate} />
       <button
         class="chip share-progress"
         type="button"

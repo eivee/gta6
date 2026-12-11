@@ -258,8 +258,12 @@ export async function createMap(o: MapOptions) {
   };
 
   const inDistrict = (it: Item, f: Filters) => !f.district || it.district === f.district;
+  const inEdition = (it: Item, f: Filters) => !(f.hideUltimate && it.edition === "ultimate");
   const visible = (it: Item) =>
-    filters.kinds.has(it.kind) && inDistrict(it, filters) && !(filters.hideFound && o.isFound(it.id));
+    filters.kinds.has(it.kind) &&
+    inDistrict(it, filters) &&
+    inEdition(it, filters) &&
+    !(filters.hideFound && o.isFound(it.id));
 
   /** A cluster bubble: dark disc, ring of its top categories, count in the middle. */
   function clusterSprite(count: number, slices: [string, number][]): Sprite {
@@ -563,6 +567,7 @@ export async function createMap(o: MapOptions) {
       <div class="pop-body">
         <div class="pop-kind"><img src="${itemIcon(it)}" alt="">${esc(it.type || c.name)}</div>
         <h3>${esc(it.name)}</h3>
+        ${it.edition === "ultimate" ? '<p class="pop-edition">Ultimate Edition only</p>' : ""}
         ${it.description ? `<p>${esc(it.description)}</p>` : ""}
         ${it.area || it.district ? `<p class="muted">${esc(it.area || it.district)}</p>` : ""}
         ${it.real_life ? `<p><span class="muted">Real life:</span> <a href="${esc(realWorldMapUrl(it.real_life, it.real_life_lat, it.real_life_lng))}" target="_blank" rel="noopener">${esc(it.real_life)}</a>${it.real_life_street_view_pano ? ` (<a href="${esc(streetViewUrl(it.real_life_street_view_pano))}" target="_blank" rel="noopener">Street View</a>)` : ""}</p>` : ""}
@@ -593,7 +598,14 @@ export async function createMap(o: MapOptions) {
       next.onclick = () => {
         const d = (x: Item) => (x.x - it.x) ** 2 + (x.y - it.y) ** 2;
         const target = items
-          .filter((x) => x.kind === it.kind && x.id !== it.id && !o.isFound(x.id) && inDistrict(x, filters))
+          .filter(
+            (x) =>
+              x.kind === it.kind &&
+              x.id !== it.id &&
+              !o.isFound(x.id) &&
+              inDistrict(x, filters) &&
+              inEdition(x, filters),
+          )
           .sort((a, b) => d(a) - d(b))[0];
         if (target) controller.focus(target.id);
         else next.textContent = "All found here";
@@ -814,6 +826,7 @@ export async function createMap(o: MapOptions) {
       if (!it) return;
       if (!filters.kinds.has(it.kind)) filters = { ...filters, kinds: new Set([...filters.kinds, it.kind]) };
       if (!inDistrict(it, filters)) filters = { ...filters, district: undefined };
+      if (!inEdition(it, filters)) filters = { ...filters, hideUltimate: false };
       render();
       map.jumpTo({ center: at.get(id)!, zoom: Math.max(map.getZoom(), toMapZoom(4)) });
       // Keyboard and screen-reader users land inside the popup, on its first action.
@@ -832,6 +845,7 @@ export async function createMap(o: MapOptions) {
         (it) =>
           f.kinds.has(it.kind) &&
           inDistrict(it, f) &&
+          inEdition(it, f) &&
           !(f.hideFound && o.isFound(it.id)) &&
           it.x >= nw.x &&
           it.x <= se.x &&

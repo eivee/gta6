@@ -32,6 +32,7 @@ export function createAppState(data: Data) {
   const [kinds, setKinds] = createSignal(init.filters.kinds);
   const [labels, setLabels] = createSignal(init.filters.labels);
   const [hideFound, setHideFound] = createSignal(init.filters.hideFound);
+  const [hideUltimate, setHideUltimate] = createSignal(!!init.filters.hideUltimate);
   const known = (d?: string) => (data.districts.some((x) => x.name === d) ? d : undefined);
   const [district, setDistrict] = createSignal(known(init.filters.district));
   const [found, setFound] = createSignal(new Set(store.get<string[]>("found", [])));
@@ -55,6 +56,7 @@ export function createAppState(data: Data) {
     kinds: kinds(),
     labels: labels(),
     hideFound: hideFound(),
+    hideUltimate: hideUltimate(),
     district: district(),
   });
   const editKinds = (edit: (next: Set<string>) => void) =>
@@ -84,6 +86,8 @@ export function createAppState(data: Data) {
     setLabels,
     hideFound,
     setHideFound,
+    hideUltimate,
+    setHideUltimate,
     district,
     /** Collectibles and activities in a district, and how many of them are marked found. */
     districtProgress(name: string) {
@@ -157,6 +161,7 @@ export function createAppState(data: Data) {
       if (!it) return;
       editKinds((next) => next.add(it.kind));
       if (untrack(district) && it.district !== untrack(district)) setDistrict(undefined);
+      if (it.edition === "ultimate") setHideUltimate(false);
       if (innerWidth < 800) setPanelOpen(false);
       // readyMap: the caller just set the map; Solid 2 batches writes, so map() would still be stale.
       const ready = readyMap ?? untrack(map);
