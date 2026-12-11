@@ -12911,8 +12911,8 @@
         "kind": "card",
         "x": 352.1,
         "y": 378.2,
-        "name": "Collectible Card",
-        "type": "Collectible card",
+        "name": "Los Santos Corkers card: Anthony Herndon",
+        "type": "Los Santos Corkers card",
         "description": "Anthony Herndon",
         "screenshot": "screenshots/gta6-collectible-card-093.webp",
         "region": "keys",
@@ -37761,8 +37761,8 @@
         "kind": "card",
         "x": 411.6,
         "y": 715.9,
-        "name": "Taylor Blanc card",
-        "type": "Collectible card",
+        "name": "Liberty City Penetrators card: Taylor Blanc",
+        "type": "Liberty City Penetrators card",
         "description": "In yellow box",
         "screenshot": "screenshots/collectible-card-098.webp",
         "area": "Key Lento",
@@ -38404,8 +38404,8 @@
         "kind": "card",
         "x": 437.2,
         "y": 617.5,
-        "name": "Vaccerine card",
-        "type": "Collectible card",
+        "name": "Ed Comics Universe card: Vaccerine",
+        "type": "Ed Comics card",
         "description": "At the top of the Ammu-Nation Ad",
         "screenshot": "screenshots/collectible-card-111.webp",
         "area": "Hamlet",
@@ -40152,7 +40152,7 @@
         "x": 429.3,
         "y": 642.1,
         "name": "Un Extraño Rescate",
-        "type": "Comic",
+        "type": "Comics",
         "description": "Climb one of the towers (some light parkour) and drop in through a roof hatch. Downstairs, a door asks for a code (2341). At the back is an operations room with a recording on a table next to a phone. All the buttons on the board must be blue. Don't take the middle door: there is only radiation behind it. Solving the puzzle frees an alien, who is beamed up to a UFO that then destroys the FIB cars.",
         "screenshot": "screenshots/comics-002.webp",
         "area": "Hamlet",
@@ -40304,8 +40304,8 @@
         "kind": "card",
         "x": 311.4,
         "y": 416.4,
-        "name": "Demario Richardson Signed Card",
-        "type": "Collectible card",
+        "name": "Liberty City Penetrators card: Demario Richardson (Signed)",
+        "type": "Liberty City Penetrators card",
         "description": "Rob the Pawn shop will find it in the storage room in the back on the self",
         "screenshot": "screenshots/collectible-card-112.webp",
         "area": "Port Gellhorn",
@@ -41681,8 +41681,8 @@
         "kind": "card",
         "x": 346.5,
         "y": 475.2,
-        "name": "Lob Dunks card: Angelou Miles",
-        "type": "Collectible card",
+        "name": "Liberty City Penetrators card: D'Angelou Miles",
+        "type": "Liberty City Penetrators card",
         "description": "In a box up top, near the other card (there are two cards here).",
         "screenshot": null,
         "region": "keys",
@@ -43727,8 +43727,8 @@
         "kind": "card",
         "x": 434.5625,
         "y": 699.5625,
-        "name": "Sue Prettyman card (Standard)",
-        "type": "Collectible card",
+        "name": "Vice City Club De Fútbol card: Sue Prettyman (Standard)",
+        "type": "Vice City Club De Futbol card",
         "description": "In a yellow box near the Nine1Nine Georgia card, in the same building.",
         "screenshot": "screenshots/gta6-collectible-card-117.webp"
     },
@@ -44884,7 +44884,7 @@
     },
     {
         "id": "vehicle-request-017",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 569.6875,
         "y": 524.1875,
         "name": "Benefactor Dubsta (Randy's request)",
@@ -45108,7 +45108,7 @@
         "x": 503.875,
         "y": 456.5625,
         "name": "Right Wing: America's Hero card: The Educated Woman",
-        "type": "Collectible card",
+        "type": "Right Wing card",
         "description": "In the alley on the right, up the ladder.",
         "screenshot": "screenshots/gta6-collectible-card-121.webp"
     },
@@ -45257,8 +45257,8 @@
         "kind": "card",
         "x": 431.28125,
         "y": 379.25,
-        "name": "Malik Rivers card",
-        "type": "Collectible card",
+        "name": "Vice City Manatees card: Maleek Rivers",
+        "type": "Vice City Manatees card",
         "description": "In the house, on a shelf in the trophy/sports room. Enter through the back door.",
         "screenshot": "screenshots/gta6-collectible-card-122.webp"
     },
@@ -45804,7 +45804,7 @@
     },
     {
         "id": "card-los-santos-pounders-012",
-        "kind": "card",
+        "kind": "loot",
         "x": 444.75,
         "y": 673.8125,
         "name": "Yellow Loot Box",
@@ -46054,7 +46054,7 @@
     },
     {
         "id": "card-americas-next-top-hooker-015",
-        "kind": "card",
+        "kind": "loot",
         "x": 276.96875,
         "y": 410.5625,
         "name": "Yellow Loot Box",
@@ -48208,7 +48208,7 @@
         "x": 380.625,
         "y": 451.875,
         "name": "Small Weed Farm",
-        "type": "Gang Operation",
+        "type": "Gang operation",
         "description": "Knock out the man at the front and enter the room: a small weed farm, loot around $1,000.",
         "screenshot": "screenshots/gta6-gang-operation-046.webp"
     },
@@ -49168,7 +49168,7 @@
         "x": 297.78125,
         "y": 507.25,
         "name": "Sugar Shack",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "",
         "screenshot": "screenshots/gta6-cafe-takeout-104.webp"
     },
@@ -49214,7 +49214,7 @@
     },
     {
         "id": "atm-194",
-        "kind": "bank",
+        "kind": "shop",
         "x": 308.1875,
         "y": 496.15625,
         "name": "ATM",
@@ -55044,7 +55044,7 @@
     },
     {
         "id": "atm-195",
-        "kind": "bank",
+        "kind": "shop",
         "x": 290.5625,
         "y": 502.09375,
         "name": "ATM (Bank of Liberty)",
@@ -57434,7 +57434,7 @@
     },
     {
         "id": "vehicle-request-018",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 311.125,
         "y": 375.84375,
         "name": "'67 Transgressor (Wyman's request)",
@@ -60818,7 +60818,7 @@
         "x": 425.0625,
         "y": 488.75,
         "name": "Restaurant Santiago",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "",
         "screenshot": "screenshots/gta6-cafe-takeout-105.webp"
     },
@@ -62294,7 +62294,7 @@
     },
     {
         "id": "vehicle-request-019",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 356.375,
         "y": 437.1875,
         "name": "Mamba GT Shell (Wyman's request)",
@@ -63548,7 +63548,7 @@
         "x": 450.3125,
         "y": 506.9375,
         "name": "Alderney Joe's - Salton",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "Deli & sandwiches.",
         "screenshot": "screenshots/gta6-cafe-takeout-106.webp"
     },
@@ -63838,7 +63838,7 @@
         "x": 428.8125,
         "y": 702.4375,
         "name": "Key Lento Candy",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "Ice cream and shakes.",
         "screenshot": "screenshots/gta6-cafe-takeout-107.webp"
     },
@@ -64918,7 +64918,7 @@
         "x": 482.59375,
         "y": 463.59375,
         "name": "Jeudy's Restaurant",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "Soul food takeout window.",
         "screenshot": null
     },
@@ -66278,7 +66278,7 @@
         "x": 298.78125,
         "y": 503.9375,
         "name": "Sweet Releaf",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "Tea and cakes.",
         "screenshot": "screenshots/gta6-cafe-takeout-109.webp"
     },
@@ -66288,7 +66288,7 @@
         "x": 298.53125,
         "y": 503.875,
         "name": "Janet's Bakery",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "",
         "screenshot": "screenshots/gta6-cafe-takeout-110.webp"
     },
@@ -69044,7 +69044,7 @@
     },
     {
         "id": "atm-196",
-        "kind": "bank",
+        "kind": "shop",
         "x": 472.1875,
         "y": 314.21875,
         "name": "ATM: Xero Gas Station - Millport",
@@ -70358,7 +70358,7 @@
         "x": 485.34375,
         "y": 509.53125,
         "name": "Coffee Break Cafe and Deli",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "",
         "screenshot": "screenshots/gta6-cafe-takeout-111.webp"
     },
@@ -70378,7 +70378,7 @@
         "x": 484.59375,
         "y": 509.28125,
         "name": "The Good Dough Bagel Co",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "On first floor in the middle of the foyer",
         "screenshot": "screenshots/gta6-cafe-takeout-112.webp"
     },
@@ -70388,7 +70388,7 @@
         "x": 484.75,
         "y": 509.375,
         "name": "The Metro Snack Bar",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "On the first level in the middle do the foyer behind “The Good Dough Bagel Co”",
         "screenshot": "screenshots/gta6-cafe-takeout-113.webp"
     },
@@ -71874,7 +71874,7 @@
     },
     {
         "id": "atm-197",
-        "kind": "bank",
+        "kind": "shop",
         "x": 413.34375,
         "y": 293.96875,
         "name": "ATM: Lummox County",
@@ -71884,7 +71884,7 @@
     },
     {
         "id": "atm-198",
-        "kind": "bank",
+        "kind": "shop",
         "x": 371.6875,
         "y": 505,
         "name": "ATM: Vice-Dale County #8",
@@ -71894,7 +71894,7 @@
     },
     {
         "id": "atm-199",
-        "kind": "bank",
+        "kind": "shop",
         "x": 467.90625,
         "y": 433.1875,
         "name": "ATM: Belville #2",
@@ -71904,7 +71904,7 @@
     },
     {
         "id": "atm-200",
-        "kind": "bank",
+        "kind": "shop",
         "x": 467.46875,
         "y": 312.96875,
         "name": "ATM: Millport",
@@ -71914,7 +71914,7 @@
     },
     {
         "id": "atm-201",
-        "kind": "bank",
+        "kind": "shop",
         "x": 358.03125,
         "y": 619.09375,
         "name": "ATM: Watson Bay",
@@ -71924,7 +71924,7 @@
     },
     {
         "id": "atm-202",
-        "kind": "bank",
+        "kind": "shop",
         "x": 477.0625,
         "y": 309.40625,
         "name": "ATM: Millport #2",
@@ -71934,7 +71934,7 @@
     },
     {
         "id": "atm-203",
-        "kind": "bank",
+        "kind": "shop",
         "x": 298.0625,
         "y": 495.28125,
         "name": "ATM: Capri #3",
@@ -71944,7 +71944,7 @@
     },
     {
         "id": "atm-204",
-        "kind": "bank",
+        "kind": "shop",
         "x": 429.125,
         "y": 382.25,
         "name": "ATM: Ambrosia",
@@ -71954,7 +71954,7 @@
     },
     {
         "id": "atm-205",
-        "kind": "bank",
+        "kind": "shop",
         "x": 351.28125,
         "y": 611.8125,
         "name": "ATM: Watson Bay #2",
@@ -71964,7 +71964,7 @@
     },
     {
         "id": "atm-206",
-        "kind": "bank",
+        "kind": "shop",
         "x": 575.15625,
         "y": 474.9375,
         "name": "ATM: Ocean Beach #8",
@@ -71974,7 +71974,7 @@
     },
     {
         "id": "atm-207",
-        "kind": "bank",
+        "kind": "shop",
         "x": 385.5625,
         "y": 287.78125,
         "name": "ATM: Lummox County #2",
@@ -71984,7 +71984,7 @@
     },
     {
         "id": "atm-208",
-        "kind": "bank",
+        "kind": "shop",
         "x": 332.03125,
         "y": 305.25,
         "name": "ATM: Lummox County #3",
@@ -71994,7 +71994,7 @@
     },
     {
         "id": "atm-209",
-        "kind": "bank",
+        "kind": "shop",
         "x": 463.53125,
         "y": 422.90625,
         "name": "ATM: Belville #3",
@@ -72004,7 +72004,7 @@
     },
     {
         "id": "atm-210",
-        "kind": "bank",
+        "kind": "shop",
         "x": 354.15625,
         "y": 614.5,
         "name": "ATM: Watson Bay #3",
@@ -72014,7 +72014,7 @@
     },
     {
         "id": "atm-211",
-        "kind": "bank",
+        "kind": "shop",
         "x": 295.6875,
         "y": 510.8125,
         "name": "ATM: Capri #4",
@@ -72024,7 +72024,7 @@
     },
     {
         "id": "atm-212",
-        "kind": "bank",
+        "kind": "shop",
         "x": 501.28125,
         "y": 388.96875,
         "name": "ATM: Waning Sands #8",
@@ -72034,7 +72034,7 @@
     },
     {
         "id": "atm-213",
-        "kind": "bank",
+        "kind": "shop",
         "x": 575.375,
         "y": 475.8125,
         "name": "ATM: Ocean Beach #9",
@@ -72044,7 +72044,7 @@
     },
     {
         "id": "atm-214",
-        "kind": "bank",
+        "kind": "shop",
         "x": 574.25,
         "y": 475.5,
         "name": "ATM: Ocean Beach #10",
@@ -72054,7 +72054,7 @@
     },
     {
         "id": "atm-215",
-        "kind": "bank",
+        "kind": "shop",
         "x": 477.53125,
         "y": 309.1875,
         "name": "ATM: Millport #3",
@@ -72064,7 +72064,7 @@
     },
     {
         "id": "atm-216",
-        "kind": "bank",
+        "kind": "shop",
         "x": 425.5,
         "y": 376.5625,
         "name": "ATM: Ambrosia #2",
@@ -72074,7 +72074,7 @@
     },
     {
         "id": "atm-217",
-        "kind": "bank",
+        "kind": "shop",
         "x": 517.3125,
         "y": 385.8125,
         "name": "ATM: Waning Sands #9",
@@ -72084,7 +72084,7 @@
     },
     {
         "id": "atm-218",
-        "kind": "bank",
+        "kind": "shop",
         "x": 344.96875,
         "y": 402.34375,
         "name": "ATM: Kelly County #6",
@@ -72094,7 +72094,7 @@
     },
     {
         "id": "atm-219",
-        "kind": "bank",
+        "kind": "shop",
         "x": 425.6875,
         "y": 375.21875,
         "name": "ATM: Ambrosia #3",
@@ -72104,7 +72104,7 @@
     },
     {
         "id": "atm-220",
-        "kind": "bank",
+        "kind": "shop",
         "x": 360.5625,
         "y": 617.53125,
         "name": "ATM: Watson Bay #4",
@@ -72114,7 +72114,7 @@
     },
     {
         "id": "atm-221",
-        "kind": "bank",
+        "kind": "shop",
         "x": 468.5625,
         "y": 424.40625,
         "name": "ATM: Belville #4",
@@ -72124,7 +72124,7 @@
     },
     {
         "id": "atm-222",
-        "kind": "bank",
+        "kind": "shop",
         "x": 307.875,
         "y": 517.6875,
         "name": "ATM: Capri #5",
@@ -72134,7 +72134,7 @@
     },
     {
         "id": "atm-223",
-        "kind": "bank",
+        "kind": "shop",
         "x": 505.875,
         "y": 386.375,
         "name": "ATM: Waning Sands #10",
@@ -72144,7 +72144,7 @@
     },
     {
         "id": "atm-224",
-        "kind": "bank",
+        "kind": "shop",
         "x": 506.03125,
         "y": 387.8125,
         "name": "ATM: Waning Sands #11",
@@ -73068,7 +73068,7 @@
         "x": 498.1875,
         "y": 390.1875,
         "name": "Valentine Dr - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -73078,7 +73078,7 @@
         "x": 467.78125,
         "y": 423.0625,
         "name": "Discovery St - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": "screenshots/gta6-bus-stop-278.webp"
     },
@@ -73088,7 +73088,7 @@
         "x": 498.1875,
         "y": 390.78125,
         "name": "Valentine Dr - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -73098,7 +73098,7 @@
         "x": 352.0625,
         "y": 616.0625,
         "name": "Seabell Ave - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -73108,7 +73108,7 @@
         "x": 381.125,
         "y": 286.78125,
         "name": "US-628 - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": "screenshots/gta6-bus-stop-281.webp"
     },
@@ -73118,7 +73118,7 @@
         "x": 308.875,
         "y": 495.90625,
         "name": "East Buckley Dr",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -73128,7 +73128,7 @@
         "x": 498.21875,
         "y": 389.59375,
         "name": "Valentine Dr - C",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -73138,7 +73138,7 @@
         "x": 425.1875,
         "y": 381.9375,
         "name": "US-35",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": "screenshots/gta6-bus-stop-284.webp"
     },
@@ -73148,7 +73148,7 @@
         "x": 466.3125,
         "y": 313.21875,
         "name": "US-628 - C",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": "screenshots/gta6-bus-stop-285.webp"
     },
@@ -73158,7 +73158,7 @@
         "x": 341.375,
         "y": 298.84375,
         "name": "SR-45",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -73168,7 +73168,7 @@
         "x": 381.9375,
         "y": 288.71875,
         "name": "US-628 - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": "screenshots/gta6-bus-stop-287.webp"
     },
@@ -74094,7 +74094,7 @@
     },
     {
         "id": "atm-225",
-        "kind": "bank",
+        "kind": "shop",
         "x": 502.3125,
         "y": 570.1875,
         "name": "ATM: Catalan Key #3",
@@ -74104,7 +74104,7 @@
     },
     {
         "id": "atm-226",
-        "kind": "bank",
+        "kind": "shop",
         "x": 464.5625,
         "y": 505,
         "name": "ATM: Little Cuba #10",
@@ -75424,7 +75424,7 @@
     },
     {
         "id": "atm-227",
-        "kind": "bank",
+        "kind": "shop",
         "x": 460.25,
         "y": 576.15625,
         "name": "ATM: Southside #6",
@@ -75678,7 +75678,7 @@
         "x": 464.75,
         "y": 530.71875,
         "name": "Dave’s Pit Stop: Cafe and Restaurant",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "",
         "screenshot": "screenshots/gta6-cafe-takeout-114.webp"
     },
@@ -81328,7 +81328,7 @@
         "x": 484.15625,
         "y": 509.09375,
         "name": "Torreri Bread - Downtown",
-        "type": "Cafe Takeout",
+        "type": "Café and takeout",
         "description": "",
         "screenshot": "screenshots/gta6-cafe-takeout-115.webp"
     },
@@ -85264,7 +85264,7 @@
     },
     {
         "id": "vehicle-request-020",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 491.9375,
         "y": 497.3125,
         "name": "Grotti Itali RSX (Randy's request)",
@@ -85274,7 +85274,7 @@
     },
     {
         "id": "vehicle-request-021",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 460.371875,
         "y": 566.740625,
         "name": "Pfister Growler (Randy's request)",
@@ -89434,7 +89434,7 @@
     },
     {
         "id": "vehicle-request-022",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 563.09375,
         "y": 558.9375,
         "name": "Truffade Thrax (Randy's request)",
@@ -89964,7 +89964,7 @@
     },
     {
         "id": "vehicle-request-023",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 528.28125,
         "y": 441.25,
         "name": "Declasse Mamba GT (Randy's request)",
@@ -95628,7 +95628,7 @@
         "x": 334.21875,
         "y": 380.59375,
         "name": "UFO Abduction (abandoned car)",
-        "type": "Side Mission",
+        "type": "Random event",
         "description": "A car running with the door open: follow the clothes on the ground until the UFO appears.; Unlocked: Chapter 2",
         "screenshot": "screenshots/gta6-random-event-815.webp"
     },
@@ -95778,7 +95778,7 @@
         "x": 469.5,
         "y": 385.75,
         "name": "UFO Abduction (abandoned car)",
-        "type": "Side Mission",
+        "type": "Random event",
         "description": "Another spot for the encounter if it does not trigger in the Gellhorn area.; Unlocked: Chapter 2",
         "screenshot": "screenshots/gta6-random-event-819.webp"
     },
@@ -98588,7 +98588,7 @@
         "x": 440.28125,
         "y": 535.8125,
         "name": "VCIA Circular",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98598,7 +98598,7 @@
         "x": 296.84375,
         "y": 509.9375,
         "name": "South Cunningham Dr - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98608,7 +98608,7 @@
         "x": 290.5625,
         "y": 505.5,
         "name": "Vela Rota Dr - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98618,7 +98618,7 @@
         "x": 290.8125,
         "y": 494.125,
         "name": "Vela Rota Dr - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98628,7 +98628,7 @@
         "x": 297.9375,
         "y": 499.40625,
         "name": "Fortuna St",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98638,7 +98638,7 @@
         "x": 311.21875,
         "y": 497.78125,
         "name": "Sweetbay Rd - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98648,7 +98648,7 @@
         "x": 310,
         "y": 506.75,
         "name": "Sweetbay Rd - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98658,7 +98658,7 @@
         "x": 301.9375,
         "y": 515.9375,
         "name": "South Cunningham Dr - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98668,7 +98668,7 @@
         "x": 299.78125,
         "y": 515.96875,
         "name": "South Cunningham Dr - C",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98678,7 +98678,7 @@
         "x": 296,
         "y": 498.65625,
         "name": "North Cunningham Dr",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98688,7 +98688,7 @@
         "x": 431.84375,
         "y": 616.5,
         "name": "Cicada Ave - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98698,7 +98698,7 @@
         "x": 424.15625,
         "y": 614.5625,
         "name": "Galerina St - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98708,7 +98708,7 @@
         "x": 431.53125,
         "y": 603.125,
         "name": "Cicada Ave - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98718,7 +98718,7 @@
         "x": 431.71875,
         "y": 610.96875,
         "name": "Cicada Ave - C",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98728,7 +98728,7 @@
         "x": 440.53125,
         "y": 614.875,
         "name": "Palmetto Ave - A",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98738,7 +98738,7 @@
         "x": 430.6875,
         "y": 624.46875,
         "name": "Grisette Ave",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98748,7 +98748,7 @@
         "x": 432.46875,
         "y": 624.28125,
         "name": "Penny Bun St",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98758,7 +98758,7 @@
         "x": 440.6875,
         "y": 617.78125,
         "name": "Palmetto Ave - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98768,7 +98768,7 @@
         "x": 432.90625,
         "y": 612.125,
         "name": "Formosa Ave",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -98778,7 +98778,7 @@
         "x": 426.15625,
         "y": 615.09375,
         "name": "Galerina St - B",
-        "type": "Bus Stop",
+        "type": "Bus stop",
         "description": "",
         "screenshot": null
     },
@@ -99504,7 +99504,7 @@
     },
     {
         "id": "vehicle-request-024",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 495.09375,
         "y": 466.34375,
         "name": "Buckingham Windsor Drop (Randy's request)",
@@ -99514,7 +99514,7 @@
     },
     {
         "id": "vehicle-request-025",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 494.34375,
         "y": 466.25,
         "name": "Buckingham Jubilee (Randy's request)",
@@ -99524,7 +99524,7 @@
     },
     {
         "id": "vehicle-request-026",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 460.75,
         "y": 568.09375,
         "name": "Pegassi Toros (Randy's request)",
@@ -99534,7 +99534,7 @@
     },
     {
         "id": "vehicle-request-027",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 468.25,
         "y": 416.71875,
         "name": "Ocelot Jugular (Randy's request)",
@@ -99544,12 +99544,122 @@
     },
     {
         "id": "vehicle-request-028",
-        "kind": "shop",
+        "kind": "vehicle",
         "x": 530.59375,
         "y": 499.6875,
         "name": "Gallivanter Baller ST-D (Randy's request)",
         "type": "Vehicle request",
         "description": "In the second garage on the right at the mansion on Starfish Island. Also reported in a driveway on Casanova Island, two houses north of the central road.; Unlocked: Chapter 3 (Clonin' Keys, Makin' Gs)",
         "screenshot": null
+    },
+    {
+        "id": "yellow-loot-box-907",
+        "kind": "loot",
+        "x": 297.78125,
+        "y": 475.75,
+        "name": "Yellow Loot Box (next to two chairs)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). A member found the Chrissy DeAngelo card here.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-907.webp"
+    },
+    {
+        "id": "hidden-package-388",
+        "kind": "package",
+        "x": 376.40625,
+        "y": 336.90625,
+        "name": "Lockbox (by the basketball hoop)",
+        "type": "Hidden package",
+        "description": "A small lockbox. Random contents: a member found the Lupin Juarez card here.",
+        "screenshot": "screenshots/gta6-hidden-package-388.webp"
+    },
+    {
+        "id": "hidden-package-389",
+        "kind": "package",
+        "x": 500.071875,
+        "y": 441.875,
+        "name": "Lockbox (office)",
+        "type": "Hidden package",
+        "description": "A black lockbox in the office, in the same room as the card pinned to the wall. Random contents: a member found the J.D. Wild card here.",
+        "screenshot": "screenshots/gta6-hidden-package-389.webp"
+    },
+    {
+        "id": "yellow-loot-box-908",
+        "kind": "loot",
+        "x": 432.28125,
+        "y": 698.8125,
+        "name": "Yellow Loot Box (phone box)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). A member found the Lionel Taber card here, inside a phone box.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-908.webp"
+    },
+    {
+        "id": "yellow-loot-box-909",
+        "kind": "loot",
+        "x": 347.40625,
+        "y": 257.9375,
+        "name": "Yellow Loot Box (blue shipping container)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). Inside the blue container, next to the tattoo magazine. A member found the Kalvyn card here.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-909.webp"
+    },
+    {
+        "id": "yellow-loot-box-910",
+        "kind": "loot",
+        "x": 512.84375,
+        "y": 474.46875,
+        "name": "Yellow Loot Box (roof)",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). On the middle of the roof, near a vent: easiest by helicopter. A member found the Armando Ibarra Jr. card here.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-910.webp"
+    },
+    {
+        "id": "yellow-loot-box-911",
+        "kind": "loot",
+        "x": 299.625,
+        "y": 458.28125,
+        "name": "Yellow Loot Box",
+        "type": "Yellow Loot Box",
+        "description": "Random contents (a card, cash, jewelry...). A member found the Reggie Pierce card here.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-911.webp"
+    },
+    {
+        "id": "hidden-package-390",
+        "kind": "package",
+        "x": 311.28125,
+        "y": 426.6875,
+        "name": "Mailbox",
+        "type": "Hidden package",
+        "description": "Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. A member found the Bingo Johnson card here.",
+        "screenshot": "screenshots/gta6-hidden-package-390.webp"
+    },
+    {
+        "id": "hidden-package-391",
+        "kind": "package",
+        "x": 427.21875,
+        "y": 623.28125,
+        "name": "Mailbox",
+        "type": "Hidden package",
+        "description": "Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. A member found the Katie K card here.",
+        "screenshot": "screenshots/gta6-hidden-package-391.webp"
+    },
+    {
+        "id": "hidden-package-392",
+        "kind": "package",
+        "x": 304.25,
+        "y": 509.5,
+        "name": "Mailbox",
+        "type": "Hidden package",
+        "description": "Kick or shoot to open. Random contents: a card, cash, or nothing... Use focus to find mailboxes with loot. In front of the house with the luxury watch. A member found the Ricardo Zamudio card here.",
+        "screenshot": "screenshots/gta6-hidden-package-392.webp"
+    },
+    {
+        "id": "scoop-container-379",
+        "kind": "scoop",
+        "x": 295.84375,
+        "y": 692.375,
+        "name": "SCOOP Container (military base)",
+        "type": "Scoop Container",
+        "description": "Open it with the Cut-Off Tool. Guarded by soldiers: sneak in on foot or land nearby by helicopter. A member found a Vice City Flamingos card inside.",
+        "screenshot": "screenshots/gta6-scoop-container-379.webp"
     }
 ]

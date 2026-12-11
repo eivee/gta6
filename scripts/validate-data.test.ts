@@ -82,6 +82,23 @@ describe("validateData", () => {
     expect(validateData(root).join()).toContain('bank-001 ("card-ed-comics")');
   });
 
+  it("reports a type spelled two ways or filed in two categories", () => {
+    const at = { x: 1, y: 1, screenshot: "screenshots/bank-001.webp" };
+    const root = fixture({
+      "data/locations.json": [
+        { id: "bank-001", kind: "bank", name: "ATM", type: "ATM", ...at },
+        { id: "bank-002", kind: "food", name: "ATM", type: "ATM", ...at },
+        { id: "bank-003", kind: "food", name: "Cafe", type: "Cafe Takeout", ...at },
+        { id: "bank-004", kind: "food", name: "Café", type: "Café and takeout", ...at },
+        { id: "bank-005", kind: "food", name: "Café", type: "Café takeout", ...at },
+      ],
+    });
+    const out = validateData(root).join();
+    expect(out).toContain('bank "ATM" / food "ATM"');
+    expect(out).toContain('food "Cafe Takeout" / food "Café takeout"');
+    expect(out).not.toContain("Café and takeout");
+  });
+
   it("reports a place whose same_as points nowhere", () => {
     const root = fixture({
       "data/places.json": [{ id: "L1", kind: "food", name: "Diner", x: 2, y: 2, same_as: "nope-001" }],

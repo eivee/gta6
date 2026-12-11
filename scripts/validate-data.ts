@@ -150,6 +150,18 @@ export function validateData(root: string): string[] {
     locations.filter((l) => l.type && /^[a-z0-9]+(-[a-z0-9]+)+$/.test(l.type)).map((l) => `${l.id} ("${l.type}")`),
   );
 
+  // One type is one label in one category: the sync has brought "Bus Stop" beside "Bus stop", and ATMs
+  // into both Banks and Shops, which splits counts and puts ATMs on the wiki's Bank Jobs layer.
+  const typeKey = (t: string) => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "");
+  const typeUses = new Map<string, Set<string>>();
+  for (const l of locations)
+    if (l.type)
+      typeUses.set(typeKey(l.type), (typeUses.get(typeKey(l.type)) ?? new Set()).add(`${l.kind} "${l.type}"`));
+  report(
+    "Types spelled two ways or filed in two categories",
+    [...typeUses.values()].filter((s) => s.size > 1).map((s) => [...s].join(" / ")),
+  );
+
   // A place's same_as names the location it is (src/merge.ts folds them together).
   const locationIds = new Set(locations.map((l) => l.id));
   report(

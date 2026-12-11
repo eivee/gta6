@@ -161,7 +161,8 @@ Everything here lives in `public/` and is served as is.
   views, made from zoom 0 by `node scripts/build-low-tiles.ts`. The app places the 1024-unit square inside a larger Web
   Mercator world for MapLibre (`src/coords.ts`); `?view=` links keep Leaflet zoom levels.
 - `data/locations.json`: collectibles, activities and services. `kind` is the map category, `type` the label shown,
-  `x`/`y` map units, `screenshot` a path in `screenshots/` or null.
+  `x`/`y` map units, `screenshot` a path in `screenshots/` or null. A `type` has one spelling and one `kind`:
+  `pnpm validate` fails on "Bus Stop" beside "Bus stop", or ATMs under two categories.
 - `data/places.json`: named places with their real-life counterparts (`real_life`) and the area they sit in. A place
   that is also in `locations.json` (same name within 1 map unit; same category at the very same coordinates; or
   same category within 0.5 units and sharing a word, like "Marina" by "Peacock Bay Marina") is shown once. When the
