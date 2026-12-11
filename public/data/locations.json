@@ -59014,16 +59014,6 @@
         "screenshot": null
     },
     {
-        "id": "vehicle-spawn-082",
-        "kind": "vehicle",
-        "x": 468.28125,
-        "y": 416.71875,
-        "name": "Ocelot Jugular",
-        "type": "Standout vehicle",
-        "description": "",
-        "screenshot": "screenshots/gta6-vehicle-spawn-082.webp"
-    },
-    {
         "id": "hidden-package-167",
         "kind": "package",
         "x": 342.90625,
@@ -60862,16 +60852,6 @@
         "type": "Standout vehicle",
         "description": "In the first garage on the right.",
         "screenshot": "screenshots/gta6-vehicle-spawn-090.webp"
-    },
-    {
-        "id": "vehicle-spawn-091",
-        "kind": "vehicle",
-        "x": 530.5625,
-        "y": 499.71875,
-        "name": "Gallivanter Baller ST-D",
-        "type": "Standout vehicle",
-        "description": "In the second garage on the right.",
-        "screenshot": "screenshots/gta6-vehicle-spawn-091.webp"
     },
     {
         "id": "random-event-323",
@@ -64634,16 +64614,6 @@
         "screenshot": "screenshots/gta6-yellow-loot-box-399.webp"
     },
     {
-        "id": "waink-landmark-032",
-        "kind": "waink",
-        "x": 373.34375,
-        "y": 726.53125,
-        "name": "Thicc Herbie",
-        "type": "WAiNK landmark",
-        "description": "",
-        "screenshot": null
-    },
-    {
         "id": "random-event-400",
         "kind": "event",
         "x": 559.9375,
@@ -66014,16 +65984,6 @@
         "screenshot": null
     },
     {
-        "id": "ahol-street-art-079",
-        "kind": "streetart",
-        "x": 486.5625,
-        "y": 516.03125,
-        "name": "Ahol Street Art: Pallet 353",
-        "type": "Ahol Street Art",
-        "description": "",
-        "screenshot": null
-    },
-    {
         "id": "vehicle-spawn-129",
         "kind": "vehicle",
         "x": 514.28125,
@@ -67044,16 +67004,6 @@
         "screenshot": "screenshots/gta6-card-los-santos-panic-018.webp"
     },
     {
-        "id": "card-los-santos-panic-019",
-        "kind": "card",
-        "x": 475.08125,
-        "y": 289.14375,
-        "name": "Los Santos Panic card: Jakob Markic (Yellow)",
-        "type": "Los Santos Panic card",
-        "description": "",
-        "screenshot": "screenshots/gta6-card-los-santos-panic-019.webp"
-    },
-    {
         "id": "card-liberty-city-penetrators-022",
         "kind": "card",
         "x": 520.309375,
@@ -67392,16 +67342,6 @@
         "type": "Vice City Club De Futbol card",
         "description": "Inside the boathouse, upstairs in the office, on the noticeboard.",
         "screenshot": "screenshots/gta6-card-vice-city-club-de-futbol-020.webp"
-    },
-    {
-        "id": "card-vice-city-manatees-027",
-        "kind": "card",
-        "x": 540.003125,
-        "y": 471.75625,
-        "name": "Vice City Manatees card: John Morgan (Dusty Pink)",
-        "type": "Vice City Manatees card",
-        "description": "Inside the locked garage, behind the gold SUV, on the framed jersey.",
-        "screenshot": "screenshots/gta6-card-vice-city-manatees-027.webp"
     },
     {
         "id": "card-los-santos-pounders-022",
@@ -72582,16 +72522,6 @@
         "type": "Scoop Container",
         "description": "Contained a rare weapon.",
         "screenshot": "screenshots/gta6-scoop-container-135.webp"
-    },
-    {
-        "id": "vehicle-spawn-165",
-        "kind": "vehicle",
-        "x": 494.34375,
-        "y": 466.25,
-        "name": "Buckingham Jubilee (dealership)",
-        "type": "Standout vehicle",
-        "description": "Inside the dealership.",
-        "screenshot": "screenshots/gta6-vehicle-spawn-165.webp"
     },
     {
         "id": "scoop-container-136",
@@ -78334,16 +78264,6 @@
         "screenshot": "screenshots/gta6-yellow-loot-box-546.webp"
     },
     {
-        "id": "hidden-package-247",
-        "kind": "package",
-        "x": 307.21875,
-        "y": 411.28125,
-        "name": "Crystal (inside the car)",
-        "type": "Hidden package",
-        "description": "Inside the car",
-        "screenshot": "screenshots/gta6-hidden-package-247.webp"
-    },
-    {
         "id": "hidden-package-248",
         "kind": "package",
         "x": 301.03125,
@@ -78958,7 +78878,7 @@
         "kind": "package",
         "x": 307.1875,
         "y": 411.28125,
-        "name": "Drug Stash (car next to a gnome)",
+        "name": "Crystal (car next to a gnome)",
         "type": "Hidden package",
         "description": "Inside the car next to the gnome.",
         "screenshot": "screenshots/gta6-hidden-package-254.webp"
@@ -99521,7 +99441,7 @@
         "name": "Buckingham Jubilee (Randy's request)",
         "type": "Vehicle request",
         "description": "At Status Auto Imports in Bayside, west of Dynamix Fitness: behind the front desk.; Unlocked: Chapter 3 (Clonin' Keys, Makin' Gs)",
-        "screenshot": null
+        "screenshot": "screenshots/gta6-vehicle-request-025.webp"
     },
     {
         "id": "vehicle-request-026",
@@ -99541,7 +99461,7 @@
         "name": "Ocelot Jugular (Randy's request)",
         "type": "Vehicle request",
         "description": "In a locked garage beside a house in Belville, north of Peewee's.; Unlocked: Chapter 3 (Clonin' Keys, Makin' Gs)",
-        "screenshot": null
+        "screenshot": "screenshots/gta6-vehicle-request-027.webp"
     },
     {
         "id": "vehicle-request-028",
@@ -99551,7 +99471,7 @@
         "name": "Gallivanter Baller ST-D (Randy's request)",
         "type": "Vehicle request",
         "description": "In the second garage on the right at the mansion on Starfish Island. Also reported in a driveway on Casanova Island, two houses north of the central road.; Unlocked: Chapter 3 (Clonin' Keys, Makin' Gs)",
-        "screenshot": null
+        "screenshot": "screenshots/gta6-vehicle-request-028.webp"
     },
     {
         "id": "yellow-loot-box-907",
