@@ -55494,16 +55494,6 @@
         "screenshot": "screenshots/gta6-yellow-loot-box-178.webp"
     },
     {
-        "id": "yellow-loot-box-179",
-        "kind": "loot",
-        "x": 335.71875,
-        "y": 314.78125,
-        "name": "Yellow Loot Box",
-        "type": "Yellow Loot Box",
-        "description": "Outside the trailer, on the left.",
-        "screenshot": null
-    },
-    {
         "id": "waink-curiosity-045",
         "kind": "waink",
         "x": 320.375,
