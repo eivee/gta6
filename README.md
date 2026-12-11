@@ -165,7 +165,7 @@ Everything here lives in `public/` and is served as is.
   `x`/`y` map units, `screenshot` a path in `screenshots/` or null. `"edition": "ultimate"` marks what only the Ultimate Edition has; the map shows it
   with a badge, and the Standard edition option hides it. The sync doesn't set it: `pnpm validate` fails on a location whose
   description says it is Ultimate Edition only and that lacks the flag. A `type` has one spelling and one `kind`:
-  `pnpm validate` fails on "Bus Stop" beside "Bus stop", or ATMs under two categories.
+  `pnpm validate` fails on "Bus Stop" beside "Bus stop", or ATMs under two categories. Loot boxes and SCOOP containers hold random contents, so what someone found in one is written "Can contain the X card.", not "A member found the X card here."; `pnpm validate` fails on the latter.
 - `data/places.json`: named places with their real-life counterparts (`real_life`) and the area they sit in. A place
   that is also in `locations.json` (same name within 1 map unit; same category at the very same coordinates; or
   same category within 0.5 units and sharing a word, like "Marina" by "Peacock Bay Marina") is shown once. When the

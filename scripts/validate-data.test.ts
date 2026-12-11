@@ -127,6 +127,20 @@ describe("validateData", () => {
     expect(out).not.toContain("bank-003");
   });
 
+  it("reports a loot box that says a member found something in it", () => {
+    const at = { x: 1, y: 1, screenshot: "screenshots/bank-001.webp" };
+    const root = fixture({
+      "data/categories.json": { kinds: [{ key: "bank" }, { key: "food" }, { key: "loot" }] },
+      "data/locations.json": [
+        { id: "bank-001", kind: "loot", name: "Box", description: "A member found the Bambi card here.", ...at },
+        { id: "bank-002", kind: "bank", name: "Safe", description: "A member found cash.", ...at },
+      ],
+    });
+    const out = validateData(root).join();
+    expect(out).toContain("  bank-001");
+    expect(out).not.toContain("bank-002");
+  });
+
   it("reports an edition the map doesn't know", () => {
     const root = fixture({
       "data/locations.json": [

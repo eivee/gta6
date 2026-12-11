@@ -169,6 +169,15 @@ export function validateData(root: string): string[] {
     'Editions other than "ultimate"',
     locations.filter((l) => l.edition !== undefined && l.edition !== "ultimate").map((l) => `${l.id} ("${l.edition}")`),
   );
+  // Loot boxes and SCOOP containers hold random contents: "A member found the X card here" reads as if X
+  // always spawns there. Write what someone found as "Can contain X." instead.
+  report(
+    'Loot boxes and SCOOP containers saying "a member found" (write "Can contain ..." instead)',
+    locations
+      .filter((l) => (l.kind === "loot" || l.kind === "scoop") && /member found/i.test(l.description ?? ""))
+      .map((l) => l.id),
+  );
+
   // The sync doesn't set edition; one whose text says it's Ultimate-only would show to standard players.
   // Mentions like "the Ultimate Edition boat docked here" don't count: the place itself is in every edition.
   const ULTIMATE_ONLY =
