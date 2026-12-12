@@ -213,7 +213,7 @@ export function buildCompletionMap(kinds: Kind[], locations: Location[], distric
 /** mapOnly: the map only, no table, for lists too long for a table of small maps. */
 export const ARTICLES: { title: string; kind: string; type?: RegExp; mapOnly?: boolean }[] = [
   { title: "Payday Loans", kind: "payday" },
-  { title: "Bank Jobs", kind: "bank", type: /^bank$/i }, // the bank kind also holds ATMs
+  { title: "Bank Jobs", kind: "bank", type: /^bank$/i },
   { title: "Gang Operations", kind: "gang", type: /^gang operation$/i }, // and compounds
   { title: "Stick Ups", kind: "store" },
   { title: "Underwater Discoveries", kind: "underwater" },

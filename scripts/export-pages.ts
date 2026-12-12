@@ -11,6 +11,7 @@ import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import sharp from "sharp";
 import { districtAt, realWorldMapUrl, toGame, type Outline } from "../src/geo.ts";
 import { mergePlaces } from "../src/merge.ts";
+import { splitFacts } from "../src/facts.ts";
 import { breadcrumbLd, buildHubs, slug } from "./export-hubs.ts";
 
 export type Entry = {
@@ -84,7 +85,9 @@ export function buildPage(
   const title = `${label(it, kind.name)}, ${district} | Open GTA 6 Map`;
   const image = it.screenshot ? `${siteUrl}/${it.screenshot}` : `${siteUrl}/og.jpg`;
   const { gx, gy } = toGame(it.x, it.y);
+  const { text, facts: details } = splitFacts(it.description ?? "");
   const facts = [
+    ...details,
     ["Category", kind.name],
     ["District", district],
     ...(it.area ? [["Area", it.area]] : []),
@@ -132,7 +135,7 @@ h2{font-size:18px;margin:28px 0 8px;color:var(--sand)}ul{padding-left:20px}foote
 <h1>${esc(it.name)}</h1>
 <p class="kind"><span class="dot" aria-hidden="true"></span>${esc(category)} in ${esc(district)}</p>
 ${it.screenshot ? `<img src="../../${esc(it.screenshot)}"${shot ? ` width="${shot.width}" height="${shot.height}"` : ""} alt="${esc(`Where to find ${it.name}`)}" loading="lazy">` : ""}
-${it.description ? `<p>${esc(it.description)}</p>` : ""}
+${text ? `<p>${esc(text)}</p>` : ""}
 <a class="cta" href="../../?id=${encodeURIComponent(it.id)}">Open on the map</a>
 <dl>
 ${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${k === "Real-life counterpart" ? `<a href="${esc(realWorldMapUrl(v))}" rel="noopener">${esc(v)}</a>` : esc(v)}</dd>`).join("\n")}
