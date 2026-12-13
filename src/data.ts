@@ -1,5 +1,5 @@
-import { districtAt } from "./geo";
-import { mergePlaces } from "./merge";
+import { districtAt } from "./geo.ts";
+import { mergePlaces } from "./merge.ts";
 export type Kind = { key: string; name: string; colour: string; icon: string; group: string; pinnable: boolean };
 export type Item = {
   id: string;

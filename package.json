@@ -8,7 +8,7 @@
   },
   "scripts": {
     "dev": "vite",
-    "build": "pnpm districts && pnpm validate && tsc --noEmit && vite build && pnpm export:wiki && pnpm export:pages",
+    "build": "pnpm districts && pnpm validate && tsc --noEmit && vite build && pnpm export:wiki && pnpm export:pages && pnpm export:mobile",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
     "lint": "eslint .",
@@ -22,18 +22,20 @@
     "test:e2e": "playwright test",
     "pins": "node scripts/make-pins.ts",
     "sync:wiki": "node scripts/sync-wiki.ts",
-    "export:pages": "node scripts/export-pages.ts"
+    "export:pages": "node scripts/export-pages.ts",
+    "export:mobile": "node scripts/export-mobile.ts",
+    "pmtiles": "node scripts/build-pmtiles.ts"
   },
   "dependencies": {
-    "@solidjs/web": "2.0.4",
-    "maplibre-gl": "6.20.0",
-    "solid-js": "2.0.4"
+    "@solidjs/web": "2.0.5",
+    "maplibre-gl": "6.21.0",
+    "solid-js": "2.0.5"
   },
   "devDependencies": {
-    "@babel/core": "8.1.4",
+    "@babel/core": "8.1.5",
     "@eslint/js": "10.0.1",
     "@playwright/test": "1.65.2",
-    "@solidjs/babel-plugin": "2.0.3",
+    "@solidjs/babel-plugin": "2.0.4",
     "@solidjs/vite-plugin": "3.0.1",
     "@types/d3-delaunay": "6.0.4",
     "@types/geojson": "7946.0.16",
@@ -44,12 +46,12 @@
     "globals": "17.15.0",
     "jiti": "2.7.0",
     "polyclip-ts": "0.16.8",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "sharp": "0.35.6",
     "simplify-js": "1.2.4",
     "typescript": "6.0.3",
-    "typescript-eslint": "8.74.0",
-    "vite": "8.4.1",
+    "typescript-eslint": "8.75.0",
+    "vite": "8.4.2",
     "vitest": "5.1.2"
   }
 }

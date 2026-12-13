@@ -174,7 +174,7 @@ export function validateData(root: string): string[] {
   report(
     'Loot boxes and SCOOP containers saying "a member found" (write "Can contain ..." instead)',
     locations
-      .filter((l) => (l.kind === "loot" || l.kind === "scoop") && /member found/i.test(l.description ?? ""))
+      .filter((l) => (l.kind === "loot" || l.kind === "scoop") && /members? found (?!it\b)/i.test(l.description ?? ""))
       .map((l) => l.id),
   );
 

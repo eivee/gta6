@@ -47,6 +47,13 @@ const assetIndex = (): Plugin => ({
       },
       icons: { url: "icons/{kind}.svg", kinds: list("icons", ".svg") },
       screenshots: list("screenshots").map((f) => `screenshots/${f}`),
+      // Written after this by scripts/export-mobile.ts; docs/mobile.md explains them.
+      mobile: {
+        styles: list("tiles").map((s) => `mobile/style-${s}.json`),
+        version: "mobile/version.json",
+        geojson: "mobile/geojson/{kind}.geojson",
+        pmtiles: list("tiles").map((s) => `${REPO_URL}/releases/download/tiles/leonida-${s}.pmtiles`),
+      },
     };
     this.emitFile({ type: "asset", fileName: "assets.json", source: JSON.stringify(index, null, 2) + "\n" });
   },

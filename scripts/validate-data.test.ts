@@ -133,12 +133,16 @@ describe("validateData", () => {
       "data/categories.json": { kinds: [{ key: "bank" }, { key: "food" }, { key: "loot" }] },
       "data/locations.json": [
         { id: "bank-001", kind: "loot", name: "Box", description: "A member found the Bambi card here.", ...at },
+        { id: "bank-003", kind: "loot", name: "Box 3", description: "Members found cash.", ...at },
+        { id: "bank-004", kind: "loot", name: "Box 4", description: "Two members found it.", ...at },
         { id: "bank-002", kind: "bank", name: "Safe", description: "A member found cash.", ...at },
       ],
     });
     const out = validateData(root).join();
     expect(out).toContain("  bank-001");
+    expect(out).toContain("  bank-003");
     expect(out).not.toContain("bank-002");
+    expect(out).not.toContain("  bank-004");
   });
 
   it("reports an edition the map doesn't know", () => {

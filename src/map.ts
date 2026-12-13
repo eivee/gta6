@@ -25,7 +25,7 @@ import type { Filters, View } from "./url";
 import { copy } from "./copy";
 import { LICENSE_URL, REPO_URL } from "./repo";
 import { splitFacts } from "./facts";
-import { lngLatToUnits, tilePath, toLeafletZoom, toMapZoom, unitsToLngLat } from "./coords";
+import { lngLatToUnits, TILES, tilePath, toLeafletZoom, toMapZoom, unitsToLngLat } from "./coords";
 import {
   districtAt,
   missingLocationUrl,
@@ -65,7 +65,6 @@ const IOS =
   /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 
 // Tiles exist for map units 160..832 (x) and 160..800 (y). Zooms below are Leaflet's (coords.ts converts).
-const TILES = { minX: 160, minY: 160, maxX: 832, maxY: 800 };
 const PAN_PAD = 0.3; // how far past the tiles the view may go, as a share of their size
 const CLUSTER_BELOW = 3; // clusters below this zoom (whole levels only: MapLibre clusters per level)
 const CLUSTER_RADIUS = 40; // px
