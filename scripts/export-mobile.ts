@@ -18,6 +18,7 @@ import { TILES, unitsToLngLat } from "../src/coords.ts";
 import { pinFor, usualKinds } from "../src/data.ts";
 import { districtAt, type Outline } from "../src/geo.ts";
 import { mergePlaces } from "../src/merge.ts";
+import { REPO_URL, SITE_URL } from "./site.ts";
 
 type Kind = { key: string; name: string; colour: string; group: string };
 type Spot = {
@@ -173,10 +174,8 @@ const walk = (dir: string, prefix = ""): string[] =>
 
 if (import.meta.main) {
   const read = <T>(path: string) => JSON.parse(readFileSync(path, "utf8")) as T;
-  const [owner, repo] = (process.env.GITHUB_REPOSITORY ?? "fbritoferreira/gta6").split("/");
-  const siteUrl = `https://${owner.toLowerCase()}.github.io/${repo}`;
-  const repoUrl = `https://github.com/${owner}/${repo}`;
-  const attribution = `<a href="${repoUrl}">Open GTA 6 Map</a> (CC BY 4.0)`;
+  const siteUrl = SITE_URL;
+  const attribution = `<a href="${REPO_URL}">Open GTA 6 Map</a> (CC BY 4.0)`;
   const out = "dist/mobile";
   mkdirSync(`${out}/geojson`, { recursive: true });
 
@@ -221,7 +220,7 @@ if (import.meta.main) {
   const styles = readdirSync("public/tiles").filter((s) => !s.startsWith("."));
   const tiles = Object.fromEntries(
     styles.map((style) => {
-      const url = `${repoUrl}/releases/download/tiles/leonida-${style}.pmtiles`;
+      const url = `${REPO_URL}/releases/download/tiles/leonida-${style}.pmtiles`;
       writeFileSync(
         `${out}/style-${style}.json`,
         JSON.stringify(buildStyle(style, siteUrl, url, attribution), null, 2),

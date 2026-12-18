@@ -2,6 +2,7 @@ import { createMemo, createSignal, For, onSettled, Show } from "solid-js";
 import { buildIndex, search } from "../search";
 import { useApp } from "../state";
 import { SearchIcon } from "./icons";
+import { t } from "../i18n";
 
 type Option = { id: string; label: string; detail: string; icon?: string; pin?: boolean; run: () => void };
 type Group = { name: string; options: Option[] };
@@ -15,9 +16,9 @@ export function Search() {
   const app = useApp();
   const [query, setQuery] = createSignal("");
   const [active, setActive] = createSignal(0);
-  const index = buildIndex(app.data.items, (kind) => app.data.catBy[kind].name);
+  const index = buildIndex(app.data.items, (kind) => `${app.data.catBy[kind].name} ${app.data.catBy[kind].orig}`);
   const districts = app.data.districts.map((d) => d.name);
-  const categories = app.data.shownKinds.map((k) => ({ kind: k.key, name: k.name }));
+  const categories = app.data.shownKinds.map((k) => ({ kind: k.key, name: k.name, alt: k.orig }));
   let input!: HTMLInputElement;
 
   onSettled(() => {
@@ -38,34 +39,40 @@ export function Search() {
     const r = results();
     return [
       {
-        name: "Districts",
+        name: t("groupDistricts"),
         options: r.districts.map((d) => {
           const { got, total } = app.districtProgress(d.name);
           return {
             id: `district-${d.name}`,
             label: d.name,
-            detail: `Show only this district, ${total ? `${got} of ${total} found` : `${d.count} locations`}`,
+            detail: t("showOnlyDistrict", {
+              progress: total ? t("districtProgress", { got, total }) : t("nLocations", { n: d.count }),
+            }),
             pin: true,
             run: () => app.showDistrict(d.name),
           };
         }),
       },
       {
-        name: "Categories",
+        name: t("groupCategories"),
         options: r.categories.map((c) => ({
           id: `kind-${c.kind}`,
           label: c.name,
-          detail: `Show only these, ${c.count} on the map`,
+          detail: t("showOnlyThese", { n: c.count }),
           icon: app.map()?.kindIcon(c.kind),
           run: () => app.showOnly(c.kind),
         })),
       },
       {
-        name: "Locations",
+        name: t("groupLocations"),
         options: r.items.map((it) => ({
           id: `item-${it.id}`,
-          label: it.name,
-          detail: [it.type || app.data.catBy[it.kind].name, it.district, app.found().has(it.id) && "found"]
+          label: it.label,
+          detail: [
+            it.l10n?.type ?? (it.type || app.data.catBy[it.kind].name),
+            it.district,
+            app.state.found.has(it.id) && t("found"),
+          ]
             .filter(Boolean)
             .join(", "),
           icon: app.map()?.itemIcon(it),
@@ -100,12 +107,12 @@ export function Search() {
           aria-keyshortcuts="/"
           type="search"
           role="combobox"
-          aria-label="Search the map"
+          aria-label={t("searchLabel")}
           aria-autocomplete="list"
           aria-controls="results"
           aria-expanded={options().length > 0 ? "true" : "false"}
           aria-activedescendant={options().length ? optionId(Math.min(active(), options().length - 1)) : undefined}
-          placeholder="Search places, districts, cards..."
+          placeholder={t("searchPlaceholder")}
           autocomplete="off"
           value={query()}
           onInput={(e) => {
@@ -120,10 +127,10 @@ export function Search() {
       </div>
       <Show when={results().fuzzy && options().length > 0}>
         <p class="result-note" role="status">
-          Nothing matches “{query().trim()}” exactly. These are close.
+          {t("fuzzyNote", { query: query().trim() })}
         </p>
       </Show>
-      <div id="results" role="listbox" aria-label="Search results">
+      <div id="results" role="listbox" aria-label={t("searchResults")}>
         <For each={groups()}>
           {(group) => (
             <div role="group" aria-label={group.name} class="result-group">
@@ -147,7 +154,7 @@ export function Search() {
                       <img src={o.icon} alt="" />
                     </Show>
                     <span>
-                      {o.label}
+                      <bdi>{o.label}</bdi>
                       <small>{o.detail}</small>
                     </span>
                   </div>
@@ -157,13 +164,12 @@ export function Search() {
           )}
         </For>
         <Show when={results().more > 0}>
-          <p class="result-note">{results().more} more. Add a word to narrow it down.</p>
+          <p class="result-note">{t("moreResults", { n: results().more })}</p>
         </Show>
       </div>
       <Show when={searching() && options().length === 0}>
         <p class="result-note" role="status">
-          No matches for “{query().trim()}”. Try a district like Key Lento, a category like hidden packages, or a
-          real-world place.
+          {t("noMatches", { query: query().trim() })}
         </p>
       </Show>
     </>

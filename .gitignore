@@ -38,3 +38,6 @@ scripts/tiles/plabel.npy
 scripts/tiles/prunway.npy
 scripts/tiles/shields_check.png
 offline/
+
+# Translation batches in progress (scripts/l10n.ts)
+l10n-work/

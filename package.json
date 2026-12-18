@@ -24,7 +24,10 @@
     "sync:wiki": "node scripts/sync-wiki.ts",
     "export:pages": "node scripts/export-pages.ts",
     "export:mobile": "node scripts/export-mobile.ts",
-    "pmtiles": "node scripts/build-pmtiles.ts"
+    "pmtiles": "node scripts/build-pmtiles.ts",
+    "l10n:extract": "node scripts/l10n.ts extract",
+    "l10n:apply": "node scripts/l10n.ts apply",
+    "l10n:check": "node scripts/l10n.ts check"
   },
   "dependencies": {
     "@solidjs/web": "2.0.5",

@@ -4,13 +4,23 @@ An open-source map of Leonida from GTA 6: base map tiles, collectibles, activiti
 real-life counterparts, and screenshots. Everything is plain JSON and images, hosted on GitHub Pages, so you can use it
 in your own map, app or tool.
 
-- Map: https://fbritoferreira.github.io/gta6/
-- Index of every hosted file: https://fbritoferreira.github.io/gta6/assets.json
+- Map: https://gta6.fbritoferreira.com/
+- Index of every hosted file: https://gta6.fbritoferreira.com/assets.json
+
+The site moved here from `fbritoferreira.github.io/gta6/` in December 2026. Old links redirect, path and query
+included. Code that fetches the data from another website must use the new address: GitHub's redirect has no CORS
+header, so a browser blocks the old one. Progress marked on the old address comes along on a browser's first visit
+([`src/moved.ts`](src/moved.ts)).
 
 No ads and no paywall. If the map helps you, you can [buy me a coffee](https://buymeacoffee.com/fbritoferreira) to cover hosting.
 
+The map, its categories, location names and descriptions are in English, Russian, French, German, Spanish, Portuguese
+(Portugal and Brazil), Polish and Arabic. It opens in the browser's language, the footer switches it, and `?lang=ar`
+links to one. Arabic reads right to left, so the whole layout mirrors. Proper names (vehicles, shops, districts) stay
+as the game has them. See [docs/i18n.md](docs/i18n.md).
+
 Search matches every word you type against a location's name, type, category, district, area, real-world
-counterpart and description, ignoring case and accents (and, when nothing matches as typed, allowing a typo or two), so "ritz" finds the hotels based on Ritz-Carlton buildings and
+counterpart and description, in the map's language and in English, ignoring case and accents (and, when nothing matches as typed, allowing a typo or two), so "ritz" finds the hotels based on Ritz-Carlton buildings and
 "card key lento" finds the cards in Key Lento. Results come in three groups: districts, categories (such as "WAiNK
 scans") and locations. Press `/` anywhere to jump to the box. Up and down move through the results, Enter picks one and Escape clears the box. Picking a category
 shows only that category. Picking a district, or clicking one on the map, shows only the locations inside it; the
@@ -21,15 +31,21 @@ The map is drawn on the GPU with [MapLibre GL JS](https://maplibre.org), pins in
 the centre first. With a keyboard or screen reader, open it, pick a location, and focus moves into its popup.
 
 There are list pages too: one per category (`/c/meteorites/`), one per district (`/d/hamlet/`) and an index of both
-([`/browse/`](https://fbritoferreira.github.io/gta6/browse/), linked from the panel), each listing every location with where it
+([`/browse/`](https://gta6.fbritoferreira.com/browse/), linked from the panel), each listing every location with where it
 is (`scripts/export-hubs.ts`). They link every location page, so none is reachable only through the sitemap.
 
-Locations also have their own pages for search engines, at `https://fbritoferreira.github.io/gta6/l/<id>/` (for example
-[`/l/hidden-package-001/`](https://fbritoferreira.github.io/gta6/l/hidden-package-001/)), listed in
-[`sitemap.xml`](https://fbritoferreira.github.io/gta6/sitemap.xml). A missing `/l/<id>/` page forwards to the map at that id; any other
+Locations also have their own pages for search engines, at `https://gta6.fbritoferreira.com/l/<id>/` (for example
+[`/l/hidden-package-001/`](https://gta6.fbritoferreira.com/l/hidden-package-001/)), listed in
+[`sitemap.xml`](https://gta6.fbritoferreira.com/sitemap.xml) (an index of one sitemap per language). A missing `/l/<id>/` page forwards to the map at that id; any other
 missing page shows a short "not on the map" page (`404.html`). `scripts/export-pages.ts` writes them during the
 build: plain HTML with the name, district, screenshot, real-life counterpart, nearby locations and an "Open on the
 map" link. Only locations with a description or screenshot, and places with a real-world address, get a page.
+
+Every location and list page also exists in each of the map's other languages, under a prefix: `/pt-pt/`, `/pt-br/`,
+`/ru/`, `/fr/`, `/de/`, `/es/`, `/pl/` and `/ar/` (for example
+[`/pt-pt/c/meteorites/`](https://gta6.fbritoferreira.com/pt-pt/c/meteorites/)). English stays at the root, paths
+keep their English slugs, each page links its other languages (and tells search engines with `hreflang`), and "Open
+on the map" opens the map in the page's language. Arabic pages read right to left.
 
 The map keeps working with no signal. After one visit, `public/sw.js` (a service worker) answers from the browser's
 cache when the network doesn't: the page and data are fetched fresh when online, and tiles, pins and screenshots are
@@ -40,39 +56,46 @@ on the next visit). Areas you have never zoomed into stay blank offline. It only
 Collectible and activity popups have **Next nearby**: it jumps to the closest one of the same category you
 haven't marked found, within the current district filter.
 
-"Found" progress is kept in the browser. **Share progress** copies a link (`?progress=...`, one character per 6 trackable locations, about 300 today) that
+The side panel files categories under tabs (All, Collectibles, Activities, Crime, Places, Other). Each group has a
+switch that shows or hides all of it, and its tab a bar for how much is found; **Show all** and **Hide all** cover every
+group, and **Only** on a row leaves just that category. A first visit starts with every category off; after that the
+map reopens as you left it (filters, view and panel, kept in the browser). Opening someone's link doesn't change that. **Options** holds District
+names, Hide found and Standard edition; **⋯** holds Embed map, Copy link and the language menu.
+
+"Found" progress is kept in the browser. **Share progress** (in **Options**) copies a link (`?progress=...`, one character per 6 trackable locations, about 300 today) that
 carries it to another device: opening the link asks whether to replace that device's progress or add to it. The link
 holds one bit per trackable location in data order, plus how many it covers and a checksum of those, so it keeps
 working after a data sync adds locations (they start unfound); if earlier entries changed, it is reported as outdated
 instead of marking the wrong locations (`src/progress.ts`). There are no accounts and
-nothing is sent to a server.
+nothing is sent to a server. The live site counts visits with Google Analytics (GA4 through Google Tag Manager, [`public/ga.js`](public/ga.js));
+previews, local builds and forks do not load it.
 
 ## Use the data
 
 Every file in [`public/`](public) is published at the same path on the site, so the URL for any file is the site
 address plus its path:
 
-| What               | URL                                                                                           |
-| ------------------ | --------------------------------------------------------------------------------------------- |
-| Locations          | `https://fbritoferreira.github.io/gta6/data/locations.json`                                   |
-| Places             | `https://fbritoferreira.github.io/gta6/data/places.json`                                      |
-| Categories         | `https://fbritoferreira.github.io/gta6/data/categories.json`                                  |
-| District outlines  | `https://fbritoferreira.github.io/gta6/data/districts.json`                                   |
-| Land (coastline)   | `https://fbritoferreira.github.io/gta6/data/land.json`                                        |
-| Surface            | `https://fbritoferreira.github.io/gta6/data/surface.json`                                     |
-| Roads              | `https://fbritoferreira.github.io/gta6/data/roads.json`                                       |
-| Railways           | `https://fbritoferreira.github.io/gta6/data/rails.json`                                       |
-| Route shields      | `https://fbritoferreira.github.io/gta6/data/routes.json`                                      |
-| Base map tiles     | `https://fbritoferreira.github.io/gta6/tiles/{night,day}/{z}/{z},{y},{x}.webp`                |
-| Pins               | `https://fbritoferreira.github.io/gta6/icons/pins/{type}.webp`                                |
-| Screenshots        | `https://fbritoferreira.github.io/gta6/screenshots/{id}.webp`                                 |
-| Everything, listed | `https://fbritoferreira.github.io/gta6/assets.json`                                           |
-| Mobile apps        | `https://fbritoferreira.github.io/gta6/mobile/version.json` (see [Mobile apps](#mobile-apps)) |
+| What               | URL                                                                                     |
+| ------------------ | --------------------------------------------------------------------------------------- |
+| Locations          | `https://gta6.fbritoferreira.com/data/locations.json`                                   |
+| Places             | `https://gta6.fbritoferreira.com/data/places.json`                                      |
+| Categories         | `https://gta6.fbritoferreira.com/data/categories.json`                                  |
+| District outlines  | `https://gta6.fbritoferreira.com/data/districts.json`                                   |
+| Land (coastline)   | `https://gta6.fbritoferreira.com/data/land.json`                                        |
+| Surface            | `https://gta6.fbritoferreira.com/data/surface.json`                                     |
+| Roads              | `https://gta6.fbritoferreira.com/data/roads.json`                                       |
+| Railways           | `https://gta6.fbritoferreira.com/data/rails.json`                                       |
+| Route shields      | `https://gta6.fbritoferreira.com/data/routes.json`                                      |
+| Base map tiles     | `https://gta6.fbritoferreira.com/tiles/{night,day}/{z}/{z},{y},{x}.webp`                |
+| Pins               | `https://gta6.fbritoferreira.com/icons/pins/{type}.webp`                                |
+| Screenshots        | `https://gta6.fbritoferreira.com/screenshots/{id}.webp`                                 |
+| Everything, listed | `https://gta6.fbritoferreira.com/assets.json`                                           |
+| Mobile apps        | `https://gta6.fbritoferreira.com/mobile/version.json` (see [Mobile apps](#mobile-apps)) |
 
 GitHub Pages sends `Access-Control-Allow-Origin: *`, so you can `fetch` these from any site. With Leaflet:
 
 ```js
-const BASE = "https://fbritoferreira.github.io/gta6";
+const BASE = "https://gta6.fbritoferreira.com";
 const map = L.map("map", { crs: L.CRS.Simple, minZoom: 0, maxZoom: 7 });
 L.tileLayer(`${BASE}/tiles/night/{z}/{z},{y},{x}.webp`, { tileSize: 256, maxNativeZoom: 5, noWrap: true }).addTo(map);
 
@@ -102,16 +125,16 @@ article with `<map width="100%" height="600px">Map:GTA VI: Hidden Packages</map>
 only draws image maps and leaves an empty box, so the sync below rewrites any `{{Map|data=Map:GTA VI: ...}}` it finds
 to `<map>`.
 
-- `https://fbritoferreira.github.io/gta6/wiki/index.json`: the page titles and where to get each one
-- `https://fbritoferreira.github.io/gta6/wiki/maps/<kind>.json`: the JSON for a `Map:GTA VI: ...` page
-- `https://fbritoferreira.github.io/gta6/wiki/articles/<n>.wiki`: the generated block of an article (below)
+- `https://gta6.fbritoferreira.com/wiki/index.json`: the page titles and where to get each one
+- `https://gta6.fbritoferreira.com/wiki/maps/<kind>.json`: the JSON for a `Map:GTA VI: ...` page
+- `https://gta6.fbritoferreira.com/wiki/articles/<n>.wiki`: the generated block of an article (below)
 
 `scripts/export-wiki.ts` builds them; Places (shops, food, transport) are left out, as the wiki maps only collectibles
 and activities. Cocaine flamingos have their own map, `Map:GTA VI: Cocaine Flamingos`, apart from the other hidden
 packages (weed, cash, mailboxes); `pnpm validate` fails when a data sync files one as a hidden package. SCOOP containers, yellow loot boxes, doubloons, luxury watches, clothing pickups, Kitty Litter labs and secrets and easter eggs have their own categories and maps too (`Map:GTA VI: SCOOP Containers`, `Map:GTA VI: Yellow Loot Boxes`, and so on). Some map pages split a category into layers by type, or leave types out, to match the article they sit in (`WIKI_LAYERS`): Fences and Pay 'n' Spray, Video Games, Pool and Mini Golf, and Magazines, Books and Comics without the style and tattoo magazines. `Map:GTA VI: 100% Completion` combines the completion items into one map with a layer each, and a layers button (`showLegend`) to show or hide them.
 
 Some articles also carry a generated block: the interactive map and a sortable table of every location (`ARTICLES` in
-`scripts/export-wiki.ts`, for example `Payday Loans`, `Bank Jobs`, `Stick Ups`, `Meditation Spots`, `SCOOP Containers`, `Luxury Watches`, `1010 Murals`, `Ahol Street Art`, `Magazine Tattoos`, `Fences`, `Fishing`, `Shooting Ranges in GTA VI`, `Doubloons`, `Treasures in GTA VI`, `Messages in a Bottle`, `Take Out Kitty Litter`). An entry with `mapOnly` gets the map but no table, for lists too long for one (`Secrets and Easter Eggs in GTA VI`, `Yellow Loot Boxes`, `Meteorites`, `Safes in GTA VI`, `Towable ATMs`). The build writes each block to
+`scripts/export-wiki.ts`, for example `Payday Loans`, `Bank Jobs`, `Stick Ups`, `Meditation Spots`, `SCOOP Containers`, `Luxury Watches`, `1010 Murals`, `Ahol Street Art`, `Magazine Tattoos`, `Fences`, `Fishing`, `Shooting Ranges in GTA VI`, `Doubloons`, `Treasures in GTA VI`, `Messages in a Bottle`, `Take Out Kitty Litter`). An entry with `mapOnly` gets the map but no table, for lists too long for one (`Secrets and Easter Eggs in GTA VI`, `Yellow Loot Boxes`, `Meteorites`, `Safes in GTA VI`, `Towable ATMs`, `Standout Vehicles`). `description` narrows an entry further: `Standout Vehicles` takes only the vehicles that name their in-game set, not ordinary spawns, and `Peewees Scavenger Hunt` only the easter eggs that mention Peewees. The build writes each block to
 `wiki/articles/<n>.wiki`. The block sits between two HTML comments that start with `<!-- Locations:` (pages made earlier use `<!-- Open GTA 6 Map`, which the sync still finds); the sync
 replaces only the text between them, so the rest of the article stays as editors wrote it. A page without both comments
 is skipped, so to add an article, put the comments on the page and add it to `ARTICLES`. Nothing the sync writes on gta.wiki credits or links this project (blocks, map pages, edit summaries): the wiki counts that as self-promotion.
@@ -131,12 +154,12 @@ without logging in.
 
 ## Embed the map
 
-Click **Embed map** on the map to get an `<iframe>` with your current base map, categories and view, or build the URL
+Click **Embed map** (in the panel's **⋯** menu) to get an `<iframe>` with your current base map, categories and view, or build the URL
 yourself:
 
 ```html
 <iframe
-  src="https://fbritoferreira.github.io/gta6/?embed=1"
+  src="https://gta6.fbritoferreira.com/?embed=1"
   width="100%"
   height="600"
   style="border:0"
@@ -157,6 +180,7 @@ yourself:
 | `labels`    | `labels=0`              | Hide district names                                                                                                                                                  |
 | `hidefound` | `hidefound=1`           | Hide collectibles the viewer has marked as found                                                                                                                     |
 | `edition`   | `edition=standard`      | Hide what only the Ultimate Edition has (its shops, garages, gang and vehicles)                                                                                      |
+| `lang`      | `lang=pt-BR`            | Language: `en`, `ru`, `fr`, `de`, `es`, `pt`, `pt-BR`, `pl` or `ar` (right to left). Defaults to the viewer's language                                               |
 
 Keep the credit in the corner of the map visible; CC BY 4.0 requires it.
 
@@ -184,7 +208,8 @@ Everything here lives in `public/` and is served as is.
 - `data/categories.json`: every `kind` with its name, colour, icon (an emoji glyph), group, and whether players can mark
   it as found.
 - `pnpm validate` also lists possible duplicates to check by hand (same name close together, or two entries at the
-  same coordinates); they are notes, not errors, since some are real pairs.
+  same coordinates); they are notes, not errors, since some are real pairs. A pair checked and kept goes in
+  `data/not-duplicates.json` (its ids and a reason) so it isn't listed again.
 - `data/removed.json`: ids taken out on purpose (duplicates, things not in the game), each with a reason. The data
   sync never adds them back, and `pnpm build` fails if one reappears. To remove a location, delete its entry and list
   its id here.
@@ -208,7 +233,8 @@ Everything here lives in `public/` and is served as is.
   landmark, police, fire station, hospital, public transport, message in a bottle, cinema) are drawn in the same style
   by `pnpm pins` with [Lucide](https://lucide.dev) glyphs. To add a type, add a line there and run `pnpm pins`.
 - `icons/<kind>.svg`: fallback icons for categories without a pin, from [Lucide](https://lucide.dev) (ISC, see
-  `icons/LICENSE`). A kind with neither falls back to its emoji.
+  `icons/LICENSE`), one per category: `pnpm validate` fails on a category without one (pick it from
+  `lucide-static@1.77.0`, the version `scripts/make-pins.ts` uses).
 - `screenshots/`: one image per location that has one, named after the location's `id`.
 
 ### Coordinates
@@ -245,9 +271,12 @@ src/               the map app (Solid 2 + MapLibre GL JS)
   state.ts         shared state: URL-backed filters, found progress, panel
   url.ts           reading and writing the query string
   data.ts          loading the data and picking each location's pin
+  i18n.ts, i18n/   interface language and its strings, one file per language
+  l10n.ts          applying a map data translation (public/data/l10n-<lang>.json)
   components/      the panel UI, one small component per file
-scripts/           build-districts.ts, validate-data.ts, export-mobile.ts (run by pnpm build); build-pmtiles.ts
+scripts/           build-districts.ts, validate-data.ts, export-mobile.ts (run by pnpm build); build-pmtiles.ts; l10n.ts
 docs/mobile.md     using the map in a mobile app
+docs/i18n.md       languages, right to left, and keeping a translation current
 .github/workflows/ Pages deploy with PR previews, the CLA check, and the PMTiles release (tiles.yml)
 ```
 
@@ -276,7 +305,11 @@ Corrections and new locations are welcome as pull requests.
   checks every commit has a real author (not a placeholder such as a `.local` email). `main` is protected: the
   `deploy` and `cla` checks must pass before anything merges, admins included, so auto-merge waits for a green build.
 - Each pull request gets a temporary preview on GitHub Pages under `pr-preview/pr-<number>/`. The link is posted on the
-  PR and the preview is deleted when the PR closes. Merges to `main` deploy to the live site.
+  PR and the preview is deleted when the PR closes. Merges to `main` deploy to the live site. A preview leaves out the
+  tiles, screenshots, location pages and mobile files and reads the live site's tiles and screenshots instead: the live
+  site is about 800 MB and GitHub Pages stops deploying past 1 GB, previews included. CI warns when the build passes
+  900 MB and fails at 950 MB.
+- Translations of the interface and the map data: see [docs/i18n.md](docs/i18n.md).
 
 ## License
 

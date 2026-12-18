@@ -2,6 +2,7 @@ import { createMemo, For, Show } from "solid-js";
 import type { Item } from "../data";
 import { useApp } from "../state";
 import { ChevronIcon } from "./icons";
+import { t } from "../i18n";
 
 const LIMIT = 40;
 
@@ -13,7 +14,7 @@ export function InView() {
   const app = useApp();
   const list = createMemo(() => {
     app.moves();
-    app.found();
+    void app.state.found; // the map hides found ones itself
     return app.map()?.inView(app.filters(), LIMIT) ?? { total: 0, items: [] as Item[] };
   });
 
@@ -21,16 +22,14 @@ export function InView() {
     <details class="group in-view">
       <summary class="group-head">
         <h2>
-          In view <span class="count">({list().total})</span>
+          {t("inView")} <span class="count">({list().total})</span>
         </h2>
         <ChevronIcon />
       </summary>
       <Show when={list().total > LIMIT}>
-        <p class="hint">
-          The {LIMIT} nearest the centre of {list().total}. Zoom in to narrow it down.
-        </p>
+        <p class="hint">{t("inViewHint", { limit: LIMIT, total: list().total })}</p>
       </Show>
-      <ul aria-label="Locations on the map">
+      <ul aria-label={t("inViewList")}>
         <For each={list().items}>{(it) => <InViewRow item={it} />}</For>
       </ul>
     </details>
@@ -39,16 +38,16 @@ export function InView() {
 
 function InViewRow(props: { item: Item }) {
   const app = useApp();
-  const done = () => app.found().has(props.item.id);
+  const done = () => app.state.found.has(props.item.id);
   return (
     <li>
       <button type="button" onClick={() => app.focus(props.item.id)}>
         <img src={app.map()?.itemIcon(props.item)} alt="" />
         <span>
-          {props.item.name}
+          <bdi>{props.item.label}</bdi>
           <small>
-            {props.item.type || app.data.catBy[props.item.kind].name}
-            {done() ? ", found" : ""}
+            {props.item.l10n?.type ?? (props.item.type || app.data.catBy[props.item.kind].name)}
+            {done() ? t("foundSuffix") : ""}
           </small>
         </span>
       </button>

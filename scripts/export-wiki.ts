@@ -210,8 +210,11 @@ export function buildCompletionMap(kinds: Kind[], locations: Location[], distric
  * The block sits between SECTION_START and SECTION_END; scripts/sync-wiki.ts replaces only that block,
  * so the article's own text, written by editors, is never touched.
  */
-/** mapOnly: the map only, no table, for lists too long for a table of small maps. */
-export const ARTICLES: { title: string; kind: string; type?: RegExp; mapOnly?: boolean }[] = [
+/**
+ * mapOnly: the map only, no table, for lists too long for a table of small maps.
+ * description: keeps only the locations whose description matches, where the type is too broad.
+ */
+export const ARTICLES: { title: string; kind: string; type?: RegExp; description?: RegExp; mapOnly?: boolean }[] = [
   { title: "Payday Loans", kind: "payday" },
   { title: "Bank Jobs", kind: "bank", type: /^bank$/i },
   { title: "Gang Operations", kind: "gang", type: /^gang operation$/i }, // and compounds
@@ -241,6 +244,10 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp; mapOnly?: b
   { title: "Treasures in GTA VI", kind: "treasure" },
   { title: "Messages in a Bottle", kind: "bottle" },
   { title: "Take Out Kitty Litter", kind: "kittylab" },
+  // Ordinary spawns share the type; only the catalogued vehicles name their in-game set. Editors keep the tables.
+  { title: "Standout Vehicles", kind: "vehicle", description: /^Set:/, mapOnly: true },
+  // The hunt is an easter egg; the type is shared with every other one, so match on the restaurant it ends at.
+  { title: "Peewees Scavenger Hunt", kind: "easteregg", description: /\bPeewees\b/ },
 ];
 
 // The block carries no credit or link: gta.wiki treats those as self-promotion.
@@ -266,7 +273,12 @@ const details = (d = "") =>
 
 /** The generated block for one article, markers included. */
 export function buildSection(a: (typeof ARTICLES)[number], locations: Location[], districts: Outline[]) {
-  const rows = locations.filter((l) => l.kind === a.kind && (!a.type || a.type.test(l.type ?? "")));
+  const rows = locations.filter(
+    (l) =>
+      l.kind === a.kind &&
+      (!a.type || a.type.test(l.type ?? "")) &&
+      (!a.description || a.description.test(l.description ?? "")),
+  );
   // The wiki draws GTA VI maps on its own Leonida tiles through {{LeonidaDayMap}}, one pin per unnamed
   // parameter. Its parser splits a pin on "x:", "y:", "title:" and the like, and the template call on "|" and
   // "=", so those characters are dropped from the pin text.

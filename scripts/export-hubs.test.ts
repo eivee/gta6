@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { buildHubs, slug } from "./export-hubs";
+import { pageLang } from "./page-lang";
 
 const site = "https://example.github.io/gta6";
 const items = [
@@ -40,7 +41,7 @@ describe("list pages", () => {
     const html = pages.get("c/meteorites/")!;
     expect(html).toContain('<a href="../../l/meteorite-001/">');
     expect(html).toContain('<a href="../../?id=meteorite-002">');
-    expect(html).toContain("<title>GTA 6 Meteorites: all 2 locations | Open GTA 6 Map</title>");
+    expect(html).toContain("<title>GTA 6 Meteorites: all 2 locations | GTA 6 Map</title>");
     expect(html).toContain(`<link rel="canonical" href="${site}/c/meteorites/">`);
   });
 
@@ -48,5 +49,26 @@ describe("list pages", () => {
     const ld = /<script type="application\/ld\+json">(.*?)<\/script>/.exec(pages.get("d/hamlet/")!)![1];
     const crumbs = (JSON.parse(ld) as { itemListElement: { name: string }[] }).itemListElement;
     expect(crumbs.map((e) => e.name)).toEqual(["Open GTA 6 Map", "Browse", "Hamlet"]);
+  });
+});
+
+describe("list pages in another language", () => {
+  const pl = pageLang("pl", { kinds: { meteorite: "Meteoryty" }, groups: { Collectibles: "Znajdźki" } });
+  const hubs = new Map(buildHubs(items, kinds, ["Collectibles", "Places"], site, pl));
+
+  it("keeps the English paths, under the language's prefix in links and the canonical URL", () => {
+    expect([...hubs.keys()]).toContain("c/meteorites/");
+    const html = hubs.get("c/meteorites/")!;
+    expect(html).toContain(`<link rel="canonical" href="${site}/pl/c/meteorites/">`);
+    expect(html).toContain('<a href="../../../pl/l/meteorite-001/">');
+    expect(html).toContain('<a href="../../../?lang=pl&id=meteorite-002">');
+    expect(html).toContain("<h1>GTA 6: Meteoryty</h1>");
+    expect(html).toContain('<a href="../../../?lang=pl">Open GTA 6 Map</a>');
+  });
+
+  it("names groups and categories in the language on the browse page", () => {
+    const html = hubs.get("browse/")!;
+    expect(html).toContain("<h2>Znajdźki</h2>");
+    expect(html).toContain('<a href="../c/meteorites/"><bdi>Meteoryty</bdi></a>');
   });
 });

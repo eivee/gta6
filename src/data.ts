@@ -1,6 +1,17 @@
 import { districtAt } from "./geo.ts";
 import { mergePlaces } from "./merge.ts";
-export type Kind = { key: string; name: string; colour: string; icon: string; group: string; pinnable: boolean };
+import { lang } from "./i18n.ts";
+import { localize, type L10n } from "./l10n.ts";
+/** name is in the current language; orig is the English it came from. */
+export type Kind = {
+  key: string;
+  name: string;
+  orig: string;
+  colour: string;
+  icon: string;
+  group: string;
+  pinnable: boolean;
+};
 export type Item = {
   id: string;
   kind: string;
@@ -23,6 +34,10 @@ export type Item = {
   pin: string | null;
   /** The district whose outline contains it (data/districts.json), if any. */
   district?: string;
+  /** The name to show: translated if it is descriptive, else the name itself (src/l10n.ts). */
+  label: string;
+  /** Translated type and description prose, where there is an up-to-date translation. */
+  l10n?: { type?: string; description?: string };
 };
 export type District = { name: string; x: number; y: number; rings: [number, number][][] };
 
@@ -89,15 +104,25 @@ export function pinFor(
   return fallback && pinNames.has(fallback) ? fallback : null;
 }
 
+const NO_L10N: L10n = {};
+
 export async function loadData() {
-  const [cats, locations, places, districts, pinList] = await Promise.all([
-    json<{ groups: string[]; kinds: Kind[] }>("data/categories.json"),
-    json<Omit<Item, "pin">[]>("data/locations.json"),
-    json<Omit<Item, "pin">[]>("data/places.json"),
+  const [cats, locations, places, districts, pinList, l10n] = await Promise.all([
+    json<{ groups: string[]; kinds: Omit<Kind, "orig">[] }>("data/categories.json"),
+    json<Omit<Item, "pin" | "label" | "l10n">[]>("data/locations.json"),
+    json<Omit<Item, "pin" | "label" | "l10n">[]>("data/places.json"),
     json<District[]>("data/districts.json"),
     json<string[]>("icons/pins/index.json").catch(() => []),
+    // A missing translation leaves the data in English rather than stopping the map.
+    lang === "en"
+      ? NO_L10N
+      : json<L10n>(`data/l10n-${lang}.json`).catch((err: unknown) => {
+          console.warn(`No ${lang} data translation:`, err);
+          return NO_L10N;
+        }),
   ]);
-  const catBy: Record<string, Kind> = Object.fromEntries(cats.kinds.map((k) => [k.key, k]));
+  const kindList: Kind[] = cats.kinds.map((k) => ({ ...k, name: l10n.kinds?.[k.key] || k.name, orig: k.name }));
+  const catBy: Record<string, Kind> = Object.fromEntries(kindList.map((k) => [k.key, k]));
   const pinNames = new Set(pinList);
   const { items: all, merged } = mergePlaces(locations, places);
   const known = all.filter((it) => catBy[it.kind]);
@@ -106,6 +131,7 @@ export async function loadData() {
     ...it,
     pin: pinFor(it, pinNames, usual),
     district: districtAt(it.x, it.y, districts),
+    ...localize(it, l10n),
   }));
 
   const counts: Record<string, number> = {};
@@ -122,7 +148,7 @@ export async function loadData() {
     Object.entries(tally).map(([k, t]) => [k, Object.entries(t).sort((a, b) => b[1] - a[1])[0][0]]),
   );
 
-  const shownKinds = cats.kinds.filter((k) => counts[k.key]);
+  const shownKinds = kindList.filter((k) => counts[k.key]);
   return {
     groups: cats.groups.filter((g) => shownKinds.some((k) => k.group === g)),
     catBy,
@@ -134,6 +160,10 @@ export async function loadData() {
     defaultKinds: shownKinds.filter((k) => k.group !== "Places").map((k) => k.key),
     /** Place ids folded into a location (src/merge.ts), so old ?id= links still open it. */
     merged,
+    /** A category group's name in the current language; the English key stays for logic. */
+    groupName: (group: string) => l10n.groups?.[group] || group,
+    /** A description's fact label ("Take value") in the current language. */
+    factLabel: (label: string) => l10n.facts?.[label] || label,
   };
 }
 export type Data = Awaited<ReturnType<typeof loadData>>;

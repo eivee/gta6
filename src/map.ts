@@ -1,6 +1,7 @@
 // The map itself: MapLibre GL, drawn on the GPU and driven imperatively. The Solid UI talks to it
 // through the controller createMap() returns; nothing in here knows about Solid.
 import {
+  AttributionControl,
   GeoJSONSource,
   LngLat,
   LngLatBounds,
@@ -25,6 +26,7 @@ import type { Filters, View } from "./url";
 import { copy } from "./copy";
 import { LICENSE_URL, REPO_URL } from "./repo";
 import { splitFacts } from "./facts";
+import { dir, t } from "./i18n";
 import { lngLatToUnits, TILES, tilePath, toLeafletZoom, toMapZoom, unitsToLngLat } from "./coords";
 import {
   districtAt,
@@ -52,14 +54,22 @@ export type MapOptions = {
   openPanel(): void;
   /** A district outline or name was clicked. */
   onDistrict(name: string): void;
-  /** Room the panel takes on the left, so fitted views centre in the space beside it. */
+  /** Room the panel takes on its side (left, or right in a right-to-left language), so fitted views centre in the space beside it. */
   panelWidth(): number;
 };
 export type MapController = Awaited<ReturnType<typeof createMap>>;
 
+// Right to left, the panel sits on the right and the map's controls swap sides with it.
+const panelSide = dir === "rtl" ? "right" : "left";
+const mirror = (p: ControlPosition) =>
+  dir === "rtl" ? (p.replace(/left|right/, (s) => (s === "left" ? "right" : "left")) as ControlPosition) : p;
+
 const esc = (s: string | null | undefined) =>
   (s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
 const BASE = location.origin + location.pathname;
+// A pull request's preview (/pr-preview/pr-N/) leaves out the tiles and screenshots to stay small on
+// gh-pages (.github/workflows/pages.yml), and reads the live site's instead.
+const ASSETS = BASE.replace(/pr-preview\/pr-\d+\/.*$/, "");
 const REDUCED_MOTION = matchMedia("(prefers-reduced-motion: reduce)").matches;
 const IOS =
   /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
@@ -459,7 +469,10 @@ export async function createMap(o: MapOptions) {
     style,
     ...(o.view
       ? { center: lngLat(o.view.x, o.view.y), zoom: toMapZoom(o.view.zoom) }
-      : { bounds: firstBounds, fitBoundsOptions: { padding: { left: o.panelWidth(), top: 0, right: 0, bottom: 0 } } }),
+      : {
+          bounds: firstBounds,
+          fitBoundsOptions: { padding: { left: 0, right: 0, [panelSide]: o.panelWidth(), top: 0, bottom: 0 } },
+        }),
     minZoom: toMapZoom(-1),
     maxZoom: toMapZoom(7),
     renderWorldCopies: false,
@@ -467,10 +480,10 @@ export async function createMap(o: MapOptions) {
     pitchWithRotate: false,
     touchPitch: false,
     maxPitch: 0,
-    attributionControl: { compact: false },
+    attributionControl: false, // added below, on the side away from the panel
     transformRequest: (url) => {
       const m = /\/gtatile\/(\w+)\/(\d+)\/(\d+)\/(\d+)$/.exec(url);
-      return m ? { url: new URL(tilePath(m[1], +m[2], +m[3], +m[4]), BASE).href } : undefined;
+      return m ? { url: new URL(tilePath(m[1], +m[2], +m[3], +m[4]), ASSETS).href } : undefined;
     },
     transformCameraUpdate: ({ center, zoom }) => ({ center: clampCenter(center, zoom) }),
   });
@@ -498,7 +511,8 @@ export async function createMap(o: MapOptions) {
   });
   await new Promise((resolve) => map.once("load", resolve));
 
-  const control = (el: HTMLElement, position: ControlPosition) => {
+  const control = (el: HTMLElement, at: ControlPosition) => {
+    const position = mirror(at);
     const box = document.createElement("div");
     box.className = "maplibregl-ctrl";
     box.append(el);
@@ -508,10 +522,12 @@ export async function createMap(o: MapOptions) {
   filtersBtn.className = "ctl ctl-filters";
   filtersBtn.type = "button";
   filtersBtn.innerHTML =
-    '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg> Filters';
+    '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6h16M7 12h10M10 18h4"/></svg> ' +
+    esc(t("filters"));
   filtersBtn.onclick = () => o.openPanel();
   control(filtersBtn, "top-left");
-  map.addControl(new NavigationControl({ showCompass: false }), "bottom-right");
+  map.addControl(new AttributionControl({ compact: false }), mirror("bottom-right"));
+  map.addControl(new NavigationControl({ showCompass: false }), mirror("bottom-right"));
 
   // --- Popups --------------------------------------------------------------------------------
   // One popup at a time, and a ring on the selected pin so it is easy to find again after panning.
@@ -528,9 +544,10 @@ export async function createMap(o: MapOptions) {
         m = o.el.getBoundingClientRect();
       if (!r) return;
       const phone = innerWidth < 800,
-        left = m.left + (phone ? 16 : Math.max(16, o.panelWidth() + 12)),
+        panel = phone ? 16 : Math.max(16, o.panelWidth() + 12),
+        left = m.left + (panelSide === "left" ? panel : 16),
         top = m.top + (phone ? 16 : 20),
-        right = m.right - 16,
+        right = m.right - (panelSide === "right" ? panel : 16),
         bottom = m.bottom - 16;
       const dx = r.left < left ? r.left - left : r.right > right ? r.right - right : 0;
       const dy = r.top < top ? r.top - top : r.bottom > bottom ? r.bottom - bottom : 0;
@@ -559,13 +576,14 @@ export async function createMap(o: MapOptions) {
   const openItem = (it: Item) => openPopup(at.get(it.id)!, popup(it), { minWidth: 280, offset: 22, ring: true });
 
   /** The description's prose, then its labelled facts (take value, security...) as rows. */
-  function describe(description?: string) {
-    if (!description) return "";
-    const { text, facts } = splitFacts(description);
+  function describe(it: Item) {
+    if (!it.description) return "";
+    const { text, facts } = splitFacts(it.description);
+    const prose = it.l10n?.description ?? text;
     return (
-      (text ? `<p>${esc(text)}</p>` : "") +
+      (prose ? `<p dir="auto">${esc(prose)}</p>` : "") +
       (facts.length
-        ? `<dl class="pop-facts">${facts.map(([k, v]) => `<dt>${esc(k)}</dt><dd>${esc(v)}</dd>`).join("")}</dl>`
+        ? `<dl class="pop-facts">${facts.map(([k, v]) => `<dt>${esc(o.data.factLabel(k))}</dt><dd><bdi>${esc(v)}</bdi></dd>`).join("")}</dl>`
         : "")
     );
   }
@@ -575,31 +593,32 @@ export async function createMap(o: MapOptions) {
     const el = document.createElement("div");
     el.className = "pop";
     el.innerHTML = `
-      ${it.screenshot ? `<a class="pop-shot" href="${esc(it.screenshot)}" target="_blank" rel="noopener"><img src="${esc(it.screenshot)}" alt="Screenshot of ${esc(it.name)}" loading="lazy"></a>` : ""}
+      ${it.screenshot ? `<a class="pop-shot" href="${esc(new URL(it.screenshot, ASSETS).href)}" target="_blank" rel="noopener"><img src="${esc(new URL(it.screenshot, ASSETS).href)}" alt="${esc(t("screenshotOf", { name: it.name }))}" loading="lazy"></a>` : ""}
       <div class="pop-body">
-        <div class="pop-kind"><img src="${itemIcon(it)}" alt="">${esc(it.type || c.name)}</div>
-        <h3>${esc(it.name)}</h3>
-        ${it.edition === "ultimate" ? '<p class="pop-edition">Ultimate Edition only</p>' : ""}
-        ${describe(it.description)}
-        ${it.area || it.district ? `<p class="muted">${esc(it.area || it.district)}</p>` : ""}
-        ${it.real_life ? `<p><span class="muted">Real life:</span> <a href="${esc(realWorldMapUrl(it.real_life, it.real_life_lat, it.real_life_lng))}" target="_blank" rel="noopener">${esc(it.real_life)}</a>${it.real_life_street_view_pano ? ` (<a href="${esc(streetViewUrl(it.real_life_street_view_pano))}" target="_blank" rel="noopener">Street View</a>)` : ""}</p>` : ""}
-        ${it.service ? `<p><span class="muted">Service:</span> ${esc(it.service)}</p>` : ""}
+        <div class="pop-kind"><img src="${itemIcon(it)}" alt=""><bdi>${esc(it.l10n?.type ?? (it.type || c.name))}</bdi></div>
+        <h3><bdi>${esc(it.label)}</bdi></h3>
+        ${it.label !== it.name ? `<p class="pop-orig" lang="en" dir="ltr">${esc(it.name)}</p>` : ""}
+        ${it.edition === "ultimate" ? `<p class="pop-edition">${esc(t("ultimateOnly"))}</p>` : ""}
+        ${describe(it)}
+        ${it.area || it.district ? `<p class="muted"><bdi>${esc(it.area || it.district)}</bdi></p>` : ""}
+        ${it.real_life ? `<p><span class="muted">${esc(t("realLife"))}</span> <a href="${esc(realWorldMapUrl(it.real_life, it.real_life_lat, it.real_life_lng))}" target="_blank" rel="noopener"><bdi>${esc(it.real_life)}</bdi></a>${it.real_life_street_view_pano ? ` (<a href="${esc(streetViewUrl(it.real_life_street_view_pano))}" target="_blank" rel="noopener">${esc(t("streetView"))}</a>)` : ""}</p>` : ""}
+        ${it.service ? `<p><span class="muted">${esc(t("service"))}</span> <bdi>${esc(it.service)}</bdi></p>` : ""}
         <div class="pop-actions">
           ${c.pinnable ? '<button type="button" class="btn found-btn"></button>' : ""}
-          <button type="button" class="btn" data-copy>Copy link</button>
-          ${c.pinnable ? '<button type="button" class="btn" data-next>Next nearby</button>' : ""}
+          <button type="button" class="btn" data-copy>${esc(t("copyLink"))}</button>
+          ${c.pinnable ? `<button type="button" class="btn" data-next>${esc(t("nextNearby"))}</button>` : ""}
         </div>
         <div class="pop-links">
-          <a class="pop-report" href="${esc(screenshotUrl(it))}" target="_blank" rel="noopener">${it.screenshot ? "Replace screenshot" : "Add a screenshot"}</a>
-          ${c.group === "Places" ? `<a class="pop-report" href="${esc(realWorldUrl(it))}" target="_blank" rel="noopener">${it.real_life ? "Wrong real-world spot?" : "Suggest a real-world spot"}</a>` : ""}
-          <a class="pop-report" href="${esc(wrongLocationUrl(it))}" target="_blank" rel="noopener">Report a problem</a>
+          <a class="pop-report" href="${esc(screenshotUrl(it))}" target="_blank" rel="noopener">${esc(t(it.screenshot ? "replaceScreenshot" : "addScreenshot"))}</a>
+          ${c.group === "Places" ? `<a class="pop-report" href="${esc(realWorldUrl(it))}" target="_blank" rel="noopener">${esc(t(it.real_life ? "wrongRealWorld" : "suggestRealWorld"))}</a>` : ""}
+          <a class="pop-report" href="${esc(wrongLocationUrl(it))}" target="_blank" rel="noopener">${esc(t("reportProblem"))}</a>
         </div>
       </div>`;
     const fb = el.querySelector<HTMLButtonElement>(".found-btn");
     if (fb) {
       const paint = (on: boolean) => {
         fb.setAttribute("aria-pressed", String(on));
-        fb.textContent = on ? "Found" : "Mark as found";
+        fb.textContent = t(on ? "foundBtn" : "markFound");
       };
       paint(o.isFound(it.id));
       fb.onclick = () => paint(o.toggleFound(it.id));
@@ -620,7 +639,7 @@ export async function createMap(o: MapOptions) {
           )
           .sort((a, b) => d(a) - d(b))[0];
         if (target) controller.focus(target.id);
-        else next.textContent = "All found here";
+        else next.textContent = t("allFoundHere");
       };
     el.querySelector<HTMLButtonElement>("[data-copy]")!.onclick = (e) =>
       copy(`${BASE}?id=${encodeURIComponent(it.id)}`, e.currentTarget as HTMLElement);
@@ -645,7 +664,7 @@ export async function createMap(o: MapOptions) {
     if (name) map.setFeatureState({ source: "districts", id: name }, { hover: true });
   };
   const clusterTip = (p: Record<string, unknown>) =>
-    `${Number(p.point_count)} locations<br>${clusterKinds(p)
+    `${esc(t("nLocations", { n: Number(p.point_count) }))}<br>${clusterKinds(p)
       .slice(0, 3)
       .map(([k, n]) => `${n} ${esc(catBy[k].name.toLowerCase())}`)
       .join("<br>")}`;
@@ -660,14 +679,18 @@ export async function createMap(o: MapOptions) {
   map.on("mousemove", (e) => {
     const { x, y } = lngLatToUnits(e.lngLat);
     const { gx, gy } = toGame(x, y);
-    coords.textContent = `X ${fmt(gx)}   Y ${fmt(gy)}   Right-click to report a missing location`;
+    coords.textContent = `X ${fmt(gx)}   Y ${fmt(gy)}   ${t("coordsHint")}`;
     const f = hit(e.point),
       layer = f?.layer.id;
     map.getCanvas().style.cursor = f ? "pointer" : "";
     setHoverDistrict(layer?.startsWith("district") ? String(f!.properties.name) : undefined);
     if (layer === "pins") {
       const it = byId.get(String(f!.properties.id))!;
-      tip.setOffset(28).setLngLat(at.get(it.id)!).setHTML(esc(it.name)).addTo(map);
+      tip
+        .setOffset(28)
+        .setLngLat(at.get(it.id)!)
+        .setHTML(`<bdi>${esc(it.label)}</bdi>`)
+        .addTo(map);
     } else if (layer === "clusters") {
       tip
         .setOffset(18)
@@ -716,10 +739,10 @@ export async function createMap(o: MapOptions) {
     el.innerHTML = `
       <div class="pop-body">
         <div class="pop-kind">${district ? esc(district) : "Leonida"}</div>
-        <h3>Something missing here?</h3>
+        <h3>${esc(t("missingHere"))}</h3>
         <p class="muted">X ${fmt(gx)}, Y ${fmt(gy)}</p>
         <div class="pop-actions">
-          <a class="btn primary" href="${esc(missingLocationUrl(x, y, district))}" target="_blank" rel="noopener">Report a missing location</a>
+          <a class="btn primary" href="${esc(missingLocationUrl(x, y, district))}" target="_blank" rel="noopener">${esc(t("reportMissing"))}</a>
         </div>
       </div>`;
     openPopup([where.lng, where.lat], el, { minWidth: 240, offset: 0, ring: false });
@@ -751,7 +774,7 @@ export async function createMap(o: MapOptions) {
   const labels = districts.map((d) => {
     const el = document.createElement("div");
     el.className = "place-label";
-    el.title = `Show only ${d.name}`;
+    el.title = t("showOnly", { name: d.name });
     el.tabIndex = 0;
     el.setAttribute("role", "button");
     el.innerHTML = `<span>${esc(d.name)}</span>`;
@@ -785,7 +808,7 @@ export async function createMap(o: MapOptions) {
     a.href = `${BASE}?${full}`;
     a.target = "_blank";
     a.rel = "noopener";
-    a.textContent = "Open full map";
+    a.textContent = t("openFullMap");
     control(a, "top-right");
   }
   if (document.fullscreenEnabled) {
@@ -793,8 +816,8 @@ export async function createMap(o: MapOptions) {
     const fs = document.createElement("button");
     fs.className = "ctl ctl-icon";
     fs.type = "button";
-    fs.title = "Full screen";
-    fs.setAttribute("aria-label", "Full screen");
+    fs.title = t("fullScreen");
+    fs.setAttribute("aria-label", t("fullScreen"));
     fs.innerHTML =
       '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M8 3H5a2 2 0 0 0-2 2v3M21 8V5a2 2 0 0 0-2-2h-3M3 16v3a2 2 0 0 0 2 2h3M16 21h3a2 2 0 0 0 2-2v-3"/></svg>';
     fs.onclick = () =>
@@ -815,9 +838,10 @@ export async function createMap(o: MapOptions) {
   render();
 
   const fitPadding = (extra = 0) => ({
-    left: o.panelWidth() + extra,
-    top: extra,
+    left: extra,
     right: extra,
+    [panelSide]: o.panelWidth() + extra,
+    top: extra,
     bottom: extra,
   });
   const controller = {

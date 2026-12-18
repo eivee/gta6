@@ -1,9 +1,15 @@
 import "./sync"; // fork: pulls synced progress before anything reads localStorage
+// First: it may move progress from the old address before anything reads localStorage.
+import "./moved";
 import "maplibre-gl/dist/maplibre-gl.css";
 import "./styles.css";
 import { render } from "@solidjs/web";
 import { App } from "./App";
 import { loadData } from "./data";
+import { dir, lang, t } from "./i18n";
+
+document.documentElement.lang = lang;
+document.documentElement.dir = dir;
 
 // Caches the map as it is used, so it keeps working with no signal (public/sw.js). Not in dev, where
 // a cached page would hide your edits.
@@ -14,6 +20,6 @@ try {
   const data = await loadData();
   render(() => <App data={data} />, root);
 } catch (err) {
-  root.innerHTML = `<p class="load-error">The map data didn't load (${String(err).replace(/</g, "&lt;")}). Reload the page to try again.</p>`;
+  root.innerHTML = `<p class="load-error">${t("loadError", { error: String(err).replace(/</g, "&lt;") })}</p>`;
   throw err;
 }

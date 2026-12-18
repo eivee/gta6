@@ -3,11 +3,9 @@ import type { Plugin } from "vite";
 import { defineConfig } from "vitest/config";
 import solid from "@solidjs/vite-plugin";
 
-// CI sets GITHUB_REPOSITORY; locally we fall back to the expected name. Credits link to the repo;
-// link previews need the absolute Pages address, so index.html gets it as %SITE_URL%.
-const [OWNER, REPO] = (process.env.GITHUB_REPOSITORY ?? "fbritoferreira/gta6").split("/");
-const REPO_URL = `https://github.com/${OWNER}/${REPO}`;
-const SITE_URL = `https://${OWNER.toLowerCase()}.github.io/${REPO}`;
+import { REPO_URL, SITE_URL } from "./scripts/site.ts";
+
+// Credits link to the repo; link previews need the absolute site address, so index.html gets it as %SITE_URL%.
 
 const siteUrl = (): Plugin => ({
   name: "site-url",

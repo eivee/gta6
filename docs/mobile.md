@@ -10,17 +10,17 @@ The styles put this credit in the map's attribution; keep it visible. The data a
 
 ## What there is
 
-| What                  | URL                                                                                       |
-| --------------------- | ----------------------------------------------------------------------------------------- |
-| Style, night base map | `https://fbritoferreira.github.io/gta6/mobile/style-night.json`                           |
-| Style, day base map   | `https://fbritoferreira.github.io/gta6/mobile/style-day.json`                             |
-| Base map, night       | `https://github.com/fbritoferreira/gta6/releases/download/tiles/leonida-night.pmtiles`    |
-| Base map, day         | `https://github.com/fbritoferreira/gta6/releases/download/tiles/leonida-day.pmtiles`      |
-| All locations         | `https://fbritoferreira.github.io/gta6/mobile/geojson/all.geojson`                        |
-| One category          | `https://fbritoferreira.github.io/gta6/mobile/geojson/{kind}.geojson`                     |
-| District outlines     | `https://fbritoferreira.github.io/gta6/mobile/geojson/districts.geojson`                  |
-| Pin images (sprite)   | `https://fbritoferreira.github.io/gta6/mobile/sprite.png`, `.json`, `@2x.png`, `@2x.json` |
-| What changed          | `https://fbritoferreira.github.io/gta6/mobile/version.json`                               |
+| What                  | URL                                                                                    |
+| --------------------- | -------------------------------------------------------------------------------------- |
+| Style, night base map | `https://gta6.fbritoferreira.com/mobile/style-night.json`                              |
+| Style, day base map   | `https://gta6.fbritoferreira.com/mobile/style-day.json`                                |
+| Base map, night       | `https://github.com/fbritoferreira/gta6/releases/download/tiles/leonida-night.pmtiles` |
+| Base map, day         | `https://github.com/fbritoferreira/gta6/releases/download/tiles/leonida-day.pmtiles`   |
+| All locations         | `https://gta6.fbritoferreira.com/mobile/geojson/all.geojson`                           |
+| One category          | `https://gta6.fbritoferreira.com/mobile/geojson/{kind}.geojson`                        |
+| District outlines     | `https://gta6.fbritoferreira.com/mobile/geojson/districts.geojson`                     |
+| Pin images (sprite)   | `https://gta6.fbritoferreira.com/mobile/sprite.png`, `.json`, `@2x.png`, `@2x.json`    |
+| What changed          | `https://gta6.fbritoferreira.com/mobile/version.json`                                  |
 
 - **Styles** are standard [MapLibre styles](https://maplibre.org/maplibre-style-spec/): the base map,
   district outlines, small dots in each category's colour when zoomed out, and pins from zoom 7. Places
@@ -53,14 +53,14 @@ One line on every platform: open the style URL.
 
 ```kotlin
 mapView.getMapAsync { map ->
-    map.setStyle(Style.Builder().fromUri("https://fbritoferreira.github.io/gta6/mobile/style-night.json"))
+    map.setStyle(Style.Builder().fromUri("https://gta6.fbritoferreira.com/mobile/style-night.json"))
 }
 ```
 
 **iOS (Swift)**
 
 ```swift
-let url = URL(string: "https://fbritoferreira.github.io/gta6/mobile/style-night.json")
+let url = URL(string: "https://gta6.fbritoferreira.com/mobile/style-night.json")
 let mapView = MLNMapView(frame: view.bounds, styleURL: url)
 view.addSubview(mapView)
 ```
@@ -68,14 +68,14 @@ view.addSubview(mapView)
 **React Native** ([`@maplibre/maplibre-react-native`](https://github.com/maplibre/maplibre-react-native) v10)
 
 ```tsx
-<MapView style={{ flex: 1 }} mapStyle="https://fbritoferreira.github.io/gta6/mobile/style-night.json" />
+<MapView style={{ flex: 1 }} mapStyle="https://gta6.fbritoferreira.com/mobile/style-night.json" />
 ```
 
 **Flutter** ([`maplibre_gl`](https://pub.dev/packages/maplibre_gl))
 
 ```dart
 MapLibreMap(
-  styleString: 'https://fbritoferreira.github.io/gta6/mobile/style-night.json',
+  styleString: 'https://gta6.fbritoferreira.com/mobile/style-night.json',
   initialCameraPosition: const CameraPosition(target: LatLng(23.24, -23.2), zoom: 4),
 )
 ```
@@ -145,7 +145,7 @@ above replaces them. Bundling the file in the app is possible but makes the inst
 
 ## Keep the data current
 
-[`version.json`](https://fbritoferreira.github.io/gta6/mobile/version.json) is small. Check it when the
+[`version.json`](https://gta6.fbritoferreira.com/mobile/version.json) is small. Check it when the
 app opens and download only what changed:
 
 ```json
@@ -163,19 +163,19 @@ app opens and download only what changed:
 ```
 
 Compare each hash with the one you saved. When it differs, download the file again. Paths are relative
-to `https://fbritoferreira.github.io/gta6/`. The site also sends an `ETag`, so a request with
+to `https://gta6.fbritoferreira.com/`. The site also sends an `ETag`, so a request with
 `If-None-Match` returns 304 when nothing changed. The site's cache time is 10 minutes.
 
 The tiles hash changes when new tiles reach the website. The PMTiles files are rebuilt after that and can
 take about ten minutes to follow, so wait a little before downloading them again.
 
 Ids never change. A location that is removed (a duplicate, or not in the game) is listed with the reason in
-[`data/removed.json`](https://fbritoferreira.github.io/gta6/data/removed.json). Use it to drop found
+[`data/removed.json`](https://gta6.fbritoferreira.com/data/removed.json). Use it to drop found
 marks for ids that no longer exist.
 
 ## Open the website at a location
 
-`https://fbritoferreira.github.io/gta6/?id=<id>` opens the map at one location; every GeoJSON feature has
+`https://gta6.fbritoferreira.com/?id=<id>` opens the map at one location; every GeoJSON feature has
 it as `url`. The other parameters (`style`, `kinds`, `view`, `district`...) are in
 [Embed the map](../README.md#embed-the-map).
 

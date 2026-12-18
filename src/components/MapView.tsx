@@ -1,6 +1,7 @@
 import { createEffect, onSettled, untrack } from "solid-js";
 import { createMap } from "../map";
 import { useApp } from "../state";
+import { t } from "../i18n";
 
 /** Hosts the imperative Leaflet map and keeps it in step with the shared state. */
 export function MapView() {
@@ -19,7 +20,7 @@ export function MapView() {
       onMove: app.moved,
       openPanel: () => app.setPanelOpen(true),
       onDistrict: (name) => app.showDistrict(name),
-      panelWidth: () => (untrack(app.panelOpen) && innerWidth >= 800 ? 348 : 0),
+      panelWidth: () => (untrack(() => app.state.panel.open) && innerWidth >= 800 ? 402 : 0),
     }).then((map) => {
       app.setMap(() => map);
       el.dataset.ready = ""; // lets tests (and anything else) wait until pins and handlers exist
@@ -33,9 +34,9 @@ export function MapView() {
     ({ map, filters }) => map?.setFilters(filters),
   );
   createEffect(
-    () => ({ map: app.map(), found: app.found() }),
+    () => ({ map: app.map(), found: app.state.found }),
     ({ map }) => map?.foundChanged(),
   );
 
-  return <div id="map" ref={el} aria-label="Map of Leonida" />;
+  return <div id="map" ref={el} aria-label={t("mapLabel")} />;
 }

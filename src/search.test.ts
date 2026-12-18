@@ -88,3 +88,56 @@ describe("distance", () => {
     expect(distance("abcdef", "uvwxyz", 1)).toBe(2);
   });
 });
+
+describe("search in a translated map", () => {
+  const ru: Searchable[] = [
+    {
+      id: "loot-001",
+      kind: "loot",
+      name: "Yellow Loot Box (rooftop)",
+      label: "Жёлтый ящик (на крыше)",
+      description: "On the roof of the motel.",
+      l10n: { description: "На крыше мотеля." },
+      district: "Vice Beach",
+    },
+    { id: "veh-001", kind: "vehicle", name: "Southwind", description: "Parked behind the bar." },
+    { id: "safe-001", kind: "safe", name: "Safe (Lake Tallaloko cabin)", label: "Сейф (хижина на Lake Tallaloko)" },
+  ];
+  const cats = [
+    { kind: "loot", name: "Жёлтые ящики", alt: "Yellow loot boxes" },
+    { kind: "safe", name: "Сейфы", alt: "Safes" },
+  ];
+  const catNames: Record<string, string> = {
+    loot: "Жёлтые ящики Yellow loot boxes",
+    vehicle: "Машины Vehicles",
+    safe: "Сейфы Safes",
+  };
+  const idx = buildIndex(ru, (k) => catNames[k]);
+  const q = (s: string) => search(idx, s, ["Vice Beach"], cats);
+
+  it("keeps Cyrillic and folds ё and й", () => {
+    expect(normalize("Жёлтый, ящик!")).toBe("желтыи ящик");
+    expect(normalize("Straße")).toBe("strasse");
+  });
+  it("folds Polish ł and the Arabic spellings people type interchangeably", () => {
+    expect(normalize("Łódź, Żółć")).toBe("lodz zolc");
+    expect(normalize("أَسْلِحَة إطلاق")).toBe("اسلحه اطلاق");
+    expect(normalize("مستشفى مسؤول ٣٥")).toBe("مستشفي مسوول 35");
+    expect(normalize("صراف آلي (Bank of Liberty)")).toBe("صراف الي bank of liberty");
+  });
+  it("finds by the translated name, the original name and the translated description", () => {
+    expect(q("желтый ящик").items.map((i) => i.id)).toEqual(["loot-001"]);
+    expect(q("yellow loot").items.map((i) => i.id)).toEqual(["loot-001"]);
+    expect(q("мотеля").items.map((i) => i.id)).toEqual(["loot-001"]);
+    expect(q("southwind").items.map((i) => i.id)).toEqual(["veh-001"]);
+  });
+  it("finds categories by either language", () => {
+    expect(q("сейф").categories.map((c) => c.kind)).toEqual(["safe"]);
+    expect(q("safes").categories.map((c) => c.kind)).toEqual(["safe"]);
+  });
+  it("forgives a typo in Russian", () => {
+    const r = q("сейфф");
+    expect(r.fuzzy).toBe(true);
+    expect(r.items.map((i) => i.id)).toEqual(["safe-001"]);
+  });
+});

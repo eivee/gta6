@@ -56,6 +56,16 @@ jobs:
         if: github.event.action != 'closed'
         run: pnpm build
 
+      # GitHub Pages stops deploying when gh-pages (the live site plus open previews) passes 1 GB. Warn
+      # well before: the site was about 800 MB in December 2026, and every sync adds 9 pages a location.
+      - name: Site size
+        if: github.event.action != 'closed'
+        run: |
+          mb=$(du -sm --apparent-size dist | cut -f1) # bytes, not disk blocks: 85,000 small pages
+          echo "dist is $mb MB"
+          if [ "$mb" -ge 950 ]; then echo "::error::dist is $mb MB: GitHub Pages fails past 1 GB. Trim it before merging (README, Contribute)."; exit 1; fi
+          if [ "$mb" -ge 900 ]; then echo "::warning::dist is $mb MB, close to the 1 GB GitHub Pages limit."; fi
+
       # Smoke tests in a real browser against the built site (e2e/), desktop and phone sizes.
       - name: Browser tests
         if: github.event.action != 'closed'
@@ -96,6 +106,18 @@ jobs:
           for _ in $(seq 1 30); do pgrep -x git >/dev/null || break; sleep 2; done
           if [ -f .git/shallow.lock ]; then ls -la .git/shallow.lock; rm -f .git/shallow.lock; fi
 
+      # gh-pages holds the live site (about 800 MB) and every open preview, and GitHub Pages fails
+      # past 1 GB. A preview leaves out the tiles and screenshots, which it reads from the live site
+      # (src/map.ts), the location pages in every language (dist/l/, dist/<lang>/l/) and the mobile
+      # files, keeping the map and the list pages: about 65 MB, so two or three previews fit. This
+      # runs after the browser tests, which check the full build.
+      - name: Slim the preview
+        if: github.event_name == 'pull_request' && github.event.action != 'closed'
+        run: |
+          rm -rf dist/tiles dist/tiles-low dist/screenshots dist/mobile dist/l
+          find dist -mindepth 2 -maxdepth 2 -type d -name l -exec rm -rf {} +
+          du -sh dist
+
       - name: Deploy PR preview
         if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
         uses: rossjrw/pr-preview-action@v1
@@ -103,3 +125,5 @@ jobs:
           source-dir: dist
           preview-branch: gh-pages
           umbrella-dir: pr-preview
+          # The site has its own domain (dist/CNAME); without this the preview link names github.io.
+          pages-base-url: gta6.fbritoferreira.com

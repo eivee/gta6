@@ -59,9 +59,10 @@ const EXACT_SPOT = 0.05;
  * Possible duplicates for a person to check, not errors: in one file and category, the same name
  * (generic ones too) within SAME_SPOT, or any two entries at the very same coordinates. Some are real
  * pairs (two arcade machines side by side), so they are reported, not rejected. Location and place
- * pairs are left out: src/merge.ts folds those together when the map loads.
+ * pairs are left out: src/merge.ts folds those together when the map loads. Groups of ids already
+ * checked and kept (data/not-duplicates.json) are passed as `checked` and not reported again.
  */
-export function possibleDuplicates(list: Entry[]): string[] {
+export function possibleDuplicates(list: Entry[], checked: string[][] = []): string[] {
   const norm = (s: string) =>
     s
       .toLowerCase()
@@ -77,6 +78,7 @@ export function possibleDuplicates(list: Entry[]): string[] {
     for (let i = 0; i < group.length; i++)
       for (let j = i + 1; j < group.length; j++) {
         const [a, b] = [group[i], group[j]];
+        if (checked.some((ids) => ids.includes(a.id) && ids.includes(b.id))) continue;
         const d = Math.hypot(a.x - b.x, a.y - b.y);
         if (d < EXACT_SPOT || (d < SAME_SPOT && norm(a.name) === norm(b.name)))
           found.push(`${a.id} and ${b.id}, ${d.toFixed(2)} apart ("${a.name}" / "${b.name}")`);
@@ -256,6 +258,11 @@ export function validateData(root: string): string[] {
     "Pin .webp files missing from icons/pins/index.json",
     [...pinFiles].filter((p) => !pinIndex.includes(p)),
   );
+  // The map draws icons/<kind>.svg on each category's badge; without one it shows an emoji and logs a 404.
+  report(
+    "Categories without an icons/<kind>.svg badge icon (a Lucide icon, see icons/LICENSE)",
+    categories.kinds.map((k) => k.key).filter((k) => !existsSync(join(root, `icons/${k}.svg`))),
+  );
 
   return problems;
 }
@@ -267,10 +274,14 @@ if (import.meta.main) {
     process.exit(1);
   }
   console.log("Data OK");
-  const read = (f: string) => JSON.parse(readFileSync(join("public/data", f), "utf8")) as Entry[];
-  const maybe = [...possibleDuplicates(read("locations.json")), ...possibleDuplicates(read("places.json"))];
+  const read = <T = Entry[]>(f: string) => JSON.parse(readFileSync(join("public/data", f), "utf8")) as T;
+  const checked = read<{ ids: string[] }[]>("not-duplicates.json").map((c) => c.ids);
+  const maybe = [
+    ...possibleDuplicates(read("locations.json"), checked),
+    ...possibleDuplicates(read("places.json"), checked),
+  ];
   if (maybe.length)
     console.log(
-      `\nPossible duplicates to check (not errors; remove a real one and list it in data/removed.json):\n${maybe.map((m) => `  ${m}`).join("\n")}`,
+      `\nPossible duplicates to check (not errors; remove a real one and list it in data/removed.json, or list a real pair in data/not-duplicates.json):\n${maybe.map((m) => `  ${m}`).join("\n")}`,
     );
 }

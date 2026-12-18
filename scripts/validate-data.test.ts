@@ -1,4 +1,4 @@
-import { mkdirSync, mkdtempSync, writeFileSync } from "node:fs";
+import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
@@ -22,6 +22,8 @@ function fixture(overrides: Record<string, unknown> = {}) {
     ...overrides,
   };
   for (const [path, value] of Object.entries(files)) writeFileSync(join(root, path), JSON.stringify(value));
+  for (const { key } of (files["data/categories.json"] as { kinds: { key: string }[] }).kinds)
+    writeFileSync(join(root, `icons/${key}.svg`), "<svg/>");
   return root;
 }
 
@@ -194,6 +196,12 @@ describe("validateData", () => {
     expect(validateData(root).join()).toContain("no leading /");
   });
 
+  it("reports a category without a badge icon", () => {
+    const root = fixture();
+    rmSync(join(root, "icons/food.svg"));
+    expect(validateData(root).join("\n")).toMatch(/without an icons\/<kind>\.svg[\s\S]*food/);
+  });
+
   it("reports a kind that isn't in categories.json", () => {
     const root = fixture({ "data/places.json": [{ id: "L1", kind: "spaceport" }] });
     expect(validateData(root).join()).toContain("spaceport");
@@ -258,6 +266,17 @@ describe("possibleDuplicates", () => {
     expect(found).toEqual([
       'L1 and L2, 0.60 apart ("Xero Gas Station" / "Xero Gas Station")',
       'arcade-1 and arcade-2, 0.00 apart ("Bang For Your Buck" / "Street Trash 3")',
+    ]);
+  });
+  it("skips a pair already checked and kept", () => {
+    const list = [
+      at("a-1", "arcade", "One", 5, 5),
+      at("a-2", "arcade", "Two", 5, 5),
+      at("a-3", "arcade", "Three", 5, 5),
+    ];
+    expect(possibleDuplicates(list, [["a-1", "a-2"]])).toEqual([
+      'a-1 and a-3, 0.00 apart ("One" / "Three")',
+      'a-2 and a-3, 0.00 apart ("Two" / "Three")',
     ]);
   });
 });

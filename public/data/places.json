@@ -7629,30 +7629,6 @@
     "source_urls": []
   },
   {
-    "id": "L2212",
-    "kind": "building",
-    "x": 517.9,
-    "y": 563.5,
-    "name": "Vice City Oceanarium",
-    "area": "Catalan Key",
-    "real_life": "PRJM+JPP Miami, Florida",
-    "service": "",
-    "confidence": "community",
-    "source_urls": []
-  },
-  {
-    "id": "L2213",
-    "kind": "building",
-    "x": 517.3,
-    "y": 562.8,
-    "name": "Vice City Oceanarium",
-    "area": "Catalan Key",
-    "real_life": "3400 Rickenbacker Cswy, Key Biscayne, FL 33149",
-    "service": "",
-    "confidence": "community",
-    "source_urls": []
-  },
-  {
     "id": "L2215",
     "kind": "building",
     "x": 516.6,

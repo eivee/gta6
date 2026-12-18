@@ -1,6 +1,7 @@
 import type { Outline } from "../src/geo.ts";
 import { describe, expect, it } from "vitest";
 import {
+  ARTICLES,
   buildCompletionMap,
   buildSection,
   buildWikiMaps,
@@ -139,6 +140,36 @@ describe("article blocks", () => {
     expect(section).toContain("|x:-64, y:64, title:Fleeca, description:Vice City");
     expect(section).not.toContain("==Locations==");
     expect(section.endsWith(SECTION_END)).toBe(true);
+  });
+
+  it("leaves out locations whose description doesn't match, such as ordinary vehicle spawns", () => {
+    const at = { kind: "vehicle", type: "Standout vehicle", x: 510, y: 510 };
+    const article = ARTICLES.find((a) => a.title === "Standout Vehicles")!;
+    const section = buildSection(
+      article,
+      [
+        { id: "v1", name: "Grady's Slamvan", description: "Set: Retro; Aging Slamvan.", ...at },
+        { id: "v2", name: "Buzzard", description: "On the roof.", ...at },
+      ],
+      [square],
+    );
+    expect(section).toContain("title:Grady's Slamvan");
+    expect(section).not.toContain("Buzzard");
+  });
+
+  it("puts only the Peewees easter eggs on the scavenger hunt page", () => {
+    const at = { kind: "easteregg", type: "Easter Egg", x: 510, y: 510 };
+    const article = ARTICLES.find((a) => a.title === "Peewees Scavenger Hunt")!;
+    const section = buildSection(
+      article,
+      [
+        { id: "e1", name: "Peewees Letters Reward", description: "Go to the Peewees in Belville.", ...at },
+        { id: "e2", name: "Martha's Letter", description: "A hidden story.", ...at },
+      ],
+      [square],
+    );
+    expect(section).toContain("title:Peewees Letters Reward");
+    expect(section).not.toContain("Martha");
   });
 
   it("replaces only the block, and leaves a page without markers alone", () => {

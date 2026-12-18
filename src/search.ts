@@ -11,15 +11,29 @@ export type Searchable = {
   real_life?: string;
   description?: string;
   district?: string;
+  /** The translated name, when it differs (src/l10n.ts); both the name and it are searched. */
+  label?: string;
+  l10n?: { type?: string; description?: string };
 };
 
-/** Lowercase, accents removed, punctuation to spaces: "Señora's" and "senoras" match. */
+/**
+ * Lowercase, accents removed, punctuation to spaces: "Señora's" and "senoras" match. Cyrillic stays,
+ * with ё and й folded into е and и the same way (their marks are accents too), so "ёлка" finds "елка".
+ * Polish ł, which has no decomposed form, becomes l. Arabic stays too, without its vowel marks and
+ * tatweel, with the hamza forms of alif (أ إ آ) as plain ا, ؤ and ئ as و and ي, ة as ه and ى as ي,
+ * the spellings people type interchangeably; Arabic-Indic digits become 0-9.
+ */
 export const normalize = (s: string) =>
   s
+    .replace(/ß/g, "ss")
+    .replace(/ł/gi, "l")
+    .replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x660))
     .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/[\p{M}\u0640]/gu, "") // combining marks (accents, Arabic vowel marks) and tatweel
+    .replace(/ة/g, "ه")
+    .replace(/ى/g, "ي")
     .toLowerCase()
-    .replace(/[^a-z0-9]+/g, " ")
+    .replace(/[^a-z0-9а-я\u0621-\u064a]+/g, " ")
     .trim();
 
 type Entry<T> = { it: T; name: string; text: string };
@@ -27,9 +41,20 @@ type Entry<T> = { it: T; name: string; text: string };
 export function buildIndex<T extends Searchable>(items: T[], categoryName: (kind: string) => string) {
   return items.map((it): Entry<T> => ({
     it,
-    name: normalize(it.name),
+    name: normalize(it.label && it.label !== it.name ? `${it.label} ${it.name}` : it.name),
     text: normalize(
-      [it.name, it.type, categoryName(it.kind), it.district, it.area, it.real_life, it.description].join(" "),
+      [
+        it.label,
+        it.name,
+        it.l10n?.type,
+        it.type,
+        categoryName(it.kind),
+        it.district,
+        it.area,
+        it.real_life,
+        it.l10n?.description,
+        it.description,
+      ].join(" "),
     ),
   }));
 }
@@ -93,7 +118,7 @@ export function search<T extends Searchable>(
   index: Entry<T>[],
   rawQuery: string,
   districts: string[],
-  categories: { kind: string; name: string }[],
+  categories: { kind: string; name: string; alt?: string }[],
   limit = 30,
 ): Results<T> {
   const query = normalize(rawQuery);
@@ -110,7 +135,7 @@ function find<T extends Searchable>(
   query: string,
   words: string[],
   districts: string[],
-  categories: { kind: string; name: string }[],
+  categories: { kind: string; name: string; alt?: string }[],
   limit: number,
   fuzzy: boolean,
 ): Results<T> {
@@ -128,7 +153,9 @@ function find<T extends Searchable>(
 
   return {
     districts: districts.filter(named).map((name) => ({ name, count: byDistrict.get(name) ?? 0 })),
-    categories: categories.filter((c) => named(c.name)).map((c) => ({ ...c, count: byKind.get(c.kind) ?? 0 })),
+    categories: categories
+      .filter((c) => named(c.name) || (!!c.alt && named(c.alt)))
+      .map((c) => ({ kind: c.kind, name: c.name, count: byKind.get(c.kind) ?? 0 })),
     items: matches.slice(0, limit).map((e) => e.it),
     more: Math.max(0, matches.length - limit),
     fuzzy,
