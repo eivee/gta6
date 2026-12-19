@@ -15,5 +15,6 @@
   { "ids": ["yellow-loot-box-062", "yellow-loot-box-070"], "reason": "Two boxes on neighbouring roofs, reached by different stairs and ladder" },
   { "ids": ["yellow-loot-box-078", "yellow-loot-box-079"], "reason": "One in the warehouse, one on the roof next door" },
   { "ids": ["yellow-loot-box-172", "yellow-loot-box-219"], "reason": "One inside the blue building, one by the basketball court" },
+  { "ids": ["yellow-loot-box-144", "yellow-loot-box-152"], "reason": "One by the trash and the microwave, one by the pile of junk with the couch" },
   { "ids": ["L1344", "L1345", "L2716", "L2717", "L2718", "L2719", "L2720", "L2724"], "reason": "Separate buildings of the prison complex" }
 ]

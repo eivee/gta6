@@ -58,8 +58,9 @@ describe("buildWikiMaps", () => {
     expect(maps[0].json.description).toBe("");
   });
 
-  it("has wiki names for every kind outside Places", () => {
-    expect(Object.keys(WIKI_NAMES)).toHaveLength(41);
+  it("has wiki names for every kind outside Places, except the cards editors map themselves", () => {
+    expect(Object.keys(WIKI_NAMES)).toHaveLength(40);
+    expect(WIKI_NAMES.card).toBeUndefined();
   });
 
   it("splits a kind into layers by type, and leaves out types no layer matches", () => {
@@ -155,21 +156,6 @@ describe("article blocks", () => {
     );
     expect(section).toContain("title:Grady's Slamvan");
     expect(section).not.toContain("Buzzard");
-  });
-
-  it("puts only the Peewees easter eggs on the scavenger hunt page", () => {
-    const at = { kind: "easteregg", type: "Easter Egg", x: 510, y: 510 };
-    const article = ARTICLES.find((a) => a.title === "Peewees Scavenger Hunt")!;
-    const section = buildSection(
-      article,
-      [
-        { id: "e1", name: "Peewees Letters Reward", description: "Go to the Peewees in Belville.", ...at },
-        { id: "e2", name: "Martha's Letter", description: "A hidden story.", ...at },
-      ],
-      [square],
-    );
-    expect(section).toContain("title:Peewees Letters Reward");
-    expect(section).not.toContain("Martha");
   });
 
   it("replaces only the block, and leaves a page without markers alone", () => {

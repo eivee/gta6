@@ -24,9 +24,11 @@ export const LEONIDA_TILES = {
   ],
 };
 
-/** Wiki page names (plural) and marker category names (singular), following the existing maps. */
+/**
+ * Wiki page names (plural) and marker category names (singular), following the existing maps.
+ * Cards have none: editors keep Map:GTA VI: Collectible Cards themselves, checked against Collectible Card Sets/locations.
+ */
 export const WIKI_NAMES: Record<string, [plural: string, singular: string]> = {
-  card: ["Collectible Cards", "Collectible Card"],
   waink: ["WAiNK Scans", "WAiNK Scan"],
   magazine: ["Magazines, Books and Comics", "Magazine, Book or Comic"],
   playlist: ["Unique Playlists", "Unique Playlist"],
@@ -246,8 +248,6 @@ export const ARTICLES: { title: string; kind: string; type?: RegExp; description
   { title: "Take Out Kitty Litter", kind: "kittylab" },
   // Ordinary spawns share the type; only the catalogued vehicles name their in-game set. Editors keep the tables.
   { title: "Standout Vehicles", kind: "vehicle", description: /^Set:/, mapOnly: true },
-  // The hunt is an easter egg; the type is shared with every other one, so match on the restaurant it ends at.
-  { title: "Peewees Scavenger Hunt", kind: "easteregg", description: /\bPeewees\b/ },
 ];
 
 // The block carries no credit or link: gta.wiki treats those as self-promotion.
@@ -327,10 +327,16 @@ export function buildSection(a: (typeof ARTICLES)[number], locations: Location[]
  * an editor) gets nothing back, so the sync leaves it alone.
  */
 export function replaceSection(page: string, section: string): string | undefined {
+  const at = findSection(page);
+  return at && page.slice(0, at[0]) + section + page.slice(at[1]);
+}
+
+/** Where the generated block sits on the page, markers included; undefined without both markers. */
+export function findSection(page: string): [from: number, to: number] | undefined {
   for (const [start, end] of [[SECTION_START, SECTION_END], ...OLD_MARKERS]) {
     const i = page.indexOf(start);
     const j = page.indexOf(end);
-    if (i >= 0 && j > i) return page.slice(0, i) + section + page.slice(j + end.length);
+    if (i >= 0 && j > i) return [i, j + end.length];
   }
   return undefined;
 }

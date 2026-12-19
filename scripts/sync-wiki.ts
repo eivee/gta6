@@ -9,7 +9,7 @@
  * Without the two variables it does nothing, so forks and local builds never touch the wiki.
  */
 import { readFileSync } from "node:fs";
-import { replaceSection } from "./export-wiki.ts";
+import { findSection, replaceSection } from "./export-wiki.ts";
 
 const API = process.env.WIKI_API ?? "https://gta.wiki/api.php";
 const EDIT_GAP_MS = 9000; // new accounts may make 8 edits a minute
@@ -27,6 +27,24 @@ export function sameJson(current: string | undefined, next: string): boolean {
   } catch {
     return false;
   }
+}
+
+const pinsIn = (text = "") => new Set(text.match(/x:\s*-?[\d.]+,\s*y:\s*-?[\d.]+/g)?.map((p) => p.replace(/\s/g, "")));
+const blockOf = (page?: string) => {
+  const at = page === undefined ? undefined : findSection(page);
+  return at && page!.slice(...at);
+};
+
+/**
+ * Pins (x:, y:) an editor added inside an article's generated block: on the page now, but neither in our last
+ * edit of it nor in the block we are about to write. Replacing the block would delete them, so the sync skips
+ * the page until the locations are in our data (or an editor moves them out of the block).
+ * lastOurs is the page as our last edit left it; undefined when we never edited it.
+ */
+export function editorPins(current: string, lastOurs: string | undefined, generated: string): string[] {
+  const ours = pinsIn(blockOf(lastOurs));
+  const next = pinsIn(generated);
+  return [...pinsIn(blockOf(current))].filter((p) => !ours.has(p) && !next.has(p));
 }
 
 /**
@@ -107,6 +125,23 @@ async function main() {
     throw new Error(`${params.title ?? params.filename}: still rate limited`);
   };
 
+  /** The page as our account last saved it; bot passwords edit as the main account. */
+  const owner = (user ?? process.env.WIKI_OWNER ?? "Fbritoferreira").split("@")[0];
+  const lastOwnRevision = async (title: string) => {
+    const r = (await call({
+      action: "query",
+      prop: "revisions",
+      titles: title,
+      rvprop: "content",
+      rvslots: "main",
+      rvuser: owner,
+      rvlimit: "1",
+    })) as {
+      query: { pages: { revisions?: { slots: { main: { content: string } } }[] }[] };
+    };
+    return r.query.pages[0].revisions?.[0]?.slots.main.content;
+  };
+
   let edited = 0;
   const skipped: string[] = [];
   const pages = [
@@ -133,6 +168,11 @@ async function main() {
         continue;
       }
       if (replaced === current) continue;
+      const added = editorPins(current!, await lastOwnRevision(m.title), generated);
+      if (added.length) {
+        skipped.push(`${m.title}: editors added ${added.length} pin(s) in the locations block (${added.join("; ")})`);
+        continue;
+      }
       next = replaced;
     } else if (sameJson(current, next)) continue;
     if (dryRun) {
