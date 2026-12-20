@@ -23,12 +23,13 @@ export function checksum(ids: string[]): string {
   return h.toString(36).padStart(7, "0").slice(-6);
 }
 
-const toBase64Url = (bytes: Uint8Array) =>
-  btoa(String.fromCharCode(...bytes))
-    .replace(/\+/g, "-")
-    .replace(/\//g, "_")
-    .replace(/=+$/, "");
-const fromBase64Url = (s: string) =>
+export function toBase64Url(bytes: Uint8Array) {
+  // In chunks: spreading a large array into fromCharCode passes Safari's 65,536-argument limit.
+  let bin = "";
+  for (let i = 0; i < bytes.length; i += 0x8000) bin += String.fromCharCode(...bytes.subarray(i, i + 0x8000));
+  return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+}
+export const fromBase64Url = (s: string) =>
   Uint8Array.from(atob(s.replace(/-/g, "+").replace(/_/g, "/")), (c) => c.charCodeAt(0));
 
 const pack = (found: Set<string>, ids: string[]) => {

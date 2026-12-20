@@ -32,3 +32,10 @@ export const realWorldMapUrl = (realLife: string, lat?: number, lng?: number) =>
 /** Opens a Google Street View panorama by id (Maps URLs, map_action=pano). */
 export const streetViewUrl = (pano: string) =>
   `https://www.google.com/maps/@?api=1&map_action=pano&pano=${encodeURIComponent(pano)}`;
+
+/** A closed ring of `n` points around (x, y) at radius r, in map units: a search area drawn as a polygon. */
+export const circle = (x: number, y: number, r: number, n = 48): [number, number][] =>
+  Array.from({ length: n + 1 }, (_, i) => {
+    const a = (2 * Math.PI * (i % n)) / n;
+    return [x + r * Math.cos(a), y + r * Math.sin(a)];
+  });

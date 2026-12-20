@@ -1,6 +1,7 @@
-import { createEffect, For } from "solid-js";
+import { createEffect, For, Show } from "solid-js";
 import type { Kind } from "../data";
-import { ALL_TAB, useApp } from "../state";
+import { ALL_TAB, GUIDES_TAB, useApp } from "../state";
+import { GuidePanel } from "./GuidePanel";
 import { ChevronIcon } from "./icons";
 import { t } from "../i18n";
 
@@ -13,7 +14,7 @@ const slug = (group: string) => group.toLowerCase().replace(/[^a-z0-9]+/g, "-");
  */
 export function CategoryList() {
   const app = useApp();
-  const tabs = [ALL_TAB, ...app.data.groups];
+  const tabs = [ALL_TAB, ...app.data.groups, GUIDES_TAB];
   const buttons: HTMLButtonElement[] = [];
   const keys = app.data.shownKinds.map((k) => k.key);
   const on = () => keys.filter((key) => app.state.filters.kinds.has(key)).length;
@@ -60,6 +61,9 @@ export function CategoryList() {
       </div>
       <div id="categories" role="tabpanel" aria-labelledby={`tab-${slug(app.state.panel.tab)}`}>
         <For each={app.data.groups}>{(group) => <Group group={group} />}</For>
+        <Show when={app.state.panel.tab === GUIDES_TAB}>
+          <GuidePanel />
+        </Show>
       </div>
     </>
   );
@@ -89,7 +93,7 @@ function Tab(props: { tab: string; selected: boolean; ref: (el: HTMLButtonElemen
       tabindex={props.selected ? 0 : -1}
       onClick={() => props.onClick()}
     >
-      {props.tab === ALL_TAB ? t("all") : app.data.groupName(props.tab)}
+      {props.tab === ALL_TAB ? t("all") : props.tab === GUIDES_TAB ? t("guides") : app.data.groupName(props.tab)}
       {progress().total > 0 && (
         <>
           <span class="sr">, {t("districtProgress", progress())}</span>

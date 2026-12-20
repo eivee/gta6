@@ -25,6 +25,11 @@ export function MapOptions() {
     app.setState((s) => {
       Object.assign(s.filters, change);
     });
+  const ck = app.data.completionKinds;
+  const checklist = () =>
+    app.state.filters.hideFound &&
+    app.state.filters.kinds.size === ck.length &&
+    ck.every((k) => app.state.filters.kinds.has(k));
   const hiding = () => Number(app.state.filters.hideFound) + Number(!!app.state.filters.hideUltimate);
   return (
     <div class="bar">
@@ -75,6 +80,12 @@ export function MapOptions() {
           name="hidefound"
           checked={app.state.filters.hideFound}
           onChange={(hideFound) => set({ hideFound })}
+        />
+        <Check
+          label={t("completionChecklist")}
+          name="checklist"
+          checked={checklist()}
+          onChange={(on) => set({ kinds: new Set(on ? ck : app.data.defaultKinds), hideFound: on })}
         />
         <Check
           label={t("standardEdition")}

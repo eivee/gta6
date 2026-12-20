@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { splitFacts } from "./facts";
+import { splitChallenge, splitFacts } from "./facts";
 
 describe("splitFacts", () => {
   it("takes known labels out of the prose, in order", () => {
@@ -23,5 +23,23 @@ describe("splitFacts", () => {
 
   it("returns empty prose when the description is only facts", () => {
     expect(splitFacts("Code: 2727")).toEqual({ text: "", facts: [["Code", "2727"]] });
+  });
+});
+
+describe("splitChallenge", () => {
+  it("splits a stunt jump's challenge off, in English or the translated label", () => {
+    expect(splitChallenge("Challenge: Land a double backflip.")).toEqual({
+      text: "",
+      challenge: "Land a double backflip.",
+    });
+    expect(splitChallenge("Défi : réussir un double salto arrière.", "Défi")).toEqual({
+      text: "",
+      challenge: "réussir un double salto arrière.",
+    });
+  });
+
+  it("leaves other prose alone", () => {
+    expect(splitChallenge("Challenges nearby: none")).toEqual({ text: "Challenges nearby: none" });
+    expect(splitChallenge("Next to a trailer.", "Défi")).toEqual({ text: "Next to a trailer." });
   });
 });

@@ -4,6 +4,8 @@
  */
 import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
+import { parseGuide, type Guide } from "../src/guide.ts";
+import { galleryIndex } from "./guide-import.ts";
 
 type Entry = {
   id: string;
@@ -15,6 +17,7 @@ type Entry = {
   screenshot?: string | null;
   edition?: string;
   description?: string;
+  areas?: unknown;
 };
 
 /** Closer than this (map units, about 32 game units) counts as the same spot. */
@@ -233,6 +236,17 @@ export function validateData(root: string): string[] {
   for (const { id } of entries) (seen.has(id) ? dupes : seen).add(id);
   report("Duplicate ids", [...dupes]);
   report(
+    "Search areas that aren't a list of [x, y, radius] with a radius above 0",
+    entries.flatMap((e) =>
+      e.areas === undefined ||
+      (Array.isArray(e.areas) &&
+        e.areas.length > 0 &&
+        e.areas.every((a) => Array.isArray(a) && a.length === 3 && a.every(Number.isFinite) && a[2] > 0))
+        ? []
+        : [e.id],
+    ),
+  );
+  report(
     "Entries missing a field (id, kind, name, x, y)",
     entries.flatMap((e, i) =>
       [e.id, e.kind, e.name].every((v) => typeof v === "string" && v) && [e.x, e.y].every(Number.isFinite)
@@ -263,6 +277,38 @@ export function validateData(root: string): string[] {
     "Categories without an icons/<kind>.svg badge icon (a Lucide icon, see icons/LICENSE)",
     categories.kinds.map((k) => k.key).filter((k) => !existsSync(join(root, `icons/${k}.svg`))),
   );
+
+  // Gallery guides (public/guides): each parses, is licensed, points at pins that exist, and is listed in index.json.
+  const guidesDir = join(root, "guides");
+  if (existsSync(guidesDir)) {
+    const pinIds = new Set(entries.map((e) => e.id));
+    const bad: string[] = [];
+    const guides: Record<string, Guide> = {};
+    const parse = (f: string) => {
+      try {
+        return JSON.parse(readFileSync(join(guidesDir, f), "utf8")) as unknown;
+      } catch {
+        bad.push(`${f} is not valid JSON`);
+      }
+    };
+    for (const f of readdirSync(guidesDir).filter((f) => f.endsWith(".json") && f !== "index.json")) {
+      const raw = parse(f);
+      if (raw === undefined) continue;
+      const g = parseGuide(raw);
+      if (!g) bad.push(`${f} is not a valid guide`);
+      else {
+        if (g.license !== "CC-BY-4.0") bad.push(`${f} has no CC-BY-4.0 license`);
+        for (const s of g.steps) if ("id" in s && !pinIds.has(s.id)) bad.push(`${f} uses unknown id ${s.id}`);
+        guides[f.slice(0, -5)] = g;
+      }
+    }
+    report("Gallery guides (public/guides)", bad);
+    const listed = existsSync(join(guidesDir, "index.json")) ? JSON.stringify(parse("index.json")) : "missing";
+    report(
+      "public/guides/index.json does not match the guide files",
+      listed === JSON.stringify(galleryIndex(guides)) ? [] : [listed],
+    );
+  }
 
   return problems;
 }

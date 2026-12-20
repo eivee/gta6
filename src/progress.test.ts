@@ -1,6 +1,6 @@
 import { readFileSync } from "node:fs";
 import { describe, expect, it } from "vitest";
-import { checksum, decodeProgress, encodeProgress, trackableIds } from "./progress";
+import { checksum, decodeProgress, encodeProgress, fromBase64Url, toBase64Url, trackableIds } from "./progress";
 
 const ids = ["bank-001", "card-001", "card-002", "package-001", "safe-001"];
 
@@ -57,5 +57,10 @@ describe("progress links", () => {
     const all = trackableIds(items, (k) => trackable.has(k));
     expect(encodeProgress(new Set(all), all).length).toBeLessThanOrEqual(7 + 4 + Math.ceil(all.length / 6) + 1);
     expect(all.length).toBeGreaterThan(1000); // the real data, not an empty read
+  });
+
+  it("base64url round-trips a 200 KB array", () => {
+    const bytes = Uint8Array.from({ length: 200_000 }, (_, i) => (i * 31) & 255);
+    expect(fromBase64Url(toBase64Url(bytes))).toEqual(bytes);
   });
 });

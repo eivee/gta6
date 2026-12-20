@@ -2,6 +2,7 @@ import { describe, expect, it } from "vitest";
 import type { District } from "./data";
 import {
   districtAt,
+  guideSubmitUrl,
   missingLocationUrl,
   realWorldMapUrl,
   realWorldUrl,
@@ -113,5 +114,15 @@ describe("exact real-world links", () => {
     expect(streetViewUrl("ATJhjQzLzdVh17UD4B7Aaw")).toBe(
       "https://www.google.com/maps/@?api=1&map_action=pano&pano=ATJhjQzLzdVh17UD4B7Aaw",
     );
+  });
+});
+
+describe("guideSubmitUrl", () => {
+  it("returns a template=guide.yml URL with the link, and undefined past 6,000 characters", () => {
+    const u = new URL(guideSubmitUrl("Flamingos", "https://x.test/#guide=abc")!);
+    expect(u.searchParams.get("template")).toBe("guide.yml");
+    expect(u.searchParams.get("title")).toBe("Guide: Flamingos");
+    expect(u.searchParams.get("link")).toBe("https://x.test/#guide=abc");
+    expect(guideSubmitUrl("Flamingos", "https://x.test/#guide=" + "a".repeat(6000))).toBeUndefined();
   });
 });

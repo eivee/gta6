@@ -48,19 +48,21 @@ keep their English slugs, each page links its other languages (and tells search 
 on the map" opens the map in the page's language. Arabic pages read right to left.
 
 The map keeps working with no signal. After one visit, `public/sw.js` (a service worker) answers from the browser's
-cache when the network doesn't: the page and data are fetched fresh when online, and tiles, pins and screenshots are
+cache when the network doesn't: the page, data and gallery guides are fetched fresh when online, and tiles, pins and screenshots are
 kept once viewed (shown from the cache, then refreshed in the background, so a replaced screenshot shows
 on the next visit). Areas you have never zoomed into stay blank offline. It only runs in the built site, not in
 `pnpm dev`.
 
-Collectible and activity popups have **Next nearby**: it jumps to the closest one of the same category you
-haven't marked found, within the current district filter.
+Collectible and activity popups have **Mark as found** and **Next nearby** on one line: Next nearby jumps to the
+closest one of the same category you haven't marked found, within the current district filter. The card's **⋯** holds
+Copy link, Add or Replace screenshot and Report a problem. A stunt jump's bonus challenge shows as its own row, on the
+card and on its location page.
 
 The side panel files categories under tabs (All, Collectibles, Activities, Crime, Places, Other). Each group has a
 switch that shows or hides all of it, and its tab a bar for how much is found; **Show all** and **Hide all** cover every
 group, and **Only** on a row leaves just that category. A first visit starts with every category off; after that the
 map reopens as you left it (filters, view and panel, kept in the browser). Opening someone's link doesn't change that. **Options** holds District
-names, Hide found and Standard edition; **⋯** holds Embed map, Copy link and the language menu.
+names, Hide found, 100% checklist (only the categories the in-game 100% Completion list counts, found ones hidden) and Standard edition; **⋯** holds Embed map, Copy link and the language menu.
 
 "Found" progress is kept in the browser. **Share progress** (in **Options**) copies a link (`?progress=...`, one character per 6 trackable locations, about 300 today) that
 carries it to another device: opening the link asks whether to replace that device's progress or add to it. The link
@@ -69,6 +71,58 @@ working after a data sync adds locations (they start unfound); if earlier entrie
 instead of marking the wrong locations (`src/progress.ts`). There are no accounts and
 nothing is sent to a server. The live site counts visits with Google Analytics (GA4 through Google Tag Manager, [`public/ga.js`](public/ga.js));
 previews, local builds and forks do not load it.
+
+## Guides
+
+A guide is an ordered list of steps on the map: a title, an author, a short intro and steps that are either a location
+or a note (a note can point at a spot on the map). Guides live in the link, so there is no server: a guide link carries
+its steps after `#guide=` (compressed with the browser's `CompressionStream`, `src/guide.ts`), and a guide in the
+repository gallery (`public/guides/`, see below) opens as `?guide=<slug>`. Opening one selects the **Guides** tab in the
+panel and draws the steps on the map as numbered markers joined by a line, above the pins and whatever the category and
+district filters show. The address bar keeps the guide while you follow it, so a reload carries on; **Stop following**
+drops it.
+
+In the tab, **Next step** (also in a location's popup) goes to the first step still to do. **Tick** marks a step done
+and **Go** shows it again. A step on a collectible or activity is done when that location is marked found, so ticking
+it changes your found progress too, and sharing progress shares it. Any other step (a note, or a place that isn't
+tracked) is ticked per guide, in the browser. A location that has since been removed from the map shows as removed and
+is skipped. A note with no spot on the map has nothing to fly to, so **Next step** and **Go** open the tab on it
+instead. Text in a guide is always shown as plain text, never as HTML.
+
+### Making a guide
+
+**New guide** in the Guides tab opens the editor. Fill in a title, an author and an intro, then add steps: click a pin
+on the map to add that location, or press **+ Note step**, type the note and press **Place on map** to give it a spot
+with one click (Enter adds it without a spot, Escape cancels placing). While you edit, the map draws your steps instead
+of the guide you follow, and clicking a pin adds it rather than opening its popup (a cluster still zooms in). Each step
+has **Move up** and **Move down** buttons (rows can also be dragged), a remove button and, for a location, an optional
+tip. **Copy and edit** on a guide you follow starts from a copy of it.
+
+Your draft is kept in this browser (`guide-draft`), so closing the page loses nothing; **Edit your draft** picks it
+up again. **Share link** copies `#guide=` followed by the draft, compressed, so anyone who opens the link follows the
+same steps. Limits: title 80 characters, author 40, intro 500, a tip or note 200, and 1,000 steps.
+
+**Submit to gallery** opens a pre-filled GitHub issue (`.github/ISSUE_TEMPLATE/guide.yml`, label `guide`) with the title and
+share link, for a guide you want in the repository gallery; submitting means agreeing to publish it under CC BY 4.0. If
+the link is too long for a pre-filled URL (6,000 characters), it is copied and the form opens without it, to paste.
+
+### Adding a guide to the gallery (maintainers)
+
+Gallery guides live in `public/guides/<slug>.json` (with `"license": "CC-BY-4.0"`), listed in `public/guides/index.json`.
+For a submitted issue, run `pnpm guide:import <issue-number>` (needs the GitHub CLI). It reads the issue's share link,
+refuses an unticked licence box, a link without `#guide=`, a guide that fails validation, or a pin id that is not in
+the data, then writes the guide and the index and prints the slug (`-2`, `-3` on a clash). It does not commit: review
+the files and open a PR. `pnpm validate` (part of the build) fails on a gallery guide with an unknown pin id, no licence,
+or a missing `index.json` entry, so fix a guide whose pin was removed before merging.
+
+### Gallery pages
+
+The build writes a plain HTML page for every gallery guide, in every language (`scripts/export-guides.ts`): `/guides/` lists
+them by title (with author, language and step count) and `/g/<slug>/` shows one (title, author, intro, ordered steps, each location linking to its `/l/<id>/` page
+when it has one, and an **Open on the map** link to `/?guide=<slug>`). Other languages sit under their prefix, like
+`/pt-pt/guides/` and `/ar/g/<slug>/`, with `hreflang` links between them, and both are in the sitemaps. With no guides in
+the gallery none of these pages is written, and the Guides tab shows its **Browse the guide gallery** link only once
+`public/guides/index.json` lists one.
 
 ## Use the data
 
@@ -181,6 +235,7 @@ yourself:
 | `hidefound` | `hidefound=1`           | Hide collectibles the viewer has marked as found                                                                                                                     |
 | `edition`   | `edition=standard`      | Hide what only the Ultimate Edition has (its shops, garages, gang and vehicles)                                                                                      |
 | `lang`      | `lang=pt-BR`            | Language: `en`, `ru`, `fr`, `de`, `es`, `pt`, `pt-BR`, `pl` or `ar` (right to left). Defaults to the viewer's language                                               |
+| `guide`     | `guide=night-run`       | Follow the gallery guide `public/guides/night-run.json`. A shared guide link carries its guide after `#guide=` instead, not in the query                             |
 
 Keep the credit in the corner of the map visible; CC BY 4.0 requires it.
 
@@ -205,8 +260,13 @@ Everything here lives in `public/` and is served as is.
   same category within 0.5 units and sharing a word, like "Marina" by "Peacock Bay Marina") is shown once. When the
   names don't show it, give the place `"same_as": "<location id>"` ("Watkins Auto Parts" is Moses's shop). The map
   merges these when it loads (`src/merge.ts`), and the place's old `?id=` and `/l/<id>/` links lead to the location.
-- `data/categories.json`: every `kind` with its name, colour, icon (an emoji glyph), group, and whether players can mark
-  it as found.
+- `data/categories.json`: every `kind` with its name, colour, icon (an emoji glyph), group, whether players can mark
+  it as found, and `completion: true` on the categories the in-game 100% Completion checklist counts. Kenton's seven
+  treasure sets are the `treasure` category (loose gold doubloons go in `doubloon`), and `bret` holds the three
+  target decks with a fixed spot (13 to 15); decks 1 to 12 are search areas Bret marks in the game.
+- `areas` (optional, on a location): search areas for something that roams instead of sitting at the pin, as
+  `[x, y, radius]` in map units. The map draws each as a see-through circle in the category colour under the pin;
+  Bret's target decks 1 to 12 use it, with approximate circles on the named areas.
 - `pnpm validate` also lists possible duplicates to check by hand (same name close together, or two entries at the
   same coordinates); they are notes, not errors, since some are real pairs. A pair checked and kept goes in
   `data/not-duplicates.json` (its ids and a reason) so it isn't listed again.
@@ -269,6 +329,8 @@ src/               the map app (Solid 2 + MapLibre GL JS)
   map.ts           the MapLibre map, drawn on the GPU, driven imperatively
   coords.ts        map units and Leaflet zoom to MapLibre coordinates and tile files
   state.ts         shared state: URL-backed filters, found progress, panel
+  guide.ts         the guide format: validation, the #guide= link, step status
+  guideState.ts    the followed guide, its ticks and the draft being made
   url.ts           reading and writing the query string
   data.ts          loading the data and picking each location's pin
   i18n.ts, i18n/   interface language and its strings, one file per language

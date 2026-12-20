@@ -15,6 +15,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "validate": "node scripts/validate-data.ts",
+    "guide:import": "node scripts/guide-import.ts",
     "districts": "node scripts/build-districts.ts",
     "test": "vitest run",
     "test:watch": "vitest",

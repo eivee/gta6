@@ -1,19 +1,5 @@
 import { expect, test, type Page } from "@playwright/test";
-
-/** Fails the test on any console error or failed request for the site's own files. */
-/** Waits until the map has loaded its icons, pins and handlers. */
-const mapReady = (page: Page) => page.locator("#map[data-ready]").waitFor();
-
-function watchErrors(page: Page) {
-  const errors: string[] = [];
-  page.on("console", (m) => {
-    if (m.type() === "error") errors.push(m.text());
-  });
-  page.on("response", (r) => {
-    if (r.status() >= 400 && r.url().startsWith("http://localhost")) errors.push(`${r.status()} ${r.url()}`);
-  });
-  return errors;
-}
+import { mapReady, watchErrors } from "./helpers";
 
 test("loads the map, its tiles and the category list without errors", async ({ page }) => {
   const errors = watchErrors(page);
@@ -129,8 +115,10 @@ test("publishes the asset index and the wiki export", async ({ request }) => {
 
 test("a location link opens its popup even though it is requested before the map has loaded", async ({ page }) => {
   await page.goto("./?id=hidden-package-001");
+  // No mapReady first: the popup waits for the map, which takes longer than 5 s on a slow CI runner.
   await expect(page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content h3")).toContainText(
     "Marquise Bernard",
+    { timeout: 15_000 },
   );
 });
 
@@ -165,8 +153,10 @@ test("each location has a static page for search engines, listed in the sitemap"
   await expect(page).toHaveTitle(/Marquise Bernard, Key Lento/);
   await expect(page.locator('link[rel="canonical"]')).toHaveAttribute("href", /\/l\/hidden-package-001\/$/);
   await page.getByRole("link", { name: "Open on the map" }).click();
+  // No mapReady first: the popup waits for the map, which takes longer than 5 s on a slow CI runner.
   await expect(page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content h3")).toContainText(
     "Marquise Bernard",
+    { timeout: 15_000 },
   );
 });
 
@@ -233,7 +223,9 @@ test("a place that is also a synced location shows once, with both sets of detai
   await mapReady(page);
   const popup = page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content");
   await expect(popup).toContainText("Real life:");
-  await expect(popup.locator(".pop-report", { hasText: "real-world spot" })).toBeVisible();
+  // The real-world link sits in the card's ⋯ menu, with Copy link and Report a problem.
+  await popup.getByRole("button", { name: "More" }).click();
+  await expect(page.locator(".pop-menu a", { hasText: "real-world spot" })).toBeVisible();
   await expect(page.locator(".maplibregl-popup:not(.tip)")).toHaveCount(1);
 });
 
@@ -353,4 +345,24 @@ test("an old ?view= link opens centred on the same spot", async ({ page }) => {
     expect(Math.abs(x - gx)).toBeLessThan(40);
     expect(Math.abs(y - gy)).toBeLessThan(40);
   }
+});
+
+test("100% checklist shows only the categories that count, with found ones hidden", async ({ page, isMobile }) => {
+  test.skip(isMobile, "the panel starts closed on phones");
+  await page.goto("./");
+  await page.getByRole("button", { name: "Options" }).click();
+  await page.getByRole("checkbox", { name: "100% checklist" }).check();
+  await expect(page).toHaveURL(/hidefound=1/);
+  await expect(page.locator(".kind", { hasText: "Cocaine flamingos" }).locator("input")).toBeChecked();
+  await expect(page.locator(".kind", { hasText: "Hidden packages" }).locator("input")).not.toBeChecked();
+});
+
+test("a stunt jump's card shows its challenge as its own row", async ({ page }) => {
+  await page.goto("./?id=stunt-jump-004");
+  await mapReady(page);
+  const popup = page.locator(".maplibregl-popup:not(.tip) .maplibregl-popup-content");
+  await expect(popup.locator(".pop-challenge")).toContainText("Challenge");
+  await expect(popup.locator(".pop-challenge p")).toHaveText("Land a double backflip.");
+  await popup.getByRole("button", { name: "More" }).click();
+  await expect(page.locator(".pop-menu .pop-report")).toHaveText("Report a problem");
 });

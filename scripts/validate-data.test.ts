@@ -280,3 +280,32 @@ describe("possibleDuplicates", () => {
     ]);
   });
 });
+
+describe("validateData guides", () => {
+  const g = { v: 1, title: "T", author: "A", lang: "en", license: "CC-BY-4.0", steps: [{ id: "bank-001" }] };
+  const withGuides = (files: Record<string, unknown>) => {
+    const root = fixture();
+    mkdirSync(join(root, "guides"));
+    for (const [f, v] of Object.entries(files)) writeFileSync(join(root, "guides", f), JSON.stringify(v));
+    return root;
+  };
+  const entry = { slug: "t", title: "T", author: "A", lang: "en", steps: 1 };
+
+  it("passes a valid gallery", () => {
+    expect(validateData(withGuides({ "t.json": g, "index.json": [entry] }))).toEqual([]);
+  });
+  it("flags a guide with an unknown id and a missing index entry", () => {
+    const out = validateData(withGuides({ "t.json": { ...g, steps: [{ id: "nope" }] }, "index.json": [] })).join();
+    expect(out).toContain("nope");
+    expect(out).toContain("index.json");
+  });
+  it("reports unparseable guide files instead of throwing", () => {
+    const root = withGuides({ "index.json": [] });
+    writeFileSync(join(root, "guides/bad.json"), "{");
+    expect(validateData(root).join()).toContain("bad.json is not valid JSON");
+  });
+  it("flags a guide without a licence", () => {
+    const bare = { ...g, license: undefined };
+    expect(validateData(withGuides({ "t.json": bare, "index.json": [entry] })).join()).toContain("t.json");
+  });
+});

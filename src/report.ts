@@ -47,3 +47,12 @@ export function realWorldUrl(it: Pick<Item, "id" | "name" | "real_life">) {
     current: it.real_life,
   });
 }
+
+// GitHub fails pre-filled issue URLs from about 7,000 characters; 6,000 leaves room.
+const MAX_URL = 6000;
+
+/** Opens the guide-submission form with the share link filled in; undefined when the URL would be too long. */
+export function guideSubmitUrl(title: string, link: string) {
+  const url = issueUrl({ template: "guide.yml", title: `Guide: ${title}`, link });
+  return url.length > MAX_URL ? undefined : url;
+}

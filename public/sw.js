@@ -7,7 +7,7 @@
 // site); add an expiry pass if that ever matters.
 
 const CACHE = `map:${self.registration.scope}`; // PR previews live under the same origin; keep them apart
-const FRESH_FIRST = /\/(data\/[^/]+\.json)?$|\.html$/; // the page itself and the data it loads
+const FRESH_FIRST = /\/((data|guides)\/[^/]+\.json)?$|\.html$/; // the page itself, the data and gallery guides it loads
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.add("./")));

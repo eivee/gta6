@@ -35,3 +35,16 @@ export function splitFacts(description: string): { text: string; facts: [label: 
   }
   return { text: prose.join("; ").trim(), facts };
 }
+
+/**
+ * A stunt jump's description is its bonus challenge, "Challenge: Land a double backflip." (and its translation
+ * starts with the translated label). Kept in the prose so it is translated with it; split off here to show as a row.
+ */
+export function splitChallenge(prose: string, translatedLabel?: string): { text: string; challenge?: string } {
+  for (const label of ["Challenge", translatedLabel]) {
+    if (!label || !prose.startsWith(label)) continue;
+    const m = /^\s?[:：]\s*/.exec(prose.slice(label.length));
+    if (m) return { text: "", challenge: prose.slice(label.length + m[0].length).trim() };
+  }
+  return { text: prose };
+}
