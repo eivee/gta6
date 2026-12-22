@@ -112649,5 +112649,125 @@
         "type": "Hidden package",
         "description": "Three jewelry bags hidden in the toilet tank, in the restricted office area of Fast Cash. Shoot the lid off the tank to reach them.",
         "screenshot": "screenshots/gta6-hidden-package-515.webp"
+    },
+    {
+        "id": "gym-023",
+        "kind": "leisure",
+        "x": 519.9875,
+        "y": 389.834375,
+        "name": "Garage Gym (Waning Sands)",
+        "type": "Gym",
+        "description": "A weight bench with a barbell and a treadmill in the garage of a house. If the garage is locked, walk away and come back.",
+        "screenshot": "screenshots/gta6-gym-023.webp"
+    },
+    {
+        "id": "fire-station-019",
+        "kind": "civic",
+        "x": 303.34375,
+        "y": 719.78125,
+        "name": "Mile Zero Fire Station",
+        "type": "Fire station",
+        "description": "On the east side of the Mile Zero Air Station, near the main entrance. It's a restricted military area. Fire trucks are parked here.",
+        "screenshot": "screenshots/gta6-fire-station-019.webp"
+    },
+    {
+        "id": "vehicle-spawn-657",
+        "kind": "vehicle",
+        "x": 514.65625,
+        "y": 540.75,
+        "name": "Clarion",
+        "type": "Standout vehicle",
+        "description": "A Clarion speedboat docked by the Pegassi Residences, unlocked and with no alarm.; Unlocked: Chapter 5",
+        "screenshot": "screenshots/gta6-vehicle-spawn-657.webp"
+    },
+    {
+        "id": "random-event-1201",
+        "kind": "event",
+        "x": 441.25,
+        "y": 676.59375,
+        "name": "Rhonda at the Rusty Anchor",
+        "type": "Random event",
+        "description": "Rhonda sits at the outdoor bar. Talk to her to learn more about her and Cal.",
+        "screenshot": "screenshots/gta6-random-event-1201.webp"
+    },
+    {
+        "id": "random-event-1202",
+        "kind": "event",
+        "x": 443.259375,
+        "y": 682.5,
+        "name": "Mandy Cleaning Up a Bloodstain",
+        "type": "Random event",
+        "description": "After you fix Mandy's sink, come back at night and look through her window: she is cleaning a bloodstain in the bathroom.",
+        "screenshot": "screenshots/gta6-random-event-1202.webp"
+    },
+    {
+        "id": "easter-egg-320",
+        "kind": "easteregg",
+        "x": 442.7875,
+        "y": 682.003125,
+        "name": "Mandy's Car Trunk",
+        "type": "Easter Egg",
+        "description": "Open the trunk of the car parked in front of Mandy's house: inside are a cleaver, garden shears, tape, a spool of wire and a jug of battery acid.",
+        "screenshot": "screenshots/gta6-easter-egg-320.webp"
+    },
+    {
+        "id": "easter-egg-321",
+        "kind": "easteregg",
+        "x": 345.03125,
+        "y": 670.1875,
+        "name": "Underwater Ruins",
+        "type": "Easter Egg",
+        "description": "A field of ancient ruins on the sea floor, with stone slabs, pillars, steps and a large stone ring. Players call it Atlantis.",
+        "screenshot": "screenshots/gta6-easter-egg-321.webp"
+    },
+    {
+        "id": "easter-egg-322",
+        "kind": "easteregg",
+        "x": 357.84375,
+        "y": 618.90625,
+        "name": "Marcus Fielding's Email",
+        "type": "Easter Egg",
+        "description": "On the computer in the back office, behind the Employees Only door. Photograph the email with the symbols: it is one of the two emails you need to open the Evergreen cabin at Lake Tallaloko.",
+        "screenshot": "screenshots/gta6-easter-egg-322.webp"
+    },
+    {
+        "id": "random-event-1204",
+        "kind": "event",
+        "x": 488.125,
+        "y": 498.375,
+        "name": "Man Walking a Leonida Bobcat",
+        "type": "Random event",
+        "description": "A man with blue hair walks his pet bobcat on a leash. Bother him and he gets angry, while the bobcat growls at you. Seen around 2:10 PM.",
+        "screenshot": "screenshots/gta6-random-event-1204.webp"
+    },
+    {
+        "id": "easter-egg-323",
+        "kind": "easteregg",
+        "x": 392.3125,
+        "y": 593.96875,
+        "name": "Skunk Ape Graffiti",
+        "type": "Easter Egg",
+        "description": "\"Skunk Ape sighted 06.17 22:42\" written on the low wall.",
+        "screenshot": "screenshots/gta6-easter-egg-323.webp"
+    },
+    {
+        "id": "random-event-1205",
+        "kind": "event",
+        "x": 291.0625,
+        "y": 514.03125,
+        "name": "Golden Street Performer",
+        "type": "Random event",
+        "description": "Tip the golden statue performer or steal her jar. She warns you about the police, then two officers turn up and chase her away.",
+        "screenshot": "screenshots/gta6-random-event-1205.webp"
+    },
+    {
+        "id": "car-dealership-008",
+        "kind": "other",
+        "x": 506.6875,
+        "y": 445.375,
+        "name": "Coil Dealership",
+        "type": "Car Dealership",
+        "description": "Several Coil Raidens are parked outside.",
+        "screenshot": "screenshots/gta6-car-dealership-008.webp"
     }
 ]
