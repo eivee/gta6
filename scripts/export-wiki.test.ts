@@ -58,9 +58,10 @@ describe("buildWikiMaps", () => {
     expect(maps[0].json.description).toBe("");
   });
 
-  it("has wiki names for every kind outside Places, except the cards editors map themselves", () => {
-    expect(Object.keys(WIKI_NAMES)).toHaveLength(40);
-    expect(WIKI_NAMES.card).toBeUndefined();
+  it("has wiki names for every kind outside Places, except the maps editors keep themselves", () => {
+    expect(Object.keys(WIKI_NAMES)).toHaveLength(34);
+    for (const k of ["card", "waink", "treasure", "stunt", "bridge", "knife", "event"])
+      expect(WIKI_NAMES[k]).toBeUndefined();
   });
 
   it("splits a kind into layers by type, and leaves out types no layer matches", () => {

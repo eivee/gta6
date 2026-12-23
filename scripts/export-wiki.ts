@@ -27,32 +27,28 @@ export const LEONIDA_TILES = {
 /**
  * Wiki page names (plural) and marker category names (singular), following the existing maps.
  * Cards have none: editors keep Map:GTA VI: Collectible Cards themselves, checked against Collectible Card Sets/locations.
+ * Nor do the maps wiki editors keep by hand, where the sync kept undoing their work: WAiNK Scans, Treasures, Stunt Jumps,
+ * Under the Bridge Flights, Knife Flights and Random Events.
  */
 export const WIKI_NAMES: Record<string, [plural: string, singular: string]> = {
-  waink: ["WAiNK Scans", "WAiNK Scan"],
   magazine: ["Magazines, Books and Comics", "Magazine, Book or Comic"],
   playlist: ["Unique Playlists", "Unique Playlist"],
   flamingo: ["Cocaine Flamingos", "Cocaine Flamingo"],
   scoop: ["SCOOP Containers", "SCOOP Container"],
   package: ["Hidden Packages", "Hidden Package"],
   meteorite: ["Meteorites", "Meteorite"],
-  treasure: ["Treasures", "Treasure"],
   bottle: ["Messages in a Bottle", "Message in a Bottle"],
   bookswap: ["Book Swaps", "Book Swap"],
   mural: ["1010 Murals", "1010 Mural"],
   vehicle: ["Standout Vehicles", "Standout Vehicle"],
   hoop: ["Basketball Hoops", "Basketball Hoop"],
-  stunt: ["Stunt Jumps", "Stunt Jump"],
   race: ["Races", "Race"],
   drone: ["Drone Time Trials", "Drone Time Trial"],
   range: ["Shooting Ranges", "Shooting Range"],
   arcade: ["Video Games, Pool and Mini Golf", "Video Game, Pool or Mini Golf"],
-  bridge: ["Under the Bridge Flights", "Under the Bridge Flight"],
-  knife: ["Knife Flights", "Knife Flight"],
   basejump: ["BASE Jumps", "BASE Jump"],
   fishing: ["Fishing Spots", "Fishing Spot"],
   hunting: ["Hunting Locations", "Hunting Location"],
-  event: ["Random Events", "Random Event"],
   gang: ["Gang Operations", "Gang Operation"],
   bank: ["Banks and Vaults", "Bank or Vault"],
   smash: ["Smash 'n' Grabs", "Smash 'n' Grab"],
