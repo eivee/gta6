@@ -113879,5 +113879,205 @@
         "type": "Yellow Loot Box",
         "description": "On the metal platform on the roof, near the folding chair.",
         "screenshot": "screenshots/gta6-yellow-loot-box-1155.webp"
+    },
+    {
+        "id": "scoop-container-426",
+        "kind": "scoop",
+        "x": 483,
+        "y": 482.75,
+        "name": "SCOOP Crate",
+        "type": "Scoop Container",
+        "description": "Inside Unit 8. Climb over the wall of boxes.",
+        "screenshot": "screenshots/gta6-scoop-container-426.webp"
+    },
+    {
+        "id": "scoop-container-423",
+        "kind": "scoop",
+        "x": 468.53125,
+        "y": 291.78125,
+        "name": "SCOOP Container",
+        "type": "Scoop Container",
+        "description": "Next to the other shipping containers, guarded by three people.",
+        "screenshot": "screenshots/gta6-scoop-container-423.webp"
+    },
+    {
+        "id": "scoop-container-424",
+        "kind": "scoop",
+        "x": 461.28125,
+        "y": 485.96875,
+        "name": "SCOOP Crate",
+        "type": "Scoop Container",
+        "description": "Next to the row of dumpsters, against the portable building.",
+        "screenshot": "screenshots/gta6-scoop-container-424.webp"
+    },
+    {
+        "id": "scoop-container-425",
+        "kind": "scoop",
+        "x": 434.53125,
+        "y": 475.40625,
+        "name": "SCOOP Crate",
+        "type": "Scoop Container",
+        "description": "Next to the dumpsters.",
+        "screenshot": "screenshots/gta6-scoop-container-425.webp"
+    },
+    {
+        "id": "clothing-pickups-106",
+        "kind": "clothing",
+        "x": 472.15625,
+        "y": 487.125,
+        "name": "Rico's Tank Tops",
+        "type": "Clothing Pickups",
+        "description": "On sale at Rico's Convenience Store: one tank top for Jason and one for Lucia.",
+        "screenshot": "screenshots/gta6-clothing-pickups-106.webp"
+    },
+    {
+        "id": "hidden-package-533",
+        "kind": "package",
+        "x": 477.53125,
+        "y": 474.40625,
+        "name": "Cash Box (Blessed Food Market)",
+        "type": "Hidden package",
+        "description": "On the desk in the back office.",
+        "screenshot": "screenshots/gta6-hidden-package-533.webp"
+    },
+    {
+        "id": "hidden-package-534",
+        "kind": "package",
+        "x": 473.875,
+        "y": 421.0625,
+        "name": "Cash Box (Brilliant Cuts)",
+        "type": "Hidden package",
+        "description": "In the back office, on top of the filing cabinets.",
+        "screenshot": "screenshots/gta6-hidden-package-534.webp"
+    },
+    {
+        "id": "gym-024",
+        "kind": "leisure",
+        "x": 485.09375,
+        "y": 460.03125,
+        "name": "Weight Bench (La Perle Back Yard)",
+        "type": "Gym",
+        "description": "A weight bench you can use, in the backyard of a house.",
+        "screenshot": "screenshots/gta6-gym-024.webp"
+    },
+    {
+        "id": "hidden-package-536",
+        "kind": "package",
+        "x": 485.9375,
+        "y": 466.75,
+        "name": "Cash Box (Room by the Car Park)",
+        "type": "Hidden package",
+        "description": "Through the door in the car park: on the shelf, next to the dead plant.",
+        "screenshot": "screenshots/gta6-hidden-package-536.webp"
+    },
+    {
+        "id": "hidden-package-535",
+        "kind": "package",
+        "x": 371.90625,
+        "y": 650.53125,
+        "name": "Cocaine (Storage Shed)",
+        "type": "Hidden package",
+        "description": "On the wooden workbench inside the storage shed, next to the digital scale.",
+        "screenshot": "screenshots/gta6-hidden-package-535.webp"
+    },
+    {
+        "id": "hidden-package-539",
+        "kind": "package",
+        "x": 365.46875,
+        "y": 261.125,
+        "name": "Cocaine (Wooden Wreck)",
+        "type": "Hidden package",
+        "description": "Bricks of cocaine in the wooden wreck, underwater.",
+        "screenshot": "screenshots/gta6-hidden-package-539.webp"
+    },
+    {
+        "id": "weapon-spawn-293",
+        "kind": "weapon",
+        "x": 308.34375,
+        "y": 395.6875,
+        "name": "Baseball Bat",
+        "type": "Weapon pickup",
+        "description": "Leaning against the purple trailer, next to the steps.",
+        "screenshot": "screenshots/gta6-weapon-spawn-293.webp"
+    },
+    {
+        "id": "hidden-package-537",
+        "kind": "package",
+        "x": 429.5,
+        "y": 622.15625,
+        "name": "Crystal (Police Evidence Room)",
+        "type": "Hidden package",
+        "description": "Three packs of crystal in the evidence room.",
+        "screenshot": "screenshots/gta6-hidden-package-537.webp"
+    },
+    {
+        "id": "hidden-package-538",
+        "kind": "package",
+        "x": 429.5,
+        "y": 622.375,
+        "name": "Cash Box (Police Evidence Room)",
+        "type": "Hidden package",
+        "description": "On the shelf in the evidence room.",
+        "screenshot": "screenshots/gta6-hidden-package-538.webp"
+    },
+    {
+        "id": "safe-343",
+        "kind": "safe",
+        "x": 311.0625,
+        "y": 416.59375,
+        "name": "Safe (Behind the Counter)",
+        "type": "Safe",
+        "description": "Behind the counter, between the filing cabinets.",
+        "screenshot": "screenshots/gta6-safe-343.webp"
+    },
+    {
+        "id": "hidden-package-540",
+        "kind": "package",
+        "x": 401.5625,
+        "y": 640.15625,
+        "name": "Weed (Red Bucket)",
+        "type": "Hidden package",
+        "description": "Two packs of weed under the red bucket.",
+        "screenshot": null
+    },
+    {
+        "id": "yellow-loot-box-1156",
+        "kind": "loot",
+        "x": 569.1875,
+        "y": 508.1875,
+        "name": "Yellow Loot Box (Motel Second Floor)",
+        "type": "Yellow Loot Box",
+        "description": "On the second floor, outside next to the door.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1156.webp"
+    },
+    {
+        "id": "yellow-loot-box-1157",
+        "kind": "loot",
+        "x": 496.6875,
+        "y": 496.75,
+        "name": "Yellow Loot Box (Rooftop Ledge)",
+        "type": "Yellow Loot Box",
+        "description": "Parachute down from the roof of the building to the south.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1157.webp"
+    },
+    {
+        "id": "scoop-container-427",
+        "kind": "scoop",
+        "x": 386.65625,
+        "y": 297.8125,
+        "name": "SCOOP Crate (Outside the Office)",
+        "type": "Scoop Container",
+        "description": "Upstairs, outside the office. Contents are random.",
+        "screenshot": "screenshots/gta6-scoop-container-427.webp"
+    },
+    {
+        "id": "yellow-loot-box-1158",
+        "kind": "loot",
+        "x": 244.5625,
+        "y": 435.9375,
+        "name": "Yellow Loot Box (Red Bins)",
+        "type": "Yellow Loot Box",
+        "description": "On top of the red bins, under the large tank.",
+        "screenshot": "screenshots/gta6-yellow-loot-box-1158.webp"
     }
 ]
