@@ -113,6 +113,8 @@ export const ar: Dict = {
   guideLimit: "يمكن أن يحتوي الدليل على {n} خطوة كحد أقصى.",
   guideHint: "انقر على دبوس في الخريطة لإضافته كخطوة.",
   guidePlacing: "انقر على الخريطة لوضع الملاحظة. Esc للإلغاء.",
+  measure: "قياس المسافة",
+  measureHint: "انقر على الخريطة للقياس. اضغط Escape للإيقاف.",
   guideReplaceAsk: "استبدال مسودتك؟",
   guideReplace: "استبدال",
   guideKeep: "إبقاء المسودة",

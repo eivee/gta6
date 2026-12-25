@@ -112,6 +112,8 @@ export const de: Dict = {
   guideLimit: "Ein Guide kann höchstens {n} Schritte haben.",
   guideHint: "Klicke auf der Karte auf eine Markierung, um sie als Schritt hinzuzufügen.",
   guidePlacing: "Klicke auf die Karte, um die Notiz zu platzieren. Esc bricht ab.",
+  measure: "Entfernung messen",
+  measureHint: "Klicke auf die Karte, um zu messen. Escape beendet.",
   guideReplaceAsk: "Entwurf ersetzen?",
   guideReplace: "Ersetzen",
   guideKeep: "Entwurf behalten",

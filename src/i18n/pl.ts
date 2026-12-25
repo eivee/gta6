@@ -113,6 +113,8 @@ export const pl: Dict = {
   guideLimit: "Poradnik może mieć najwyżej {n} kroków.",
   guideHint: "Kliknij pinezkę na mapie, aby dodać ją jako krok.",
   guidePlacing: "Kliknij mapę, aby umieścić notatkę. Esc anuluje.",
+  measure: "Zmierz odległość",
+  measureHint: "Klikaj mapę, aby mierzyć. Escape kończy.",
   guideReplaceAsk: "Zastąpić szkic?",
   guideReplace: "Zastąp",
   guideKeep: "Zachowaj szkic",

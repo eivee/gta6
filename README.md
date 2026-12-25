@@ -86,6 +86,9 @@ closest one of the same category you haven't marked found, within the current di
 Copy link, Add or Replace screenshot and Report a problem. A stunt jump's bonus challenge shows as its own row, on the
 card and on its location page.
 
+The ruler above the zoom buttons measures distance: each click on the map adds a point, and the length shows at the top
+in metres or kilometres and in miles. Press it again, or Escape, to put it away ([`src/measure.ts`](src/measure.ts)).
+
 The side panel files categories under tabs (All, Collectibles, Activities, Crime, Places, Other). Each group has a
 switch that shows or hides all of it, and its tab a bar for how much is found; **Show all** and **Hide all** cover every
 group, and **Only** on a row leaves just that category. A first visit starts with every category off; after that the
