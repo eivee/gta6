@@ -10,6 +10,28 @@ test("loads the map, its tiles and the category list without errors", async ({ p
   expect(errors).toEqual([]);
 });
 
+test("the ruler measures between clicks, and Escape puts it away", async ({ page }) => {
+  const errors = watchErrors(page);
+  await page.goto("./?kinds=&view=4/500/490");
+  await mapReady(page);
+  const ruler = page.getByRole("button", { name: "Measure distance" });
+  const readout = page.locator(".measure-readout");
+  await expect(readout).toBeHidden();
+  await ruler.click();
+  await expect(ruler).toHaveAttribute("aria-pressed", "true");
+  await expect(readout).toHaveText(/Click the map/);
+  const box = (await page.locator("#map").boundingBox())!;
+  const [x, y] = [box.x + box.width / 2, box.y + box.height / 2];
+  // At view zoom 4 a map unit (32 m) is 16 px, so 160 px is 320 m.
+  await page.mouse.click(x - 80, y);
+  await page.mouse.click(x + 80, y);
+  await expect(readout).toHaveText("320 m (0.2 mi)");
+  await page.keyboard.press("Escape");
+  await expect(readout).toBeHidden();
+  await expect(ruler).toHaveAttribute("aria-pressed", "false");
+  expect(errors).toEqual([]);
+});
+
 test("search focuses a location, and marking it found updates the count", async ({ page }) => {
   const errors = watchErrors(page);
   await page.goto("./");

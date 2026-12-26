@@ -113,6 +113,8 @@ export const ptBR: Dict = {
   guideLimit: "Um guia pode ter no máximo {n} passos.",
   guideHint: "Clique em um marcador no mapa para adicioná-lo como passo.",
   guidePlacing: "Clique no mapa para colocar a nota. Esc cancela.",
+  measure: "Medir distância",
+  measureHint: "Clique no mapa para medir. Escape encerra.",
   guideReplaceAsk: "Substituir seu rascunho?",
   guideReplace: "Substituir",
   guideKeep: "Manter rascunho",

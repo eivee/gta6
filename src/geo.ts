@@ -33,6 +33,26 @@ export const realWorldMapUrl = (realLife: string, lat?: number, lng?: number) =>
 export const streetViewUrl = (pano: string) =>
   `https://www.google.com/maps/@?api=1&map_action=pano&pano=${encodeURIComponent(pano)}`;
 
+/** One map unit is 32 game units (see toGame), and a game unit is a metre. */
+const METRES_PER_UNIT = 32;
+
+/** Length in metres of a route through map-unit points, in straight lines. */
+export const routeMetres = (points: { x: number; y: number }[]): number =>
+  points.slice(1).reduce((sum, p, i) => sum + Math.hypot(p.x - points[i].x, p.y - points[i].y), 0) * METRES_PER_UNIT;
+
+/** "850 m (0.53 mi)" or "2.41 km (1.5 mi)", with the language's own numbers and unit names. */
+export function formatDistance(metres: number, lang: string): string {
+  const unit = (value: number, name: string, digits: number) =>
+    new Intl.NumberFormat(lang, {
+      style: "unit",
+      unit: name,
+      maximumFractionDigits: digits,
+      numberingSystem: "latn",
+    }).format(value);
+  const metric = Math.round(metres) < 1000 ? unit(metres, "meter", 0) : unit(metres / 1000, "kilometer", 2);
+  return `${metric} (${unit(metres / 1609.344, "mile", 2)})`;
+}
+
 /** A closed ring of `n` points around (x, y) at radius r, in map units: a search area drawn as a polygon. */
 export const circle = (x: number, y: number, r: number, n = 48): [number, number][] =>
   Array.from({ length: n + 1 }, (_, i) => {

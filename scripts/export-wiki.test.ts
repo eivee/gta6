@@ -59,8 +59,8 @@ describe("buildWikiMaps", () => {
   });
 
   it("has wiki names for every kind outside Places, except the maps editors keep themselves", () => {
-    expect(Object.keys(WIKI_NAMES)).toHaveLength(34);
-    for (const k of ["card", "waink", "treasure", "stunt", "bridge", "knife", "event"])
+    expect(Object.keys(WIKI_NAMES)).toHaveLength(30);
+    for (const k of "card waink treasure stunt bridge knife event magazine playlist bookswap meteorite".split(" "))
       expect(WIKI_NAMES[k]).toBeUndefined();
   });
 

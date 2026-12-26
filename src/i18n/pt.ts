@@ -113,6 +113,8 @@ export const pt: Dict = {
   guideLimit: "Um guia pode ter no máximo {n} passos.",
   guideHint: "Clica num marcador no mapa para o adicionar como passo.",
   guidePlacing: "Clica no mapa para colocar a nota. Esc cancela.",
+  measure: "Medir distância",
+  measureHint: "Clique no mapa para medir. Escape termina.",
   guideReplaceAsk: "Substituir o teu rascunho?",
   guideReplace: "Substituir",
   guideKeep: "Manter rascunho",

@@ -112,6 +112,8 @@ export const es: Dict = {
   guideLimit: "Una guía puede tener como máximo {n} pasos.",
   guideHint: "Haz clic en un marcador del mapa para añadirlo como paso.",
   guidePlacing: "Haz clic en el mapa para colocar la nota. Esc cancela.",
+  measure: "Medir distancia",
+  measureHint: "Haz clic en el mapa para medir. Escape para terminar.",
   guideReplaceAsk: "¿Reemplazar tu borrador?",
   guideReplace: "Reemplazar",
   guideKeep: "Conservar borrador",

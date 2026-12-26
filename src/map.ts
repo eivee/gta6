@@ -28,6 +28,7 @@ import { LICENSE_URL, REPO_URL } from "./repo";
 import { splitChallenge, splitFacts } from "./facts";
 import { dir, t } from "./i18n";
 import { circle } from "./geo";
+import { createMeasure } from "./measure";
 import { lngLatToUnits, TILES, tilePath, toLeafletZoom, toMapZoom, unitsToLngLat } from "./coords";
 import {
   districtAt,
@@ -615,6 +616,12 @@ export async function createMap(o: MapOptions) {
   control(filtersBtn, "top-left");
   map.addControl(new AttributionControl({ compact: false }), mirror("bottom-right"));
   map.addControl(new NavigationControl({ showCompass: false }), mirror("bottom-right"));
+  const measure = createMeasure(map, (button) => {
+    const group = document.createElement("div");
+    group.className = "maplibregl-ctrl-group";
+    group.append(button);
+    control(group, "bottom-right");
+  });
 
   // --- Popups --------------------------------------------------------------------------------
   // One popup at a time, and a ring on the selected pin so it is easy to find again after panning.
@@ -775,7 +782,7 @@ export async function createMap(o: MapOptions) {
     coords.textContent = `X ${fmt(gx)}   Y ${fmt(gy)}   ${t("coordsHint")}`;
     const f = hit(e.point),
       layer = f?.layer.id;
-    map.getCanvas().style.cursor = o.picking() === "point" ? "crosshair" : f ? "pointer" : "";
+    map.getCanvas().style.cursor = measure.active() || o.picking() === "point" ? "crosshair" : f ? "pointer" : "";
     setHoverDistrict(layer?.startsWith("district") ? String(f!.properties.name) : undefined);
     if (layer === "guide-steps") tip.remove();
     else if (layer === "pins") {
@@ -826,6 +833,8 @@ export async function createMap(o: MapOptions) {
   map.on("click", (e) => {
     if ((e.originalEvent.target as Element).closest(".maplibregl-marker")) return; // district names handle themselves
     const picking = o.picking();
+    if (picking) measure.stop(); // making a guide needs the clicks
+    if (measure.active()) return measure.add(e.lngLat);
     if (picking === "point") {
       const { x, y } = lngLatToUnits(e.lngLat);
       return o.onPickPoint(x, y);

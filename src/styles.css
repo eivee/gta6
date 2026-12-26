@@ -503,6 +503,44 @@ body:not(.closed) .ctl-filters {
 .maplibregl-ctrl-group button .maplibregl-ctrl-icon {
   filter: invert(1) brightness(1.1);
 }
+.ctl-measure {
+  display: grid !important;
+  place-items: center;
+  color: var(--bone);
+}
+.ctl-measure[aria-pressed="true"] {
+  background: #3fe0d0 !important;
+  color: var(--gulf);
+}
+/* District names would take the click meant for a point. */
+.measuring .maplibregl-marker {
+  pointer-events: none;
+}
+.measure-readout {
+  position: absolute;
+  z-index: 2;
+  inset-block-start: 14px;
+  inset-inline: 0;
+  width: fit-content;
+  max-width: calc(100% - 32px);
+  margin-inline: auto;
+  padding: 8px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--gulf-glass);
+  color: var(--bone);
+  font-weight: 600;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+  pointer-events: none;
+}
+.measure-readout:empty {
+  display: none;
+}
+@media (max-width: 799px) {
+  .measure-readout {
+    inset-block-start: 66px; /* below the Filters button */
+  }
+}
 .maplibregl-ctrl-attrib {
   background: rgba(9, 19, 33, 0.7) !important;
   color: var(--haze) !important;

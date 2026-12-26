@@ -117,6 +117,8 @@ export const en = {
   guideLimit: "A guide can have at most {n} steps.",
   guideHint: "Click a pin on the map to add it as a step.",
   guidePlacing: "Click the map to place the note. Escape cancels.",
+  measure: "Measure distance",
+  measureHint: "Click the map to measure. Escape stops.",
   guideReplaceAsk: "Replace your draft?",
   guideReplace: "Replace",
   guideKeep: "Keep draft",

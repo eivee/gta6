@@ -111,6 +111,8 @@ export const fr: Dict = {
   guideLimit: "Un guide peut avoir au plus {n} étapes.",
   guideHint: "Cliquez sur un repère de la carte pour l'ajouter comme étape.",
   guidePlacing: "Cliquez sur la carte pour placer la note. Échap annule.",
+  measure: "Mesurer une distance",
+  measureHint: "Cliquez sur la carte pour mesurer. Échap pour arrêter.",
   guideReplaceAsk: "Remplacer votre brouillon ?",
   guideReplace: "Remplacer",
   guideKeep: "Garder le brouillon",
